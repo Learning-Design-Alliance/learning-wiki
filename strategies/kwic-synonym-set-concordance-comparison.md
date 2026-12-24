@@ -49,6 +49,7 @@ A concrete classroom procedure drawn from the treatment condition: for each verb
 ## Related Strategies
 
 - [Corpus-based group discovery of word collocations using KWIC concordance lines](corpus-kwic-group-discovery-lexical-learning.md)
+- [Assign weekly collocation-sentence study sets on Quizlet using Learn and Test modes](weekly-quizlet-collocation-assignments-strategy.md)
 
 ## Examples
 -

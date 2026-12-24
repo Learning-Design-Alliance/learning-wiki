@@ -72,6 +72,7 @@ Video-based reflection is the element in which learners or practitioners review 
 - Teacher teams in a multi-year PD partnership reviewed clips of their own teaching, selected around a question the team itself posed, as the basis for collaborative sensemaking with a facilitator.
 - [Combine teacher-recorded photos and videos with peer discussion and reflective dialogue to enhance young children's metacognition](../strategies/photo-video-sharing-discussion-metacognition-strategy.md)
 - [Use video-recorded practical teaching episodes, selected by the pre-service teachers themselves, to stimulate reflection on inclusive teaching experiences and feelings](../strategies/video-stimulated-reflection-inclusive-pe-practicum.md)
+- [Video-assisted guided self-reflection protocol: record the resident leading a live resuscitation, then complete a structured reflection sheet while watching the recording](../strategies/video-assisted-guided-self-reflection-protocol.md)
 
 ## Key Sources
 - Vescio, J. (2025). "I love being a kid. I don't want to grow up." Young children's video interpretations of their mathematical play. *Journal of the Learning Sciences, 34*(3), 329-367. [https://doi.org/10.1080/10508406.2025.2481844](https://doi.org/10.1080/10508406.2025.2481844)

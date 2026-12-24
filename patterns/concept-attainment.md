@@ -15,7 +15,7 @@ grain_size: lesson, unit
 # Concept Attainment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 12 claims (8 for, 4 mixed) · 26 studies (15 causal, 8 quant-synthesis, 2 review, 1 theoretical), `q1`–`q4` · 12 of 26 report an effect size · 5 claims rest on one study
+> **Evidence** · 12 claims (8 for, 4 mixed) · 26 studies (15 causal, 8 quant-synthesis, 2 review, 1 theoretical), `q1`–`q4` · 13 of 26 report an effect size · 5 claims rest on one study
 
 ## Description and scope
 

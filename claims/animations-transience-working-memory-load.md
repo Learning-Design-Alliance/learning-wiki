@@ -48,7 +48,7 @@ The review's introduction, citing Tversky et al. and Ayres and Paas, reports tha
 ## Related Claims
 - [Transient information in animations poses a serious challenge to learning, except for animations of human movement procedures](animation-transience-challenges-learning.md) — possibly the same claim (merge candidate)
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — related
-- [Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text](voice-media-outperform-picture-text-overall.md) — related
+- [Voice-based multimedia settings (animation+voice and picture+voice) beat picture+text in one small experiment, but in later studies voice with pictures helped only on some measures or paces, or showed no reliable advantage](voice-media-outperform-picture-text-overall.md) — related
 - [Segmentation Benefits Shrink With Expertise](segmentation-benefits-shrink-with-expertise.md) — related
 - [Contiguity effects show no statistically reliable difference between static and dynamic presentation of visual information](static-dynamic-presentation-no-moderation.md) — related
 - [Animations can be superior to static graphics for learning tasks involving human motor movement](human-movement-effect-animations-motor-tasks.md) — a narrower finding that bears on this claim

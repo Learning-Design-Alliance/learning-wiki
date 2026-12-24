@@ -65,6 +65,6 @@ In the transfer task, VMP and VM again did not differ significantly on hypothesi
 
 ## Related Claims
 - [Unguided inquiry students overestimate their hypothesis quality in the transfer task more than video modeling students](control-overestimates-hypothesis-quality-transfer.md) — related
-- [Video modeling examples improve hypothesis and argumentation quality in an inquiry training task compared to unguided inquiry](video-modeling-improves-inquiry-products-training.md) — related
+- [In one randomised experiment, university students who saw video modeling examples wrote better hypotheses and arguments in an inquiry training task than students in unguided inquiry; a small study of primary pupils detected no reliable gain in forming hypotheses](video-modeling-improves-inquiry-products-training.md) — related
 - [Video modeling examples improve hypothesis quality but not argumentation quality in a transfer task](video-modeling-transfer-hypothesis-not-argumentation.md) — related
 - [Presence versus absence of individual scaffolding types did not support the added-value hypothesis, but scaffolding combinations partly did](scaffolding-added-value-partly-supported.md) — a broader claim this one bears on

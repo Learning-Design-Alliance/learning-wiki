@@ -51,3 +51,4 @@ The review reports a series of experiments using a change-detection procedure wi
 - [Children's understanding of whole number advances by one developmental level per additional unit of working memory capacity](whole-number-ccs-one-level-per-wm-unit.md) — related
 - [Working memory training improvement decomposes into an early task-specific process accounting for 44% of the total increase and a slower capacity improvement](wm-training-dual-process-decomposition.md) — related
 - [Working memory capacity increases with age, and knowledge differences cannot account for the age difference](working-memory-capacity-increases-with-age-not-knowledge.md) — possibly the same claim (merge candidate)
+- [Adults retain about 3-4 chunks under articulation-curtailed conditions, while young children's estimates are about 2-2.5 items](adult-3-4-chunks-children-2-2-5-items.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: dennis-2020
     resource: "https://doi.org/10.19173/irrodl.v21i3.4718"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Ravenscroft positions dialogue as a central feature of networked learning, grounding a dialogic view of connectivism in Bakhtin and Vygotsky's social constructivism. [→ Dennis 2020](#dennis-2020)
@@ -55,3 +56,4 @@ The article reports, citing Ravenscroft (2011), that "thinking in networks will 
 - [Autonomy, diversity, interactivity, openness and Web 2.0 were significant positive predictors of students' achievement in one structural model](connectivist-principles-positive-effect-achievement.md) — related
 - [Included studies grounded their learning environments in diverse learning theories, and the review argues no single theory suffices](diverse-learning-theories-complementary-use.md) — related
 - [Participants in the connectivist activity predominantly agreed that connectivism is suitable for collaborative digital learning and that WhatsApp discussions helped them understand physics concepts](student-perceptions-connectivist-activity-favourable.md) — a narrower finding that bears on this claim
+- [Social learning underpins many professional development activities for university teachers, such as communities of practice, mentorship and peer review](social-learning-underpins-he-teacher-pd.md) — related

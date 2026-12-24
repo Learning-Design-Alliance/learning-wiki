@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: jenna-howard-terrell-2023
     resource: "https://eric.ed.gov/?id=ED633310"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` State representatives interviewed across the case-study states (state education agency staff or consortium leadership) said their goal for performance-based assessments was to give districts, schools, and students additional ways to demonstrate learning. [→ Jenna Howard Terrell 2023](#jenna-howard-terrell-2023)

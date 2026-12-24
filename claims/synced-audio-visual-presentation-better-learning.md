@@ -48,7 +48,7 @@ Problems in the article itself, found on checking this page against it: The arti
 ## Related Claims
 - [Matching modality by conveying complementary information through auditory and visual channels increases retention, transfer, and engagement](modality-matching-complementary-channels-video.md) — related
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — related
-- [Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text](voice-media-outperform-picture-text-overall.md) — related
+- [Voice-based multimedia settings (animation+voice and picture+voice) beat picture+text in one small experiment, but in later studies voice with pictures helped only on some measures or paces, or showed no reliable advantage](voice-media-outperform-picture-text-overall.md) — related
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](redundancy-hurts-learning.md) — related
 - [Adding on-screen text that repeats the narration of a visualization can impair learning, though results are mixed, while written text added to narration alone helped in most studies](redundancy-principle.md) — related
 - [Concrete visual presentation can convey only concrete, simple meanings; abstract and general meanings are conveyed by language](visual-presentation-limited-to-concrete-meanings.md) — related

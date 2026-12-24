@@ -46,4 +46,4 @@ Conceptual analysis in the paper's review of symbol sense research: the distinct
 
 ## Related Claims
 - [Procedural math fluency is often not the primary barrier; upper-division students struggle to interpret and generate mathematical expressions in physics](interpretation-not-procedural-fluency-barrier.md) — related
-- [Personalization to student interests improved accuracy on hard knowledge components involving algebraic expression-writing within the tutoring unit](personalization-improves-hard-kc-accuracy-algebra-its.md) — related
+- [In one randomised experiment in an algebra tutoring program, personalizing problems to students' interests improved accuracy on the unit's hard skill, writing algebraic expressions; in arithmetic studies personalizing helped only on two-step problems or made no reliable difference](personalization-improves-hard-kc-accuracy-algebra-its.md) — related

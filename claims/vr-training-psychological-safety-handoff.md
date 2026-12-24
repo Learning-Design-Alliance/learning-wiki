@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: chou-yu-shan-2026
     resource: "https://doi.org/10.1155/jonm/3797620"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` The VR group's psychological safety score exceeded the control group's at posttest (Hedges' g = 1.41) and at 8-week follow-up (g = 0.63). [→ Chou Yu-Shan 2026](#chou-yu-shan-2026)

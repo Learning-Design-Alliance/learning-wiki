@@ -64,5 +64,5 @@ In the Amsterdam University of Applied Sciences Android app development elective
 
 
 ## Related Claims
-- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](whole-task-performance-improves-transfer.md) — related
+- [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](whole-task-performance-improves-transfer.md) — related
 - [LLMs support the shift from memorization-focused to competency-based assessment by generating rubrics, varied assessment items and authentic scenario-based tasks](llms-support-competency-based-assessment-design.md) — related

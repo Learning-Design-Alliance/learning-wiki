@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2020
+recheck_by: 2023
 sources:
   - id: kuhfeld-2020
     resource: "https://www.nwea.org/research/publication/estimating-student-growth-on-psychological-and-social-emotional-constructs-a-comparison-of-multiple-scoring-approaches/"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` In simulated surveys of four or eight Likert items given three times, sum scores and one-dimensional item response theory (IRT) scores understated true growth, while multidimensional IRT (MIRT) scores, which model all timepoints together, overstated it slightly. With true growth of .50 a year and four easy items, the estimates were .28 from sum scores, .32 to .33 from one-dimensional IRT and .53 from MIRT. Differences between students were also understated: true variance in growth was .080, against .042 from sum scores and .077 from MIRT. [→ Kuhfeld 2020](#kuhfeld-2020)

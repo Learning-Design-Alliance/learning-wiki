@@ -53,3 +53,4 @@ Within-subject fMRI experiment comparing recall of trivia answers rated high ver
 - [States of high pre-answer curiosity enhance memory for trivia answers similarly in children and adolescents](curiosity-enhances-trivia-memory-children-adolescents.md) — possibly the same claim (merge candidate)
 - [Curiosity enhances learning, including for incidental material encountered during high-curiosity states](curiosity-enhances-learning.md) — a broader claim this one bears on
 - [Positive information prediction errors are associated with better memory for low-curiosity answers, more strongly at older ages](positive-ipe-memory-low-curiosity-answers-increase-with-age.md) — related
+- [Familiar answers are learned far better than unfamiliar answers to trivia questions](target-familiarity-strong-effect-trivia-learning.md) — related

@@ -45,5 +45,5 @@ Analysis of CTC program-reported administrative data for 2022-23, shown in Figur
 
 
 ## Related Claims
-- [Most grant-funded residency programs have not yet broadened funding sources or adopted cost-reduction strategies beyond the one-time grant](programs-not-broadening-funding-sources.md) — related
+- [In spring 2021, most programs funded by California's Teacher Residency Grant were not yet broadening their funding sources or cost-reduction strategies beyond the one-time grant](programs-not-broadening-funding-sources.md) — related
 - [The Teacher Residency Grant Program supported nearly 1,400 funded residents through 2023, with residency programs graduating nearly 5,000 residents between 2021 and 2024, many in shortage fields and most residents people of color](trgp-supported-residents-shortage-fields.md) — related

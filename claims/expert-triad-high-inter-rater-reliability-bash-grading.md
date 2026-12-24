@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: alonso-carracedo-2026
     resource: "https://doi.org/10.48550/arxiv.2607.02432"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Using a rubric with accepted solutions and set deductions for common errors, the three human evaluators showed near-perfect association and excellent absolute agreement (Pearson r = 0.949; ICC(2,1) = 0.949) with negligible error and bias. [→ Alonso-Carracedo 2026](#alonso-carracedo-2026)
@@ -37,7 +38,7 @@ Alonso-Carracedo, M., Fernandez-Boullon, R., Celard, P., Rodríguez-Martínez, F
 
 `q1 · i?` · `associational · r2`
 
-Inter-rater reliability analysis of three instructors' independent grades of the same 1200 responses from one operating systems midterm (Section 4.1.3). All used one rubric, refined over several terms, that listed accepted solutions and point deductions for common errors; no other way of grading was compared. The article reports "ICC(2,1) = 0.949(95% CI[0.941,0.955],p < 0.001)", plus Pearson r = 0.949, Weighted Kappa 0.948, MAE 0.028, and Bland-Altman bias of −0.008 points.
+Inter-rater reliability analysis of three instructors' independent grades of the same 1200 responses from one operating systems midterm (Section 4.1.3). All used one rubric, refined over several terms, that listed accepted solutions and point deductions for common errors; the instructors were not compared with instructors grading without it. The study also compared their consensus grades with grades from language models. The article reports "ICC(2,1) = 0.949(95% CI[0.941,0.955],p < 0.001)", plus Pearson r = 0.949, Weighted Kappa 0.948, MAE 0.028, and Bland-Altman bias of −0.008 points.
 
 > "The Intraclass Correlation Coefficient ICC(2,1) = 0.949(95% CI[0.941,0.955],p < 0.001) indicates excellent absolute agreement."
 
@@ -113,4 +114,3 @@ Inter-rater reliability analysis of three instructors' independent grades of the
 - [The teaching-evaluation questionnaire showed inter-rater reliability ICCs of 0.81/0.80 and criterion validity ICCs of 0.42/0.34 across Grades 2019–2020](pbl-questionnaire-reliability-iccs-immunochemistry.md) — related
 - [Automated AI scoring shows strong agreement with independent human grading across communication, history taking, clinical reasoning, and total score](ai-consultant-scoring-strong-human-agreement.md) — related
 - [Assessment instruments show excellent internal consistency and inter-rater reliability in the feasibility study](simulator-assessment-reliability-excellent.md) — related
-- [Two researchers scoring 95 interview quotations from eight teacher educators with the Reflective Judgment Model rubric reached high consistency (Cronbach's alpha .93), counting only quotations both had picked out](rjm-high-interrater-reliability-teacher-educators.md) — related

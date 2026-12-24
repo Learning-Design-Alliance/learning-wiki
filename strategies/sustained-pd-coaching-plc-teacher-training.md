@@ -101,6 +101,7 @@ The intervention's delivery strategy is multi-year, job-embedded teacher trainin
 - [Tier 1 professional development for all content-area teachers to integrate vocabulary and comprehension practices school-wide](tier1-content-area-teacher-professional-development.md)
 - [Train classroom teachers through group-matched virtual courses plus weekly in-school monitoring before PAL and PAB delivery](erguer-teacher-training-virtual-courses.md)
 - [Extend professional development with structural follow-up: coaching, peer-learning groups, experiential learning, longer duration, and institutional embedding](structural-follow-up-for-lasting-pdp-impact.md)
+- [Longitudinal low-frequency, high-intensity direct observation and coaching of outpatient encounters](longitudinal-ambulatory-coaching-strategy.md)
 
 ## Examples
 -

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-10-17
+source_checked: 2026-12-24
 sources:
   - id: cotner-2021
     resource: "https://ies.ed.gov/ncee/wwc/PracticeGuide/27"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-10-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Across 12 studies of career pathways, average effects were positive and statistically significant for industry-recognized credentials (g = 0.46), short-term earnings (g = 0.35), short-term employment (g = 0.19) and credit accumulation (g = 0.03), but negative for postsecondary degree attainment (g = -1.40, two studies). [→ Cotner 2021](#cotner-2021)

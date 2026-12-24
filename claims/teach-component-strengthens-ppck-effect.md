@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: franziska-behling-2022
     resource: "https://doi.org/10.3390/educsci12100654"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` A medium interaction effect of treatment and time on pPCK (d = 0.67) favoured training the full cycle over replacing the Teach component with presentations. [→ Franziska Behling 2022](#franziska-behling-2022)

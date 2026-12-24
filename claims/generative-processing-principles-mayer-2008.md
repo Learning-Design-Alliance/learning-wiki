@@ -60,7 +60,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 5 studies · 4 causal `r1`–`r2`, 1 theoretical `r3` · `q2`–`q3` · `i1`–`i3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · 3 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` In 11 of 11 experiments, learners who received corresponding graphics with words performed better on transfer tests than learners who received words alone, median d = 1.39. [→ Richard E. Mayer 2008](#richard-e-mayer-2008)

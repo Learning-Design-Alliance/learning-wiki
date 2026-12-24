@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: xu-wei-2021
     resource: "https://doi.org/10.1097/MD.0000000000027402"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Across 3 studies reporting comprehensive question scores, PBL students scored higher than LBL students, pooled SMD 0.53 (95% CI 0.29, 0.78). [→ Xu Wei 2021](#xu-wei-2021)
@@ -52,7 +53,7 @@ Problems in the article itself, found on checking this page against it: Table 1 
 - [PBL-CBL produces significantly higher practical skills scores than LBL in orthopedic education](pbl-cbl-higher-practical-skills-orthopedics.md) — related
 - [Emerging teaching methods (PBL, CBL, FC) significantly improve dental students' exam scores compared to lecture-based learning](emerging-methods-improve-dental-exam-scores.md) — a broader claim this one bears on
 - [Flipped classroom shows a significant pooled advantage over lecture-based learning in dental education (SMD = 0.50)](flipped-classroom-significant-vs-lbl-dental.md) — related
-- [In the RCT, PBL students obtained significantly better final exam grades than LBL students, but the meta-analysis found no significant final-exam difference](pbl-final-exam-rct-vs-meta-analysis-discrepancy.md) — related
+- [In one 2024 article on pharmacy students, the problem-based learning group scored higher on the final exam than the lecture group in its trial, but its meta-analysis found no significant final-exam difference](pbl-final-exam-rct-vs-meta-analysis-discrepancy.md) — related
 - [PBL and LBL show no significant difference in comprehensive scores in surgical education](pbl-lbl-no-difference-comprehensive-scores-surgery.md) — reports the opposite
 - [The CBL group performed significantly better on the final exam than the non-CBL group](cbl-improves-final-exam-performance-biochemistry.md) — related
 - [GenAI-assisted progressive-disclosure CBL is associated with modestly higher delayed final exam performance in a nonrandomized class-level comparison](genai-progressive-disclosure-cbl-final-exam.md) — related
@@ -63,3 +64,4 @@ Problems in the article itself, found on checking this page against it: Table 1 
 - [PBL effect sizes on examination scores increase with the methodological quality score of the included studies](pbl-effect-larger-higher-quality-studies.md) — related
 - [Students taught with PBL score higher on examinations than students taught by lecture in Iranian undergraduate medical courses (pooled SMD=0.80)](pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) — related
 - [CBL improves medical students' case analysis ability more than LBL (pooled SMD 1.29, 3 RCTs)](cbl-improves-case-analysis-smd-1-29.md) — related
+- [Students taught with audience response systems (ARS) score slightly higher on examinations than control groups (pooled g = 0.29)](ars-positive-moderate-small-pooled-effect-exam-scores.md) — related

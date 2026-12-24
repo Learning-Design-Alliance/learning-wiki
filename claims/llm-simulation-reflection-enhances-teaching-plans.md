@@ -50,3 +50,4 @@ Descriptive human-evaluation analysis of 480 teaching plans (N = 240 before and 
 - [Beam search-based self-refinement improves simulated solution alignment with predicted student behavior](beam-search-self-refinement-improves-solution-simulation.md) — related
 - [Human evaluators rate the framework's simulated solutions higher than the second-best setting across all model settings](human-evaluation-prefers-prototype-refine-simulations.md) — related
 - [Review-revise iterations improve synthesized problem quality, with gains largely stabilizing by the third iteration](review-revise-iterations-quality-stabilizes.md) — related
+- [Most components of teachers' behavior support plans were rated higher after groups revised them using written feedback, though most groups stayed below satisfactory on four components](pbs-plan-quality-improved-feedback.md) — related

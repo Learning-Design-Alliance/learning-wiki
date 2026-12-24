@@ -49,3 +49,5 @@ The review's synthesis of two included experiments (Amicone et al. 2018, Rome; L
 - [In secondary school students, breaks with green views or walks in larger green spaces improve attention performance](green-exposure-secondary-school-attention.md) — related
 - [Short walks and green playtime improve selective attention in children and adolescents relative to urban or indoor comparisons](nature-walk-improves-selective-attention.md) — related
 - [Stress reduction did not mediate the nature–working memory effect in the one study testing it, which proposed a direct impact of nature exposure instead](stress-did-not-mediate-nature-cognition-effect.md) — a narrower finding that bears on this claim
+- [Meta-analysis of eight investigations finds Digit Span Backward performance significantly better in natural-exposure groups than controls](art-dsb-meta-analysis-significant.md) — a narrower finding that bears on this claim
+- [Sensitivity analysis restricted to the two baseline-balanced DSB studies still indicates better Digit Span Backward performance after natural exposure](art-dsb-sensitivity-balanced-baseline.md) — related

@@ -50,3 +50,4 @@ Descriptive study of three skills-lab sessions on IV catheter insertion, each wi
 - [Skills lab training effects on procedural skills last longer than traditional 'see one – do one' training](skills-lab-long-term-retention-rct.md) — related
 - [Trainees valued repeated observation, instructing peers, and the opportunity for independent performance in the modified Peyton's Approach](trainees-valued-observation-instruction-performance.md) — related
 - [First-year nursing students in class groups trained on a teacher-made IV injection model improved as much as those trained on a commercial model, with no significant difference in post-practice scores](teacher-made-model-equals-commercial-model-iv-training.md) — related
+- [Specific attitude domains (understanding and intended behavior for IV-line insertion; self-efficacy for neonatal resuscitation) were significantly higher in the hybrid group](domain-level-attitude-advantages-hybrid.md) — related

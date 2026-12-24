@@ -48,3 +48,4 @@ Coding of open-ended answers (n = 78, Cohen's kappa = 0.91) against four pre-def
 ## Related Claims
 - [The XRPS shows sufficient Rasch-based validity and reliability evidence for measuring presence in immersive 360-degree videos of gaming environments](xrps-valid-gaming-environment-360-videos.md) — related
 - [Presence in the Minecraft.edu 360 video is strongly negatively correlated with field-of-view twitches, a proxy for visual attention](presence-negatively-correlated-twitches.md) — related
+- [After a MinecraftEdu activity, pre-service teachers' self-reported agreement ratings for educational innovation and motivation to learn were higher than before, in a one-group uncontrolled pre-post study](minecraftedu-increases-innovation-motivation.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: wong-2026
     resource: "https://doi.org/10.1007/s10648-026-10118-7"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Wong 2026: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
@@ -50,6 +51,6 @@ The article reports that one kind of collaborative prompt, asking ChatGPT to imp
 
 ## Related Claims
 - [Free ChatGPT use boosts originality on the assisted creative task but the advantage disappears when assistance is removed](chatgpt-free-use-originality-gains-vanish-unassisted.md) — related
-- [The regulated 'think first, ChatGPT later' group outperformed both other groups in independent originality on the unassisted task despite no assisted-task advantage](regulated-ai-outperforms-independent-originality.md) — related
+- [In one experiment, a regulated 'think first, ChatGPT later' group outperformed both a human-only and a general-AI group in independent originality on the unassisted task, despite no assisted-task advantage over the human-only group](regulated-ai-outperforms-independent-originality.md) — related
 - [The general-AI group most often dictated ChatGPT to directly generate solutions while the regulated-AI group more frequently collaborated to improve self-generated ideas](prompt-type-differences-general-vs-regulated.md) — related
 - [The regulated-AI group sustained originality across tasks while both other groups declined from the easier to the more complex task](regulated-ai-sustains-originality-across-tasks.md) — related

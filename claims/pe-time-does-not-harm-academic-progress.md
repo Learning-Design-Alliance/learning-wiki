@@ -50,3 +50,4 @@ The review's synthesis of three large-scale longitudinal studies (Shephard et al
 - [Reassigning curriculum time to aerobic physical activity does not harm academic performance and yields slight improvement](apa-curriculum-time-reassignment-no-academic-harm.md) — reports the opposite
 - [Grade 4 school-day MVPA does not predict Grade 5 Fall course grades in residualized longitudinal analyses](mvpa-longitudinal-null-grade5.md) — related
 - [Aerobic physical activity has a generally positive effect on children's cognition, academic achievement, and psychosocial function](apa-positive-association-children-cognition-psychosocial.md) — reports the opposite
+- [Longitudinal evidence on physical education and academic performance is inconsistent: girls with the most PE scored slightly higher, boys showed no association, and a second study found no significant relation](longitudinal-pe-academic-inconsistent.md) — a narrower finding that bears on this claim

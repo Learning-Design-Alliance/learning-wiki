@@ -54,3 +54,4 @@ Time main effect in the mixed ANOVA: "Immediate assessment had a higher recall s
 - [Despite decline from post-simulation levels, delayed procedural skill scores remain significantly above pre-simulation baseline](delayed-scores-above-baseline.md) — reports the opposite
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — reports the opposite
 - [Students retain much of the knowledge taught in school, with mean relative loss of about 16% for recognition, 28% for recall, and 13% for cognitive skills](school-knowledge-retention-substantial.md) — related
+- [Unprompted translation knowledge decays over three months while prompted multiple-choice recognition is relatively retained](translation-knowledge-decays-mc-retained.md) — related

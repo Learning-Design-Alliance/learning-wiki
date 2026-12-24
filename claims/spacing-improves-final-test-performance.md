@@ -45,7 +45,7 @@ The review reports, as an established finding of research on human learning, tha
 
 
 ## Related Claims
-- [Spaced retrieval practice produces better final retention than massed retrieval even though spacing lowers initial retrieval success, and more absolute spacing enhances long-term retention](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) — related
+- [Spaced retrieval practice produced better final retention than massed retrieval in laboratory experiments and one calculus course, despite lower success during practice, but not reliably across eight other STEM courses](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) — related
 - [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-improves-retention.md) — related
 - [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — related
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — possibly the same claim (merge candidate)

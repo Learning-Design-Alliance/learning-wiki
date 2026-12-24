@@ -51,3 +51,4 @@ Moderator analysis of the 11 pooled studies by scientific discipline. The articl
 - [Stratified teaching positively affects all seven studied subjects, with larger effects in English, physics, and geography than in chemistry, biology, and mathematics](stratified-teaching-subject-effects-english-physics-geography.md) — related
 - [Effect of PBL on attitude does not vary significantly by scientific field (science, mathematics, social sciences)](pbl-attitude-scientific-field-moderator-null.md) — related
 - [Applied-science students report higher UX scores than social-science students, but layout-related evaluation patterns do not differ by discipline](discipline-ux-difference-layout-null.md) — related
+- [Within university disciplines, ARS effects on exam scores are larger for Pure Soft and Applied Hard sciences, with no significant effect for Applied Soft sciences](ars-university-discipline-moderator-pure-soft-applied-hard.md) — related

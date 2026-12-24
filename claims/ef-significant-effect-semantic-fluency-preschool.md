@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: biscevic-2018
     resource: "https://doi.org/10.33225/pec/18.76.21"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a two-way ANOVA, children who passed the Dimensional Card Sorting test of executive functions named more animals in 60 seconds than children who failed it (means 8.6 and 6.9, p=.03). [→ Biscevic 2018](#biscevic-2018)
@@ -48,9 +49,9 @@ Two-way ANOVA in a correlational study of 116 preschool children (mean age 58.8 
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Biscevic 2018](https://doi.org/10.33225/pec/18.76.21) | q2 · associational · r1 | i? | this claim; [Preschool children who pass both EF and TOM tests score significantly higher on semantic f](pass-both-ef-tom-higher-semantic-fluency.md) (supports); [Preschoolers who passed a theory of mind test did not score significantly higher on semantic fluency than those who failed it (p=.06)](tom-marginal-non-significant-semantic-fluency.md) (qualifies); [No interaction effect of executive functions and theory of mind on semantic fluency in pre](no-ef-tom-interaction-semantic-fluency.md) (qualifies) |
+| [Biscevic 2018](https://doi.org/10.33225/pec/18.76.21) | q2 / q3 · associational · r1 | i? | this claim; [Preschool children who pass both EF and TOM tests score significantly higher on semantic f](pass-both-ef-tom-higher-semantic-fluency.md) (supports); [Preschoolers who passed a theory of mind test did not score significantly higher on semant](tom-marginal-non-significant-semantic-fluency.md) (qualifies); [No interaction effect of executive functions and theory of mind on semantic fluency in pre](no-ef-tom-interaction-semantic-fluency.md) (qualifies) |
 | [Tara Hofkens 2022](https://doi.org/10.1016/j.appdev.2022.101432) | q3 · associational · r? | i? | [Children's executive function at the beginning of pre-kindergarten predicts growth in math](ef-predicts-preschool-math-growth.md) (supports); [Growth in task orientation partially mediates the association between executive function a](task-orientation-partially-mediates-ef-math.md) (supports) |
-| [Vadasy 2023](https://doi.org/10.1080/02702711.2023.2166636) | q3 · causal · r2 | i? | [Kindergarteners with higher pretest cognitive flexibility made greater decoding gains in phonics tutoring, with the advantage apparent among those with lower alphabet knowledge](pretest-cognitive-flexibility-predicts-decoding-gains-compensates-alphabet.md) (supports) |
+| [Vadasy 2023](https://doi.org/10.1080/02702711.2023.2166636) | q2 · causal · r2 | i? | [Kindergarteners with higher pretest cognitive flexibility made greater decoding gains in p](pretest-cognitive-flexibility-predicts-decoding-gains-compensates-alphabet.md) (supports) |
 | [Mischel, Ebbesen, and Raskoff Zeiss 1972](https://doi.org/10.1037/h0032198) | q3 · causal · r? | i? | [Early ability to delay gratification predicts later academic and social outcomes, but the ](early-delay-of-gratification-predicts-later-outcomes.md) (qualifies) |
 | [Watts, Duncan, and Quan 2018](https://doi.org/10.1177/0956797618761661) | q2 · associational · r2 | i? | [Early ability to delay gratification predicts later academic and social outcomes, but the ](early-delay-of-gratification-predicts-later-outcomes.md) (qualifies) |
 <!-- synthesis:end -->

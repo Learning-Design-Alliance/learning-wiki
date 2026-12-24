@@ -10,7 +10,6 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2016
-source_checked: 2026-10-16
 sources:
   - id: ehrlich-2016
     resource: "http://consortium.uchicago.edu/surveys"
@@ -50,7 +49,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 associational `r2`, 1 causal `r2`, 1 design `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-10-16 (automated, 4 of 4 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
@@ -109,7 +108,7 @@ The report attributes this finding to prior CCSR research examining 100 elementa
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Are schools strong on several of the five essential supports more likely to improve student learning than schools weak on them?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **10 distinct studies** (7 associational, 1 design, 1 causal, 1 review), `q2`, 0 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Are schools strong on several of the five essential supports more likely to improve student learning than schools weak on them?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **9 distinct studies** (7 associational, 1 design, 1 causal), `q2`, 0 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -119,7 +118,6 @@ The report attributes this finding to prior CCSR research examining 100 elementa
 | de la Torre 2013 | q2 · causal · r2 | i? | this claim |
 | Luppescu 2007 | q2 · associational · r? | i? | [The five essential supports reinforce each other and depend on a school environment infuse](essential-supports-mutual-trust-reinforce-each-other.md) (supports); [Schools strong in the five essential supports are more likely to improve academically](essential-supports-strength-linked-academic-improvement.md) (supports) |
 | Hart 2020 | q2 · associational · r3 | i? | [Elementary GPA improved more in schools with strong 5Essentials Survey scores, a new outco](elementary-gpa-strong-5essentials-measures.md) (supports); [Freshman OnTrack rates improved by as much as 3.25 percentage points more in high schools ](freshman-ontrack-strong-5essentials-measures.md) (supports); [5Essentials Survey measures predict school improvement in elementary and high schools, but](5essentials-measures-positively-associated-improvement.md) (qualifies); [Elementary attendance improved more in schools that were strong or growing on 5Essentials ](elementary-attendance-improves-strong-5essentials-measures.md) (supports); [Yearly high school attendance grew up to 3.55 percentage points more in schools with stron](high-school-attendance-strong-5essentials-measures.md) (supports) |
-| Allensworth 2018 | q2 · review · r2 | i? | School climate functions as a setting-level indicator: students entering schools where the (supports) |
 | Luppescu 2011 | q2 · associational · r2 | i? | [Chicago school organizational supports (leadership, professional capacity, parent involvem](organizational-gains-without-instructional-gains.md) (qualifies) |
 | Luppescu 2003 | q2 · associational · r2 | i? | [Schools strong in the five essential supports are more likely to improve academically](essential-supports-strength-linked-academic-improvement.md) (supports) |
 | The UChicago Consortium 2003 | q2 · associational · r? | i? | [Student learning improves most where multiple related essential supports are implemented a](multiple-related-essential-supports-improve-learning-most.md) (supports) |

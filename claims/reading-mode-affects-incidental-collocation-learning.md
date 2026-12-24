@@ -51,5 +51,5 @@ Longitudinal experimental study in which 100 Vietnamese pre-intermediate EFL lea
 - [Congruency of collocations significantly predicts incidental collocation learning gains](collocation-congruency-predicts-learning-gains.md) — related
 - [Students kept more of the collocations they already knew when they studied them for an announced test than when they met them a third time incidentally](intentional-learning-durability-collocations.md) — related
 - [Combining intentional and incidental vocabulary learning produces greater gains and better retention than either mode alone](combined-intentional-incidental-greater-gains.md) — related
-- [Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading](intentional-beats-incidental-vocabulary-gains.md) — related
+- [Intentional vocabulary learning can give higher early scores than incidental learning through reading, but findings on whether the words are better retained are mixed](intentional-beats-incidental-vocabulary-gains.md) — related
 - [Collocations studied for an announced test were recalled better three weeks later than collocations met a third time incidentally (effect size 0.7)](intentional-learning-retention-collocations.md) — related

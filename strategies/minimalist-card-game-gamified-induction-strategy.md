@@ -49,6 +49,7 @@ The authors recommend simple analogue card games as a low-investment route into 
 ## Related Strategies
 
 - [Support gamified learning implementation with teacher training, technical preparedness, and regular tool evaluation](gamification-implementation-support-strategy.md)
+- [Use simple, cost-effective card games to review and reinforce concept-rich topics that students find difficult](cost-effective-card-games-difficult-topics-strategy.md)
 
 ## Examples
 -

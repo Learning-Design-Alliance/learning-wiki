@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: klugman-2015
     resource: "https://consortium.uchicago.edu/publications/first-look-5essentials-illinois-schools"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` High schools at the 75th percentile of average strength on the five survey-measured supports had predicted graduation rates 1.8 percentage points higher than those at the 25th percentile outside Chicago and 5.2 points higher in Chicago, and ACT averages 0.3 and 1.1 points higher. [→ Klugman 2015](#klugman-2015)

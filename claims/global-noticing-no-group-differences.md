@@ -51,3 +51,4 @@ Same quasi-experimental eye-tracking study; global noticing was measured as aggr
 - [Shorter total fixation duration on the low-power field main object is the sole independent predictor of high diagnostic accuracy](lpf-fixation-duration-sole-independent-predictor-accuracy.md) — related
 - [Higher noticing accuracy is positively associated with the share of fixations on students](noticing-accuracy-fixation-share-association.md) — related
 - [Extended modelling and extended coaching produced no significant differences in eye-movement metrics or joint visual attention](no-eye-movement-differences-between-training-groups.md) — related
+- [Objective attention metrics (e.g., fixation duration) are proposed as enabling teachers to juxtapose self-evaluation with measurable student attention distribution, supporting intentional redefinition of teaching methods](objective-attention-metrics-support-didactic-redefinition.md) — related

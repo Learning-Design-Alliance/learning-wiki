@@ -54,7 +54,7 @@ The review attributes this to a pilot randomized study by Gutierrez et al. (2023
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [MPathic-VR-trained students achieve significantly higher composite scores than computer-based learning students on a subsequent advanced communication OSCE, several days later](mpathic-vr-osce-composite-transfer.md) — related
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — related
-- [Multi-agent AI standardized patient training improved final OSCE-aligned examination scores compared with a structured non-LLM control condition](ma-scaffolding-improves-osce-exam-score.md) — related
+- [In one randomised trial, multi-agent AI standardized patient training gave higher final OSCE-aligned examination scores than a structured non-LLM control condition](ma-scaffolding-improves-osce-exam-score.md) — related
 - [An AR application produced smaller test-score gains than cross-section study, while the cross-section group reported higher relevance and extraneous cognitive load (Henssen et al.)](henssen-ar-lower-gains-higher-extraneous-load.md) — a narrower finding that bears on this claim
 - [AI tutoring imposes significantly higher extraneous cognitive load than expert instruction](ai-tutoring-higher-extraneous-cognitive-load.md) — related
 - [Introducing a designated nursing team leader was associated with lower cognitive load for the medical team leader and improved objective performance in the CANLEAD trial](designated-nurse-leader-lower-cognitive-load.md) — related

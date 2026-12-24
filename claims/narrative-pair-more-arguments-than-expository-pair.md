@@ -52,3 +52,4 @@ Complex-samples GLM on essays written by tenth graders randomly assigned to genr
 - [Argument writing tasks produce better understanding of electronic text than narrative or essay writing](argument-writing-task-better-understanding-electronic-text.md) — related
 - [Achievement goal profiles did not differ significantly in argumentative writing achievement, but did differ in narrative writing achievement](profile-differences-narrative-not-argumentative-achievement.md) — related
 - [The argument-writing advantage persisted when the single source text was itself an argument (Experiment 2)](argument-advantage-single-argument-source.md) — related
+- [Third graders comprehend narrative texts better than expository texts](third-graders-narrative-advantage.md) — related

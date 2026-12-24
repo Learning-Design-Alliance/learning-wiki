@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 quant-synthesis `r2`, 1 causal `r3` · `q2`–`q4` · `i0` negligible
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` For both total coaching hours and total PD hours, the meta-analytic regressions find no evidence that higher dosage produces larger effects on instruction or achievement. [→ Kraft 2018](#kraft-2018)

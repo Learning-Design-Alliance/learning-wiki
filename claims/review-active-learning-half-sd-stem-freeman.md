@@ -51,3 +51,4 @@ Second-hand finding reported in the review's introduction, attributed to Freeman
 - [About two-thirds of Freeman et al. (2014) articles reported results favoring only the active learning group, but most comparisons were active learning versus lecture with weak internal validity controls](active-learning-results-favor-experimental-group.md) — related
 - [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a narrower finding that bears on this claim
 - [Active-learning techniques improve STEM student performance relative to traditional lecture, including reduced failure and withdrawal among underrepresented groups](active-learning-outperforms-lecture-stem.md) — related
+- [Active instruction raises college humanities and social science students' assessment scores by about half a standard deviation compared with traditional lecturing](active-learning-hss-achievement-gain-0-489.md) — related

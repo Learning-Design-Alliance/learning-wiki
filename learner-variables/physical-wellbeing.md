@@ -13,7 +13,7 @@ generated:
 # Physical Well-Being
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 295 claims (183 show a difference, 64 mixed, 48 no difference) · 171 studies (58 causal, 58 associational, 23 review, 21 quant-synthesis, 7 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 50 of 171 report an effect size · 288 claims rest on one study
+> **Evidence** · 296 claims (184 show a difference, 64 mixed, 48 no difference) · 172 studies (58 causal, 58 associational, 24 review, 21 quant-synthesis, 7 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 50 of 172 report an effect size · 289 claims rest on one study
 
 ## Description
 Physical well-being covers a learner's overall physical health: nutrition, regular physical activity and fitness, and good sleep. The LVN's case for it is that the benefits reach beyond the body: learners in good health benefit in cognitive skills, focus and mood, which can support academic performance, and in the early years it frames the same idea as physical fitness, with regular exercise strengthening cognitive skills. Exercise is described as particularly helpful for learners with ADHD. Physical activity tends to fall during adolescence, and for adults, education can itself improve health as health literacy grows and learners become better able to advocate for their needs. Body mass index is the one measure the LVN lists. It overlaps with [sleep](sleep.md), which is one of its components, and with [attention](attention.md) and [executive function](executive-function.md), which are among the outcomes exercise is linked to.
@@ -332,6 +332,7 @@ Physical well-being covers a learner's overall physical health: nutrition, regul
 - [Within the video game group, self-reported health, well-being, memory, physical activity and sleep hygiene were better after the program than before; for memory satisfaction and sleep hygiene the change did not differ from the control group's](../claims/video-game-active-aging-within-group-gains.md) [~W] — measured as an outcome of the instruction studied
 - [Educator professional development improved educator engagement in movement activities, which was positively associated with children's physical activity (ACTNOW trial)](../claims/actnow-pd-engagement-associated-child-physical-activity.md) [+M] — measured as an outcome of the instruction studied
 - [Boys with obesity work at higher heart rates and report more effort in passing games when their teacher gives verbal encouragement](../claims/verbal-encouragement-passing-games-intensity-obese-boys.md) [+M] — measured as an outcome of the instruction studied
+- [Physical education or school-based physical activity is generally positively associated with academic performance in children](../claims/pe-school-activity-positive-academic-association.md) [+W] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Body Mass Index (BMI)**: a measure of body fat calculated from height and weight.

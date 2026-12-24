@@ -80,3 +80,4 @@ Fixed-effects synthesis of the same 66 effect sizes reports ES = 0.738, SE = 0.0
 - [Context-based learning has a statistically significant positive overall effect on academic achievement (g=0.970) compared to traditional lecture-based instruction](cbl-positive-overall-effect-academic-achievement.md) — related
 - [Performance in mathematics tests significantly improved after school-based physical activity interventions compared with control groups](pa-interventions-improve-math-performance.md) — related
 - [Using games in mathematics teaching has a medium positive effect (g = 0.792) on academic achievement in Turkey, per random-effects meta-analysis](game-assisted-math-medium-positive-effect-turkey.md) — related
+- [Students taught with simulation score higher on academic achievement than control groups (g = 0.759, random-effects model, 91 experimental and semi-experimental studies)](simulation-large-positive-effect-academic-achievement.md) — related

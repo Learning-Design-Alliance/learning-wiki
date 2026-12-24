@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2025
+recheck_by: 2028
 sources:
   - id: candace-walkington-and-katie-bainbridge-2025
     resource: "https://socialinnovationsjournal.com/index.php/sij/article/view/9994"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q1 i?` Teachers liked that ChatGPT's active-learning tasks were hands-on, collaborative, open-ended, relatable and used several representations, but reported poor fit to grade level and students, missing student handouts, long preparation time and mathematical flaws. [→ Candace Walkington and Katie Bainbridge 2025](#candace-walkington-and-katie-bainbridge-2025)

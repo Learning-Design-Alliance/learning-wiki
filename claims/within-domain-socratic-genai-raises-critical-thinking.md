@@ -9,6 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: aleksandra-bereznikova-2026
     resource: "https://doi.org/10.1007/s11423-026-10693-0"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across all participants, self-assessed critical thinking scores were significantly higher after the within-domain Socratic GenAI interaction (mean 30.0) than after the outside-domain interaction that always came first (mean 27.8). [→ Aleksandra Bereznikova 2026](#aleksandra-bereznikova-2026)

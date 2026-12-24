@@ -82,3 +82,4 @@ The review identifies a challenge from dual-task studies showing the cost of mem
 - [Assessment methods may unintentionally impose different working-memory demands, so that tests of the same skill also partly measure students' working-memory capacity](assessment-test-impurity-working-memory-confound.md) — related
 - [The domain of the storage component matters: math process-plus-storage measures predict comprehension better when paired with verbal storage (.37) than math storage (.25)](storage-domain-matters-math-span.md) — related
 - [Eye closure and gaze aversion reduce WM load and improve memory performance](eye-closure-reduces-wm-load-improves-memory.md) — a narrower finding that bears on this claim
+- [Refreshing rate appears to be a major basis of age differences in working memory, but children aged 6 and below lose information as a function of time rather than cognitive load](refreshing-rate-age-differences.md) — a narrower finding that bears on this claim

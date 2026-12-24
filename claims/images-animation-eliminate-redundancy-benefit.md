@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r3` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Spoken–written presentations without images showed a statistically detectable advantage over spoken-only (g = 0.45), but with images or animation included the advantage was not statistically detectable (g = 0.06 in both cases). [→ Adesope 2012](#adesope-2012)
@@ -108,7 +108,7 @@ Two later randomised experiments agree with the meta-analysis in finding no reli
 ## Related Claims
 
 - [Adding on-screen text that repeats the narration of a visualization can impair learning, though results are mixed, while written text added to narration alone helped in most studies](redundancy-principle.md) — the general claim this finding bears on, with the studies behind it
-- [The spoken–written advantage over spoken-only presentation appears for system-paced but not learner-paced materials](system-paced-moderates-verbal-redundancy.md) — related
+- [In one meta-analysis, the spoken–written advantage over spoken-only presentation was reliable for system-paced but not learner-paced materials, while single studies are mixed](system-paced-moderates-verbal-redundancy.md) — related
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](redundancy-hurts-learning.md) — reports the opposite
 - [Nonsegmented spoken–written presentations show a larger advantage over spoken-only presentation than segmented ones](segmentation-moderates-verbal-redundancy.md) — related
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — related
@@ -128,3 +128,4 @@ Two later randomised experiments agree with the meta-analysis in finding no reli
 - [In one middle-school quasi-experiment, adding written text to spoken narration makes no significant difference to achievement with either abstract or concrete animation](redundancy-effect-not-significant-middle-school.md) — another null result with animation
 - [Viewing captioned instructional videos does not significantly improve EFL learners' content comprehension compared to viewing without captions.](captions-no-effect-content-comprehension-efl.md) — captions on instructional videos for EFL learners
 - [Practical engineering students randomly assigned to learn the transistor from teacher-presented animation scored higher than peers taught with static diagrams, on both higher-order and lower-order problems](animation-bjt-larger-gains-higher-order-than-lower-order.md) — related
+- [The modality and redundancy principles show mixed, unsupported results when applied to instructional video](modality-redundancy-mixed-for-video.md) — related

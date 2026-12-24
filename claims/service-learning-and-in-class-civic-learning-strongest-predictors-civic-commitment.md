@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: susan-e-sporte-and-joseph-e-kahne-2007
     resource: "https://consortium.uchicago.edu/publications/educating-democracy-lessons-chicago"
@@ -51,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r1`–`r2`, 2 associational `r2`–`r3` · `q2`
-> **Currency** · newest study 2025 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 <!-- title before 2026-10-14: Service learning experiences and in-class civic learning opportunities have a larger impact on high school students' commitment to civic participation than other school, family, or community influences -->
 
 ## Subclaims

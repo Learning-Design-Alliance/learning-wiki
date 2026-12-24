@@ -88,7 +88,7 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [A sixth-grade class given explicit multilingual morphological instruction gained more in morphological awareness in Basque, Spanish, and English than two comparison classes, with large effect sizes](../claims/morphological-instruction-gains-across-three-languages.md) [+M] — measured as an outcome of the instruction studied
 - [Morphological awareness and reading comprehension are strongly correlated in Basque](../claims/ma-reading-comprehension-correlation-basque.md) [+M] — learners who differ on it differ in outcomes
 - [Pre-to-post improvement in Basque reading comprehension and morphological awareness did not differ between high- and low-exposure students when intervention and control classes were pooled](../claims/equal-intervention-gains-regardless-of-exposure.md) [-W] — measured as an outcome of the instruction studied
-- [A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, but not on comprehension of texts](../claims/alias-greater-response-for-low-initial-vocabulary.md) [+W] — measured as an outcome of the instruction studied
+- [A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, with no reliable difference by initial vocabulary in its small effect on comprehension of texts](../claims/alias-greater-response-for-low-initial-vocabulary.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **The Suffix Choice Test** (Nagy et al., 2003): recognising, understanding and using morphemes by choosing the right suffixed form.

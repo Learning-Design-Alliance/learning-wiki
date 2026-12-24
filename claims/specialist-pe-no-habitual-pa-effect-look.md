@@ -56,3 +56,4 @@ Linear mixed-effects analysis of seven-day pedometer data collected yearly from 
 - [Aerobically intense PE sessions produced significantly higher physical activity and MVPA and lower sedentary time than standard PE sessions in young children](intense-pe-higher-mvpa-than-standard-pe-young-children.md) — related
 - [PAAC children were more physically active across the day, on weekends, and in moderate-to-vigorous activity than control children](paac-increases-daily-physical-activity.md) — reports the opposite
 - [Intervention children increased their physical activity knowledge significantly more than control children over the 8-month study](abc-physical-activity-knowledge-gain.md) — related
+- [VT did not produce lasting changes in school-day or weekend-day activity: sedentary time, school-day light activity and weekend MVPA showed no significant intervention effect in the multilevel analysis](vt-no-overall-activity-change.md) — related

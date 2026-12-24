@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 <!-- title before 2026-10-14: The modality effect is particularly strong for students learning through virtual reality media -->
 
@@ -89,7 +89,7 @@ The meta-analysis compared effect sizes across studies published by 2005. Two la
 
 ## Related Claims
 
-- [Presentation pacing moderates the modality effect: large under system-paced conditions and not significant under self-paced conditions, where it may disappear or reverse](modality-effect-moderated-by-pacing.md) — the general claim this finding bears on, with the studies behind it
+- [Pacing moderated the modality effect in one meta-analysis, large when the system set the pace and not significant when learners did, but a later learner-paced study still found better retention with narration](modality-effect-moderated-by-pacing.md) — the general claim this finding bears on, with the studies behind it
 - [Modality effect: hearing text alongside visuals improves learning more than reading text alongside visuals](modality-effect-narration-over-text.md) — a broader claim this one bears on
 - [No difference in intrinsic cognitive load between visual-only and audio-visual text conditions in VR](vr-modality-no-intrinsic-load-difference.md) — related
 - [Bayesian analyses provide strong evidence that the modality effect reverses in VR for recall, comprehension and germane load](vr-reverse-modality-bayesian-evidence.md) — reports the opposite

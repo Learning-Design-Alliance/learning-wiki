@@ -38,7 +38,7 @@ sources:
 # Professional Development
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 74 claims (49 for, 19 mixed, 6 against) · 80 studies (33 causal, 13 review, 12 quant-synthesis, 11 qualitative, 4 design, 4 theoretical, 3 associational), `q1`–`q4` · 20 of 80 report an effect size · 64 claims rest on one study
+> **Evidence** · 74 claims (49 for, 19 mixed, 6 against) · 80 studies (33 causal, 13 review, 12 quant-synthesis, 11 qualitative, 4 design, 4 theoretical, 3 associational), `q1`–`q4` · 22 of 80 report an effect size · 64 claims rest on one study
 
 ## Description and scope
 

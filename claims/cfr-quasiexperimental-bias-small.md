@@ -70,3 +70,4 @@ Quasi-experimental analysis comparing achievement across cohorts passing through
 - [Random-assignment experiments find non-experimental teacher value-added predicts student achievement under random assignment, with coefficients statistically indistinguishable from one](vam-experimental-predictive-validity.md) — related
 - [The working paper examines the sensitivity and precision of teacher value-added estimates under specifications differing in student-level, peer-level, and double-lagged achievement controls](vam-sensitivity-student-peer-controls-examined.md) — related
 - [Persistence estimates are robust to specification changes, and positive selection on observables implies the estimates are an upper bound on true persistence](persistence-estimates-robust-upper-bound.md) — related
+- [Estimates of forecast bias (λ) are essentially unchanged when teachers who follow students across grades are excluded](excluding-followers-lambda-unchanged.md) — related

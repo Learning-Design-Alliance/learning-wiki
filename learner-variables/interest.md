@@ -13,7 +13,7 @@ generated:
 # Interest
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 374 claims (266 show a difference, 60 mixed, 48 no difference) · 262 studies (122 causal, 66 associational, 28 review, 20 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 68 of 262 report an effect size · 366 claims rest on one study
+> **Evidence** · 376 claims (268 show a difference, 60 mixed, 48 no difference) · 263 studies (123 causal, 66 associational, 28 review, 20 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 69 of 263 report an effect size · 368 claims rest on one study
 
 ## Description
 Interest is a learner's attraction to a topic. Research separates individual interest, a lasting disposition a learner brings, from situational interest, which material or activity sparks in the moment and which can grow into individual interest over time. Interest is measured by self-report, choice and persistence. It predicts attention, depth of processing and course choice, it moderates the effect of materials (seductive details catch interest without helping learning), and it is an outcome of designs that show relevance or give learners choice. It is a narrower case of [motivation](motivation.md).
@@ -409,6 +409,8 @@ Interest is a learner's attraction to a topic. Research separates individual int
 - [Adolescents rated a session combining physical education, motor imagery and English as more enjoyable than any other combination, and motor imagery alone as least enjoyable](../claims/self-reported-enjoyment-highest-combined-pe-imagery-english-lowest-imagery-alone.md) [+M] — measured as an outcome of the instruction studied
 - [Readers with more personal interest in a topic represent more of a text's meaning and less of its exact wording](../claims/interested-readers-store-meaning-less-verbatim.md) [+M] — learners who differ on it differ in outcomes
 - [Students who worked with a partner for part of a fractions tutoring unit reported more interest in it than students who worked only alone, and no reliable difference from those always paired](../claims/mixed-condition-higher-situational-interest-than-individual-only.md) [~W] — measured as an outcome of the instruction studied
+- [Students taught energy through an interest-development intervention reported higher situational interest than students taught from the standard textbook](../claims/interest-intervention-energy-situational-interest.md) [+M] — measured as an outcome of the instruction studied
+- [Students' situational interest in energy is strongly positively correlated with their learning outcomes](../claims/interest-achievement-correlation-energy.md) [+W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does seeing a task as interesting, important or useful raise the effort learners invest in it?* [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]

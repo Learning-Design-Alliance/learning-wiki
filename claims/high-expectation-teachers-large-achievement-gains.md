@@ -45,5 +45,5 @@ The review reports Rubie-Davies' research separating analyses by teacher type, f
 
 
 ## Related Claims
-- [Teacher expectation bias predicted Dutch secondary students' performance up to five years later, after controls for prior achievement, IQ and motivation, in one large correlational cohort study](teacher-expectation-effects-on-achievement.md) — related
+- [Teacher expectation bias predicted students' later performance in three correlational studies, for up to five years in a Dutch secondary cohort, though not in reading in a United States cohort](teacher-expectation-effects-on-achievement.md) — related
 - [Effective teachers compound their advantage over consecutive years, and low-achieving students are disproportionately assigned to ineffective ones](teacher-effectiveness-compounds-over-consecutive-years.md) — related

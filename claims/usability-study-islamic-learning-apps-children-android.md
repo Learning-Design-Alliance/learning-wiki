@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-24
 recheck_by: 2023
 sources:
   - id: bibi-2020
@@ -26,7 +27,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q1` · n=75
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q1 i?` Most of 75 children completed the task set for their app, but in two of 15 apps two of five children could not, because of visibility issues, and navigation problems made some apps harder to learn. [→ Bibi 2020](#bibi-2020)

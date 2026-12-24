@@ -41,7 +41,7 @@ In adaptive training, the task presented to the trainee varies as a function of 
 ### Claims
 
 - [Adapting difficulty by gain-effective time constant product gave significant transfer under both manual and automatic adjustment, while adapting forcing function amplitude did so only under manual adjustment](../claims/gain-time-constant-product-superior-forcing-function-amplitude.md) [+W]
-- [Manual adaptation is judged slightly superior to automatic adaptation in training manual control because two of the three conditions with significant transfer were manual, but the two were not compared directly](../claims/manual-adaptation-slightly-superior-automatic-adaptive-training.md) [+W]
+- [Manual adaptation is judged slightly superior to automatic adaptation in training manual control because two of the three conditions with significant transfer were manual, but no significance test of one against the other was reported](../claims/manual-adaptation-slightly-superior-automatic-adaptive-training.md) [+W]
 - [System compensation as implemented is not a satisfactory adaptive variable](../claims/system-compensation-unsatisfactory-adaptive-variable.md) [-W]
 
 ## Related Theories

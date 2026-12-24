@@ -47,6 +47,7 @@ Based on the validation findings, the authors recommend for Croatia's ongoing cu
 
 - [Organize teachers into shared-content teams with at least 90 minutes weekly to plan instruction and embed social-emotional skills](weekly-shared-content-teacher-teams.md)
 - [Personalized Learning Plans that stay dynamic to enhance student agency](dynamic-personalized-learning-plans-strategy.md)
+- [Plan CLIL implementation with a multi-year horizon and invest in teacher quality for vocabulary outcomes](multi-year-horizon-and-teacher-quality-clil-strategy.md)
 
 ## Examples
 -

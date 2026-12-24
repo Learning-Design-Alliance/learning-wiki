@@ -54,6 +54,7 @@ The article argues that schools of education and teacher training programs shoul
 - [Use the taxonomy as a self-assessment and strategic-planning roadmap for institutional AI adoption](taxonomy-as-ai-self-assessment-roadmap.md)
 - [Mitigation strategy: AI-literacy curricula with fact-checking modules, comprehensive educator training, and transparent documentation of AI use](ai-literacy-fact-checking-mitigation-strategy.md)
 - [Integrate AI literacy and critical appraisal skills into dental curricula alongside discipline-specific AI validation](ai-literacy-critical-appraisal-dental-curricula-strategy.md)
+- [Develop learner AI literacy focused on critical appraisal skills and navigating uncertainty](ai-literacy-critical-appraisal-strategy.md)
 
 ## Examples
 -

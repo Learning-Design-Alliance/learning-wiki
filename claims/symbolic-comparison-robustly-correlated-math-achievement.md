@@ -54,3 +54,4 @@ Narrative review synthesis of digit-comparison studies, tabulated in the review'
 - [The association between one-digit comparison and mathematics achievement decreases across grades, while the two-digit association remains stable](one-digit-math-association-decreases-with-grade.md) — related
 - [Kindergarten predictors correlate robustly with grade 1 math outcomes, weakest for computation](predictor-outcome-correlations-weakest-computation.md) — related
 - [Symbolic magnitude comparison is a robust and consistent longitudinal predictor of children's future mathematical achievement across kindergarten, grade 1 and grade 2](symbolic-comparison-robust-longitudinal-predictor-math.md) — possibly the same claim (merge candidate)
+- [Accuracy-based measures of non-symbolic magnitude knowledge relate more strongly to math achievement than reaction-time-only measures, whose relations are very weak](accuracy-measures-stronger-than-rt-measures.md) — related

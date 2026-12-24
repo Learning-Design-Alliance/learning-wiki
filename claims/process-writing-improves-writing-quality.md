@@ -9,6 +9,7 @@ id: process-writing-improves-writing-quality
 aliases: [process-writing-instruction-improves-writing-quality]
 evidence_strength: low
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: graham-and-sandmel-2011
     resource: "https://doi.org/10.1080/00220671.2010.488703"
@@ -43,7 +44,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 quant-synthesis `r1`, 1 causal `r2` · `q2`–`q4` · `i0`–`i1`
-> **Currency** · newest study 2019 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 Teaching writing as a recursive process — planning, drafting, revising, and editing with explicit strategy instruction and peer/teacher feedback — produces stronger written compositions than traditional focus on grammar and product alone.
 
@@ -77,7 +78,7 @@ A review of writing programmes in grades 2 to 12 accepted only studies that had 
 
 Ngo, C. M., & Trinh, L. Q. (2011). Lagging behind writing pedagogical developments: The impact of implementing process-based approach on learners' writing in a Vietnamese secondary education context. *i-manager's Journal of English Language Teaching, 1*(3). [https://eric.ed.gov/?id=EJ1071038](https://eric.ed.gov/?id=EJ1071038)
 
-`q2 · quasi-experiment with two intact classes` · `i? · no effect size reported` · `n=57 tenth graders in two classes` · `causal · r2`
+`q2 · quasi-experiment with two intact classes` · `i? · no effect size reported for the difference between classes; d = .83 within the process class` · `n=57 tenth graders in two classes` · `causal · r2`
 
 Two grade 10 classes in Vietnam (57 students), equal in English writing at the start, were assigned to process-based or product-oriented writing lessons for one semester. The process class planned, drafted, revised and edited; two raters scored the writing. At the end the process class scored higher than the product class (means 7.66 and 6.06, F (1, 55) = 29.62). There was one class per condition, one of the raters was the researcher, and the students were learning English as a foreign language.
 
@@ -91,10 +92,15 @@ Two grade 10 classes in Vietnam (57 students), equal in English writing at the s
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Graham and Sandmel 2011](https://doi.org/10.1080/00220671.2010.488703) | q4 · quant-synthesis · r? | i1 · small-to-modest effect, ES=0.34 | this claim |
-| Slavin et al. 2019 | q3 · quant-synthesis · r1 | i0 · negligible and not significant, ES = +0.17; i? | this claim; [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (supports) |
+| Slavin et al. 2019 | q3 · quant-synthesis · r1 | i0 · negligible and not significant, ES = +0.17; i1 · small weighted mean effect across the trials, +0.22 (p = .06) | this claim; [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (supports) |
 | Ngo & Trinh 2011 | q2 · causal · r2 | i? | this claim |
 | [Graham & Perin 2007](https://doi.org/10.1037/0022-0663.99.3.445) | q3 · quant-synthesis · r? | i3 · large effect, weighted mean d=0.82 (95% CI 0.69–0.95); i2 · medium effect, weighted mean ES = 0.75 (95% CI 0.54–0.97) | [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (supports); [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) (supports) |
-| [Huisman et al. 2019](https://doi.org/10.1080/02602938.2018.1545896) | q4 · quant-synthesis · r? | i3 · large effect vs. no-feedback control, g=0.91 | [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) (supports) |
+| [MacArthur et al. 2022](https://doi.org/10.1037/edu0000705) | q3 · causal · r3 | i3 · large effect on the course essay, Glass's Δ = 1.18; medium on a standardised writing test, 0.67 | [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (supports) |
+| [Kim et al. 2021](https://doi.org/10.1016/j.edurev.2021.100408) | q3 · quant-synthesis · r3 | i3 · large effect on writing quality, ES = 1.04 | [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (supports) |
+| [Huisman et al. 2019](https://doi.org/10.1080/02602938.2018.1545896) | q4 · quant-synthesis · r? | i3 · large effect vs. no-feedback control, g=0.91 (2 studies) | [Peer feedback improves university students' writing compared with no feedback; adding it t](peer-feedback-improves-writing.md) (supports) |
+| [Erman Aslanoğlu 2022](https://doi.org/10.21449/ijate.1127815) | q2 · causal · r2 | i? | [Peer feedback improves university students' writing compared with no feedback; adding it t](peer-feedback-improves-writing.md) (supports) |
+| [Legese et al. 2019](https://doi.org/10.18415/ijmmu.v6i3.929) | q2 · causal · r1 | i? | [Peer feedback improves university students' writing compared with no feedback; adding it t](peer-feedback-improves-writing.md) (supports) |
+| [Wihastyanang et al. 2020](https://doi.org/10.17718/tojde.728157) | q2 · causal · r1 | i? | [Peer feedback improves university students' writing compared with no feedback; adding it t](peer-feedback-improves-writing.md) (supports) |
 | [Yarrow and Topping 2001](https://doi.org/10.1348/000709901158514) | q3 · causal · r2 | i? | [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) (supports) |
 | What Works Clearinghouse 2007 | q3 · quant-synthesis · r1 | i2; i? | [Peer response groups increase the number of idea units in English learners' writing but sh](peer-response-groups-writing-idea-units.md) (qualifies) |
 | [Andrade et al. 2010](https://doi.org/10.1080/09695941003696172) | q2 · causal · r? | i? | [Self-assessing against a rubric improved the quality of student work in two non-randomised](rubrics-improve-student-work.md) (supports) |
@@ -102,9 +108,9 @@ Two grade 10 classes in Vietnam (57 students), equal in English writing at the s
 | [Zimmerman & Kitsantas 1999](https://doi.org/10.1037/0022-0663.91.2.241) | q3 · causal · r? | i? | [Process goals lead to better skill acquisition for novices than outcome goals.](process-goals-outperform-outcome-goals-for-novices.md) (qualifies) |
 | [Zimmerman 2000](https://doi.org/10.1016/b978-012109890-2/50031-7) | q3 · theoretical · r? | i? | [Process goals lead to better skill acquisition for novices than outcome goals.](process-goals-outperform-outcome-goals-for-novices.md) (qualifies) |
 | [Farrokhnia 2026](https://doi.org/10.1186/s41239-026-00579-9) | q3 · causal · r2 | i3; i1; i? | [Students' argumentative essay quality improves substantially from initial to revised draft](essay-quality-improves-from-initial-to-revised.md) (supports); [Feedback source does not significantly affect revised essay quality once initial draft qua](feedback-source-no-effect-on-revision-outcomes.md) (qualifies); [In one study, feedback quality significantly predicts revised essay quality under teacher ](feedback-quality-predicts-revision-only-in-teacher-condition.md) (qualifies) |
-| Barnawi 2010 | q2 · theoretical · r3 | i? | [When students were asked to notice particular errors in their writing, errors fell in the next draft without lower overall quality, in one study (Chandler, 2003) as reported by Barnawi](noticing-errors-decreases-errors-preserves-quality.md) (supports) |
+| Barnawi 2010 | q1 · theoretical · r3 | i? | [When students were asked to notice particular errors in their writing, errors fell in the ](noticing-errors-decreases-errors-preserves-quality.md) (supports) |
 | [Baaijen & Galbraith 2018](https://doi.org/10.1080/07370008.2018.1456431) | q3 · causal · r2 | i? | [In one keystroke-logging study, spontaneous sentence production under minimal planning is ](spontaneous-sentence-production-in-synthetic-planning-increases-understanding.md) (qualifies) |
-| [Raigul Zheldibayeva 2025](https://doi.org/10.48550/arxiv.2605.17055) | q2 · qualitative · r3 | i? | [Students across five schools reported that rubric-based AI feedback helped them see where to improve their writing, and some saw higher rubric scores after revising](students-recognize-writing-improvement-ai-feedback.md) (supports) |
+| [Raigul Zheldibayeva 2025](https://doi.org/10.48550/arxiv.2605.17055) | q2 · qualitative · r3 | i? | [Students across five schools reported that rubric-based AI feedback helped them see where ](students-recognize-writing-improvement-ai-feedback.md) (supports) |
 | [Janis 2025](https://doi.org/10.69772/jes.8.3.1) | q1 · design · r3 | i? | [In a case analysis, probing instructor feedback with required revise-and-resubmit moved on](probing-feedback-revise-resubmit-evidence.md) (qualifies) |
 <!-- synthesis:end -->
 

@@ -46,7 +46,7 @@ The source is a conference presentation by Jill Constantine at the annual Instit
 
 ## Related Claims
 - [Coursework hour requirements varied widely across certification programs and did not consistently differ by route](coursework-hours-vary-by-route-and-state.md) — a narrower finding that bears on this claim
-- [Students with alternatively certified teachers did no worse on achievement tests than students with traditionally certified teachers](alt-cert-teachers-no-worse-student-achievement.md) — a narrower finding that bears on this claim
+- [A random assignment study detected no reliable difference in achievement between students of alternatively certified and traditionally certified teachers](alt-cert-teachers-no-worse-student-achievement.md) — a narrower finding that bears on this claim
 - [Students of alternatively certified teachers taking coursework while teaching scored lower in math than students of traditionally certified counterparts](coursework-while-teaching-lower-math.md) — a narrower finding that bears on this claim
 - [No association between amount of teacher training coursework and classroom effectiveness](no-association-coursework-amount-effectiveness.md) — a narrower finding that bears on this claim
 - [Alternative and traditionally certified teachers were similar on academic credentials but differed in race, education major, concurrent coursework, and first-year mentoring](teacher-characteristics-differ-by-certification-route.md) — a narrower finding that bears on this claim

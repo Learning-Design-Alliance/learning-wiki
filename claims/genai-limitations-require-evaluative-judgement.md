@@ -86,7 +86,7 @@ Literature synthesis in the processing-feedback section. The paper cites Essien 
 - [Students accept GenAI output uncritically, producing work with false information and made-up sources](students-accept-genai-output-uncritically.md) — related
 - [No significant program-of-study differences emerged on the unethical-bias, transparency, or information-literacy items](no-program-differences-bias-transparency-items.md) — related
 - [Structured AI integration can promote critical thinking while biased outputs and limited transparency raise ethical concerns](structured-ai-integration-critical-thinking.md) — related
-- [Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, which the authors read as risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
+- [Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, and the authors warn that overreliance may impede deeper analytical thinking](gai-risks-over-reliance-superficial-engagement.md) — related
 - [ChatGPT cannot produce the latest information because of a limited time frame](chatgpt-limited-time-frame-latest-information.md) — a narrower finding that bears on this claim
 - [GenAI use introduces three new metacognitive difficulties: Interruption, Mislead, and Progression](genai-new-metacognitive-difficulties.md) — related
 - [Learning analytics can reveal patterns such as repeated coursework difficulties or reduced participation, but must prompt human review rather than automatic high-risk classification](learning-analytics-prompt-human-review-support.md) — related

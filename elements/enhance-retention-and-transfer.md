@@ -24,7 +24,7 @@ Transfer does not happen spontaneously; it must be prompted by tasks that differ
 
 ### Context
 #### Requirements
-- Novel problems or scenarios that share deep structure with, but differ in surface features from, instruction [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]
+- Novel problems or scenarios that share deep structure with, but differ in surface features from, instruction [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]
 - Structured reflection prompts (e.g., "Where else does this apply?") rather than unguided "think about it" instructions
 - Sufficient initial learning; transfer activities amplify gaps rather than repair absent knowledge
 - Feedback on transfer attempts, since learners cannot reliably judge the appropriateness of their own generalizations

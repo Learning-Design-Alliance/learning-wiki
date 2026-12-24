@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: chao-ming-yang-tzu-fan-hsu-2017
     resource: "https://doi.org/10.5430/ijhe.v6n2p188"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students taught with narrative theory scored significantly higher on total poster design score than control students taught by the case method (M 84.87 vs 81.20, F(1, 88) = 7.89, p = .009). [→ Chao-Ming Yang & Tzu-Fan Hsu 2017](#chao-ming-yang-tzu-fan-hsu-2017)
@@ -49,4 +50,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [Students taught with narrative theory scored higher on thematic concept in poster design than a matched group taught by the case method](narrative-theory-improved-thematic-concept-scores.md) — a narrower finding that bears on this claim
 - [Students taught with narrative theory scored higher on visual aesthetics in poster design than a matched group taught by the case method](narrative-theory-improved-visual-aesthetic-scores.md) — a narrower finding that bears on this claim
 - [Narrative theory instruction did not significantly change expressive technique scores for poster design](narrative-theory-no-significant-expressive-technique-difference.md) — related
-- [Digital-poster production raised EFL college students' self-reported engagement more than regular instruction over 12 weeks](digital-posters-improve-efl-engagement.md) — related
+- [A 12-week digital-poster programme with team reading, online discussion and peer feedback raised EFL college students' self-reported engagement more than regular instruction](digital-posters-improve-efl-engagement.md) — related

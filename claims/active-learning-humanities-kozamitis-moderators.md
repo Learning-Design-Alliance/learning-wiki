@@ -68,3 +68,5 @@ Moderator results of the same meta-analysis as reported by the article: benefits
 - [Achievement effects of group-based mastery learning are larger for elementary students than for high school or college students](mastery-effects-larger-elementary.md) — related
 - [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — related
 - [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) — related
+- [Active instruction raises college humanities and social science students' assessment scores by about half a standard deviation compared with traditional lecturing](active-learning-hss-achievement-gain-0-489.md) — possibly the same claim (merge candidate)
+- [Upper-level courses benefit more from active instruction than introductory courses in humanities and social sciences](course-level-moderates-active-learning-hss.md) — possibly the same claim (merge candidate)

@@ -61,7 +61,7 @@ Same PISA secondary analysis, Results section. The article reports the average r
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **8 distinct studies** (5 associational, 1 causal, 1 design, 1 qualitative), `q2`–`q3`, 2 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **8 distinct studies** (5 associational, 1 causal, 1 design, 1 qualitative), `q2`–`q3`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -69,8 +69,8 @@ Same PISA secondary analysis, Results section. The article reports the average r
 | [Kuhfeld 2019](https://doi.org/10.3102/0013189x20931078) | q2 · associational · r2 | i? | [Female kindergarteners outscore males in math and reading at entry; the reading gap was st](gender-gaps-at-kindergarten-entry-2010-2017.md) (qualifies) |
 | Megan Kuhfeld 2025 | q2 · associational · r2 | i? | [Boys regain the advantage in middle school STEM skills in post-COVID gender achievement ga](boys-regain-advantage-middle-school-stem-post-covid.md) (supports) |
 | [James Soland 2018](https://doi.org/10.1177/016146811812001202) | q2 / q3 · associational · r? | i? | [Basic conclusions about male-female achievement gaps and changes in gaps as students progr](male-female-gap-conclusions-sensitive-to-test-effort.md) (qualifies); [Test effort differs substantially by student subgroup, with males rapidly guessing nearly ](test-effort-differs-by-subgroup-rapid-guessing.md) (qualifies); [Student test effort differs substantially across student gender and racial subgroups](test-effort-differs-across-gender-racial-subgroups.md) (qualifies) |
-| Srdjan Verbić & Boris Tomić 2008 | q2 · associational · r1 | i? | [Boys responded faster than girls on the test, but the response-time difference did not aff](boys-faster-than-girls-no-achievement-difference.md) (qualifies) |
-| Zambo 1994 | q2 · causal · r1 | i?; i0 | [No significant gender difference in word-problem performance on either formatted or unform](no-gender-difference-either-test-form.md) (qualifies) |
+| [Srdjan Verbić & Boris Tomić 2008](https://doi.org/10.48550/arxiv.0901.4356) | q2 · associational · r1 | i? | [Boys responded faster than girls on the test, but the response-time difference did not aff](boys-faster-than-girls-no-achievement-difference.md) (qualifies) |
+| Zambo 1994 | q2 · causal · r1 | i? | [No significant gender difference in word-problem performance on either formatted or unform](no-gender-difference-either-test-form.md) (qualifies) |
 | [Shile Zhang and Shuhan Zhang 2026](https://doi.org/10.1186/s40594-026-00623-0) | q3 · design · r2 | i? | [No significant gender differences in CTAT performance within either educational pathway](no-gender-differences-ctat-performance.md) (qualifies) |
 | [Saçkes 2015](https://doi.org/10.12738/estp.2015.4.2741) | q2 · qualitative · r3 | i? | [Boys and girls do not differ in the type of mental models of the day and night cycle they ](no-gender-difference-day-night-mental-models.md) (qualifies) |
 <!-- synthesis:end -->

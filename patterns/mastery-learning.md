@@ -30,7 +30,7 @@ grain_size: unit
 # Mastery Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 39 claims (17 for, 20 mixed, 2 against) · 45 studies (24 causal, 9 quant-synthesis, 3 review, 3 theoretical, 2 associational, 2 qualitative, 2 design), `q1`–`q4` · 11 of 45 report an effect size · 28 claims rest on one study
+> **Evidence** · 39 claims (17 for, 20 mixed, 2 against) · 45 studies (24 causal, 9 quant-synthesis, 3 review, 3 theoretical, 2 associational, 2 qualitative, 2 design), `q1`–`q4` · 12 of 45 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -119,7 +119,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [+M] — not settled: the text available could not confirm the entries (abstract)
 - [In an undergraduate education course, being female was related to higher final test scores in traditionally taught sections but hardly at all in mastery learning sections](../claims/sex-advantage-diminishes-under-mastery-learning.md) [~W]
 - [Mastery learning instruction produced significantly higher post-test achievement in quantitative chemistry than conventional teaching among Senior Secondary 2 students](../claims/mastery-learning-higher-quantitative-chemistry-posttest.md) [+M] — attached 2026-11-01 from Telimoye Leesi Mitee et al. (2015), which proposed "Mastery learning instructional cycle of units, formative tests, and corrective instruction"; tests this page's relationship.
-- [In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing performance scores rose from pre-test to post-test after simulation-based mastery learning, reaching mastery in a simulated clinical environment.](../claims/sbml-improves-medical-student-ppe-donning-doffing.md) [+W] — attached 2026-11-07 from Miller Danielle T. MD et al. (2022), which proposed "Medical schools should adopt SBML for PPE training before clinical experiences because standard video-based training leaves students unproficient"; tests this page's relationship.
+- [In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing scores rose from pre-test to post-test after simulation-based mastery learning, with 151 of 153 reaching mastery in a simulated clinical environment](../claims/sbml-improves-medical-student-ppe-donning-doffing.md) [+W] — attached 2026-11-07 from Miller Danielle T. MD et al. (2022), which proposed "Medical schools should adopt SBML for PPE training before clinical experiences because standard video-based training leaves students unproficient"; tests this page's relationship.
 - [The mastery-homework advantage in trial one was significant on nearer-transfer questions but not on farther-transfer questions](../claims/mastery-benefit-near-transfer-only.md) [+W] — attached 2026-11-17 from William R. Evans et al. (2016), which proposed "Use mastery-style homework where students are less familiar with the material and the assessment is near transfer to the study materials"; tests this page's relationship.
 - [No mastery-versus-traditional difference was seen in the calculus-based friction trial (trial two)](../claims/no-difference-calculus-friction-trial.md) [~W] — attached 2026-11-17 from William R. Evans et al. (2016), which proposed "Use mastery-style homework where students are less familiar with the material and the assessment is near transfer to the study materials"; tests this page's relationship.
 - [No mastery-versus-traditional difference was seen in the end-of-semester Newton's laws trial (trial three)](../claims/no-difference-newtons-laws-trial.md) [~W] — attached 2026-11-17 from William R. Evans et al. (2016), which proposed "Use mastery-style homework where students are less familiar with the material and the assessment is near transfer to the study materials"; tests this page's relationship.
@@ -146,9 +146,9 @@ This pattern is scoped to cumulative units with a definable check. Performances 
 - [Mastery learning has overall positive effects on student affect, with the exception of slightly lower grade expectations](../claims/mastery-positive-affective-effects.md) [+W]
 - [Group-based mastery learning improves retention of learned material, with an average effect size of .62 across four studies](../claims/mastery-improves-retention.md) [+W]
 - [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M]
-- [Mastery learning gains persist at follow-up examinations about eight weeks after instruction](../claims/mastery-learning-gains-persist-at-follow-up.md) [+M]
+- [In one meta-analysis, mastery learning gains persisted about eight weeks after instruction, while a review of group-based mastery teaching in schools found a median retention effect of essentially zero](../claims/mastery-learning-gains-persist-at-follow-up.md) [+M]
 - [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](../claims/mastery-learning-effects-larger-for-lower-aptitude-students.md) [~M]
-- [Self-paced mastery programs (PSI) reduce college course completion, though not by enough to explain their examination advantage](../claims/self-paced-mastery-programs-reduce-college-course-completion.md) [-M]
+- [Self-paced mastery programs (PSI) tend to have lower college course completion than conventional classes, a gap that did not explain their examination advantage in a meta-analysis](../claims/self-paced-mastery-programs-reduce-college-course-completion.md) [-M]
 - [Mastery learning improves students' attitudes toward the instruction and toward the subject](../claims/mastery-learning-improves-attitudes-toward-instruction.md) [+M]
 - [Recorded natural-language feedback was associated with lower odds of subsequent persistent failure than no feedback in the randomized course subset](../claims/natural-language-feedback-lower-persistent-failure-odds.md) [~W]
 - [Mastery learning implementation causes a mastery attrition bias that confounds learning curves, and it cannot be addressed universally](../claims/mastery-attrition-bias-confounds-learning-curves.md) [~W]
@@ -172,6 +172,7 @@ This pattern is scoped to cumulative units with a definable check. Performances 
 - [The mastery method of learning as a cycle of formative assessment and additional learning opportunities](../designs/mastery-method-cycle-bloom.md)
 - [Nine operational criteria defining a classroom mastery learning sequence](../designs/nine-operational-criteria-mastery-learning-sequence.md)
 - [Simulation-based mastery learning: strict competency-based training to a minimum passing standard](../designs/simulation-based-mastery-learning-model.md)
+- [Chicago Public Schools promotional-gate policy and mandatory summer school program (1996-97)](../designs/chicago-promotional-gate-policy-1996.md)
 
 ## Key Sources
 - Bloom, B. S. (1971). Mastery learning. In J. H. Block (Ed.), *Mastery learning: Theory and practice*. Holt, Rinehart and Winston.

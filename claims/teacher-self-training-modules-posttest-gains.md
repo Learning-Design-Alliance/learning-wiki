@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: panida-kratumnok-2024
     resource: "https://doi.org/10.5430/wje.v14n2p1"
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1` · n=12
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After the first online self-training program, twelve teachers averaged 93.75% on the post-test, significantly above their pre-test scores, and 97.22% passed all objectives, meeting the 90/90 criterion for the group. [→ Panida Kratumnok 2024](#panida-kratumnok-2024)
@@ -51,3 +52,4 @@ One-group pretest-posttest evaluation of the first project in this R&D study: a 
 - [Blended learning raises medical students' communication knowledge by roughly 17 points over a face-to-face lecture alone](blended-learning-raises-communication-knowledge-rct.md) — related
 - [Fourteen teachers scored higher on a learning outcome test after an online self-training program than before it](teacher-learning-outcome-test-significant-gains.md) — related
 - [Nine teachers' coaching-skills test scores rose significantly from before to after the Teacher Self-Development Project, meeting the 90/90 standard](coach-program-teachers-meet-90-90-standard.md) — related
+- [Eight teachers scored higher on a test of positive-thinking knowledge after a one-month online self-training project than before it, in a study with no comparison group](teacher-learning-project-meets-90-90-criteria.md) — related

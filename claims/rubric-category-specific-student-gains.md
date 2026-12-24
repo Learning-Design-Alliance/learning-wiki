@@ -73,3 +73,4 @@ Interview analysis of the mechanics category: students gave it the least attenti
 - [EFL learners strongly need rubric-based scores and immediate feedback, but few receive instructor feedback](efl-learners-need-scores-and-feedback.md) — related
 - [Ten interviewed EFL students said a writing rubric helped them see what good writing requires, though some found writing to its criteria stressful](rubric-interviews-appreciation-good-writing.md) — possibly the same claim (merge candidate)
 - [EFL students trained to use a rubric as an instructional tool outperformed control students on compare-and-contrast essay writing](rubric-instruction-improves-efl-writing-performance.md) — related
+- [One teacher found formative assessment practices useful, but saw self and peer assessment pay off only after consistent use](teacher-views-positive-formative-assessment-practices.md) — related

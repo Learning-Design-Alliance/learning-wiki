@@ -72,3 +72,4 @@ Descriptive effect sizes by SES group for within-grade growth, computed from raw
 - [Students with low initial reading and math proficiency grew faster over two school years than students with higher initial proficiency, with the inverse relation stronger in math than reading](low-initial-proficiency-faster-growth-grades-1-5.md) — related
 - [GPS-by-SES interaction is small and opposite in direction to the gene-by-environment amplification hypothesis](gps-ses-interaction-small-opposite-direction.md) — related
 - [Most support for mechanisms predicting slower treatment-group skill growth relative to controls](most-support-slower-treatment-growth-mechanisms.md) — related
+- [The treatment effect on Grade 3 performance growth was attenuated by school SES, with students in low-SES treatment schools growing at a significantly slower rate than higher-SES treatment schools](early-algebra-ses-attenuates-treatment-effect.md) — related

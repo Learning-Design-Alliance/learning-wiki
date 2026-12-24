@@ -72,7 +72,7 @@ The article reports that "a small number of primary studies found large effects"
 - [Multimedia design principles improve learning by g = 0.38 on average across the 11 largest reviews, an effect the authors call moderate, with large differences between principles](multimedia-design-principles-improve-learning-overall.md) — a broader claim this one bears on
 - [Cognitive Load Management](cognitive-load-management.md) — related
 - [Segmenting multimedia instruction into learner-paced segments improves retention and transfer performance with small-to-medium effects](segmenting-improves-multimedia-learning.md) — related
-- [Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text](voice-media-outperform-picture-text-overall.md) — related
+- [Voice-based multimedia settings (animation+voice and picture+voice) beat picture+text in one small experiment, but in later studies voice with pictures helped only on some measures or paces, or showed no reliable advantage](voice-media-outperform-picture-text-overall.md) — related
 - [Design principle effects are larger in system-paced and in complex media, and learner prior knowledge was not a significant moderator (p = 0.14)](design-principle-effects-moderated-by-pacing-and-complexity.md) — related
 - [Meta-analytic effect sizes for cognitive-motivational techniques are substantial: multimedia d = 1.09 overall (1.01 on recall), elaborative feedback d = 0.71 recall, intrinsic integration d = 0.62](cognitive-motivational-techniques-effect-sizes.md) — related
 - [Multimedia feedback yields higher overall accuracy during practice with feedback, but without iterative improvement over scenarios](multimedia-feedback-higher-practice-accuracy.md) — related

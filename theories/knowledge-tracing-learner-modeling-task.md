@@ -18,7 +18,7 @@ sources:
 # Knowledge Tracing as a Learner-Modeling Task
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 11 claims (6 for, 5 mixed) · 8 studies (7 design, 1 causal), `q1`–`q2` · 0 of 8 report an effect size · 11 claims rest on one study
+> **Evidence** · 13 claims (8 for, 5 mixed) · 9 studies (8 design, 1 causal), `q1`–`q2` · 0 of 9 report an effect size · 13 claims rest on one study
 
 ## Description
 The survey defines knowledge tracing (KT) as a learner-modeling task over sequences of exercise interactions: "knowledge tracing aims to monitor students’ evolving knowledge states during the learning process and predict their performance on future exercises." Each interaction pairs an exercise, its knowledge concepts, a correctness label and side information, and the traced states can then be used to individualize students' learning schemes.
@@ -50,6 +50,8 @@ The survey defines knowledge tracing (KT) as a learner-modeling task over sequen
 - [Spectral Bayesian Knowledge Tracing, which reads students' answers in runs of three and allows four states of knowledge, predicted answers in one math tutor dataset with 92% accuracy against 86 to 87% for standard Bayesian Knowledge Tracing](../claims/spectral-bkt-beats-standard-bkt-accuracy-kdd2010.md) [+W]
 - [Adding students' hint-taking to a knowledge-tracing model raised its accuracy in predicting correct answers by only about 0.2 AUC percentage points in two tutoring datasets](../claims/auxiliary-hint-task-improves-knowledge-tracing.md) [~W]
 - [Refining an expert's mapping of tutor questions to skills from student response data improved prediction of new students' answers in four of five maths tutoring datasets, by small margins](../claims/dafm-fine-tuned-improves-prediction-over-afm.md) [~W]
+- [IKT-3 has better average AUC and RMSE than well-known knowledge tracing models, including deep learning ones, across three public datasets, though AKT-R beats it on ASSISTments 2012](../claims/ikt-outperforms-kt-models-auc-rmse.md) [+W] — attached 2026-12-24 from Sein Minn et al. (2021), which proposed "Interpretable Knowledge Tracing (IKT): causal student modeling with three meaningful latent features".
+- [Problem difficulty is the most influential feature for knowledge tracing prediction in an ablation of the IKT model, raising AUC by roughly 10% to 15% when added](../claims/problem-difficulty-most-influential-kt-feature.md) [+W] — attached 2026-12-24 from Sein Minn et al. (2021), which proposed "Interpretable Knowledge Tracing (IKT): causal student modeling with three meaningful latent features".
 
 ## Related Theories
 - Adaptive Learning

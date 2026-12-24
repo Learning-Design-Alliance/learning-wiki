@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: dyer-2015
     resource: "https://doi.org/10.1186/s12909-015-0308-3"
@@ -41,12 +42,12 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 1 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i2` medium · n=37 effect sizes, of which 12 used teacher-made maps and 7 maps students made alone
-> **Currency** · newest study 2025 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Post-test conceptual knowledge showed a significant medium condition effect favoring the model concept map study condition. [→ Dyer 2015](#dyer-2015)
 `q3 i?` Post-hoc comparisons confirmed the model concept map study condition outperformed both the self-explanation and concept map completion conditions on conceptual knowledge. [→ Dyer 2015 (2)](#dyer-2015-2)
-`q3 i?` Across STEM studies, maps supplied by teachers did not produce larger achievement gains than maps students built alone. [→ Wang et al. 2025](#wang-et-al-2025)
+`q3 i?` Across STEM studies, no reliable difference in achievement gains was detected among four ways of making the map: by teachers or researchers, by students alone, by students together, or by teachers and students together. [→ Wang et al. 2025](#wang-et-al-2025)
 
 ## Evidence
 
@@ -74,9 +75,9 @@ Tukey post-hoc HSD comparisons in the same randomized experiment. The model conc
 
 Wang, X.-M., Wang, J.-L., Xu, S.-Y., & Xu, S.-J. (2025). Concept mapping in STEM education: a meta-analysis of its impact on students’ achievement (2004–2023). *International Journal of STEM Education, 12*(1), 30. [https://doi.org/10.1186/s40594-025-00554-2](https://doi.org/10.1186/s40594-025-00554-2)
 
-`q3 · meta-analysis; this contrast compares different studies, not randomised groups` · `i? · no effect size reported` · `n=37 effect sizes, of which 12 used teacher-made maps and 7 maps students made alone` · `quant-synthesis · r2`
+`q3 · meta-analysis; this contrast compares different studies, not randomised groups` · `i? · no effect size reported for the difference between map types` · `n=37 effect sizes, of which 12 used teacher-made maps and 7 maps students made alone` · `quant-synthesis · r2`
 
-This meta-analysis compared teaching with and without concept maps in science, technology, engineering and mathematics, from primary school to university. Studies in which students built maps alone showed a larger average gain (g = 0.933, 7 effect sizes) than studies in which the teacher or researcher supplied the map (g = 0.653, 12 effect sizes), but how the map was made did not make a significant difference (Q = 3.635, p = 0.304). The outcome was general achievement, the maps did not follow worked examples, and the comparison is between studies, so it does not test the physiotherapy result directly. It gives no sign that supplied maps are better in general. Dyer et al. (2015) is not in its reference list, so the pool does not include the page's study.
+This meta-analysis compared teaching with and without concept maps in science, technology, engineering and mathematics, from primary school to university. Studies in which students built maps alone showed a larger average gain (g = 0.933, 7 effect sizes) than studies in which the teacher or researcher supplied the map (g = 0.653, 12 effect sizes), but a single test across four ways of making the map found no significant difference (Q = 3.635, p = 0.304), and these two were not tested against each other. The outcome was general achievement, the article does not report whether maps followed worked examples, and the comparison is between studies, so it does not test the physiotherapy result directly. It gives no sign that supplied maps are better in general. Dyer et al. (2015) is not in its reference list, so the pool does not include the page's study.
 
 > "construction modes revealed no statistically significant differences (Q = 3.635, p = 0.304)."
 

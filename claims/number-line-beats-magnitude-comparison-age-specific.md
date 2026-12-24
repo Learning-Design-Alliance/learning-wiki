@@ -73,3 +73,4 @@ Meta-regressions run separately for the three age groups on the 266 symbolic who
 - [The estimation-competence correlation increases with age, mainly because fractions are used more often in older children](number-line-competence-correlation-increases-with-age.md) — reports the opposite
 - [Number line estimation correlates substantially with broader mathematical competence (r = .443 averaged over 263 effect sizes)](number-line-estimation-correlates-with-math-competence-r443.md) — a broader claim this one bears on
 - [The choice of magnitude comparison measure strongly moderates the association, with solution rates and Weber fractions outperforming distance and ratio effects](comparison-measure-moderates-association.md) — related
+- [Meta-analysis finds a small but reliable correlation (r = .22) between non-symbolic magnitude knowledge and math achievement, strongest before age six](meta-nonsymbolic-achievement-small-correlation.md) — related

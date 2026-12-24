@@ -39,7 +39,7 @@ The Evaluation of Mathematics Curricula is an IES-funded project, with a stated 
 ## Claims
 
 - [The study examines whether some early elementary school math curricula are more effective than others at improving math achievement in schools serving a high percentage of disadvantaged students.](../claims/math-curricula-relative-effects-disadvantaged-first-second-graders.md) [+W]
-- [The curriculum evaluation was the second report from a multi-year (2005-2013) IES-funded study of mathematics curricula](../claims/ies-math-curricula-evaluation-second-report.md) [+W]
+- [The 2010 curriculum evaluation report updated the first report of a large-scale IES-sponsored study of four early elementary mathematics curricula](../claims/ies-math-curricula-evaluation-second-report.md) [+W]
 - [A large-scale, rigorous study compared four elementary math curricula's effects on achievement across two years, first through second grade](../claims/four-curricula-two-year-elementary-math-study-design.md) [+W]
 - [The early elementary math curriculum used by schools mattered for student achievement in first and second grade](../claims/curriculum-choice-mattered-early-elementary-math.md) [+W]
 - [After two years, three of four elementary math curricula outperform a fourth in achievement across first and second grades](../claims/three-math-curricula-outperform-fourth-after-two-years.md) [+W]

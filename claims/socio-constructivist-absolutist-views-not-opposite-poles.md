@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2003
+recheck_by: 2008
 sources:
   - id: op-t-eynde-2003
     resource: "https://eric.ed.gov/?id=ED475708"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2003 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2003 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2008**: baselines and conditions change
 
 ## Subclaims
 `q2 i?` The factor for mathematics as a social, evolving activity and the factor for mathematics as a domain of excellence (which mixes wanting to outdo others with beliefs such as there being only one way to a solution) correlated at r=.21, so the authors conclude that they cannot be treated as opposite poles of one dimension. [→ Op 't Eynde 2003](#op-t-eynde-2003)
@@ -46,5 +47,4 @@ Correlation between two factors from the component analysis of the Mathematics-R
 
 ## Related Claims
 - [Belief factors are positively intercorrelated: a social-dynamic view of mathematics co-occurs with higher task value and confidence (r = .48) and more positive teacher beliefs (r = .41)](mrbq-factor-correlations-positive.md) — related
-- [The Mathematics-Related Beliefs Questionnaire separated students' beliefs into four factors (their teacher, their own competence, mathematics as social, mathematics as excelling) that explained 38.3% of the variance](mrbq-four-factor-model-partial-support.md) — a broader claim this one bears on
 - [In the Mathematics-Related Beliefs Questionnaire, the scales on students' teacher and on their own competence were reliable (alpha .92 and .89), but the two scales on the nature of mathematics were weaker (.65 and .69)](mrbq-scale-reliability-mixed.md) — related

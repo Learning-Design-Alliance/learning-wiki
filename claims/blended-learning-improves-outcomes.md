@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r2` · `q3` · `i1`–`i2` · n=23 contrasts
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 Blended learning — instruction that combines face-to-face teaching with online learning activities — is widely claimed to produce better learning outcomes than fully face-to-face or fully online formats. This page concerns that comparative-outcome claim. One synthesis is recorded: Means et al. (2013), whose 23 blended-versus-face-to-face contrasts favoured blended instruction (g+ = 0.35) but confounded the blend with extra learning time and resources; no entry here compares blended with fully online instruction directly. <!-- deprecated (2026-10-05, stale: an entry had been added): This page concerns that comparative-outcome claim; it does not yet have curated evidence entries. -->
 
@@ -132,3 +132,4 @@ Meta-analysis of 51 contrasts (28 purely online, 23 blended per the report's spl
 - [Some students in flipped English classes struggled with the online component because they lacked self-discipline and time management skills](self-discipline-and-delivery-moderate-flipped-efficacy.md) — a narrower finding that bears on this claim
 - [Online or blended learning beat face-to-face instruction on average for undergraduates and for graduate and professional learners, but no reliable difference was detected for K–12 students](learner-type-moderator-nonsignificant-k12-null.md) — related
 - [Most controlled studies comparing blended with purely online courses, or online courses with and without added media, found no significant difference in learning](narrative-synthesis-variants-of-online-learning.md) — related
+- [In a review of university teachers' professional development, most studies favoured online delivery, though face-to-face and blended modes were also valued](online-delivery-most-supported-pd-mode.md) — related

@@ -64,3 +64,4 @@ Randomized, observer-blinded controlled trial of 31 analyzable first-year medica
 - [Face-to-face seminar teaching outperformed both the video tutorial and the textbook for shoulder examination scores](seminar-beats-video-and-textbook-shoulder-examination.md) — related
 - [A custom educational video adjunct to face-to-face teaching produces significantly greater learning gains in shoulder examination than face-to-face teaching alone in novice medical students](video-adjunct-improves-shoulder-exam-learning-gains.md) — related
 - [Blended learning CPR education produces significantly higher CPR knowledge scores than lecture-only education in nursing students](blended-cpr-higher-knowledge-than-lecture-only.md) — related
+- [Integrating learning activities with video viewing improves learning outcomes](integrated-learning-activities-video-gains.md) — related

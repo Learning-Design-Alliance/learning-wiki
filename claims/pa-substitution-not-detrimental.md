@@ -49,3 +49,4 @@ Authors' interpretation of the null cluster-RCT findings: the PA arms showed no 
 - [Studies showing positive academic performance effects used longer weekly intervention times than studies with null or negative effects](longer-weekly-intervention-time-in-positive-effect-studies.md) — related
 - [Duration and intensity of PA bouts may moderate attention effects, consistent with an inverted-U hypothesis](pa-duration-intensity-inverted-u-attention.md) — related
 - [Moderate-to-vigorous physical activity shows no significant association with academic performance in this sample](physical-activity-no-association-academic-performance.md) — related
+- [Adding physical activity to the school day did not lower academic performance in two cluster-randomised trials](pe-time-no-detriment-academic-performance.md) — related

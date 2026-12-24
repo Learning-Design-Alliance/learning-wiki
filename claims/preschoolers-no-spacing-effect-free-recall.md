@@ -9,6 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 1984
+source_checked: 2026-12-24
 sources:
   - id: thomas-c-toppino-and-william-digeorge-1984
     resource: "https://doi.org/10.3758/bf03198425"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
-> **Currency** · newest study 1984 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1984 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Preschool children recalled massed and spaced repetitions of pictures equally well in free recall. [→ Thomas C. Toppino and William DiGeorge 1984](#thomas-c-toppino-and-william-digeorge-1984)

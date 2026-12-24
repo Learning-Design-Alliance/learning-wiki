@@ -9,6 +9,7 @@ generated:
   at: 2026-10-15
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: popenici-2017
     resource: "https://doi.org/10.1186/s41039-017-0062-8"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The article concludes that research and data show MOOCs failed to deliver on proponents' promises and remain just a different kind of online course. [→ Popenici 2017](#popenici-2017)
@@ -50,7 +51,7 @@ The paper's lesson-of-MOOCs analysis states that by 2016 it became clear MOOCs "
 - [Connectivist MOOC aggregation-remix-repurpose-feed-forward model neglects personal self-transformation](connectivist-mooc-neglects-self-transformation.md) — related
 - [A technical review reports a 70% cut in grading time and a 15% rise in learner satisfaction from NLP-based automated grading on one MOOC platform, with no comparison design described](mooc-nlp-grading-70-percent-time-reduction.md) — related
 - [GPT-4 achieves high recall (average 0.958) but low precision (average 0.526) when de-identifying MOOC forum posts](gpt4-high-recall-low-precision-pii-redaction.md) — related
-- [Pre-tests reduced adult learners' persistence in a MOOC, though they improved post-test scores among those who completed it](pretesting-can-harm-motivation.md) — related
+- [Questions asked before instruction reduced adult learners' persistence in a MOOC and made students in regular classes less likely to start a video, though later test scores were higher among MOOC completers and in the classes](pretesting-can-harm-motivation.md) — related
 - [A single Tipping Point explains dropout patterns in only about a quarter of online courses, so lesson-level dropout behavior is more complex than one critical lesson](tipping-point-hypothesis-insufficient-online-dropout.md) — related
 - [GPT-4 de-identification performance varies by course, with lower agreement in courses with longer posts and more qualitative discussion](gpt4-redaction-performance-varies-by-course-content.md) — related
 - [Adult learners take MOOC courses for six stated reasons, including topical interest and viewing lurking as learning](six-reasons-adult-learners-take-moocs.md) — related

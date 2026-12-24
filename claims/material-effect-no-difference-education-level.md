@@ -54,3 +54,4 @@ Homogeneity test across educational levels (primary 61.4%, secondary 28.1%, univ
 - [The effect of drama on social studies achievement does not differ significantly by grade level (grades 4–7)](drama-effect-no-grade-level-difference.md) — related
 - [The effect of cooperative learning on mathematics achievement does not differ significantly by educational level](educational-level-moderator-not-significant.md) — related
 - [The effect of the flipped learning approach on academic achievement does not differ significantly according to educational level](flipped-learning-effect-not-significant-by-educational-level.md) — related
+- [The effect of simulation on academic achievement does not differ significantly by teaching level (QB = 3.334, p = 0.343)](simulation-effect-no-teaching-level-difference.md) — related

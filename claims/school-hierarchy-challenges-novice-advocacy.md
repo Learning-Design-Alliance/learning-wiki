@@ -9,6 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: moderate
 newest_evidence: 2022
+recheck_by: 2027
 sources:
   - id: garrone-shufran-2022
     resource: "https://eric.ed.gov/?id=EJ1361502"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q1`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · recheck by 2027: baselines and conditions change
 
 ## Subclaims
 `q1 i?` All six participants acknowledged in interviews that advocating as a newer, less experienced teacher could be challenging; two described the difficulty of speaking to more experienced colleagues, and one named building relationships as a first step toward confident advocacy. [→ Garrone-Shufran 2022](#garrone-shufran-2022)

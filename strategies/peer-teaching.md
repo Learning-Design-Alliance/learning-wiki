@@ -70,6 +70,7 @@ Peer teaching benefits both parties, but the larger and more reliable gains ofte
 - [Jigsaw Method](../patterns/fostering-communities-of-learning-fcl.md) — peer teaching organized around interdependent content segments
 - [Cross-Age Tutoring](../strategies/cross-age-tutoring.md) — pairs learners across grade levels
 - [Involve cross-age peer tutors in maker-project pedagogical infrastructure](cross-age-peer-tutors-maker-infrastructure.md)
+- [Increase cognitive demand for tutees by allowing them to ask questions during paired reading](tutees-ask-questions-increase-cognitive-demand.md)
 
 ## Examples
 - **[Reciprocal Teaching](reciprocal_teaching.md) (Palincsar & Brown)** — students alternate leading small-group discussions of a text using predicting, questioning, clarifying, and summarizing roles; a well-validated peer-teaching structure for reading.

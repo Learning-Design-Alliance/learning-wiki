@@ -49,7 +49,7 @@ The report's own summary statement of its headline finding: a large-scale study 
 - [First-grade math achievement is significantly higher under Math Expressions and Saxon Math than under Investigations in Number, Data, and Space and Scott Foresman-Addison Wesley Mathematics](math-expressions-saxon-outperform-investigations-sfaw-first-grade.md) — a narrower finding that bears on this claim
 - [A large-scale experimental study compared the effects of the four mathematics curricula on student achievement](large-scale-experimental-study-curricula-achievement.md) — related
 - [After two years, three of four elementary math curricula outperform a fourth in achievement across first and second grades](three-math-curricula-outperform-fourth-after-two-years.md) — a narrower finding that bears on this claim
-- [The curriculum evaluation was the second report from a multi-year (2005-2013) IES-funded study of mathematics curricula](ies-math-curricula-evaluation-second-report.md) — related
+- [The 2010 curriculum evaluation report updated the first report of a large-scale IES-sponsored study of four early elementary mathematics curricula](ies-math-curricula-evaluation-second-report.md) — related
 - [A large-scale, rigorous study compared four elementary math curricula's effects on achievement across two years, first through second grade](four-curricula-two-year-elementary-math-study-design.md) — related
 - [Many U.S. students enter elementary school with poor math skills](many-students-enter-school-poor-math-skills.md) — related
 - [Math Expressions and Saxon Math raise first-grade math percentile rank 9 to 12 points more than Investigations and SFAW](math-expressions-saxon-percentile-advantage-first-grade.md) — a narrower finding that bears on this claim

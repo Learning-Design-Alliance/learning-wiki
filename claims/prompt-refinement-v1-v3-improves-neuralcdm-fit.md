@@ -49,3 +49,5 @@ NeuralCDM fit comparison across prompt-engineering versions; "GPT-5’s AUC impr
 - [A GPT-5 (V3) high-confidence Q-matrix achieved the best NeuralCDM fit, exceeding the expert baseline (AUC 0.780 vs 0.717)](gpt5-v3-high-confidence-qmatrix-exceeds-expert-baseline-fit.md) — related
 - [Locally deployed Qwen3-8B (V3, High-Only) surpassed the expert baseline AUC (0.752 vs 0.717) despite far fewer parameters](qwen3-8b-v3-high-only-surpasses-expert-baseline-auc.md) — a narrower finding that bears on this claim
 - [ChatGPT scores rose from V1 to V3 across assessment types in one uncontrolled pre-post study, with V3 achieving the highest average scores](rubric-integration-improves-chatgpt-scores.md) — related
+- [Removing the Q-matrix or the monotonicity assumption from NeuralCDM makes its diagnosis results much less interpretable, as measured by Degree of Agreement](qmatrix-and-monotonicity-needed-for-interpretability.md) — related
+- [Refining the Q-matrix with exercise text improves prediction performance of NeuralCDM+ over NeuralCDM](qmatrix-text-refining-improves-prediction.md) — related

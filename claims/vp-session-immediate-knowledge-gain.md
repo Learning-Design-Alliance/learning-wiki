@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: pantziaras-i-2015
     resource: "https://doi.org/10.2196/jmir.3497"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Resident psychiatrists' mean knowledge test score rose significantly from pre-interaction to post-interaction after one virtual patient session on a traumatized refugee case. [→ Pantziaras I 2015](#pantziaras-i-2015)
@@ -48,3 +49,4 @@ Prospective single-subject-design study in which 32 resident psychiatrists compl
 - [VR training improved mental health knowledge in two non-randomized studies but showed no statistically significant effect on diagnostic recognition in a cohort study](vr-training-knowledge-nonrandomized-mixed.md) — possibly the same claim (merge candidate)
 - [In one group measured before and after a single virtual patient session, knowledge scores were higher at the follow-up test several weeks later than at baseline, but the difference was not statistically significant](vp-knowledge-gain-not-sustained.md) — related
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related
+- [A 15-day radiology course in a 3D virtual environment was associated with significantly higher immediate post-course knowledge test scores among Family Medicine residents](second-life-radiology-course-knowledge-gains.md) — related

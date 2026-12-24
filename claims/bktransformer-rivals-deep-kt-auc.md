@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: mixed
 newest_evidence: 2023
+recheck_by: 2026
 sources:
   - id: badrinath-2023
     resource: "https://eric.ed.gov/?id=EJ1458433"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2026: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Across four tutoring datasets, BKTransformer's test AUC averaged 0.5% higher than DKT's, 1.1% higher than SAKT's and 7.0% higher than that of BKT fitted by expectation maximization; DKT did better on one dataset (AST12) and SAKT tied on two. [→ Badrinath 2023](#badrinath-2023)

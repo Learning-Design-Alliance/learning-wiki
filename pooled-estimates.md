@@ -2,7 +2,7 @@
 
 What published meta-analyses report for each teaching or learning approach, side by side and as the review prints it. **Nothing here is averaged or converted.** Pick a theme, then click an approach to open its estimates.
 
-**964 estimates** from **447 meta-analyses** across 45 approaches; 555 of them have a confidence interval on the claim page.
+**1,020 estimates** from **478 meta-analyses** across 45 approaches; 584 of them have a confidence interval on the claim page.
 
 *Favour it*: the interval lies on the approach's side of 0. *Unclear*: it includes 0, so the review did not establish a difference. The counts are not votes: reviews overlap, and one review can give several.
 
@@ -23,11 +23,12 @@ What published meta-analyses report for each teaching or learning approach, side
 ## Practice, memory and study
 
 <details id="retrieval-practice-and-testing" markdown="1">
-<summary><strong>Retrieval practice and testing</strong> <span style="font-weight:400">· 4 reviews, 4 estimates: 2 favour it, 2 without an interval</span></summary>
+<summary><strong>Retrieval practice and testing</strong> <span style="font-weight:400">· 6 reviews, 6 estimates: 2 favour it, 1 unclear, 3 without an interval</span></summary>
 
 **Knowledge or achievement**
 
 - *g* = **0.50** (no interval; comparison not stated on the page; k = 222)<br>[Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](claims/classroom-quizzing-medium-effect-achievement.md), Yang 2021
+- *g* = **0.04** (−0.04 to 0.11; comparison: see the claim page; k = 91)<br>[Effects of pre-instruction testing on untested but studied materials are highly inconsistent across experiments and materials](claims/pretesting-untested-materials-inconsistent.md), St. Hilaire 2023
 
 **Delayed retention**
 
@@ -40,11 +41,12 @@ What published meta-analyses report for each teaching or learning approach, side
 **Learning outcomes combined**
 
 - *g* = **0.61** (no interval; comparison not stated on the page; k = 272)<br>[Taking a practice test before a final test produces a moderately large, statistically significant benefit for learning overall (g = 0.61…](claims/practice-testing-overall-meta-analytic-benefit.md), Adesope 2017
+- *g* = **0.37** (no interval; comparison not stated on the page; k = 31)<br>[Across ten learning techniques, distributed practice and practice testing have the largest effects and underlining and summarization the smallest](claims/ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md), Ruitenburg 2026
 
 </details>
 
 <details id="spaced-practice" markdown="1">
-<summary><strong>Spaced practice</strong> <span style="font-weight:400">· 4 reviews, 9 estimates: 5 favour it, 1 unclear, 3 without an interval</span></summary>
+<summary><strong>Spaced practice</strong> <span style="font-weight:400">· 5 reviews, 10 estimates: 5 favour it, 1 unclear, 4 without an interval</span></summary>
 
 **Knowledge or achievement**
 
@@ -72,15 +74,20 @@ What published meta-analyses report for each teaching or learning approach, side
 **Learning outcomes combined**
 
 - *d* = **0.85** (no interval; comparison not stated on the page)<br>[Across ten learning techniques, distributed practice and practice testing have the largest effects and underlining and summarization the smallest](claims/ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md), Donoghue 2021
+- *g* = **0.20** (no interval; comparison not stated on the page; k = 15)<br>[Across ten learning techniques, distributed practice and practice testing have the largest effects and underlining and summarization the smallest](claims/ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md), Ruitenburg 2026
 
 </details>
 
 <details id="interleaved-practice" markdown="1">
-<summary><strong>Interleaved practice</strong> <span style="font-weight:400">· 1 review, 1 estimate: 1 favour it</span></summary>
+<summary><strong>Interleaved practice</strong> <span style="font-weight:400">· 2 reviews, 2 estimates: 1 favour it, 1 without an interval</span></summary>
 
 **Knowledge or achievement**
 
 - *g* = **0.42** (0.34 to 0.50; compared with another active method; k = 59; also read as skills or performance)<br>[Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word…](claims/interleaving-improves-inductive-learning.md), Brunmair 2019
+
+**Learning outcomes combined**
+
+- *g* = **0.40** (no interval; comparison not stated on the page; k = 10)<br>[Across ten learning techniques, distributed practice and practice testing have the largest effects and underlining and summarization the smallest](claims/ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md), Ruitenburg 2026
 
 </details>
 
@@ -103,10 +110,10 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details id="metacognition-and-self-regulated-learning" markdown="1">
-<summary><strong>Metacognition and self-regulated learning</strong> <span style="font-weight:400">· 16 reviews, 26 estimates: 6 favour it, 1 unclear, 19 without an interval</span></summary>
+<summary><strong>Metacognition and self-regulated learning</strong> <span style="font-weight:400">· 17 reviews, 28 estimates: 6 favour it, 1 unclear, 21 without an interval</span></summary>
 
 <details markdown="1">
-<summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 6 reviews, 12 estimates: 12 without an interval</span></summary>
+<summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 7 reviews, 13 estimates: 13 without an interval</span></summary>
 
 - *d* = **0.72** (no interval; compared with no treatment or waiting list; k = 13)<br>[Self-efficacy, self-evaluation, and task strategies show the largest effect sizes among SRL strategies for Chinese students, while goal…](claims/srl-key-strategies-self-efficacy-task-strategies-self-evaluation.md), Li J 2018
 - *d* = **0.70** (no interval; compared with no treatment or waiting list; k = 39)<br>[Self-efficacy, self-evaluation, and task strategies show the largest effect sizes among SRL strategies for Chinese students, while goal…](claims/srl-key-strategies-self-efficacy-task-strategies-self-evaluation.md), Li J 2018
@@ -119,6 +126,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - ES = **0.69** (no interval; comparison not stated on the page)<br>[Metacognitive strategies show a high effect size of ES = 0.69 on student achievement](claims/metacognitive-strategies-high-effect-size.md), Guirguis 2017
 - *g* = **0.63** (no interval; comparison not stated on the page; k = 48; also read as skills or performance)<br>[Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one…](claims/self-monitoring-comprehension-improves-learning.md), de Boer 2018
 - *g* = **0.50** (no interval; comparison not stated on the page; k = 48; also read as skills or performance)<br>[Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one…](claims/self-monitoring-comprehension-improves-learning.md), de Boer 2018
+- *d* = **0.49** (no interval; comparison not stated on the page; k = 61)<br>[Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education](claims/srl-interventions-improve-activity-achievement.md), Jansen 2019
 - ES = **1.80** (no interval; comparison: see the claim page; k = 22)<br>[Academic self-management interventions for students with emotional and behavioral disorders show a large overall mean effect size of 1.80 across…](claims/self-management-ebd-overall-es-1-80.md), Mooney 2005
 
 </details>
@@ -162,9 +170,10 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details markdown="1">
-<summary><strong>Behaviour or engagement</strong> <span style="font-weight:400">· 1 review, 1 estimate: 1 favour it</span></summary>
+<summary><strong>Behaviour or engagement</strong> <span style="font-weight:400">· 2 reviews, 2 estimates: 1 favour it, 1 without an interval</span></summary>
 
 - *g* = **0.50** (0.37 to 0.63; compared with no treatment or waiting list)<br>[Metacognitive prompts improve learning](claims/metacognitive-prompts-improve-learning.md), Guo 2022
+- *d* = **0.50** (no interval; comparison not stated on the page; k = 41)<br>[Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education](claims/srl-interventions-improve-activity-achievement.md), Jansen 2019
 
 </details>
 
@@ -271,7 +280,7 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details id="scaffolding-and-guidance" markdown="1">
-<summary><strong>Scaffolding and guidance</strong> <span style="font-weight:400">· 5 reviews, 8 estimates: 4 favour it, 4 without an interval</span></summary>
+<summary><strong>Scaffolding and guidance</strong> <span style="font-weight:400">· 6 reviews, 10 estimates: 5 favour it, 5 without an interval</span></summary>
 
 **Knowledge or achievement**
 
@@ -279,6 +288,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - *d* = **0.20** (no interval; compared with another active method; k = 33)<br>[CSCL scripts have a small significant positive effect on domain learning compared to unstructured collaborative learning](claims/cscl-scripts-small-positive-domain-learning-effect.md), Freydis Vogel 2016
 - *g* = **0.46** (no interval; comparison not stated on the page; k = 144; also read as learning outcomes combined)<br>[Scaffolding improves learning](claims/scaffolding-improves-learning.md), Belland 2017
 - ES = **0.44** (no interval; comparison not stated on the page; k = 29)<br>[SRL scaffolds in computer-based learning environments produce a medium, significantly positive effect on academic performance (ES = 0.438)](claims/srl-scaffolds-positive-effect-academic-performance.md), Lanqin Zheng 2016
+- *g* = **0.50** (0.30 to 0.70; comparison: see the claim page; k = 34; also read as skills or performance)<br>[In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning…](claims/srl-interventions-moderate-effect-online-blended.md), Shao 2023
 
 **Skills or performance**
 
@@ -290,10 +300,14 @@ What published meta-analyses report for each teaching or learning approach, side
 
 - *d* = **0.50** (0.37 to 0.62; comparison: see the claim page)<br>[Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](claims/guidance-improves-inquiry-learning-outcomes.md), Lazonder 2016
 
+**Other**
+
+- *g* = **0.62** (no interval; comparison: see the claim page)<br>[In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning…](claims/srl-interventions-moderate-effect-online-blended.md), Shao 2023
+
 </details>
 
 <details id="feedback" markdown="1">
-<summary><strong>Feedback</strong> <span style="font-weight:400">· 14 reviews, 42 estimates: 19 favour it, 3 unclear, 20 without an interval</span></summary>
+<summary><strong>Feedback</strong> <span style="font-weight:400">· 16 reviews, 45 estimates: 22 favour it, 3 unclear, 20 without an interval</span></summary>
 
 <details markdown="1">
 <summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 3 reviews, 6 estimates: 1 unclear, 5 without an interval</span></summary>
@@ -345,13 +359,16 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details markdown="1">
-<summary><strong>Language or literacy</strong> <span style="font-weight:400">· 2 reviews, 6 estimates: 1 favour it, 5 without an interval</span></summary>
+<summary><strong>Language or literacy</strong> <span style="font-weight:400">· 4 reviews, 9 estimates: 4 favour it, 5 without an interval</span></summary>
 
 - *d* = **0.74** (no interval; compared with usual or lecture-based teaching; k = 15)<br>[Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](claims/corrective-feedback-effect-on-l2-development-is-significant-and-durable.md), Lyster 2010
+- *d* = **0.91** (0.57 to 1.26; compared with no treatment or waiting list)<br>[Across five controlled studies, second-language writers given written metalinguistic explanation of "a" and "the" errors used the articles more…](claims/metalinguistic-explanation-large-effects-english-articles.md), Kao 2013
 - *d* = **0.91** (no interval; before and after, no control group)<br>[Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](claims/corrective-feedback-effect-on-l2-development-is-significant-and-durable.md), Lyster 2010
 - *d* = **0.81** (0.32 to 1.30; comparison not stated on the page)<br>[Direct correction produces a large positive effect on learners' accurate use of English articles in delayed post-tests](claims/direct-correction-large-delayed-effect-english-articles.md), Kao 2013
 - *d* = **0.84** (no interval; comparison: see the claim page)<br>[The literature is supportive of recasts, but recast effectiveness varies with the language area and learner knowledge, focus, and aptitudes](claims/recasts-supported-but-effectiveness-varies.md), Lyster 2010
 - *d* = **0.83** (no interval; comparison: see the claim page)<br>[The literature is supportive of recasts, but recast effectiveness varies with the language area and learner knowledge, focus, and aptitudes](claims/recasts-supported-but-effectiveness-varies.md), Lyster 2010
+- *g* = **0.56** (0.31 to 0.81; comparison: see the claim page)<br>[In a meta-analysis of 21 studies of university language learners, groups given feedback by computer scored higher on immediate posttests than…](claims/call-feedback-medium-positive-effect.md), Mohamed 2020
+- *d* = **0.53** (0.28 to 0.78; comparison: see the claim page; k = 44)<br>[Feedback on student writing produces moderate gains in writing development compared with control groups, though not among L1-English writers](claims/feedback-results-in-writing-development-gains.md), Douglas Biber 2011
 - *d* = **0.53** (no interval; comparison: see the claim page; k = 13)<br>[The literature is supportive of recasts, but recast effectiveness varies with the language area and learner knowledge, focus, and aptitudes](claims/recasts-supported-but-effectiveness-varies.md), Lyster 2010
 
 </details>
@@ -451,7 +468,7 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details id="inquiry-and-discovery-learning" markdown="1">
-<summary><strong>Inquiry and discovery learning</strong> <span style="font-weight:400">· 6 reviews, 7 estimates: 3 favour it, 4 without an interval</span></summary>
+<summary><strong>Inquiry and discovery learning</strong> <span style="font-weight:400">· 7 reviews, 9 estimates: 4 favour it, 1 unclear, 4 without an interval</span></summary>
 
 **Knowledge or achievement**
 
@@ -470,6 +487,8 @@ What published meta-analyses report for each teaching or learning approach, side
 
 **Learning outcomes combined**
 
+- *g* = **0.68** (0.23 to 1.12; compared with another active method; k = 12)<br>[Enhanced discovery learning produces greater learning than other forms of instruction](claims/enhanced-discovery-beats-other-instruction.md), Skene 2022
+- *g* = **0.13** (−0.10 to 0.35; compared with another active method; k = 21)<br>[Enhanced discovery learning produces greater learning than other forms of instruction](claims/enhanced-discovery-beats-other-instruction.md), Skene 2022
 - *d* = **0.30** (0.23 to 0.36; compared with mixed controls)<br>[Enhanced discovery learning produces greater learning than other forms of instruction](claims/enhanced-discovery-beats-other-instruction.md), Alfieri 2011
 
 </details>
@@ -495,7 +514,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - SMD = **0.67** (0.14 to 1.19; compared with usual or lecture-based teaching)<br>[DPBL moderately improves postintervention knowledge compared with traditional learning](claims/dpbl-knowledge-better-than-traditional-learning.md), Tudor Car L 2019
 - SMD = **0.62** (0.41 to 0.83; compared with usual or lecture-based teaching; k = 15)<br>[PBL is associated with a significant increase in students' theoretical examination scores compared with LBL in Chinese preventive medicine…](claims/pbl-higher-exam-scores-preventive-medicine-china.md), Ding Xiaojie 2014
 - SMD = **0.26** (−0.37 to 0.89; compared with usual or lecture-based teaching; k = 7; also read as learning outcomes combined)<br>[PBL and LBL show no significant difference in comprehensive scores in surgical education](claims/pbl-lbl-no-difference-comprehensive-scores-surgery.md), Zheng Qi-Ming 2023
-- SMD = **0.23** (−0.08 to 0.53; compared with usual or lecture-based teaching; k = 8)<br>[In the RCT, PBL students obtained significantly better final exam grades than LBL students, but the meta-analysis found no significant final-exam…](claims/pbl-final-exam-rct-vs-meta-analysis-discrepancy.md), Chen Tu 2024
+- SMD = **0.23** (−0.08 to 0.53; compared with usual or lecture-based teaching; k = 8)<br>[In one 2024 article on pharmacy students, the problem-based learning group scored higher on the final exam than the lecture group in its trial,…](claims/pbl-final-exam-rct-vs-meta-analysis-discrepancy.md), Chen Tu 2024
 - SMD = **−0.19** (−0.71 to 0.33; compared with usual or lecture-based teaching; k = 6)<br>[PBL and LBL show no significant difference in theoretical knowledge in surgical education](claims/pbl-lbl-no-difference-theoretical-knowledge-surgery.md), Zheng Qi-Ming 2023
 - SMD = **0.19** (0.00 to 0.38; compared with another active method)<br>[DPBL shows little or no difference from traditional PBL in postintervention knowledge outcomes](claims/dpbl-knowledge-equivalent-traditional-pbl.md), Tudor Car L 2019
 - ES = **0.85** (no interval; comparison not stated on the page; k = 11)<br>[Scientific discipline does not significantly moderate PBL’s effect on secondary science achievement](claims/pbl-discipline-moderator-no-significant-difference.md), Funa 2021
@@ -593,10 +612,10 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details id="simulation-mannequin-patient-or-computer" markdown="1">
-<summary><strong>Simulation (mannequin, patient or computer)</strong> <span style="font-weight:400">· 18 reviews, 55 estimates: 30 favour it, 12 unclear, 13 without an interval</span></summary>
+<summary><strong>Simulation (mannequin, patient or computer)</strong> <span style="font-weight:400">· 21 reviews, 63 estimates: 33 favour it, 12 unclear, 18 without an interval</span></summary>
 
 <details markdown="1">
-<summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 10 reviews, 12 estimates: 9 favour it, 2 unclear, 1 without an interval</span></summary>
+<summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 11 reviews, 15 estimates: 10 favour it, 2 unclear, 3 without an interval</span></summary>
 
 - SMD = **1.00** (0.68 to 1.32; compared with usual or lecture-based teaching; k = 17)<br>[Simulation-based learning improves theoretical knowledge scores in endocrinology education compared with non-simulation-based learning](claims/sbl-improves-endocrinology-theoretical-knowledge.md), Wu Zeyu 2024
 - SMD = **0.73** (0.24 to 1.22; compared with usual or lecture-based teaching; k = 5)<br>[Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD 0.73 in Kononowicz et al.…](claims/vp-blended-knowledge-advantage.md), Kononowicz AA 2019
@@ -607,6 +626,9 @@ What published meta-analyses report for each teaching or learning approach, side
 - *g* = **1.20** (1.04 to 1.35; compared with no treatment or waiting list; k = 118)<br>[Simulation Based Education Improves Outcomes](claims/simulation-based-education-improves-outcomes.md), Cook 2011
 - SMD = **0.39** (0.08 to 0.71; compared with another active method)<br>[High-fidelity simulation shows only small-to-moderate benefits over low-fidelity simulation in skill performance (SMD 0.64) and knowledge (SMD 0.39)](claims/hf-vs-lf-small-moderate-benefit.md), Huang Jichong 2019
 - SMD = **0.39** (−0.09 to 0.86; compared with another active method)<br>[Simulation-based training shows no significant benefit over non-simulation based training for knowledge acquisition in airway management](claims/sbt-no-knowledge-benefit-airway.md), Sun Yanxia 2017
+- *g* = **0.77** (no interval; comparison not stated on the page)<br>[The effect of simulation on academic achievement does not differ significantly by application time (QB = 1.423, p = 0.922) or course/subject area…](claims/simulation-effect-no-time-or-subject-difference.md), Talan 2021
+- *g* = **0.76** (0.61 to 0.91; comparison not stated on the page; k = 91)<br>[Students taught with simulation score higher on academic achievement than control groups (g = 0.759, random-effects model, 91 experimental and…](claims/simulation-large-positive-effect-academic-achievement.md), Talan 2021
+- *g* = **0.73** (no interval; comparison not stated on the page)<br>[The effect of simulation on academic achievement does not differ significantly by application time (QB = 1.423, p = 0.922) or course/subject area…](claims/simulation-effect-no-time-or-subject-difference.md), Talan 2021
 - *d* = **0.84** (no interval; comparison: see the claim page)<br>[Virtual simulation improves applied knowledge (clinical reasoning know-how) compared with control groups](claims/virtual-simulation-improves-applied-knowledge-clinical-reasoning.md), Sim Jia Jia Marcia 2022
 - *d* = **0.49** (0.17 to 0.81; comparison: see the claim page; k = 33)<br>[HFPS based on life-threatening clinical scenarios produces significantly larger knowledge gains than other teaching methods in nursing students…](claims/hfps-life-threatening-scenarios-knowledge-gains.md), La Cerra Carmen 2019
 - SMD = **0.38** (0.18 to 0.59; comparison: see the claim page; k = 15)<br>[HF simulation improves ALS knowledge at course conclusion more than LF simulation or traditional training (pooled SMD = 0.38)](claims/hf-simulation-improves-als-knowledge-course-conclusion.md), Zeng Qin 2023
@@ -640,11 +662,12 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details markdown="1">
-<summary><strong>Motivation, attitudes or satisfaction</strong> <span style="font-weight:400">· 6 reviews, 12 estimates: 4 favour it, 6 unclear, 2 without an interval</span></summary>
+<summary><strong>Motivation, attitudes or satisfaction</strong> <span style="font-weight:400">· 7 reviews, 13 estimates: 5 favour it, 6 unclear, 2 without an interval</span></summary>
 
 - SMD = **1.24** (0.35 to 2.13; compared with usual or lecture-based teaching)<br>[High-fidelity simulation training yields a large effect on learning satisfaction among practising registered nurses](claims/hfs-learning-satisfaction-practising-nurses.md), Zhou Jie 2026
 - SMD = **2.77** † (no interval; compared with another active method)<br>[SBL is the highest-ranked strategy for medical students' satisfaction, significantly exceeding PBL and TBL as well as LBL](claims/sbl-highest-ranked-student-satisfaction-nma.md), Zhang Shuai-Long 2024
 - SMD = **1.62** (no interval; compared with another active method)<br>[SBL is the highest-ranked strategy for medical students' satisfaction, significantly exceeding PBL and TBL as well as LBL](claims/sbl-highest-ranked-student-satisfaction-nma.md), Zhang Shuai-Long 2024
+- *d* = **0.58** (0.30 to 0.86; before and after, no control group; k = 10)<br>[Korean elementary students' attitudes and behavior toward people with disabilities improved after disability simulation programs, while the pooled…](claims/disability-simulation-outcome-type-moderator-behavior-largest.md), Jeon 2018
 - SMD = **0.59** (−0.04 to 1.22; comparison not stated on the page)<br>[The effect of high-fidelity simulation on practising nurses' self-confidence is inconclusive, varying by study design](claims/hfs-self-confidence-inconclusive-design-dependent.md), Zhou Jie 2026
 - SMD = **0.47** (−0.06 to 0.99; comparison not stated on the page)<br>[HF simulation shows no significant benefit for satisfaction, confidence, or teamwork behaviors, and no long-term knowledge retention benefit](claims/hf-simulation-null-secondary-outcomes.md), Zeng Qin 2023
 - SMD = **0.43** (0.37 to 0.50; comparison not stated on the page)<br>[Simulation and immersive technology interventions show a moderate, statistically significant positive effect on self-reported empathy in…](claims/simulation-immersive-tech-moderate-empathy-effect.md), Mosalanejad L 2026
@@ -658,20 +681,24 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details markdown="1">
-<summary><strong>Behaviour or engagement</strong> <span style="font-weight:400">· 3 reviews, 3 estimates: 1 unclear, 2 without an interval</span></summary>
+<summary><strong>Behaviour or engagement</strong> <span style="font-weight:400">· 4 reviews, 4 estimates: 1 unclear, 3 without an interval</span></summary>
 
 - *g* = **0.79** (no interval; compared with no treatment or waiting list)<br>[Simulation Based Education Improves Outcomes](claims/simulation-based-education-improves-outcomes.md), Cook 2011
 - SMD = **0.46** (no interval; compared with another active method)<br>[Competency-based simulation effects are large for skills measured in the simulation lab but small and non-significant for clinical behaviors and…](claims/competency-simulation-large-skill-small-clinical-effects.md), Vermylen JH 2026
+- *d* = **0.98** (no interval; before and after, no control group; k = 10)<br>[Korean elementary students' attitudes and behavior toward people with disabilities improved after disability simulation programs, while the pooled…](claims/disability-simulation-outcome-type-moderator-behavior-largest.md), Jeon 2018
 - SMD = **0.43** (−0.05 to 0.91; comparison not stated on the page)<br>[HF simulation shows no significant benefit for satisfaction, confidence, or teamwork behaviors, and no long-term knowledge retention benefit](claims/hf-simulation-null-secondary-outcomes.md), Zeng Qin 2023
 
 </details>
 
 <details markdown="1">
-<summary><strong>Learning outcomes combined</strong> <span style="font-weight:400">· 3 reviews, 4 estimates: 2 favour it, 2 without an interval</span></summary>
+<summary><strong>Learning outcomes combined</strong> <span style="font-weight:400">· 5 reviews, 7 estimates: 3 favour it, 4 without an interval</span></summary>
 
 - SMD = **0.82** (0.49 to 1.15; compared with usual or lecture-based teaching; k = 11)<br>[Simulation added to clinical teaching shows a large but very low-certainty pooled advantage over clinical teaching only (SMD 0.82) in…](claims/sbe-plus-clinical-pooled-smd-0-82.md), Prothero 2026
 - SMD = **0.80** (0.60 to 1.00; compared with usual or lecture-based teaching)<br>[Digital technology-enhanced simulation outperforms traditional teaching with a large overall effect across 59 randomized studies of physicians and…](claims/tes-large-overall-effect-vs-traditional-teaching.md), Mitchell Aaron A 2023
 - ES = **1.20** (no interval; comparison not stated on the page)<br>[T-ES effects are greatest for expert-rated product and process outcomes and smallest for knowledge and procedure-time outcomes](claims/tes-effects-greatest-product-process-outcomes.md), Mitchell Aaron A 2023
+- SMD = **0.84** (0.43 to 1.24; comparison: see the claim page; k = 15)<br>[Simulation Based Education Improves Outcomes](claims/simulation-based-education-improves-outcomes.md), Beal 2017
+- *d* = **0.80** (no interval; comparison: see the claim page; k = 22)<br>[Korean elementary students' perceptions, attitudes and behavior toward people with disabilities improved after disability simulation programs,…](claims/disability-simulation-elementary-korea-overall-effect-d-080.md), Jeon 2018
+- ES = **0.73** (no interval; comparison: see the claim page; k = 22)<br>[Korean elementary students' perceptions, attitudes and behavior toward people with disabilities improved after disability simulation programs,…](claims/disability-simulation-elementary-korea-overall-effect-d-080.md), Jeon 2018
 - ES = **0.70** (no interval; comparison: see the claim page; k = 40)<br>[Simulation-based nursing education shows a medium-to-large pooled effect on learning outcomes (SMD = 0.70)](claims/simulation-nursing-education-pooled-effect-070.md), Kim Junghee 2016
 
 </details>
@@ -691,16 +718,18 @@ What published meta-analyses report for each teaching or learning approach, side
 ## Learning with others
 
 <details id="collaborative-and-cooperative-learning" markdown="1">
-<summary><strong>Collaborative and cooperative learning</strong> <span style="font-weight:400">· 12 reviews, 15 estimates: 3 favour it, 1 unclear, 11 without an interval</span></summary>
+<summary><strong>Collaborative and cooperative learning</strong> <span style="font-weight:400">· 14 reviews, 17 estimates: 5 favour it, 1 unclear, 11 without an interval</span></summary>
 
 <details markdown="1">
-<summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 6 reviews, 7 estimates: 1 favour it, 6 without an interval</span></summary>
+<summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 8 reviews, 9 estimates: 3 favour it, 6 without an interval</span></summary>
 
 - ES = **0.84** (no interval; compared with usual or lecture-based teaching; k = 59)<br>[Cooperative learning has a medium positive effect on mathematics achievement in Turkey (average ES = 0.840, random-effects model)](claims/cooperative-learning-medium-positive-math-effect-turkey.md), Turgut 2018
 - ES = **0.59** (no interval; compared with usual or lecture-based teaching; k = 26)<br>[Cooperative learning produces a medium, positive, significant effect on mathematics achievement compared with traditional methods (d++ = 0.59)](claims/cooperative-learning-medium-positive-effect-math-achievement.md), Gulfer Capar 2015
+- *g* = **0.31** (0.18 to 0.43; compared with usual or lecture-based teaching; k = 30)<br>[Science-classroom studies of cooperative learning show mixed results, with several null or negative comparisons](claims/cooperative-learning-science-studies-mixed.md), Romero 2009
 - *g* = **0.11** (0.04 to 0.18; compared with usual or lecture-based teaching; k = 76)<br>[Collaborative instruction yields a small, positive, statistically significant mean effect on student achievement compared to single-taught controls](claims/collaborative-instruction-small-positive-mean-effect.md), Vembye 2022
 - *d* = **0.91** (no interval; compared with another active method; k = 56)<br>[Cooperative Learning Improves Achievement](claims/cooperative-learning-improves-achievement.md), Johnson 2000
 - *d* = **0.70** (no interval; compared with another active method; k = 25)<br>[Cooperative Learning Improves Achievement](claims/cooperative-learning-improves-achievement.md), Johnson 2000
+- *g* = **0.77** (0.55 to 0.98; comparison not stated on the page; k = 43)<br>[In secondary-school research, cooperative learning beat frontal teaching in 68% of comparisons, with STAD most and Jigsaw least successful](claims/secondary-cooperative-learning-newmann-thompson.md), Cochon Drouet 2023
 - *d* = **0.51** (no interval; comparison: see the claim page; k = 49)<br>[Collaborative Learning Improves Outcomes](claims/collaborative-learning-improves-outcomes.md), Springer 1999
 - *d* = **0.45** (no interval; comparison: see the claim page; k = 26)<br>[Small-group learning methods produce a moderate positive overall effect on college students' achievement in undergraduate engineering and…](claims/small-group-learning-achievement-engineering-technology-meta-analysis.md), Kalaian 2018
 
@@ -807,13 +836,14 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details id="peer-tutoring" markdown="1">
-<summary><strong>Peer tutoring</strong> <span style="font-weight:400">· 3 reviews, 4 estimates: 1 favour it, 3 without an interval</span></summary>
+<summary><strong>Peer tutoring</strong> <span style="font-weight:400">· 4 reviews, 5 estimates: 1 favour it, 4 without an interval</span></summary>
 
 **Knowledge or achievement**
 
 - ES = **0.59** (no interval; comparison not stated on the page)<br>[In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than…](claims/cooperative-learning-group-rewards-and-individual-accountability.md), Rohrbeck 2003
 - *g* = **0.33** (no interval; comparison not stated on the page; k = 50)<br>[Peer Tutoring Improves Achievement](claims/peer-tutoring-improves-achievement.md), Alegre-Ansuategui 2017
 - *d* = **0.33** (0.29 to 0.37; comparison not stated on the page)<br>[In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than…](claims/cooperative-learning-group-rewards-and-individual-accountability.md), Rohrbeck 2003
+- *g* = **0.36** (no interval; comparison: see the claim page; k = 28)<br>[Face-to-face peer-led learning is associated with higher achievement in college courses than comparison conditions without it, with an average…](claims/pll-moderate-positive-effect-cognitive-achievement.md), Zha 2019
 
 **Learning outcomes combined**
 
@@ -837,7 +867,7 @@ What published meta-analyses report for each teaching or learning approach, side
 ## Technology and media
 
 <details id="ai-tutors-chatbots-and-generative-ai" markdown="1">
-<summary><strong>AI tutors, chatbots and generative AI</strong> <span style="font-weight:400">· 11 reviews, 22 estimates: 12 favour it, 6 unclear, 4 without an interval</span></summary>
+<summary><strong>AI tutors, chatbots and generative AI</strong> <span style="font-weight:400">· 12 reviews, 24 estimates: 14 favour it, 6 unclear, 4 without an interval</span></summary>
 
 <details markdown="1">
 <summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 8 reviews, 8 estimates: 4 favour it, 3 unclear, 1 without an interval</span></summary>
@@ -891,19 +921,27 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details markdown="1">
-<summary><strong>Learning outcomes combined</strong> <span style="font-weight:400">· 1 review, 1 estimate: 1 without an interval</span></summary>
+<summary><strong>Behaviour or engagement</strong> <span style="font-weight:400">· 1 review, 1 estimate: 1 favour it</span></summary>
+
+- *g* = **0.74** (0.43 to 1.06; comparison: see the claim page; k = 11)<br>[Across only 11 effect sizes, LLM use was associated with larger gains in communication and collaboration in interventions over eight weeks (g =…](claims/socialisation-moderators-duration-strategy.md), Huang 2025
+
+</details>
+
+<details markdown="1">
+<summary><strong>Learning outcomes combined</strong> <span style="font-weight:400">· 2 reviews, 2 estimates: 1 favour it, 1 without an interval</span></summary>
 
 - *g* = **0.27** (no interval; comparison not stated on the page)<br>[ITS use has a significant positive effect on U.S. K-12 students' learning outcomes (g=0.271)](claims/its-positive-effect-us-k12-achievement.md), Walter L. Leite 2025
+- *g* = **0.75** (0.64 to 0.87; comparison: see the claim page; k = 123)<br>[Across 123 effect sizes, LLM use raised knowledge and skill outcomes more when the LLM acted as tutor (g = 0.902) or partner (g = 0.842) than as a…](claims/qualification-moderators-role-duration.md), Huang 2025
 
 </details>
 
 </details>
 
 <details id="flipped-classroom" markdown="1">
-<summary><strong>Flipped classroom</strong> <span style="font-weight:400">· 21 reviews, 37 estimates: 32 favour it, 2 unclear, 3 without an interval</span></summary>
+<summary><strong>Flipped classroom</strong> <span style="font-weight:400">· 22 reviews, 38 estimates: 33 favour it, 2 unclear, 3 without an interval</span></summary>
 
 <details markdown="1">
-<summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 14 reviews, 15 estimates: 14 favour it, 1 without an interval</span></summary>
+<summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 15 reviews, 16 estimates: 15 favour it, 1 without an interval</span></summary>
 
 - SMD = **8.33** † (5.91 to 10.75; compared with usual or lecture-based teaching; k = 18)<br>[Flipped classrooms yield higher theoretical knowledge scores than traditional lectures in Chinese clinical practice students (pooled SMD = 8.33)](claims/flipped-classroom-higher-theoretical-scores-clinical-practice.md), Sun Xinrui 2025
 - SMD = **1.33** (1.02 to 1.64; compared with usual or lecture-based teaching; k = 32)<br>[Flipped classroom significantly improves Chinese nursing students' theoretical knowledge scores compared to lecture-based learning](claims/fc-improves-theoretical-knowledge-scores-china.md), Li B-Z 2020
@@ -919,6 +957,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - SMD = **0.35** (0.16 to 0.55; compared with usual or lecture-based teaching; k = 9)<br>[Flipped classrooms show significantly better pre–post examination gains and course grades than lecture-based learning, but no significant OSCE…](claims/fc-prepost-grades-significant-osce-null.md), Chen Kuo‐Su 2018
 - SMD = **0.33** (0.21 to 0.46; compared with usual or lecture-based teaching; k = 28; also read as learning outcomes combined)<br>[Flipped classrooms produce a small significant improvement in student learning over traditional classrooms in health professions education (SMD =…](claims/flipped-classroom-small-significant-advantage-health-professions.md), HEW Khe Foon 2018
 - SMD = **0.45** (0.14 to 0.77; before and after, no control group; k = 7)<br>[Flipped classrooms show significantly better pre–post examination gains and course grades than lecture-based learning, but no significant OSCE…](claims/fc-prepost-grades-significant-osce-null.md), Chen Kuo‐Su 2018
+- *g* = **1.07** (0.81 to 1.32; comparison not stated on the page)<br>[Across 25 controlled studies in Turkey, students in flipped classes outscored comparison students on achievement, and correcting for publication…](claims/flipped-learning-publication-bias-turkey.md), Aydin 2021
 - ES = **0.45** (no interval; comparison not stated on the page; also read as learning outcomes combined)<br>[A second-order meta-analysis of flipped classroom studies reports an effect size of .45 on student learning outcomes, remaining .37 after…](claims/hew-second-order-fc-es-45.md), Mayweg 2023
 
 </details>
@@ -1104,7 +1143,7 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details id="virtual-and-augmented-reality" markdown="1">
-<summary><strong>Virtual and augmented reality</strong> <span style="font-weight:400">· 14 reviews, 42 estimates: 20 favour it, 12 unclear, 10 without an interval</span></summary>
+<summary><strong>Virtual and augmented reality</strong> <span style="font-weight:400">· 17 reviews, 47 estimates: 24 favour it, 12 unclear, 11 without an interval</span></summary>
 
 <details markdown="1">
 <summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 9 reviews, 11 estimates: 9 favour it, 2 without an interval</span></summary>
@@ -1124,12 +1163,14 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details markdown="1">
-<summary><strong>Skills or performance</strong> <span style="font-weight:400">· 9 reviews, 15 estimates: 6 favour it, 7 unclear, 2 without an interval</span></summary>
+<summary><strong>Skills or performance</strong> <span style="font-weight:400">· 11 reviews, 18 estimates: 8 favour it, 7 unclear, 3 without an interval</span></summary>
 
 - SMD = **1.75** (1.05 to 2.44; compared with usual or lecture-based teaching; k = 5)<br>[VR-based teaching yields significantly higher operative design scores than traditional teaching in orthopedic education](claims/vr-higher-operative-design-scores.md), Li Ting 2025
 - SMD = **1.44** (1.07 to 1.81; compared with usual or lecture-based teaching; k = 15)<br>[VR teaching yields significantly higher clinical operation scores than traditional teaching in orthopedic education](claims/vr-higher-clinical-operation-scores.md), Li Ting 2025
 - SMD = **1.12** (0.81 to 1.43; compared with usual or lecture-based teaching; k = 4)<br>[VR produces a large improvement in postintervention cognitive skills compared with traditional learning (SMD=1.12)](claims/vr-large-skill-gains-versus-traditional-learning.md), Kyaw Bhone Myint 2019
 - SMD = **0.90** (0.43 to 1.37; compared with usual or lecture-based teaching)<br>[VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions…](claims/vr-procedural-outcomes-meta-analysis-smd-090.md), Daojun Zhang 2026
+- *g* = **0.62** (no interval; compared with usual or lecture-based teaching; k = 46)<br>[Simulation effects vary by complex skill: highest for technical performance, lowest for communication skills](claims/simulation-effects-vary-by-complex-skill.md), Li 2024
+- SMD = **0.52** (0.33 to 1.46; compared with usual or lecture-based teaching)<br>[Pooled trials do not show a clear advantage of VR over traditional teaching for nursing students' practical skills (SMD = 0.15, 95% CI -0.21 to 0.51)](claims/vr-practical-skills-pooled-effect.md), Liu Kai 2023
 - SMD = **0.15** (−0.21 to 0.51; compared with usual or lecture-based teaching)<br>[Pooled trials do not show a clear advantage of VR over traditional teaching for nursing students' practical skills (SMD = 0.15, 95% CI -0.21 to 0.51)](claims/vr-practical-skills-pooled-effect.md), Liu Kai 2023
 - *d* = **0.75** (−0.48 to 2.05; compared with no treatment or waiting list)<br>[XR training shows a large but non-significant effect on GEARS scores compared to no additional training](claims/xr-gears-vs-no-training-large-non-significant-effect.md), Bickford Michael 2025
 - *d* = **−0.95** (−1.73 to −0.16; compared with no treatment or waiting list; lower is better)<br>[Robotic novices trained with extended reality simulators complete tasks significantly faster than novices with no additional training](claims/xr-training-faster-time-to-complete-than-no-training.md), Bickford Michael 2025
@@ -1137,6 +1178,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - SMD = **0.50** (0.32 to 0.69; compared with another active method; k = 2)<br>[VR improves postintervention skills compared with other digital education, favoring the VR group (SMD=0.5)](claims/vr-skills-versus-other-digital-education.md), Kyaw Bhone Myint 2019
 - SMD = **0.01** (−0.24 to 0.26; compared with another active method; k = 5)<br>[VR education shows no significant advantage over other education methods for nursing skills (pooled SMD=0.01)](claims/vr-no-advantage-nursing-skills.md), Chen Feng-Qin 2020
 - *d* = **−1.09** (−3.17 to 0.98; compared with another active method)<br>[Extended reality training shows no statistically significant difference in GEARS scores compared to dry lab training](claims/xr-vs-dry-lab-gears-no-significant-difference.md), Bickford Michael 2025
+- *g* = **0.44** (0.13 to 0.75; compared with mixed controls; k = 10)<br>[Simulation effects vary by complex skill: highest for technical performance, lowest for communication skills](claims/simulation-effects-vary-by-complex-skill.md), Cho 2024
 - ES = **0.72** (no interval; comparison not stated on the page)<br>[VR medical education significantly improves skills of current and prospective health personnel (g = 0.72)](claims/vr-education-improves-health-personnel-skills.md), Kim Hyeon-Young 2023
 - *g* = **0.49** (−0.24 to 1.22; comparison not stated on the page; k = 7)<br>[IVR simulation does not significantly improve nursing students' skill performance](claims/ivr-no-significant-skill-performance-effect.md), Li Xia 2026
 - *g* = **0.31** (no interval; comparison not stated on the page; k = 9)<br>[Meta-analysis finds a low to moderate, statistically non-significant mean effect (Hedge's g = 0.31) of high-immersion VR activities on…](claims/vr-high-immersion-post-compulsory-pooled-effect-g031.md), Bazhenova 2022
@@ -1174,10 +1216,12 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details markdown="1">
-<summary><strong>Learning outcomes combined</strong> <span style="font-weight:400">· 3 reviews, 5 estimates: 1 favour it, 4 without an interval</span></summary>
+<summary><strong>Learning outcomes combined</strong> <span style="font-weight:400">· 5 reviews, 7 estimates: 3 favour it, 4 without an interval</span></summary>
 
+- *g* = **0.69** (0.41 to 0.96; compared with usual or lecture-based teaching; k = 46)<br>[In one meta-analysis of 145 studies, simulation-based learning had a large positive overall effect on complex skills in higher education (g = 0.85)](claims/simulation-based-learning-large-positive-effect-complex-skills.md), Li 2024
 - SMD = **0.65** (0.40 to 0.90; compared with usual or lecture-based teaching)<br>[Pooled across both outcome domains, VR significantly improves objectively assessed learning outcomes versus traditional methods (SMD = 0.65, 24…](claims/vr-overall-pooled-effect-smd-065.md), Daojun Zhang 2026
 - ES = **1.06** (no interval; comparison not stated on the page)<br>[Mixed reality interventions significantly enhance grade-level STEM and STEAM learning, with an overall effect size of 1.06](claims/mr-overall-effect-size-1-06-grade-level-stem-steam.md), Segun Michael Ojetunde 2026
+- ES = **0.68** (0.49 to 0.86; comparison not stated on the page; k = 15)<br>[Across 15 comparison studies, augmented reality applications in education had a medium positive average effect (g = 0.677) on achievement,…](claims/ar-applications-education-medium-positive-effect.md), Tekedere 2016
 - *g* = **0.38** (no interval; comparison not stated on the page; k = 48)<br>[Prior general meta-analyses of IVR learning found small positive effects (g = 0.24 and g = 0.38), supporting the hypothesis that procedural skills…](claims/prior-ivr-meta-analyses-small-effects.md), Jongbloed 2024
 - *g* = **0.24** (no interval; comparison not stated on the page; k = 35)<br>[Prior general meta-analyses of IVR learning found small positive effects (g = 0.24 and g = 0.38), supporting the hypothesis that procedural skills…](claims/prior-ivr-meta-analyses-small-effects.md), Jongbloed 2024
 - *g* = **0.58** (no interval; comparison: see the claim page; k = 16)<br>[Immersive procedural training in VR shows a significant medium positive effect on learning outcomes compared to less immersive environments…](claims/ivr-procedural-training-medium-positive-effect.md), Jongbloed 2024
@@ -1273,7 +1317,7 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details id="multimedia-and-video-design" markdown="1">
-<summary><strong>Multimedia and video design</strong> <span style="font-weight:400">· 10 reviews, 21 estimates: 14 favour it, 1 unclear, 6 without an interval</span></summary>
+<summary><strong>Multimedia and video design</strong> <span style="font-weight:400">· 12 reviews, 24 estimates: 17 favour it, 1 unclear, 6 without an interval</span></summary>
 
 <details markdown="1">
 <summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 4 reviews, 5 estimates: 3 favour it, 1 unclear, 1 without an interval</span></summary>
@@ -1294,6 +1338,20 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details markdown="1">
+<summary><strong>Delayed retention</strong> <span style="font-weight:400">· 1 review, 1 estimate: 1 favour it</span></summary>
+
+- *d* = **0.27** (0.08 to 0.46; comparison: see the claim page; k = 32)<br>[In one middle-school quasi-experiment, signaling written text went with higher achievement with abstract animation (d = .35), while the difference…](claims/signaling-effect-abstract-only.md), Xie 2017
+
+</details>
+
+<details markdown="1">
+<summary><strong>Transfer</strong> <span style="font-weight:400">· 1 review, 1 estimate: 1 favour it</span></summary>
+
+- *d* = **0.34** (0.12 to 0.56; comparison: see the claim page; k = 32)<br>[In one middle-school quasi-experiment, signaling written text went with higher achievement with abstract animation (d = .35), while the difference…](claims/signaling-effect-abstract-only.md), Xie 2017
+
+</details>
+
+<details markdown="1">
 <summary><strong>Memory, attention or executive function</strong> <span style="font-weight:400">· 1 review, 1 estimate: 1 without an interval</span></summary>
 
 - *g* = **0.39** (no interval; comparison: see the claim page)<br>[Signaling Improves Learning](claims/signaling-improves-learning.md), Noetel 2022
@@ -1301,8 +1359,9 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details markdown="1">
-<summary><strong>Language or literacy</strong> <span style="font-weight:400">· 2 reviews, 3 estimates: 3 favour it</span></summary>
+<summary><strong>Language or literacy</strong> <span style="font-weight:400">· 3 reviews, 4 estimates: 4 favour it</span></summary>
 
+- *g* = **0.73** (0.54 to 0.91; compared with another active method; k = 22)<br>[Earlier meta-analyses, as reported second-hand, find that glosses improve L2 vocabulary learning and that text-and-picture glosses outperform…](claims/glossing-medium-large-effects-l2-vocabulary.md), Yang 2024
 - *g* = **0.99** (0.60 to 1.38; comparison not stated on the page; k = 15)<br>[Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition](claims/captioning-second-language-videos-large-benefits.md), Noetel 2022
 - *g* = **0.87** (0.58 to 1.15; comparison not stated on the page; k = 10)<br>[Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition](claims/captioning-second-language-videos-large-benefits.md), Noetel 2022
 - *g* = **0.39** (0.26 to 0.51; comparison: see the claim page; k = 39)<br>[Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual…](claims/dual-coding-improves-learning.md), Guo 2020
@@ -1354,10 +1413,10 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details id="other-educational-technology" markdown="1">
-<summary><strong>Other educational technology</strong> <span style="font-weight:400">· 27 reviews, 47 estimates: 15 favour it, 8 unclear, 24 without an interval</span></summary>
+<summary><strong>Other educational technology</strong> <span style="font-weight:400">· 30 reviews, 52 estimates: 15 favour it, 8 unclear, 29 without an interval</span></summary>
 
 <details markdown="1">
-<summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 7 reviews, 12 estimates: 4 favour it, 4 unclear, 4 without an interval</span></summary>
+<summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 9 reviews, 14 estimates: 4 favour it, 4 unclear, 6 without an interval</span></summary>
 
 - SMD = **0.76** (0.29 to 1.23; compared with usual or lecture-based teaching; k = 2)<br>[Compared with traditional learning, PowerPoint presentations may improve knowledge of patient care personnel and pharmacists (SMD 0.76, low…](claims/powerpoint-offline-education-improves-knowledge.md), Marusic Ana 2019
 - SMD = **0.23** (−0.12 to 0.59; compared with usual or lecture-based teaching)<br>[Digital education on clinical practice guidelines is at least as effective as traditional learning for knowledge (pooled SMD 0.23, non-significant)](claims/digital-education-guidelines-knowledge-vs-traditional.md), Tudor Car Lorainne 2019
@@ -1371,6 +1430,8 @@ What published meta-analyses report for each teaching or learning approach, side
 - ES = **1.07** (no interval; comparison not stated on the page; k = 78)<br>[The effect of computer-based teaching on academic success does not differ significantly by implementation period, with the largest effect size in…](claims/cbt-effect-no-difference-by-implementation-period.md), Veli Batdı 2015
 - *d* = **0.57** (0.44 to 0.69; comparison not stated on the page)<br>[CAI has a moderate positive effect on student achievement in postsecondary statistics education (d = 0.566)](claims/cai-moderate-positive-effect-postsecondary-statistics.md), Karen Larwin 2011
 - ES = **1.12** (no interval; comparison: see the claim page; k = 78; also read as learning outcomes combined)<br>[The effect of computer-based teaching on academic success does not differ significantly by publication year of the studies](claims/cbt-effect-no-difference-by-publication-year.md), Veli Batdı 2015
+- ES = **0.75** (no interval; comparison: see the claim page; k = 45)<br>[Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard…](claims/digital-story-high-positive-effect-academic-achievement.md), Nurullah Sahin 2020
+- *g* = **0.29** (no interval; comparison: see the claim page)<br>[Students taught with audience response systems (ARS) score slightly higher on examinations than control groups (pooled g = 0.29)](claims/ars-positive-moderate-small-pooled-effect-exam-scores.md), Castillo-Manzano 2016
 
 </details>
 
@@ -1419,11 +1480,14 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details markdown="1">
-<summary><strong>Motivation, attitudes or satisfaction</strong> <span style="font-weight:400">· 3 reviews, 8 estimates: 1 favour it, 7 without an interval</span></summary>
+<summary><strong>Motivation, attitudes or satisfaction</strong> <span style="font-weight:400">· 4 reviews, 11 estimates: 1 favour it, 10 without an interval</span></summary>
 
 - *g* = **0.00** (no interval; compared with usual or lecture-based teaching; k = 23)<br>[Pedagogical agents show essentially no effect on learners' intrinsic motivation (g = 0.00)](claims/pa-no-effect-intrinsic-motivation.md), Gladstone 2025
 - *g* = **0.50** (0.02 to 1.02; comparison not stated on the page)<br>[Educational robotics has a moderate effect on students' STEM learning attitudes](claims/educational-robotics-effect-learning-attitudes.md), Fan Ouyang 2024
+- ES = **0.45** (no interval; comparison not stated on the page; k = 32)<br>[Computer-supported education has a moderate, positive, significant effect on student attitude scores (ES = 0.449, random effects model)](claims/cse-moderate-positive-attitude-effect.md), Anıl 2018
+- ES = **0.43** (no interval; comparison not stated on the page)<br>[The effect of computer-supported education on attitudes does not differ significantly by application duration (QB = 2.688, p = .442)](claims/cse-attitude-effect-duration-null.md), Anıl 2018
 - *d* = **0.38** (no interval; comparison not stated on the page)<br>[EdTech interventions significantly improve student motivation (d = 0.375), but motivation does not significantly correlate with attainment (r =…](claims/edtech-motivation-effect-no-attainment-correlation.md), Björn Haßler 2025
+- ES = **0.36** (no interval; comparison not stated on the page)<br>[The effect of computer-supported education on attitudes differs significantly by educational level, largest at middle school (ES = 0.625) and…](claims/cse-attitude-effect-educational-level.md), Anıl 2018
 - *d* = **0.13** (no interval; comparison not stated on the page)<br>[EdTech's direct effect on student attitudes is small and non-significant (d = 0.1308), but attitudes correlate significantly with attainment (r =…](claims/edtech-attitudes-non-significant-but-correlate-attainment.md), Björn Haßler 2025
 - *g* = **0.30** (no interval; comparison: see the claim page; k = 50)<br>[Pedagogical agents significantly improve learners' interest (g = 0.30), with the effect depending on the type of control condition](claims/pa-improve-interest.md), Gladstone 2025
 - *g* = **0.29** (no interval; comparison: see the claim page; k = 57)<br>[Pedagogical agents significantly improve learners' self-efficacy expectations (g = 0.29), with effects moderated by grade level, facial…](claims/pa-improve-self-efficacy-expectations.md), Gladstone 2025
@@ -1456,7 +1520,7 @@ What published meta-analyses report for each teaching or learning approach, side
 ## Subjects
 
 <details id="reading-instruction" markdown="1">
-<summary><strong>Reading instruction</strong> <span style="font-weight:400">· 27 reviews, 45 estimates: 12 favour it, 2 unclear, 31 without an interval</span></summary>
+<summary><strong>Reading instruction</strong> <span style="font-weight:400">· 29 reviews, 48 estimates: 13 favour it, 2 unclear, 33 without an interval</span></summary>
 
 <details markdown="1">
 <summary><strong>Skills or performance</strong> <span style="font-weight:400">· 1 review, 1 estimate: 1 without an interval</span></summary>
@@ -1476,8 +1540,9 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details markdown="1">
-<summary><strong>Language or literacy</strong> <span style="font-weight:400">· 26 reviews, 40 estimates: 9 favour it, 1 unclear, 30 without an interval</span></summary>
+<summary><strong>Language or literacy</strong> <span style="font-weight:400">· 28 reviews, 43 estimates: 10 favour it, 1 unclear, 32 without an interval</span></summary>
 
+- SMD = **1.07** (0.39 to 1.76; compared with usual or lecture-based teaching; k = 5)<br>[No single reading comprehension strategy proved strongest for struggling readers; taught alone, only main idea and graphic organizers…](claims/no-single-strongest-strategy.md), Peng Peng 2023
 - *g* = **0.95** (no interval; before and after, no control group; k = 24)<br>[Reading Strategy Instruction Improves Comprehension](claims/reading-strategy-instruction-improves-comprehension.md), Ueno 2025
 - *g* = **0.34** (0.06 to 0.61; before and after, no control group)<br>[Phonics instruction shows a small but statistically significant effect on spelling performance in children and adolescents with reading disabilities](claims/phonics-instruction-significant-spelling-effect.md), Galuschka Katharina 2014
 - *g* = **1.50** (no interval; comparison not stated on the page)<br>[Family-implemented literacy interventions produce a positive, significant average effect on combined literacy outcomes in single-case experimental…](claims/family-literacy-interventions-sced-g-150.md), Dahl-Leonard 2025
@@ -1489,6 +1554,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - *d* = **0.78** (no interval; comparison not stated on the page)<br>[Read-aloud interventions produce a large positive effect on phonological awareness, and repeated reading interventions outperformed dialogic…](claims/read-alouds-phonological-awareness-repeated-reading-stronger.md), Elizabeth A Swanson 2011
 - *d* = **0.70** (no interval; comparison not stated on the page; k = 22)<br>[Read-aloud interventions produce a positive effect on reading comprehension, with computer-assisted interventions showing stronger differentiation…](claims/read-alouds-comprehension-computer-assisted-stronger.md), Elizabeth A Swanson 2011
 - *g* = **0.68** (no interval; comparison not stated on the page; k = 28)<br>[Reading interventions significantly improve literacy skills of Chinese children overall (g = 0.68)](claims/reading-interventions-overall-effect-chinese-children.md), Yijun Ruan 2024
+- ES = **0.62** (no interval; comparison not stated on the page; k = 33)<br>[Tier 2 type interventions show a moderate positive effect on not-standardized foundational reading skill measures (mean ES = 0.62)](claims/tier2-nonstandardized-foundational-skills-effect.md), Wanzek 2016
 - ES = **0.61** (no interval; comparison not stated on the page; k = 2)<br>[SpellRead™ shows potentially positive effects on alphabetics for adolescent readers, with an average improvement index of +23 across two studies](claims/spellread-potentially-positive-alphabetics.md), U.S. Department of Education 2013
 - *d* = **0.59** (no interval; comparison not stated on the page; k = 52)<br>[Phonemic Awareness Training Improves Reading](claims/phonemic-awareness-training-improves-reading.md), Ehri 2001
 - ES = **0.57** (no interval; comparison not stated on the page)<br>[Phonological awareness instruction shows one of the highest outcome-specific effects (0.57) in Spanish reading programs](claims/phonological-awareness-es-057.md), José L. Arco-Tirado 2024
@@ -1516,6 +1582,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - ES = **0.89** (0.42 to 1.36; comparison: see the claim page; k = 13)<br>[Scaffolded Close Reading Improves Comprehension For Struggling Readers](claims/scaffolded-close-reading-improves-comprehension-for-struggling-readers.md), Edmonds 2009
 - *g* = **0.72** (0.49 to 0.95; comparison: see the claim page; k = 20)<br>[Reading Strategy Instruction Improves Comprehension](claims/reading-strategy-instruction-improves-comprehension.md), Ueno 2025
 - *d* = **0.59** (no interval; comparison: see the claim page; k = 33)<br>[Joint Book Reading Predicts Literacy Success](claims/joint-book-reading-predicts-literacy-success.md), Bus 1995
+- ES = **0.49** (no interval; comparison: see the claim page; k = 63)<br>[Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES =…](claims/tier2-standardized-foundational-skills-effect.md), Wanzek 2016
 - *d* = **0.41** (no interval; comparison: see the claim page; k = 66)<br>[Systematic phonics outperforms unsystematic or no-phonics instruction on children's reading overall, but its advantage over whole-word teaching on…](claims/phonics-instruction-outperforms-whole-word-for-generalization.md), Ehri 2001
 - ES = **0.27** (no interval; comparison: see the claim page; k = 2)<br>[SpellRead™ shows potentially positive effects on comprehension for adolescent readers, with an average improvement index of +11](claims/spellread-potentially-positive-comprehension.md), U.S. Department of Education 2013
 
@@ -1579,12 +1646,13 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details id="mathematics-instruction" markdown="1">
-<summary><strong>Mathematics instruction</strong> <span style="font-weight:400">· 4 reviews, 4 estimates: 1 favour it, 3 without an interval</span></summary>
+<summary><strong>Mathematics instruction</strong> <span style="font-weight:400">· 5 reviews, 5 estimates: 2 favour it, 3 without an interval</span></summary>
 
 **Knowledge or achievement**
 
 - ES = **0.97** (no interval; compared with usual or lecture-based teaching; k = 54; also read as skills or performance)<br>[Implementing RME has a large positive overall effect on students' mathematical abilities compared to conventional approaches (g = 0.97)](claims/rme-overall-positive-effect-mathematical-ability.md), Juandi 2022
 - *g* = **0.47** (0.14 to 0.79; compared with usual or lecture-based teaching; k = 60; also read as learning outcomes combined)<br>[Mathematics interventions produce a positive overall mean effect on mathematical outcomes for students with co-occurring mathematics and reading…](claims/math-interventions-positive-effect-co-occurring-md-rd.md), Ellinor Waaland 2026
+- *d* = **0.08** (0.02 to 0.14; comparison: see the claim page; k = 12)<br>[School-based summer math programs raised K-8 students' math test scores slightly (d = 0.08, 12 studies)](claims/summer-math-programs-overall-d-008.md), Quinn 2014
 
 **Skills or performance**
 
@@ -1674,14 +1742,15 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details id="social-and-emotional-learning" markdown="1">
-<summary><strong>Social and emotional learning</strong> <span style="font-weight:400">· 9 reviews, 19 estimates: 7 favour it, 1 unclear, 11 without an interval</span></summary>
+<summary><strong>Social and emotional learning</strong> <span style="font-weight:400">· 10 reviews, 25 estimates: 8 favour it, 1 unclear, 16 without an interval</span></summary>
 
 <details markdown="1">
-<summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 3 reviews, 3 estimates: 1 favour it, 1 unclear, 1 without an interval</span></summary>
+<summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 4 reviews, 4 estimates: 1 favour it, 1 unclear, 2 without an interval</span></summary>
 
 - *g* = **0.08** (0.05 to 0.12; compared with usual or lecture-based teaching; k = 22)<br>[Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic…](claims/sel-programs-improve-behavior-and-achievement.md), Zhao 2025
 - *d* = **0.19** (−0.10 to 0.49; comparison not stated on the page; k = 8)<br>[Whole school interventions were not shown to significantly impact academic achievement at post-intervention](claims/whole-school-no-academic-achievement-effect.md), Goldberg 2018
 - ES = **0.27** (no interval; comparison: see the claim page; k = 35)<br>[Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic…](claims/sel-programs-improve-behavior-and-achievement.md), Durlak 2011
+- *g* = **0.11** (no interval; comparison: see the claim page; k = 77)<br>[Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic…](claims/sel-programs-improve-behavior-and-achievement.md), Cipriano 2023
 
 </details>
 
@@ -1700,35 +1769,40 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details markdown="1">
-<summary><strong>Anxiety, stress or wellbeing</strong> <span style="font-weight:400">· 2 reviews, 3 estimates: 2 favour it, 1 without an interval</span></summary>
+<summary><strong>Anxiety, stress or wellbeing</strong> <span style="font-weight:400">· 3 reviews, 4 estimates: 2 favour it, 2 without an interval</span></summary>
 
 - *g* = **0.35** (0.16 to 0.54; comparison not stated on the page)<br>[SEL interventions for teachers show a statistically significant pooled reduction in teachers' psychological distress (g = −0.34)](claims/sel-teachers-psychological-distress-g034.md), Oliveira S 2021
 - *g* = **−0.34** (−0.57 to −0.10; comparison not stated on the page; lower is better)<br>[SEL interventions for teachers show a statistically significant pooled reduction in teachers' psychological distress (g = −0.34)](claims/sel-teachers-psychological-distress-g034.md), Oliveira S 2021
+- *g* = **0.29** (no interval; comparison: see the claim page; also read as other)<br>[Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic…](claims/sel-programs-improve-behavior-and-achievement.md), Cipriano 2023
 - *d* = **0.22** (no interval; comparison: see the claim page)<br>[Whole school interventions yield small but statistically significant post-intervention improvements in social and emotional adjustment,…](claims/whole-school-small-significant-sel-effects.md), Goldberg 2018
 
 </details>
 
 <details markdown="1">
-<summary><strong>Behaviour or engagement</strong> <span style="font-weight:400">· 3 reviews, 4 estimates: 4 without an interval</span></summary>
+<summary><strong>Behaviour or engagement</strong> <span style="font-weight:400">· 4 reviews, 7 estimates: 7 without an interval</span></summary>
 
 - ES = **0.31** (no interval; comparison not stated on the page)<br>[SEL programs significantly improve SE skills, attitudes toward self and others, positive social behavior, conduct problems, and emotional problems…](claims/japanese-sel-five-outcome-category-effects.md), Takizawa Y 2023
 - ES = **0.20** (no interval; comparison not stated on the page; lower is better)<br>[SEL programs significantly improve SE skills, attitudes toward self and others, positive social behavior, conduct problems, and emotional problems…](claims/japanese-sel-five-outcome-category-effects.md), Takizawa Y 2023
 - *d* = **0.28** (no interval; comparison: see the claim page)<br>[SEL programs improve social emotional skills](claims/sel-programs-improve-social-emotional-skills.md), Blewitt 2018
+- *g* = **0.18** (no interval; comparison: see the claim page)<br>[Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic…](claims/sel-programs-improve-behavior-and-achievement.md), Cipriano 2023
+- *g* = **0.16** (no interval; comparison: see the claim page)<br>[Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic…](claims/sel-programs-improve-behavior-and-achievement.md), Cipriano 2023
 - *d* = **0.13** (no interval; comparison: see the claim page)<br>[Whole school interventions yield small but statistically significant post-intervention improvements in social and emotional adjustment,…](claims/whole-school-small-significant-sel-effects.md), Goldberg 2018
+- *g* = **0.12** (no interval; comparison: see the claim page)<br>[Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic…](claims/sel-programs-improve-behavior-and-achievement.md), Cipriano 2023
 
 </details>
 
 <details markdown="1">
-<summary><strong>Learning outcomes combined</strong> <span style="font-weight:400">· 1 review, 1 estimate: 1 without an interval</span></summary>
+<summary><strong>Learning outcomes combined</strong> <span style="font-weight:400">· 2 reviews, 2 estimates: 1 favour it, 1 without an interval</span></summary>
 
 - ES = **0.26** (no interval; comparison not stated on the page; k = 85)<br>[Universal school-based SEL programs show a small significant overall effect (ES = 0.26) at post-intervention among Japanese children](claims/japanese-sel-small-overall-post-intervention-effect.md), Takizawa Y 2023
+- *g* = **0.19** (0.17 to 0.22; comparison: see the claim page; k = 258)<br>[Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic…](claims/sel-programs-improve-behavior-and-achievement.md), Cipriano 2023
 
 </details>
 
 </details>
 
 <details id="mindfulness-and-wellbeing-programmes" markdown="1">
-<summary><strong>Mindfulness and wellbeing programmes</strong> <span style="font-weight:400">· 4 reviews, 11 estimates: 4 favour it, 1 unclear, 6 without an interval</span></summary>
+<summary><strong>Mindfulness and wellbeing programmes</strong> <span style="font-weight:400">· 5 reviews, 12 estimates: 4 favour it, 2 unclear, 6 without an interval</span></summary>
 
 <details markdown="1">
 <summary><strong>Skills or performance</strong> <span style="font-weight:400">· 1 review, 1 estimate: 1 without an interval</span></summary>
@@ -1738,8 +1812,9 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details markdown="1">
-<summary><strong>Memory, attention or executive function</strong> <span style="font-weight:400">· 1 review, 4 estimates: 3 favour it, 1 unclear</span></summary>
+<summary><strong>Memory, attention or executive function</strong> <span style="font-weight:400">· 2 reviews, 5 estimates: 3 favour it, 2 unclear</span></summary>
 
+- *d* = **0.26** (−0.05 to 0.56; compared with mixed controls; k = 22)<br>[A practice brief reports, without printed effects, that self-regulation programmes improve cognitive regulation in high school students and young…](claims/sr-interventions-improve-cognitive-regulation-young-adults.md), Galla 2024
 - *g* = **0.42** (0.20 to 0.63; comparison not stated on the page; k = 13)<br>[Mindfulness meditation training shows a small-to-medium pooled effect on inhibitory control (g = 0.42)](claims/mindfulness-inhibitory-control-effect.md), Cásedas 2020
 - *g* = **0.42** (0.10 to 0.74; comparison not stated on the page; k = 13)<br>[Mindfulness meditation training shows a small-to-medium pooled effect on working memory (g = 0.42)](claims/mindfulness-working-memory-effect.md), Cásedas 2020
 - *g* = **0.34** (0.16 to 0.51; comparison not stated on the page; k = 13)<br>[Mindfulness meditation training shows a small-to-medium pooled effect on executive control in adult RCTs (g = 0.34)](claims/mindfulness-executive-control-pooled-effect.md), Cásedas 2020
@@ -1774,7 +1849,7 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details id="physical-activity" markdown="1">
-<summary><strong>Physical activity</strong> <span style="font-weight:400">· 23 reviews, 72 estimates: 36 favour it, 22 unclear, 1 favour the comparison, 13 without an interval</span></summary>
+<summary><strong>Physical activity</strong> <span style="font-weight:400">· 24 reviews, 73 estimates: 36 favour it, 23 unclear, 1 favour the comparison, 13 without an interval</span></summary>
 
 <details markdown="1">
 <summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 7 reviews, 9 estimates: 7 favour it, 2 unclear</span></summary>
@@ -1812,7 +1887,7 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details markdown="1">
-<summary><strong>Memory, attention or executive function</strong> <span style="font-weight:400">· 14 reviews, 28 estimates: 11 favour it, 11 unclear, 1 favour the comparison, 5 without an interval</span></summary>
+<summary><strong>Memory, attention or executive function</strong> <span style="font-weight:400">· 15 reviews, 29 estimates: 11 favour it, 12 unclear, 1 favour the comparison, 5 without an interval</span></summary>
 
 - SMD = **0.37** (0.06 to 0.68; compared with usual or lecture-based teaching)<br>[Active classrooms increase time on task compared with traditional classrooms](claims/active-classrooms-increase-time-on-task.md), Bedard Chloe 2019
 - SMD = **−0.04** (no interval; compared with usual or lecture-based teaching)<br>[Active classrooms show no clear effect on executive function or fluid intelligence](claims/active-classrooms-no-executive-function-effect.md), Bedard Chloe 2019
@@ -1829,6 +1904,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - *g* = **0.21** (−0.07 to 0.50; comparison not stated on the page; k = 16)<br>[Classroom active breaks show no statistically significant effect on inhibitory control in schoolchildren](claims/active-breaks-no-significant-effect-inhibitory-control.md), Melguizo-Ibáñez 2026
 - *g* = **0.18** (no interval; comparison not stated on the page; k = 30)<br>[Physical activity interventions in childhood improve working memory with a small summary effect, based on very low-certainty evidence](claims/pa-interventions-improve-working-memory-childhood.md), Vasilopoulos 2023
 - *g* = **0.14** (0.00 to 0.29; comparison not stated on the page)<br>[Classroom active breaks produce a small but statistically significant positive effect on working memory in schoolchildren aged 6–16](claims/active-breaks-small-positive-effect-working-memory.md), Melguizo-Ibáñez 2026
+- *g* = **0.12** (−0.02 to 0.26; comparison not stated on the page; k = 14; also read as other)<br>[Aerobic exercise helps older adults keep hippocampal volume compared with controls, but a meta-analysis finds no significant effect on total…](claims/exercise-increases-hippocampal-volume.md), Firth 2018
 - SMD = **0.01** (−0.23 to 0.25; comparison not stated on the page)<br>[Physically active lessons show no effect on cognitive outcomes (fluid intelligence and executive functions)](claims/active-lessons-no-effect-cognition.md), Norris E 2019
 - *g* = **0.00** (no interval; comparison not stated on the page; k = 3)<br>[Exercise significantly improves working memory, social cognition, and attention/vigilance, but not processing speed, verbal memory, visual memory,…](claims/exercise-cognitive-domain-differential-effects.md), Firth Joseph 2016
 - SMD = **−0.30** (−0.38 to −0.22; comparison not stated on the page; lower is better)<br>[Chronic exercise significantly improves working memory, inhibitory control, and cognitive flexibility in children and adolescents](claims/chronic-exercise-improves-executive-function-children.md), Liu S 2020
@@ -1911,7 +1987,7 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details id="behaviour-support-and-special-education" markdown="1">
-<summary><strong>Behaviour support and special education</strong> <span style="font-weight:400">· 8 reviews, 11 estimates: 6 favour it, 1 unclear, 4 without an interval</span></summary>
+<summary><strong>Behaviour support and special education</strong> <span style="font-weight:400">· 9 reviews, 12 estimates: 7 favour it, 1 unclear, 4 without an interval</span></summary>
 
 <details markdown="1">
 <summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 1 review, 1 estimate: 1 favour it</span></summary>
@@ -1942,20 +2018,21 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details markdown="1">
-<summary><strong>Behaviour or engagement</strong> <span style="font-weight:400">· 5 reviews, 5 estimates: 3 favour it, 2 without an interval</span></summary>
+<summary><strong>Behaviour or engagement</strong> <span style="font-weight:400">· 6 reviews, 6 estimates: 4 favour it, 2 without an interval</span></summary>
 
 - ES = **0.80** (no interval; compared with usual or lecture-based teaching; k = 12)<br>[Teachers' universal classroom management practices significantly reduce problem classroom behavior (mean classroom ES = 0.80, ICC=.05)](claims/universal-classroom-management-reduces-problem-behavior.md), Oliver 2011
 - *g* = **0.43** (0.08 to 0.78; compared with mixed controls)<br>[Psychosocial interventions for school refusal behavior produce moderate, statistically significant improvements in school attendance](claims/school-refusal-interventions-improve-attendance-moderate.md), Maynard 2015
 - *g* = **0.82** (0.63 to 1.01; comparison not stated on the page; k = 36)<br>[Psychosocial treatments collectively show a large pooled effect on early disruptive behavior problems in children under 8 (Hedges' g = 0.82)](claims/psychosocial-treatments-large-effect-early-disruptive-behavior.md), Comer Jonathan S 2013
 - ES = **0.76** (no interval; comparison not stated on the page)<br>[First Step to Success has positive effects on external behavior for children at risk for emotional disturbance (average improvement index +28)](claims/first-step-success-positive-external-behavior.md), First Step to Success: WWC Intervention  2012
 - *g* = **0.54** (0.22 to 0.86; comparison not stated on the page)<br>[Psychosocial interventions for school refusal behavior produce moderate, statistically significant improvements in school attendance](claims/school-refusal-interventions-improve-attendance-moderate.md), Maynard 2018
+- *d* = **−0.20** (−0.29 to −0.10; comparison not stated on the page; k = 17; lower is better)<br>[Teachers' universal classroom management practices significantly reduce problem classroom behavior (mean classroom ES = 0.80, ICC=.05)](claims/universal-classroom-management-reduces-problem-behavior.md), Veenman 2018
 
 </details>
 
 <details markdown="1">
 <summary><strong>Learning outcomes combined</strong> <span style="font-weight:400">· 2 reviews, 2 estimates: 2 without an interval</span></summary>
 
-- *g* = **0.08** (no interval; comparison not stated on the page; k = 54)<br>[A prior meta-analysis suggested primary school classroom management programs had a small, statistically significant effect on most outcomes, with…](claims/korpershoek-2016-classroom-management-programs-small-effects.md), Patall 2023
+- *g* = **0.08** (no interval; comparison not stated on the page)<br>[A prior meta-analysis suggested primary school classroom management programs had a small, statistically significant effect on most outcomes, with…](claims/korpershoek-2016-classroom-management-programs-small-effects.md), Patall 2023
 - *g* = **0.22** (no interval; comparison: see the claim page; k = 54)<br>[Classroom management interventions in primary education show small but significant average effects (g = 0.22) on academic, behavioral, and…](claims/classroom-management-small-significant-effects-g022.md), Korpershoek 2016
 
 </details>
@@ -2123,12 +2200,13 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details id="other-approaches" markdown="1">
-<summary><strong>Other approaches</strong> <span style="font-weight:400">· 74 reviews, 140 estimates: 52 favour it, 9 unclear, 79 without an interval</span></summary>
+<summary><strong>Other approaches</strong> <span style="font-weight:400">· 77 reviews, 143 estimates: 53 favour it, 9 unclear, 81 without an interval</span></summary>
 
 <details markdown="1">
-<summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 30 reviews, 37 estimates: 12 favour it, 2 unclear, 23 without an interval</span></summary>
+<summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 32 reviews, 39 estimates: 13 favour it, 2 unclear, 24 without an interval</span></summary>
 
 - SMD = **1.58** (0.95 to 2.20; compared with usual or lecture-based teaching; k = 22)<br>[CBL significantly increases knowledge scores compared with LBL in Chinese dental education (SMD=1.58)](claims/cbl-increases-knowledge-scores-chinese-dental.md), Dong Haitao 2022
+- *g* = **1.55** (1.20 to 1.91; compared with usual or lecture-based teaching; k = 19)<br>[Hands-on science activities raised achievement by a very large average amount over control teaching in 15 Turkish studies, but effects varied…](claims/hands-on-effect-sizes-high-heterogeneity.md), Caglak 2017
 - SMD = **1.46** (−0.72 to 3.64; compared with usual or lecture-based teaching; k = 9)<br>[Narrative medicine education shows no significant effect on residents' theoretical knowledge scores compared with lecture-based learning](claims/narrative-medicine-no-effect-theoretical-knowledge.md), Dai Dongjun 2026
 - ES = **1.33** (no interval; compared with usual or lecture-based teaching; k = 5)<br>[Multiple intelligences-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.332)](claims/multiple-intelligences-large-effect-turkish.md), Nurşat Biçer 2017
 - SMD = **1.14** (0.84 to 1.43; compared with usual or lecture-based teaching; k = 15)<br>[BOPPPS teaching significantly improves final examination scores compared with traditional teaching in undergraduate clinical and health education](claims/boppps-improves-final-examination-scores.md), Zhu Jing 2025
@@ -2146,6 +2224,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - *d* = **0.11** (no interval; compared with no treatment or waiting list)<br>[Training parents to be involved in homework raises homework completion (significant under fixed effects only) and cuts homework problems but…](claims/parent-homework-involvement-mixed-achievement-link.md), Patall 2008
 - *d* = **0.10** (no interval; compared with no treatment or waiting list)<br>[Training parents to be involved in homework raises homework completion (significant under fixed effects only) and cuts homework problems but…](claims/parent-homework-involvement-mixed-achievement-link.md), Patall 2008
 - *g* = **0.40** (no interval; compared with another active method; also read as learning outcomes combined)<br>[Drawing improves STEM learning by a small-to-moderate amount over not drawing and over other active study strategies, in one meta-analysis](claims/drawing-improves-learning.md), Zhang 2021
+- *d* = **0.79** (no interval; compared with mixed controls; k = 12; also read as learning outcomes combined)<br>[Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments,…](claims/whole-task-performance-improves-transfer.md), Costa 2022
 - SMD = **1.05** (0.62 to 1.48; before and after, no control group)<br>[Educational interventions improve nurse leaders' EBP knowledge (SMD = 1.05)](claims/ebp-education-improves-nurse-leader-knowledge.md), Varpula Jaakko 2026
 - ES = **1.34** (0.82 to 1.85; comparison not stated on the page)<br>[Creative thinking (CT) instruction shows a large positive effect on academic success (REM ES = 1.336)](claims/ct-large-effect-academic-success.md), Faysal Özdas 2017
 - *d* = **1.05** (no interval; comparison not stated on the page; k = 20)<br>[CRM training in acute care produces large effects on participants' knowledge (d=1.05)](claims/crm-training-large-knowledge-effect-acute-care.md), O'Dea 2014
@@ -2268,12 +2347,13 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details markdown="1">
-<summary><strong>Motivation, attitudes or satisfaction</strong> <span style="font-weight:400">· 12 reviews, 15 estimates: 6 favour it, 9 without an interval</span></summary>
+<summary><strong>Motivation, attitudes or satisfaction</strong> <span style="font-weight:400">· 13 reviews, 16 estimates: 6 favour it, 10 without an interval</span></summary>
 
 - SMD = **1.51** (0.76 to 2.26; compared with usual or lecture-based teaching; k = 14; also read as other)<br>[Narrative medicine education improves residents' empathy ability compared with lecture-based learning, though with publication bias detected](claims/narrative-medicine-improves-empathy.md), Dai Dongjun 2026
 - SMD = **0.94** (0.63 to 1.26; compared with usual or lecture-based teaching)<br>[Student satisfaction was higher with BOPPPS than with traditional teaching in a review of mostly non-randomised studies](claims/boppps-improves-student-satisfaction.md), Zhu Jing 2025
 - SMD = **0.73** (0.48 to 0.98; compared with usual or lecture-based teaching)<br>[Learning initiative was higher with BOPPPS than with traditional teaching in a review of mostly non-randomised studies](claims/boppps-improves-learning-initiative.md), Zhu Jing 2025
 - ES = **0.73** (no interval; compared with usual or lecture-based teaching; k = 43)<br>[Students taught with a constructivist approach report more positive attitudes towards lessons than traditionally taught students, with an overall…](claims/constructivist-approach-positive-attitudes-meta-analysis.md), Toraman 2016
+- ES = **0.47** (no interval; compared with usual or lecture-based teaching)<br>[Across 14 Turkish dissertations, science students taught with brain-based learning had more positive attitudes than students taught with…](claims/bbl-moderate-positive-effect-attitude-turkey.md), Yaşar 2017
 - ES = **0.44** (no interval; compared with usual or lecture-based teaching; k = 13)<br>[Constructivist instruction shows a medium random-effects effect size on learner attitudes (ES = 0.4394)](claims/constructivist-approach-attitude-es-0-4394.md), Çetin Semerci 2015
 - *d* = **0.14** (0.01 to 0.27; compared with no treatment or waiting list; k = 54)<br>[Interventions also produce a small pooled effect on academic emotion regulation itself (d = 0.14)](claims/academic-emotion-intervention-pooled-effect-emotion.md), Tan Jing 2021
 - ES = **1.29** (no interval; comparison not stated on the page)<br>[Successful use of mastery learning has powerful but mixed effects on teacher variables, including more positive attitudes, altered attributions,…](claims/mastery-mixed-teacher-variable-effects.md), Guskey 1985
@@ -2341,6 +2421,6 @@ What published meta-analyses report for each teaching or learning approach, side
 
 ## What is left out
 
-2491 printed estimates that both models labelled a subgroup, sensitivity or non-teaching result, and 393 they labelled differently; 237 are not labelled yet. They are on their claim pages. Other statistics (odds ratios, correlations) are not on this page.
+2654 printed estimates that both models labelled a subgroup, sensitivity or non-teaching result, and 412 they labelled differently; 43 are not labelled yet. They are on their claim pages. Other statistics (odds ratios, correlations) are not on this page.
 
 *Generated by `scripts/build_pooled_estimates.py`; do not edit by hand.*

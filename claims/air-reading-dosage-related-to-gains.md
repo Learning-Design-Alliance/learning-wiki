@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: neitzel-2026
     resource: "https://eric.ed.gov/?id=ED679064"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i1` Students receiving 56 or more tutoring sessions demonstrated significantly higher achievement than controls (ES = +0.32, p < .05), while low-dosage students showed significant but smaller impacts (ES = +0.26, p < .05). [→ Neitzel 2026](#neitzel-2026)

@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 associational `r1` · `q2` · `i0` negligible
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 The measured benefits of personalized learning depend heavily on how faithfully a program is implemented — effects observed in efficacy trials often shrink or disappear when implementation drifts from the intended design.
 

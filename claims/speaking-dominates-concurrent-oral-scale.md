@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2007
+recheck_by: 2010
 sources:
   - id: shu-jing-yen-2007
     resource: "https://eric.ed.gov/?id=ED504361"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
-> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2010**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Speaking scale scores correlated .91 (grades 2-3) and .92 (grades 4-5) with the jointly calibrated Oral score, against .69 and .72 for Listening, which the authors attribute to Speaking having more possible score points. [→ Shu Jing Yen 2007](#shu-jing-yen-2007)

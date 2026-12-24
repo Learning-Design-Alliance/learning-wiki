@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2009
-source_checked: 2026-10-15
+source_checked: 2026-12-24
 sources:
   - id: agodini-2009
     resource: "https://www.mathematica.org/publications/achievement-effects-of-four-early-elementary-school-math-curricula-findings-from-first-graders-in-39-schools"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · newest study 2009 · checked against its sources 2026-10-15 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a study of first graders in 39 schools, randomly assigned within districts to one of four curricula, schools assigned to Math Expressions and Saxon Math achieved significantly higher math achievement than schools assigned to Investigations in Number, Data, and Space and Scott Foresman-Addison Wesley Mathematics. [→ Agodini 2009](#agodini-2009)

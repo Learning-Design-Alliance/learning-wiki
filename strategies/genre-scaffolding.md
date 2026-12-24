@@ -12,7 +12,7 @@ generated:
 # Genre Scaffolding
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 14 studies (7 causal, 5 quant-synthesis, 2 review), `q2`–`q4` · 7 of 14 report an effect size
+> **Evidence** · 4 claims (3 for, 1 mixed) · 14 studies (7 causal, 5 quant-synthesis, 2 review), `q2`–`q4` · 8 of 14 report an effect size
 
 ## Description
 Genre scaffolding teaches learners the socially recognized forms of writing — recounts, arguments, lab reports, narratives — by making their stages, structural moves, and characteristic language explicit. Learners analyze mentor texts, co-construct a piece with the instructor, then write independently as support is progressively withdrawn. The approach treats text structure as learnable knowledge rather than something acquired only through wide reading.

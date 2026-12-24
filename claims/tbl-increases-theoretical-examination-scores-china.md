@@ -52,3 +52,4 @@ Meta-analysis pooling theoretical examination scores from 13 studies (1545 parti
 - [In five nonrandomized studies of undergraduate (5-year program) students, those taught with TBL scored much higher on examinations than those taught with lectures, with reduced heterogeneity (SMD = 4.39)](tbl-undergraduate-subgroup-effect.md) — a narrower finding that bears on this claim
 - [PBL yields higher course examination scores than LBL in introductory Chinese undergraduate medical courses](pbl-higher-examination-scores-chinese-medical-courses.md) — related
 - [Students taught with PBL score higher on examinations than students taught by lecture in Iranian undergraduate medical courses (pooled SMD=0.80)](pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) — related
+- [Students taught with audience response systems (ARS) score slightly higher on examinations than control groups (pooled g = 0.29)](ars-positive-moderate-small-pooled-effect-exam-scores.md) — related

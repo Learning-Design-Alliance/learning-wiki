@@ -9,6 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 1993
+source_checked: 2026-12-24
 sources:
   - id: blosser-1993
     resource: "https://eric.ed.gov/?id=ED351207"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`–`q3`
-> **Currency** · newest study 1993 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1993 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Audio-tape analysis in Basili and Sanford's pretest-posttest control-group study found a significantly lower proportion of misconceptions for four of the five concepts on the posttest for the experimental group. [→ Blosser 1993](#blosser-1993)
@@ -63,7 +64,7 @@ Reported second-hand: Blosser's bulletin summarizes Basili and Sanford's (1991) 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*What makes a discussion fail to revise understanding?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **7 distinct studies** (3 quant-synthesis, 2 causal, 1 review, 1 theoretical), `q2`–`q4`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*What makes a discussion fail to revise understanding?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **7 distinct studies** (3 quant-synthesis, 2 causal, 1 review, 1 theoretical), `q1`–`q4`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -73,7 +74,7 @@ Reported second-hand: Blosser's bulletin summarizes Basili and Sanford's (1991) 
 | [Lehman et al. 2013](https://doi.org/10.3233/jai-130025) | q3 · causal · r1 | i? | [Conflict-based instruction improves science conceptual learning, though staged contradicti](cognitive-disequilibrium-motivates-conceptual-change.md) (qualifies) |
 | [Michelene T. H. Chi & Ruth Wylie 2014](https://doi.org/10.1080/00461520.2014.965823) | q2 · theoretical · r3 | i? | [Interactive engagement requires both partners' utterances to be primarily constructive and](interactive-requires-constructive-turn-taking.md) (qualifies) |
 | [Murphy et al. 2009](https://doi.org/10.1037/a0015576) | q4 · quant-synthesis · r? | i? | [Some classroom discussion approaches improve text comprehension, but gains are not uniform](structured-discussion-methods-improve-comprehension.md) (qualifies) |
-| [Murphy et al. 2018](https://doi.org/10.3102/0002831218771303) | q2 · causal · r1 | i3 · large effect on basic comprehension, d=1.25; small-to-medium on high-level comprehension, d=0.35 | [Some classroom discussion approaches improve text comprehension, but gains are not uniform](structured-discussion-methods-improve-comprehension.md) (qualifies) |
+| [Murphy et al. 2018](https://doi.org/10.3102/0002831218771303) | q1 · causal · r1 | i3 · large effect on basic comprehension, d=1.25; small-to-medium on high-level comprehension, d=0.35 | [Some classroom discussion approaches improve text comprehension, but gains are not uniform](structured-discussion-methods-improve-comprehension.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

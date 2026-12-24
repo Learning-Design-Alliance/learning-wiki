@@ -47,7 +47,7 @@ Planned-contrast analysis of regular posttest transfer in the Freiburg lab exper
 ## Related Claims
 - [Adaptively fading worked-out examples yields higher delayed transfer than fixed fading or pure tutored problem solving in a lab study](adaptive-fading-lab-delayed-transfer-advantage.md) — related
 - [Adaptive fading of worked examples based on current skill level produced better learning outcomes than fixed fading or tutored problem solving](adaptive-fading-worked-examples-benefits.md) — a broader claim this one bears on
-- [Successively fading out worked solution steps is effective for facilitating the transition from learning from worked examples to problem solving, compared to example-problem pairs](fading-worked-steps-facilitates-example-to-problem-transition.md) — related
+- [Fading out worked solution steps is reported to ease the move from worked examples to problem solving better than example-problem pairs, but a later experiment detected no advantage on transfer](fading-worked-steps-facilitates-example-to-problem-transition.md) — related
 - [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — related
 - [Adaptive fading of worked examples did not increase time on posttests or tutor time](adaptive-fading-no-extra-time-cost.md) — related
 - [In the classroom study, adaptive fading beat pure problem solving on the delayed posttest, but its advantage over fixed fading was not significant](adaptive-fading-classroom-delayed-transfer-mixed.md) — related

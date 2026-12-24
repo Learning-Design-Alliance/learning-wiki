@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: klubal-et-al-2017
     resource: "https://eric.ed.gov/?id=ED579278"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` By 39 minutes, all 27 experimental-group students were playing the mathematics game, whereas the control group's second activity ran past 42 minutes and the teacher decided not to proceed to the following activity. [→ Klubal et al. 2017](#klubal-et-al-2017)

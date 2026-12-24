@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Descriptively, monitoring interventions with teacher feedback on entries and direct revision opportunities showed higher effects
-description: Descriptively, monitoring interventions with teacher feedback on entries and direct revision opportunities showed higher effects
+title: "In a meta-analysis (descriptively) and two small randomised studies of journals, feedback on learners' self-monitoring entries went with higher outcomes than monitoring without feedback"
+description: "In a meta-analysis (descriptively) and two small randomised studies of journals, feedback on learners' self-monitoring entries went with higher outcomes than monitoring without feedback"
 id: teacher-feedback-and-revision-descriptive-advantage
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: dignath-2023
     resource: "https://doi.org/10.1007/s10648-023-09718-4"
@@ -38,16 +39,16 @@ sources:
     rigour: 2
 ---
 
-# Descriptively, monitoring interventions with teacher feedback on entries and direct revision opportunities showed higher effects
+# In a meta-analysis (descriptively) and two small randomised studies of journals, feedback on learners' self-monitoring entries went with higher outcomes than monitoring without feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r?` · `q3` · `i3` large
-> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On a descriptive level, interventions including teacher feedback on self-monitoring entries and allowing direct revision of work showed higher effects. [→ Dignath 2023](#dignath-2023)
 `q3 i3` In a randomised study of 52 athletes, individual feedback on training journals raised self-reported self-regulation more than journals without feedback (d = 0.99). [→ Seok et al. 2026](#seok-et-al-2026)
-`q3 i?` In a randomised study of sixty learners of English, reflective journals with teacher feedback led to higher self-efficacy than journals without feedback, and to about the same as journals with peer feedback. [→ Baleghizadeh & Mortazavi 2014](#baleghizadeh-mortazavi-2014)
+`q3 i?` In a randomised study of sixty learners of English, reflective journals with teacher feedback led to higher self-efficacy than journals without feedback, with no reliable difference detected from journals with peer feedback. [→ Baleghizadeh & Mortazavi 2014](#baleghizadeh-mortazavi-2014)
 
 ## Evidence
 
@@ -75,9 +76,9 @@ Fifty-two Taekwondo athletes from one team were randomly assigned to keep a stru
 
 Baleghizadeh, S., & Mortazavi, M. (2014). The impact of different types of journaling techniques on EFL learners’ self-efficacy. *PROFILE Issues in Teachers' Professional Development, 16*(1), 77–88. [https://doi.org/10.15446/profile.v16n1.37184](https://doi.org/10.15446/profile.v16n1.37184)
 
-`q3 · randomised experiment with four groups` · `i? · no effect size reported` · `n=sixty upper-intermediate learners of English` · `causal · r2`
+`q3 · randomised experiment with four groups` · `i? · no effect size reported for feedback against no feedback` · `n=sixty upper-intermediate learners of English` · `causal · r2`
 
-Sixty Iranian learners of English were randomly assigned to keep a reflective journal with teacher feedback, with peer feedback or with no feedback, or to keep no journal. General self-efficacy was measured by questionnaire at the end. The teacher-feedback group scored highest (M = 70.80) and was significantly above the group whose journals got no feedback; it did not differ from the peer-feedback group. The outcome is belief in one's own ability, not achievement or strategy use, and revision was not tested.
+Sixty Iranian learners of English were randomly assigned to keep a reflective journal with teacher feedback, with peer feedback or with no feedback, or to keep no journal. General self-efficacy was measured by questionnaire at the end. The teacher-feedback group scored highest (M = 70.80) and was significantly above the group whose journals got no feedback; no reliable difference from the peer-feedback group was detected. For the four groups together the article prints an omega squared of .061, which does not fit its own ANOVA table (F(3, 56) = 46.94). The outcome is belief in one's own ability, not achievement or strategy use, and revision was not tested.
 
 > "In fact, the students in the TFC (M = 70.80) outperformed the students in the other groups on the posttest. However, the mean difference between the students in the TFC and PFC was not detected as significant"
 

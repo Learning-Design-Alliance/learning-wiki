@@ -53,3 +53,4 @@ Descriptive analysis of turnover by school student-body composition (Figure 6) u
 - [Schools reporting hiring difficulties are almost twice as likely to have above-average teacher turnover rates](hiring-difficulties-correlated-with-high-turnover.md) — related
 - [Teacher attrition is approximately 55% higher in high-poverty schools than in lower-poverty schools](attrition-55-percent-higher-high-poverty-schools.md) — related
 - [Teachers reporting higher leadership effectiveness and supports have lower predicted turnover (9.0% vs. 18.7% for low-leadership teachers)](school-leadership-associated-with-lower-turnover.md) — related
+- [Higher student turnover in a school is associated with slightly lower math gains for all its students, movers or not, and more so for lower-income students](turnover-externality-harms-schoolmates.md) — related

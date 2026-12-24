@@ -60,7 +60,7 @@ Meta-analysis of 16 RCTs (1,267 students, interns and residents) in neurology ed
 - [TBL students show significantly higher classroom engagement than LBL students](tbl-higher-engagement-than-lbl.md) — related
 - [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — related
 - [Team-based learning outperforms LBL in improving practical test scores of internal medicine residents](tbl-outperforms-lbl-practical-scores-residents.md) — related
-- [3D-PBL showed the greatest improvement in communication skills versus lecture-based learning, rated high-quality evidence](3d-pbl-greatest-communication-skills-gains.md) — related
+- [3D-supported problem-based learning improved communication skills more than lectures in two meta-analyses of orthopaedic teaching, with the evidence rated high quality in one and very low in the other](3d-pbl-greatest-communication-skills-gains.md) — related
 - [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](blended-boppps-favorable-subjective-outcomes.md) — related
 - [In the RCT, PBL students rated their own communication skills and critical thinking significantly higher on a questionnaire than LBL students did](pbl-rct-higher-communication-critical-thinking.md) — related
 - [More PBL than LBL students report satisfaction with improved self-study ability (RR = 1.44)](pbl-satisfaction-self-study-ability.md) — related

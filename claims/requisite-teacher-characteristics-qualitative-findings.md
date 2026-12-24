@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: white-2015
     resource: "https://eric.ed.gov/?id=ED571818"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Teachers and coaches described teacher buy-in as central to how well coaching works, and coaches said teachers who assumed the approach was too hard for their students did not give full effort to it. [→ White 2015](#white-2015)

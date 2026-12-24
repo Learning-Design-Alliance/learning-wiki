@@ -49,5 +49,5 @@ Narrative review of 16 empirical studies in non-clinical adults, mostly experime
 - [Young children selectively trust communicated knowledge based on epistemic cues such as past accuracy, informativeness, relevant expertise, good reasoning, and majority opinion](children-selective-trust-epistemic-cues.md) — related
 - [Reflection produced selective rather than blanket rejection of AI: alignment with correct advice stayed high while alignment with incorrect advice dropped](reflection-selective-not-blanket-ai-rejection.md) — related
 - [Better awareness calibration co-occurs with lower incorrect-advice acceptance and lower attribution bias, interpreted associationally only](calibration-negatively-associated-overreliance.md) — related
-- [A brief metacognitive reflection prompt reduces acceptance of incorrect AI advice compared with open ChatGPT support alone](reflection-reduces-incorrect-ai-advice-acceptance.md) — related
+- [In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect AI advice compared with open ChatGPT support alone](reflection-reduces-incorrect-ai-advice-acceptance.md) — related
 - [The model captures children's use of majority consensus among informants to infer whom to trust](model-captures-consensus-based-trust.md) — a narrower finding that bears on this claim

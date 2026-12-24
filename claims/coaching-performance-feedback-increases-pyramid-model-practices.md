@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: hemmeter-et-al-2015
     resource: "https://doi.org/10.1177/0271121415594924"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a multiple probe design across sets of practices replicated across three teachers, use of the targeted practices rose from baseline each time training and coaching with performance feedback began, establishing a functional relation; most shifts were immediate. [→ Hemmeter et al. 2015](#hemmeter-et-al-2015)

@@ -31,24 +31,6 @@
           "+"
         ]
       ]
-    },
-    {
-      "hub": "innovative-assessments-capture-pog-competencies",
-      "question": "What does portfolio evidence add to assessment and selection decisions over a test, and can it be judged consistently?",
-      "members": [
-        [
-          "portfolio-adds-equity-context-holistic-review",
-          "+"
-        ],
-        [
-          "ross-portfolio-coincided-application-volume-drop",
-          "~"
-        ],
-        [
-          "body-of-work-agreement-rates-71-97",
-          "~"
-        ]
-      ]
     }
   ]
 }

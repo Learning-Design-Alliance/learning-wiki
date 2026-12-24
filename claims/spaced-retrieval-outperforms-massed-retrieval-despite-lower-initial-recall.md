@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Spaced retrieval practice produces better final retention than massed retrieval even though spacing lowers initial retrieval success, and more absolute spacing enhances long-term retention
-description: Spaced retrieval practice produces better final retention than massed retrieval even though spacing lowers initial retrieval success, and more absolute spacing enhances long-term retention
+title: "Spaced retrieval practice produced better final retention than massed retrieval in laboratory experiments and one calculus course, despite lower success during practice, but not reliably across eight other STEM courses"
+description: "Spaced retrieval practice produced better final retention than massed retrieval in laboratory experiments and one calculus course, despite lower success during practice, but not reliably across eight other STEM courses"
 id: spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall
 status: review
 generated:
@@ -48,24 +48,24 @@ sources:
     title: "Bego, C. R., Lyle, K. B., Ralston, P. A. S., Immekus, J. C., Chastain, R. J., Haynes, L. D., Hoyt, L. K., Pigg, R. M., Rabin, S. D., Scobee, M. W., & Starr, T. L. (2024). Single-paper meta-analyses of the effects of spaced retrieval practice in nine introductory STEM courses: is the glass half full or half empty? *International Journal of STEM Education, 11*(1), 9. [https://doi.org/10.1186/s40594-024-00468-5](https://doi.org/10.1186/s40594-024-00468-5)"
     author: "Bego, C. R., Lyle, K. B., Ralston, P. A. S., Immekus, J. C., Chastain, R. J., Haynes, L. D., Hoyt, L. K., Pigg, R. M., Rabin, S. D., Scobee, M. W., & Starr, T. L."
     q: 3
-    i: "?"
+    i: 0
     n: 578 undergraduates in eight STEM courses
     kind: causal
     rigour: 2
 ---
 
-# Spaced retrieval practice produces better final retention than massed retrieval even though spacing lowers initial retrieval success, and more absolute spacing enhances long-term retention
+# Spaced retrieval practice produced better final retention than massed retrieval in laboratory experiments and one calculus course, despite lower success during practice, but not reliably across eight other STEM courses
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 3 studies (5 entries) · 2 causal `r2`, 1 review `r3` · `q2`–`q3` · `i1` small
-> **Currency** · newest study 2024 · 3 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 3 studies (5 entries) · 2 causal `r2`, 1 review `r3` · `q2`–`q3` · `i0`–`i1`
+> **Currency** · newest study 2024 · 2 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Karpicke and Roediger (2007a, Experiment 3), that a small spacing cut initial recall by about 25% but enhanced retention on final tests 10 min or 2 days later. [→ Karpicke 2017](#karpicke-2017)
 `q2 i?` The chapter reports, citing Karpicke and Bauernschmidt (2011), that massed repeated retrieval produced no benefit relative to dropping items after one recall on a 1-week test. [→ Karpicke 2017 (2)](#karpicke-2017-2)
 `q2 i?` In the same experiment, increasing absolute or total spacing across repeated trials enhanced long-term retention. [→ Karpicke 2017 (3)](#karpicke-2017-3)
 `q3 i1` In one calculus course, spreading three quiz questions per objective over three quizzes lowered quiz scores but raised end-of-semester test scores compared with putting them on one quiz. [→ Lyle et al. 2022](#lyle-et-al-2022)
-`q3 i?` Across eight introductory STEM courses, spacing quiz questions over three quizzes did not reliably raise end-of-semester test scores compared with massing them on one quiz. [→ Bego et al. 2024](#bego-et-al-2024)
+`q3 i0` Across eight introductory STEM courses, spacing quiz questions over three quizzes did not reliably raise end-of-semester test scores compared with massing them on one quiz. [→ Bego et al. 2024](#bego-et-al-2024)
 
 ## Evidence
 
@@ -113,7 +113,7 @@ Each of 180 engineering students in one calculus course practised half of 24 lea
 
 Bego, C. R., Lyle, K. B., Ralston, P. A. S., Immekus, J. C., Chastain, R. J., Haynes, L. D., Hoyt, L. K., Pigg, R. M., Rabin, S. D., Scobee, M. W., & Starr, T. L. (2024). Single-paper meta-analyses of the effects of spaced retrieval practice in nine introductory STEM courses: is the glass half full or half empty? *International Journal of STEM Education, 11*(1), 9. [https://doi.org/10.1186/s40594-024-00468-5](https://doi.org/10.1186/s40594-024-00468-5)
 
-`q3 · within-student experiments in eight courses` · `i? · no effect size reported` · `n=578 undergraduates in eight STEM courses` · `causal · r2`
+`q3 · within-student experiments in eight courses` · `i0 · Hedges’ g from −0.17 to 0.25 by course, below 0.2 in size in six of eight` · `n=578 undergraduates in eight STEM courses` · `causal · r2`
 
 Students in eight introductory STEM courses at one university practised half of 24 learning objectives with three questions on one quiz and half with the questions spread over three quizzes at two-week intervals; 578 were analysed. On a test on the last day of class, about a month after the last quiz, spacing made no significant difference in any single course in the full data. Pooled over the eight courses the gain was 1.50 percentage points, 95% confidence interval −0.18 to 3.26, not significant. Adding the calculus course published separately as Lyle et al. 2022 made the pooled gain significant (2.06 points, 0.16 to 3.97), with results varying widely between courses.
 

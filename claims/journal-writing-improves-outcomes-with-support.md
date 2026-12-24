@@ -54,4 +54,4 @@ The review reports, citing Nückles, Roelle, Glogger-Frey, Waldeyer, and Renkl, 
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — related
 - [Self-explaining a worked example of a learning journal entry enhances strategy use and transfer of journal-writing benefits to a new topic](worked-example-self-explanation-journal-transfer.md) — a narrower finding that bears on this claim
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — related
-- [Backward fading and principle prompts supported transfer in probability learning](fading-and-principle-prompts-improve-probability-transfer.md) — related
+- [In one study, backward fading and principle prompts each improved transfer in probability learning; in two later studies in other topics, backward fading was not reliably better than studying worked examples](fading-and-principle-prompts-improve-probability-transfer.md) — related

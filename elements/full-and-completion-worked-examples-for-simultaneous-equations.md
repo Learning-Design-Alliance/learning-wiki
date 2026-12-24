@@ -18,7 +18,7 @@ sources:
 # Full and completion worked examples for simultaneous-equation algebra
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 9 claims (6 for, 3 mixed) · 12 studies (10 causal, 1 review, 1 theoretical), `q2`–`q3` · 0 of 12 report an effect size · 5 claims rest on one study
+> **Evidence** · 9 claims (6 for, 3 mixed) · 12 studies (10 causal, 1 review, 1 theoretical), `q2`–`q3` · 1 of 12 report an effect size · 5 claims rest on one study
 
 ## Description
 Two versions of the same worked algebra problems used in the study. "The full- worked examples provided complete solution steps at every level; the completion -worked examples provided partial solution steps by withholding information in the problem solving process". The 12 problems were adapted from a middle school algebra textbook on systems of equations and studied on a computer before practice in a booklet.
@@ -55,7 +55,7 @@ Two versions of the same worked algebra problems used in the study. "The full- w
 ## The evidence by question
 
 - *For whom: how does the benefit change with prior knowledge?* [Worked-example guidance becomes less effective as learner expertise increases.](../claims/worked-examples-less-effective-with-expertise.md) [+S]
-- *How should learners move from studying examples to solving problems alone?* [Successively fading out worked solution steps is effective for facilitating the transition from learning from worked examples to problem solving, compared to example-problem pairs](../claims/fading-worked-steps-facilitates-example-to-problem-transition.md) [+M]
+- *How should learners move from studying examples to solving problems alone?* [Fading out worked solution steps is reported to ease the move from worked examples to problem solving better than example-problem pairs, but a later experiment detected no advantage on transfer](../claims/fading-worked-steps-facilitates-example-to-problem-transition.md) [+M]
 
 ## Related Elements
 - [Worked Examples](worked-examples.md)

@@ -8,6 +8,7 @@ generated:
 id: peer-assessment-structured-criteria-improve-learning
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: double-et-al-2020
     resource: "https://doi.org/10.1007/s10648-019-09510-3"
@@ -42,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 quant-synthesis `r2`, 1 causal `r2` · `q3`–`q4` · `i0` negligible
-> **Currency** · newest study 2022 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 <!-- deprecated title (2026-09-30, overstated its evidence): Peer Assessment Structured Criteria Improve Learning -->
 
 The one meta-analysis recorded here (Double et al. 2020, 54 control-group studies) found that giving peer reviewers a specific script or rubric did not significantly change peer assessment's effect on academic performance compared with freeform review (structured g = 0.29, freeform g = 0.42, difference not significant; the freeform subgroup is small). Whether structured criteria make peer *judgments* more reliable is a separate question this evidence does not test. The proposed mechanism, that criteria direct reviewers to specific dimensions of quality rather than general impressions, remains a hypothesis here.

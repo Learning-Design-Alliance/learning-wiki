@@ -49,3 +49,5 @@ Regression results (Table 4) from the cross-sectional survey of pharmacy student
 - [Instructor characteristics significantly predict e-learning satisfaction (β = 0.221), with timely answers and enthusiasm rated highest (~4.2)](instructor-characteristics-predict-satisfaction.md) — related
 - [Perceived usefulness is the strongest predictor of e-learning satisfaction (β = 0.610) among Vietnamese pharmacy students during COVID-19](perceived-usefulness-strongest-satisfaction-predictor.md) — related
 - [System & technical dimension significantly predicts e-learning satisfaction (β = 0.241), with lecture recording and remote access rated low by students](system-technical-dimension-predicts-satisfaction.md) — related
+- [Students' ratings of usefulness, ease of use, and ease of learning together predict their rated satisfaction with an adaptive e-learning system](use-attributes-simultaneously-influence-satisfaction.md) — related
+- [Students' ratings of an adaptive e-learning system's usefulness and ease of use each predict their rated satisfaction, while ease of learning does not](usefulness-ease-of-use-partial-influence-satisfaction.md) — related

@@ -49,4 +49,4 @@ Within the Knowledge-in-Pieces resources framework, a resource is "an idea or a 
 - [Represent two correct mathematical procedures in terms of shared resources to clarify student thinking and address failures to connect ideas](../principles/cognitive-flexibility.md)
 
 ## Key Sources
-- Black, K.E. and Wittmann, M.C. (2009). Understanding the use of two integration methods on separable first order differential equations. https://perlnet.umaine.edu/imt/
+- Black, K.E. and Wittmann, M.C. (2009). Understanding the use of two integration methods on separable first order differential equations. https://perlnet.umaine.edu/imt/. [doi:10.48550/arxiv.0902.0748](https://doi.org/10.48550/arxiv.0902.0748)

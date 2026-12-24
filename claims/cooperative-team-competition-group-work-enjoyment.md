@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2016
-source_checked: 2026-11-06
+source_checked: 2026-12-24
 sources:
   - id: bajko-et-al-2016
     resource: "https://eric.ed.gov/?id=EJ1135365"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-06 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` At the end of term, 88% of responding students in two gamified courses disagreed or strongly disagreed that they did not enjoy working in groups. [→ Bajko et al. 2016](#bajko-et-al-2016)

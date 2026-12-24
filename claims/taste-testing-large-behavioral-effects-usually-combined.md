@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: mixed
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: varman-sumantla-d-2021
     resource: "https://doi.org/10.3390/ijerph182010824"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The review's text credits taste-testing with a large effect on behavioral outcomes, but in its table only one of 11 taste-testing programmes with a calculated behavior effect reached a large one, and taste-testing was often applied together with sensory evaluation, food preparation, cooking and/or gardening. [→ Varman Sumantla D. 2021](#varman-sumantla-d-2021)

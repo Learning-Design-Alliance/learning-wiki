@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r1`, 1 quant-synthesis `r?` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Tutoring Effectiveness Comes From Scaffolding And Feedback -->
 
 <!-- deprecated (2026-10-05, overstated its evidence): The learning benefits of tutoring are attributed to the tutor's ability to scaffold tasks within the learner's zone of proximal development and to provide immediate, adaptive feedback — not merely to one-on-one attention. -->
@@ -77,7 +77,7 @@ A review of experiments comparing human tutoring, several classes of computer tu
 | [Swanson and Lussier 2001](https://doi.org/10.3102/00346543071002321) | q4 · quant-synthesis · r? | i? | [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) (supports) |
 | [van de Pol et al. 2010](https://doi.org/10.1007/s10648-010-9127-6) | q3 · review · r2 | i? | [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) (supports) |
 | [Wood et al. 1976](https://doi.org/10.1111/j.1469-7610.1976.tb00381.x) | q3 · qualitative · r? | i? | [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) (supports) |
-| [Tsvetomila Mihaylova 2026](https://doi.org/10.48550/arxiv.2605.16933) | q2 · causal · r2 | i? | [All three LLM feedback types credibly reduced attempts to success relative to the baseline](llm-feedback-fewer-attempts.md) (qualifies) |
+| [Tsvetomila Mihaylova 2026](https://doi.org/10.48550/arxiv.2605.16933) | q3 · causal · r2 | i? | [All three LLM feedback types credibly reduced attempts to success relative to the baseline](llm-feedback-fewer-attempts.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
+recheck_by: 2029
 sources:
   - id: chengshuai-zhao-2025
     resource: "https://doi.org/10.48550/arXiv.2605.27402"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Replacing the model's rubric scores with the correct labels raised grade accuracy from 0.70 to 0.75 on short answers, 0.64 to about 0.70 on essays and 0.72 to about 0.75 on reading-comprehension answers. Replacing them with wrong labels lowered it to 0.275, about 0.30 and about 0.28, and random labels lowered it by 32.5 points or more. [→ Chengshuai Zhao 2025](#chengshuai-zhao-2025)

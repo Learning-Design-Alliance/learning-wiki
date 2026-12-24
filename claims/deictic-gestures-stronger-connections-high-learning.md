@@ -9,6 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: zhou-2025
     resource: "https://doi.org/10.1007/s11423-025-10510-0"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Pointing (deictic) gestures had stronger connections to other coded features in the 9 high-learning groups than in the 7 low-learning groups, which the authors read as a more effective use of gesture to ground abstract concepts and direct attention. [→ Zhou 2025](#zhou-2025)

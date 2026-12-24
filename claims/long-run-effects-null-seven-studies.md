@@ -56,3 +56,4 @@ Separate meta-analysis of follow-up outcomes from seven studies with longer foll
 - [Communication practice improvements were statistically significant but small](hds-communication-improvements-significant-but-small.md) — related
 - [Intervention effects on mathematics were no longer statistically significant at grade 2 and grade 3 follow-ups](no-significant-followup-impacts-grades-2-3.md) — a narrower finding that bears on this claim
 - [Some intensive environmental and clinical interventions produce persistent effects, in contrast to the ubiquity of fadeout in skill-targeted interventions](persistence-in-intensive-environmental-and-clinical-interventions.md) — related
+- [Reviews of early childhood and educational interventions report substantial fadeout of effects, alongside evidence of long-run emergence of impacts on attainment outcomes despite null achievement effects](ece-fadeout-and-emergence-patterns.md) — related

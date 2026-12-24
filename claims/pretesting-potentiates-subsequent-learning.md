@@ -65,7 +65,7 @@ The review reports, citing Wissman et al. (2011), a laboratory experiment in whi
 
 ## Related Claims
 - [Pretesting before instruction enhances learning of subsequently presented material even when pretest answers are wrong, with multiple-choice pretesting more effective than cued-recall pretesting](pretesting-enhances-learning-mc-beats-cued-recall.md) — a broader claim this one bears on
-- [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course](classroom-pretesting-exam-gains.md) — related
+- [In classroom studies, questions asked before teaching raised later scores on the same content: by 8–9% on the final exam of one course, and from 68.8% to 73.7% on graded tests across 30 classes](classroom-pretesting-exam-gains.md) — related
 - [Pretesting enhances learning](pretesting-enhances-learning.md) — a broader claim this one bears on
 - [Generating answers before searching online improves recall of searched information compared with immediate searching](thinking-before-googling-improves-recall.md) — related
 - [Repeated assessments may enhance learning (the testing effect), relevant to medical education assessment](repeated-assessments-testing-effect-medical-education.md) — related

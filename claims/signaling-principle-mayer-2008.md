@@ -41,7 +41,7 @@ sources:
     title: "Désiron, J. C., Bétrancourt, M., & de Vries, E. (2021). Cross-representational signaling and cohesion support inferential comprehension of text–picture documents. *Frontiers in Psychology, 11*, 592509. [https://doi.org/10.3389/fpsyg.2020.592509](https://doi.org/10.3389/fpsyg.2020.592509)"
     author: "Désiron, J. C., Bétrancourt, M., & de Vries, E."
     q: 3
-    i: "?"
+    i: 2
     n: 91 prevocational school students and 47 university students
     kind: causal
     rigour: 2
@@ -51,13 +51,13 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`, 1 quant-synthesis `r3`, 1 review `r2` · `q3`–`q4` · `i1`–`i2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In 6 of 6 experiments, learners who received signaled lessons performed better on transfer tests than students who received nonsignaled lessons, median d = 0.52. [→ Richard E. Mayer 2008](#richard-e-mayer-2008)
 `q3 i1` Marking the main concepts of an online text in red improved transfer but not retention. [→ Beege et al. 2021](#beege-et-al-2021)
 `q4 i1` Across multimedia experiments, cues of any kind had a small average benefit for transfer that varied widely. [→ Xie et al. 2017](#xie-et-al-2017)
-`q3 i?` Signals linking text and picture helped prevocational students make inferences, but the result did not repeat with university students. [→ Désiron et al. 2021](#desiron-et-al-2021)
+`q3 i2` Signals linking text and picture helped prevocational students answer questions needing inferences across the whole text, but the result did not repeat with university students. [→ Désiron et al. 2021](#desiron-et-al-2021)
 
 ## Evidence
 
@@ -95,9 +95,9 @@ This meta-analysis pooled experiments comparing multimedia lessons with and with
 
 Désiron, J. C., Bétrancourt, M., & de Vries, E. (2021). Cross-representational signaling and cohesion support inferential comprehension of text–picture documents. *Frontiers in Psychology, 11*, 592509. [https://doi.org/10.3389/fpsyg.2020.592509](https://doi.org/10.3389/fpsyg.2020.592509)
 
-`q3 · two experiments, the first randomised` · `i? · no effect size reported` · `n=91 prevocational school students and 47 university students` · `causal · r2`
+`q3 · two experiments, the first randomised` · `i2 · medium effect on global inference questions in Experiment 1, partial η2 = 0.065` · `n=91 prevocational school students and 47 university students` · `causal · r2`
 
-Students read an illustrated document on river rapids with or without captions, arrows and matching colours that linked the text to the picture. In Experiment 1, prevocational students with these signals did better on questions needing inferences across the text (p = 0.017, partial η2 = 0.065), but not on facts stated in it. In Experiment 2, with university students, the signals made no reliable difference to comprehension (p = 0.703). The signals linked text and picture and did not only mark words, and inference questions stand in for transfer.
+Students read an illustrated document on river rapids with or without captions, arrows and matching colours that linked the text to the picture. In Experiment 1, prevocational students with these signals did better on global inference questions, which link distant parts of the text (p = 0.017, partial η2 = 0.065). The difference on local inference questions, which link neighbouring sentences, did not reach significance (p = 0.072), and no reliable difference was detected on facts stated in the text (p = 0.898). In Experiment 2, with university students, the signals made no reliable difference to comprehension (p = 0.703). The signals linked text and picture and did not only mark words, and inference questions stand in for transfer.
 
 > "however, the differences did not reach statistical significance, V = 0.033, F(3, 42) = 0.47, p = 0.703, failing to replicate the results of Experiment 1."
 
@@ -109,7 +109,7 @@ The nearest independent test agrees: marking the main concepts of a text improve
 
 - [Signaling Improves Learning](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 
-- [Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md) — the general claim this finding bears on, with the studies behind it
+- [Test scores follow whether relevant or irrelevant text is underlined, though in one of the two studies recorded here irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md) — the general claim this finding bears on, with the studies behind it
 
 - [Clear Structure Improves Learning](clear-structure-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 -

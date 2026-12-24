@@ -46,7 +46,7 @@ Paired t-tests on corrected point-biserial discrimination across the 150 matched
 
 ## Related Claims
 - [Physicians scored about 2.1 percentage points higher on the 3-option than the 4-option Critical Care Medicine in-training exam, but scores did not differ for the Pediatric Anesthesiology exam](three-option-mci-higher-scores-ccm-only.md) — related
-- [After a move to an integrated, flipped, case-based curriculum, medical students answered a larger share of pharmacology exam items correctly than under the earlier lecture curriculum (0.84 vs 0.77), with item discrimination unchanged](integrated-curriculum-higher-item-difficulty.md) — related
+- [Pharmacology exam items written for an integrated, flipped, case-based medical curriculum were answered correctly by a larger share of students than the different items written for the earlier lecture curriculum (0.84 vs 0.77), with similar item discrimination](integrated-curriculum-higher-item-difficulty.md) — related
 - [Exam reliability (KR-20) was similar between 3- and 4-option formats, and reducing options does not necessarily raise reliability](three-option-mci-kr20-reliability-similar.md) — related
 - [Reducing MCQs from five to three options slightly raises item difficulty index without a statistically significant difference](three-option-mcq-difficulty-index-slightly-higher.md) — related
 - [The relationship between item difficulty and discrimination describes a dome, and reducing options did not significantly affect this relationship](mcq-difficulty-discrimination-dome-relationship.md) — related

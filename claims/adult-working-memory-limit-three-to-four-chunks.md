@@ -49,3 +49,4 @@ Narrative review of multiple studies (Chen & Cowan; Luck & Vogel; Rouder et al.,
 - [Normal adults typically can keep in mind only about 3 or 4 items, a limit replicated across many methods](adult-working-memory-limit-3-4-chunks.md) — possibly the same claim (merge candidate)
 - [Working memory holds only about 3-5 novel data chunks for roughly 30 seconds or less during problem solving](working-memory-3-5-slots-30-seconds.md) — related
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](chunking-reduces-working-memory-load.md) — related
+- [Adults retain about 3-4 chunks under articulation-curtailed conditions, while young children's estimates are about 2-2.5 items](adult-3-4-chunks-children-2-2-5-items.md) — possibly the same claim (merge candidate)

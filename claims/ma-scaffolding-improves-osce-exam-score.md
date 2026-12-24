@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Multi-agent AI standardized patient training improved final OSCE-aligned examination scores compared with a structured non-LLM control condition
-description: Multi-agent AI standardized patient training improved final OSCE-aligned examination scores compared with a structured non-LLM control condition
+title: "In one randomised trial, multi-agent AI standardized patient training gave higher final OSCE-aligned examination scores than a structured non-LLM control condition"
+description: "In one randomised trial, multi-agent AI standardized patient training gave higher final OSCE-aligned examination scores than a structured non-LLM control condition"
 id: ma-scaffolding-improves-osce-exam-score
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: yang-2026
     resource: "https://doi.org/10.48550/arxiv.2609.10939"
@@ -46,16 +47,16 @@ sources:
     rigour: 2
 ---
 
-# Multi-agent AI standardized patient training improved final OSCE-aligned examination scores compared with a structured non-LLM control condition
+# In one randomised trial, multi-agent AI standardized patient training gave higher final OSCE-aligned examination scores than a structured non-LLM control condition
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (4 entries) · 3 causal `r2` · `q3`–`q4` · `i3` large
-> **Currency** · newest study 2026 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Students trained with the multi-agent AI standardized patient system achieved higher final examination scores than the structured control group, with a large standardized effect size. [→ Yang 2026](#yang-2026)
 `q3 i?` In a linear model, multi-agent assignment was associated with a 16.4-percentage-point higher final examination score, and a higher weighted checklist score. [→ Yang 2026 (2)](#yang-2026-2)
-`q4 i?` In a registered randomised trial, practice with a single AI patient led to higher history-taking scores than bedside group teaching, on an exam run in the AI system itself. [→ Luo et al. 2025](#luo-et-al-2025)
+`q4 i?` In a registered randomised trial, practice with an AI patient system (not multi-agent) led to higher history-taking scores than bedside group teaching, on an exam run in the AI system itself. [→ Luo et al. 2025](#luo-et-al-2025)
 `q3 i?` In a small pilot trial, practice with a structured AI patient did not reliably raise clinical examination scores above no extra practice. [→ Wu et al. 2026](#wu-et-al-2026)
 
 ## Evidence
@@ -84,9 +85,9 @@ Linear-model analysis of the same randomized comparison confirmed the exam-score
 
 Luo, M.-J., Bi, S., Pang, J., Liu, L., Tsui, C.-K., Lai, Y., Chen, W., Yang, Y., Xu, K., Zhao, L., Jin, L., Lin, D., Wu, X., Chen, J., Chen, R., Liu, Z., Zou, Y., Yang, Y., Li, Y., & Lin, H. (2025). A large language model digital patient system enhances ophthalmology history taking skills. *npj Digital Medicine, 8*(1), 502. [https://doi.org/10.1038/s41746-025-01841-6](https://doi.org/10.1038/s41746-025-01841-6)
 
-`q4 · prospectively registered randomised controlled trial` · `i? · no effect size reported` · `n=84 fourth-year medical students` · `causal · r2`
+`q4 · prospectively registered randomised controlled trial` · `i? · no effect size reported for the total score; 0.56 to 1.04 on its four parts` · `n=84 fourth-year medical students` · `causal · r2`
 
-84 fourth-year medical students were randomised to one hour of history-taking practice with a single AI digital patient, or to one hour with three real patients in groups of five under a physician. On the history-taking assessment the AI group scored higher (64.62 ± 9.52 against 54.12 ± 8.80, a difference of 10.50 points, 95% CI 4.66–16.33, p < 0.001). This was one AI patient with feedback, not a multi-agent tutor, and the comparison was bedside teaching. The assessment was taken and automatically scored in the AI system, which only the AI group had trained on.
+84 fourth-year medical students were randomised to one hour of history-taking practice with an AI digital patient system, which gave three cases, or to one hour with three real patients in groups of five under a physician. On the history-taking assessment the AI group scored higher (64.62 ± 9.52 against 54.12 ± 8.80, a difference of 10.50 points, 95% CI 4.66–16.33, p < 0.001). This was an AI patient system with feedback, not a multi-agent tutor, and the comparison was bedside teaching. The assessment was taken and automatically scored in the AI system. Only the AI group had practised on that system, though every student had a 10-minute orientation before the exam.
 
 > "students trained with LLMDP achieved a 10.50-point increase in medical history-taking assessment scores (95% CI: 4.66–16.33, p < 0.001) compared to those using traditional methods"
 
@@ -94,7 +95,7 @@ Luo, M.-J., Bi, S., Pang, J., Liu, L., Tsui, C.-K., Lai, Y., Chen, W., Yang, Y.,
 
 Wu, P., Han, Y., Zhang, J., Li, Y., Jiang, M., Lu, X., Zhang, H., Xu, D., Ming, H., Wang, L., & Wen, Q. (2026). From simulation to pedagogy: multi-model and randomized evaluation of structured AI standardized patients. *npj Digital Medicine*. [https://doi.org/10.1038/s41746-026-03372-0](https://doi.org/10.1038/s41746-026-03372-0)
 
-`q3 · pilot randomised trial, three arms` · `i? · no effect size reported` · `n=58 medical students analysed (21 AI patient, 18 human patient, 19 control)` · `causal · r2`
+`q3 · pilot randomised trial, three arms` · `i? · no effect size reported for examination scores against no extra practice; d = 0.38 against the human patient, not reliable` · `n=58 medical students analysed (21 AI patient, 18 human patient, 19 control)` · `causal · r2`
 
 This pilot trial compared practice with a structured AI standardised patient, practice with a human standardised patient, and no extra practice, in 58 medical students. The AI patient released information according to the learner's skill, but it was not a multi-agent tutor. Gains on a clinical examination checklist, scored by blinded examiners, did not differ reliably (+1.4, +0.9 and +1.0, p = 0.483). The trial was too small to rule out a useful difference.
 

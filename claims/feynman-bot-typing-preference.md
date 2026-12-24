@@ -51,3 +51,4 @@ Participant feedback reported in the discussion of the input-modality finding fr
 - [Students in MAIC tend to prefer the passive continuous mode over interactive mode](students-prefer-continuous-mode.md) — related
 - [In a small trial with 14 working adults, those who discussed lectures with the Feynman Bot had a higher mean learning gain than passive learners, with no significance test reported](feynman-bot-higher-learning-gain.md) — related
 - [The article reports applying SSAT methodology to the development of AI and BOTs, illustrated with BOT development examples](ssat-applied-to-bot-and-ai-development-examples.md) — a broader claim this one bears on
+- [No subjects preferred the listening-only input mode](no-subjects-preferred-listening-only.md) — related

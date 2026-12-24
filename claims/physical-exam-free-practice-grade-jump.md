@@ -48,5 +48,5 @@ PSM analysis of the physical examination OSCE component: matched ATT of 4.87% (T
 - [General free practice engagement correlates moderately with overall OSCE success](fp-engagement-correlates-osce-success.md) — related
 - [The anticipated OSCE motivates voluntary Skills Lab practice, with effects depending on task complexity and type](osce-anticipation-motivates-practice.md) — related
 - [Voluntary free practice of peripheral venous catheter placement yields a significant positive treatment effect of almost ten percentage points on OSCE performance](pvc-free-practice-att-ten-points.md) — related
-- [Multi-agent AI standardized patient training improved final OSCE-aligned examination scores compared with a structured non-LLM control condition](ma-scaffolding-improves-osce-exam-score.md) — related
+- [In one randomised trial, multi-agent AI standardized patient training gave higher final OSCE-aligned examination scores than a structured non-LLM control condition](ma-scaffolding-improves-osce-exam-score.md) — related
 - [Case-based learning combined with multidisciplinary team teaching yields superior OSCE clinical skills scores, particularly in treatment planning and doctor-patient communication, but not in physical examination.](cbl-mdt-superior-osce-clinical-skills-treatment-planning-communication.md) — related

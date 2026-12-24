@@ -84,8 +84,9 @@ In the same experiment, feedback after the entire test boosted final performance
 
 ## Related Claims
 - [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — related
-- [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) — reports the opposite
+- [A review reports that feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) — reports the opposite
 - [Practice testing outperforms no-activity controls and restudy, with format and feedback moderators](practice-testing-superior-to-restudy.md) — possibly the same claim (merge candidate)
 - [A review reports that in three cued-recall studies pretesting helps paired-associate learning only when correct-answer feedback is immediate, but helps trivia-fact learning even when feedback is delayed up to 24 hours](feedback-timing-moderates-pretesting.md) — reports the opposite
 - [Delayed feedback also superior on follow-up retention tests in test-content experiments (average effect size -0.44)](test-content-followup-retention-delayed-advantage-neg044.md) — a narrower finding that bears on this claim
 - [With immediate feedback, an initial short-answer test yields the best retention of educationally relevant text regardless of final test format](exp2-feedback-sa-test-best-final-retention.md) — related
+- [Errorful learning benefits neither familiar nor unfamiliar trivia answers when study time is equated with reading](errorful-learning-null-familiar-and-unfamiliar-answers.md) — related

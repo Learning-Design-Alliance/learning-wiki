@@ -46,6 +46,7 @@ The authors' forward-looking recommendation for the emerging field of applying p
 - [Expand design education research with qualitative and quantitative student responses and more case types](expand-studio-research-student-responses-data.md)
 - [Diversify Scandinavian ECEC research methods by incorporating tests and intervention-effect studies alongside the prevailing qualitative designs.](diversify-scandinavian-ecec-research-methods.md)
 - [Future evaluation needs: psychometrically validated scales, systematic safety testing, and platform-enforced conversation limits](future-evaluation-needs-strategy.md)
+- [Broaden the methodology of future curriculum evaluation research](broaden-curriculum-evaluation-methodology-strategy.md)
 
 ## Examples
 -

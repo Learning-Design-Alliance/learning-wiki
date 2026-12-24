@@ -46,13 +46,13 @@ Group randomized controlled effectiveness trial in 37 elementary schools; 3-leve
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does PBIS reduce students' problem behaviour and raise prosocial behaviour, as teachers rate it?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **3 distinct studies** (3 causal), `q2`–`q3`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does PBIS reduce students' problem behaviour and raise prosocial behaviour, as teachers rate it?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **3 distinct studies** (3 causal), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Catherine P. Bradshaw 2012](https://doi.org/10.1542/peds.2012-0243) | q3 · causal · r3 | i0 | this claim; [SWPBIS produces a very small improvement in teacher-rated prosocial behavior among element](swpbis-improves-prosocial-behavior.md) (supports); [SWPBIS produces a very small improvement in teacher-rated emotion regulation among element](swpbis-improves-emotion-regulation.md) (supports); [SWPBIS produces a very small reduction in teacher-rated concentration problems among eleme](swpbis-reduces-concentration-problems.md) (supports) |
 | [Waasdorp TE 2012](https://doi.org/10.1001/archpediatrics.2011.755) | q3 · causal · r3 | i? | [SWPBIS reduces the rate of increase in teacher-reported bullying perpetration over element](swpbis-reduces-growth-teacher-reported-bullying.md) (supports); [SWPBIS reduces the rate of increase in teacher-reported peer rejection over elementary sch](swpbis-reduces-growth-peer-rejection.md) (supports) |
-| Benner 2008 | q2 · causal · r1 | i1; i? | [Trained teachers rated students with ED in self-contained settings as having fewer externalizing and total problem behaviors at the end of PBIS training than at its start](pbis-reduces-externalizing-total-problems-ed-self-contained.md) (supports); [Teachers' PBIS knowledge and fidelity (TKSS score) interacts with pre-to-post change in pr](tkss-fidelity-ancova-interaction-problem-behavior.md) (qualifies) |
+| Benner 2008 | q2 · causal · r1 | i? | [Trained teachers rated students with ED in self-contained settings as having fewer externa](pbis-reduces-externalizing-total-problems-ed-self-contained.md) (supports); [Teachers' PBIS knowledge and fidelity (TKSS score) interacts with pre-to-post change in pr](tkss-fidelity-ancova-interaction-problem-behavior.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

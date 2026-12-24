@@ -52,3 +52,4 @@ Authors' interpretation of the pre-retraining baseline in their one-group pretes
 - [Knowledge and skills decline significantly at 3 months after both training modalities](knowledge-and-skills-decline-significantly-at-3-months.md) — a broader claim this one bears on
 - [BLS/AED skills decay markedly over the first three months after training regardless of teaching technique](bls-aed-skill-decay-three-months.md) — related
 - [Overall basic life support technique scores improved significantly after simulation training and were maintained at 12 months](cl-bls-overall-technique-gain-retained-12-months.md) — related
+- [Videoconference-delivered psychomotor skills retraining showed no significant differences among delivery methods, with both groups showing the same decline in knowledge and skill at 1 year](videoconference-psychomotor-skills-equivalent-decline.md) — related

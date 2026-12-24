@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A vocational class taught wireframing with project-based blended learning scored higher than a conventionally taught class, but it already had higher wireframe scores beforehand"
-description: "A vocational class taught wireframing with project-based blended learning scored higher than a conventionally taught class, but it already had higher wireframe scores beforehand"
+title: "A vocational class taught wireframing with project-based blended learning scored higher on the study's learning-outcome questionnaire than a conventionally taught class, but it already had higher wireframe scores beforehand"
+description: "A vocational class taught wireframing with project-based blended learning scored higher on the study's learning-outcome questionnaire than a conventionally taught class, but it already had higher wireframe scores beforehand"
 id: pjbl-improves-wireframe-learning-outcomes
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# A vocational class taught wireframing with project-based blended learning scored higher than a conventionally taught class, but it already had higher wireframe scores beforehand
+# A vocational class taught wireframing with project-based blended learning scored higher on the study's learning-outcome questionnaire than a conventionally taught class, but it already had higher wireframe scores beforehand
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · n=56
@@ -29,7 +29,7 @@ sources:
 > **Design limits** · Pamungkas 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` The class taught with PjB2L scored significantly higher on wireframe work than the class taught conventionally (t = -6.914, df 54, p < 0.05), but there was no pretest, and the PjB2L class had already averaged 77 against 70.82 on earlier wireframe products. [→ Pamungkas 2025](#pamungkas-2025)
+`q2 i?` The class taught with PjB2L scored significantly higher on the learning-outcome questionnaire than the class taught conventionally (t = -6.914, df 54, p < 0.05), but there was no pretest, and the PjB2L class had already averaged 77 against 70.82 on earlier wireframe products. [→ Pamungkas 2025](#pamungkas-2025)
 
 ## Evidence
 

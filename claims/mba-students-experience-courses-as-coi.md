@@ -47,7 +47,7 @@ Descriptive analysis of the validated 34-item CoI Survey completed by 21 MBA stu
 
 ## Related Claims
 
-- [Social presence shows the strongest association with metacognition in an online case-based course, while teaching presence shows no significant relationship](social-presence-strongest-metacognition-association-cbi.md) — the general claim this finding bears on, with the studies behind it
+- [In one online case-based course social presence had the strongest association with metacognition and teaching presence no reliable one, but two other surveys found teaching presence related to regulation](social-presence-strongest-metacognition-association-cbi.md) — the general claim this finding bears on, with the studies behind it
 - [In an online case-based course, students perceive cognitive presence as highest and least variable, and teaching presence as the most variable, among the CoI presences and metacognition dimensions](cognitive-presence-highest-least-variable-online-cbi.md) — related
 - [CoI survey ratings reveal uneven presence profiles: course organization and exploration rated highest while most facilitation items and three cognitive-presence items (curiosity, reflection, testing and applying knowledge) rated below 4.0](coi-presence-uneven-profile-mba.md) — related
 - [In one accelerated online MBA program, the authors credit a program-wide course template with high course-organization ratings and support for learner intentions, without a comparison course](course-template-supports-learner-presence.md) — related

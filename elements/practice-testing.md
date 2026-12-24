@@ -13,7 +13,7 @@ generated:
 # Practice Testing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 87 claims (42 for, 39 mixed, 6 against) · 68 studies (39 causal, 9 review, 9 associational, 7 quant-synthesis, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 26 of 68 report an effect size · 77 claims rest on one study
+> **Evidence** · 87 claims (42 for, 39 mixed, 6 against) · 68 studies (39 causal, 9 review, 9 associational, 7 quant-synthesis, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 27 of 68 report an effect size · 77 claims rest on one study
 
 ## Description
 Practice testing (retrieval practice) asks learners to recall or apply information from memory — via low- or no-stakes quizzes, flashcards, free recall, or problem-solving — before or instead of restudying. The act of successful retrieval itself strengthens memory and reveals gaps, making testing a learning event rather than merely an assessment event.
@@ -70,7 +70,7 @@ Retrieval practice produces substantially larger and more durable learning gains
 - [Spaced retrieval practice (successive relearning) produced multi-year retention of foreign language vocabulary in adults, as reported by the review](../claims/spaced-retrieval-multiyear-vocabulary-retention.md) [+W]
 - [Students given retrieval practice instructions spontaneously used a repeated retrieval strategy on new materials one week later without further instructions](../claims/spontaneous-strategy-transfer-one-week-delay.md) [+W]
 - [Testing benefits retention over a conservative restudy control, establishing the testing effect as robust](../claims/testing-effect-robust-versus-restudy-control.md) [+W]
-- [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course](../claims/classroom-pretesting-exam-gains.md) [~W]
+- [In classroom studies, questions asked before teaching raised later scores on the same content: by 8–9% on the final exam of one course, and from 68.8% to 73.7% on graded tests across 30 classes](../claims/classroom-pretesting-exam-gains.md) [~W]
 - [After adaptive AI-assisted pretesting, adaptive and fixed spaced retrieval both drew more observed practice effort than learner-directed AI study, but only adaptive retrieval gave significantly higher posttest scores](../claims/condition-multivariate-effect-posttest-effort.md) [+W]
 - [Transfer of test-enhanced learning is greatest across test formats, to application and inference questions, to medical diagnosis problems, and to mediator and related word cues](../claims/transfer-greatest-test-formats-application-inference-medical-mediator-cues.md) [+W]
 - [Practice testing yields transferrable learning relative to a nontesting reexposure control condition (d = 0.40)](../claims/testing-yields-transfer-versus-reexposure-control-d-040.md) [+W]

@@ -46,7 +46,7 @@ IES evaluation study comparing elementary student test scores by teacher route, 
 
 
 ## Related Claims
-- [Students with alternatively certified teachers did no worse on achievement tests than students with traditionally certified teachers](alt-cert-teachers-no-worse-student-achievement.md) — a broader claim this one bears on
+- [A random assignment study detected no reliable difference in achievement between students of alternatively certified and traditionally certified teachers](alt-cert-teachers-no-worse-student-achievement.md) — a broader claim this one bears on
 - [Students of alternatively certified teachers taking coursework while teaching scored lower in math than students of traditionally certified counterparts](coursework-while-teaching-lower-math.md) — reports the opposite
 - [Alternative and traditionally certified teachers were similar on academic credentials but differed in race, education major, concurrent coursework, and first-year mentoring](teacher-characteristics-differ-by-certification-route.md) — related
 - [Secondary math students taught by Teaching Fellows teachers had test scores similar to peers taught by traditional-route teachers](teaching-fellows-secondary-math-similar-traditional.md) — related

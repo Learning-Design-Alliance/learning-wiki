@@ -87,4 +87,4 @@ Experiment 3 assigned 45 college students (15 per group) to pre-training, no pre
 - [All narration or animation treatments exceeded a no-instruction control on retention in the pump lesson, with only one difference among the treatments](mayer-anderson-1992-retention-pumps.md) — related
 - [Component-model pre-training improved problem-solving transfer from narrated animations in Experiments 1 and 2](pretraining-transfer-benefit-brakes-experiments-1-2.md) — related
 - [Treatment groups showed equivalent retention exceeding control, except the animation-only group, in the brake lesson](mayer-anderson-1992-retention-brakes.md) — related
-- [Pretraining principle: pre-lessons on names, locations, and characteristics of key components improve transfer](pretraining-principle-mayer-2008.md) — related
+- [Pretraining principle: in a review of five experiments, pre-lessons on names, locations, and characteristics of key components improved transfer](pretraining-principle-mayer-2008.md) — related

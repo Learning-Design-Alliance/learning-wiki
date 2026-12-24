@@ -72,3 +72,5 @@ Meta-analysis of 3 RCTs (349 participants) with overall CPR quality assessed dic
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on
 - [CPR feedback devices improve skill retention at 3 months for compliance and overall metrics, but not for mean depth or mean rate](feedback-devices-skill-retention-three-months.md) — a narrower finding that bears on this claim
 - [No included RCT evaluated patient survival, real-resuscitation performance, or cost-effectiveness of feedback-device training](no-evidence-patient-outcomes-cost-effectiveness-feedback-training.md) — related
+- [Corrective feedback devices during CPR training improve immediate skills acquisition, with a pooled mean difference of 17.37% in chest compression score](cpr-feedback-devices-improve-skills-acquisition.md) — related
+- [Included CPR feedback-device trials show substantial risk of bias, with randomization process the primary concern, and the review warns effects may be overestimated](cpr-feedback-trials-risk-of-bias.md) — related

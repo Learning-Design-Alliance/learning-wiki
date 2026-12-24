@@ -8,6 +8,7 @@ generated:
 id: considering-the-opposite-reduces-bias
 evidence_strength:
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: korteling-et-al-2021
     resource: "https://doi.org/10.3389/fpsyg.2021.629354"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3` · n=12 studies (17 experiments) reviewed overall
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 <!-- title before 2026-10-15: Considering The Opposite Reduces Bias -->
 

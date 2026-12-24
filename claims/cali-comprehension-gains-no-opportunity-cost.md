@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "CALI cost students no reading gains in any grade, and raised oral (d = .47) and passage comprehension (d = .22) in fourth grade only"
-description: "CALI cost students no reading gains in any grade, and raised oral (d = .47) and passage comprehension (d = .22) in fourth grade only"
+title: "No reading cost of CALI was detected in any grade, and it raised oral (d = .47) and passage comprehension (d = .22) in fourth grade only"
+description: "No reading cost of CALI was detected in any grade, and it raised oral (d = .47) and passage comprehension (d = .22) in fourth grade only"
 id: cali-comprehension-gains-no-opportunity-cost
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-24
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: dombek-2017
     resource: "https://doi.org/10.1037/edu0000128"
@@ -20,14 +21,14 @@ sources:
     rigour: "?"
 ---
 
-# CALI cost students no reading gains in any grade, and raised oral (d = .47) and passage comprehension (d = .22) in fourth grade only
+# No reading cost of CALI was detected in any grade, and it raised oral (d = .47) and passage comprehension (d = .22) in fourth grade only
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3` · `i1` small
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i1` On standardized tests, CALI raised passage comprehension (d = .22) and oral comprehension (d = .47) for fourth graders; there was no effect, positive or negative, in kindergarten through third grade, so teaching content during the literacy block did not cost reading gains. [→ Dombek 2017](#dombek-2017)
+`q3 i1` On standardized tests, CALI raised passage comprehension (d = .22) and oral comprehension (d = .47) for fourth graders; no reliable effect, positive or negative, was detected in kindergarten through third grade, so the trial found no evidence that teaching content during the literacy block cost reading gains. [→ Dombek 2017](#dombek-2017)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Dombek, J., Crowe, E. C., Spencer, M., Tighe, E. L., Coffinger, S., Zargar, E., 
 
 `q3 · i1` · `causal · r?`
 
-In the trial, 418 students in kindergarten through fourth grade were randomly assigned within classrooms to CALI or to the usual literacy instruction. Multilevel models found positive effects on oral comprehension (d = .47) and passage comprehension (d = .22) for fourth graders and no effect in any other grade. The d = .125 in the abstract is the total standardized effect of CALI on passage comprehension in a path model, direct and indirect paths together.
+In the trial, 418 students in kindergarten through fourth grade were randomly assigned within classrooms to CALI or to the usual literacy instruction. Multilevel models found positive effects on oral comprehension (d = .47) and passage comprehension (d = .22) for fourth graders and detected no reliable effect on these tests in any other grade. The d = .125 in the abstract is the total standardized effect of CALI on passage comprehension in a path model, direct and indirect paths together.
 
 > "Results reveal that CALI demonstrates promise as a useable and feasible instructional individualized general education program, and is efficacious in improving social studies (d=2.2) and science (d=2.1) knowledge, with some evidence of improving oral and reading comprehension skills (d=.125)."
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: er-2024
     resource: "https://doi.org/10.1111/bjet.13558"
@@ -51,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 4 causal `r1`–`r2` · `q2`–`q3` · `i0`–`i3`
-> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a randomised controlled trial, students who revised their lab exam submission using instructor feedback raised its score significantly more than students using ChatGPT feedback, controlling for midterm scores (group coefficient −4.97, p = 0.04). [→ Er 2024](#er-2024)

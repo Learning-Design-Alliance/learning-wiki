@@ -48,7 +48,7 @@ The editorial reports, citing Rohrer (2015), a review of the widely endorsed spa
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Spaced retrieval practice produces better final retention than massed retrieval even though spacing lowers initial retrieval success, and more absolute spacing enhances long-term retention](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) — a narrower finding that bears on this claim
+- [Spaced retrieval practice produced better final retention than massed retrieval in laboratory experiments and one calculus course, despite lower success during practice, but not reliably across eight other STEM courses](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) — a narrower finding that bears on this claim
 - [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-improves-retention.md) — a narrower finding that bears on this claim
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a narrower finding that bears on this claim
 - [Spaced retrieval practice (successive relearning) produced multi-year retention of foreign language vocabulary in adults, as reported by the review](spaced-retrieval-multiyear-vocabulary-retention.md) — related

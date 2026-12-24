@@ -58,3 +58,4 @@ The report's evaluation of Chicago's mandatory Summer Bridge program (1997-2000)
 - [Sixth graders promoted in 1997 without meeting the test cutoff fared poorly at the eighth-grade gate, while Summer Bridge passers did relatively well](waived-students-poor-outcomes-second-gate.md) — related
 - [Whether teachers knew their students before Summer Bridge predicted test-score increases and teacher practice, most strongly for older students](teacher-familiarity-predicts-summer-bridge-gains.md) — related
 - [Students were significantly more positive about classroom academic environments and teacher attention in Summer Bridge than in the school year](summer-bridge-students-more-positive-environment.md) — related
+- [For sixth-grade students, the net effect of summer school and grade retention is essentially zero in reading, and a small first-year gain in mathematics is gone by the second year](summer-school-retention-net-effect-sixth-grade.md) — related

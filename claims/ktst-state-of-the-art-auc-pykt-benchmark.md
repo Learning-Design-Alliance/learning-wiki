@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2026
+recheck_by: 2029
 sources:
   - id: kai-neubauer-2026
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/961"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` KTST had the highest AUC on seven of eight datasets, from 0.635 on POJ to 0.853 on AL2005, ahead of the best earlier model by about 0.003 to 0.012; on Statics2011 AKT was highest (0.831 against 0.829) with no reliable difference detected. [→ Kai Neubauer 2026](#kai-neubauer-2026)

@@ -54,7 +54,7 @@ Class-clustered analysis with exact Webb six-point wild-cluster inference over s
 
 
 ## Related Claims
-- [Classes using open AI collaboration had the highest supported writing quality, while classes using bounded AI support had the highest independent no-AI Week 8 performance](genai-supported-performance-independent-divergence.md) — related
+- [In a six-class writing study, open AI collaboration went with the highest supported writing quality and bounded AI support with the highest independent no-AI performance in Week 8](genai-supported-performance-independent-divergence.md) — related
 - [Within the bounded condition, stronger coded reflective engagement predicted higher Week 8 independent higher-order thinking](reflective-engagement-predicts-independent-outcomes.md) — related
 - [Among AI-exposed students, open collaboration predicted higher aggregate offloading, which was associated with lower Week 8 higher-order thinking (indirect estimate −0.34)](offloading-mediation-lower-independent-hot.md) — related
 - [Open collaboration involved more prompts, greater text incorporation, less self-generated text, and deeper idea and reasoning offloading than bounded support](open-collaboration-process-intensity-profile.md) — related

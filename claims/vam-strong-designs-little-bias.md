@@ -55,3 +55,6 @@ Narrative review synthesis of the bias literature, including random-assignment e
 - [Including track indicators in value-added models may reduce tracking-related bias for high school reading teachers](track-indicators-reduce-bias-high-school-reading.md) — related
 - [Tracking based on lagged student achievement is usually accounted for in value-added models, which is why the falsification test can mislead](lagged-achievement-tracking-accounted-for-in-vams.md) — related
 - [Persistence estimates are robust to specification changes, and positive selection on observables implies the estimates are an upper bound on true persistence](persistence-estimates-robust-upper-bound.md) — related
+- [Estimates of forecast bias (λ) are essentially unchanged when teachers who follow students across grades are excluded](excluding-followers-lambda-unchanged.md) — a narrower finding that bears on this claim
+- [Under selection on unobservables, even well-controlled VAMs may be substantially biased, with bias increasing in the principal's information](unobservable-selection-bias-increases-with-information.md) — reports the opposite
+- [Under selection on observables, VAMs with full test score history controls are nearly unbiased while simpler models are substantially biased](vam-bias-selection-on-observables.md) — reports the opposite

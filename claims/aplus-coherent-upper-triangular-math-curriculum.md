@@ -47,3 +47,4 @@ Composite analysis of mathematics curricula from top-achieving TIMSS countries, 
 ## Related Claims
 - [U.S. eighth-grade mathematics textbooks cover far more topics than Japanese textbooks](us-math-textbooks-more-topics-than-japan.md) — related
 - [What a nation's curriculum asks teachers to teach predicts what students learn, even controlling for socioeconomic status](curriculum-content-predicts-achievement-timss.md) — a broader claim this one bears on
+- [Mathematics standards of highest-achieving TIMSS nations share rigor, focus, and coherence, and CCSSM overlaps about 90 percent with top nations' standards](ccssm-overlap-top-nations-standards.md) — a broader claim this one bears on

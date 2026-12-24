@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: mixed
 newest_evidence: 2014
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: thiyagu-2014
     resource: "https://eric.ed.gov/?id=EJ1097634"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Significant differences favoring the experimental group in gain scores for knowledge (t = 4.45) and understanding (t = 6.22) objectives, but no significant difference for application objectives (t = 1.54, p > 0.05), although post-test scores on application did favor the experimental group (t = 3.00). [→ Thiyagu 2014](#thiyagu-2014)

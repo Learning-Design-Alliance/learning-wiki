@@ -49,3 +49,4 @@ Video review of 70 intern simulation sessions from 2014, with two trained assess
 - [Anchoring is associated with delayed diagnosis and with occurrence of premature closure among PGY1 interns](anchoring-associated-diagnostic-delay-premature-closure.md) — related
 - [Cognitive error occurrence does not change with time spent in internship, whereas teamwork and leadership skills improve](cognitive-errors-stable-while-nontechnical-skills-improve.md) — related
 - [The correct diagnosis was reached in 85.1% of sessions despite high cognitive-error prevalence, with time to diagnosis differing across scenarios](correct-diagnosis-majority-despite-cognitive-errors.md) — related
+- [Observations showed high fidelity of error correction but low rates of tutor praise and questioning during paired reading](paired-reading-fidelity-error-correction-high-praise-low.md) — related

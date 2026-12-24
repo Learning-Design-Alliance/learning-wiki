@@ -61,3 +61,4 @@ Across the two experiments with Dutch-speaking EFL learners, the article states 
 - [Reading a single authentic novel yields incidental vocabulary gains, with more gains for words occurring more than five times](single-novel-reading-incidental-vocabulary-gains.md) — related
 - [The vocabulary advantage of increased input holds for both cognates and non-cognates](input-advantage-cognates-and-non-cognates.md) — related
 - [Prior knowledge of general vocabulary made no significant contribution to learning single words or collocations through lecture viewing](prior-vocabulary-knowledge-no-significant-contribution.md) — related
+- [Words met more frequently in the text are more likely to be learned, across both test types and reading modes](recurrence-frequency-aids-vocabulary-learning.md) — related

@@ -49,7 +49,7 @@ sources:
     title: "Boers, F., Warren, P., He, L., & Deconinck, J. (2017). Does adding pictures to glosses enhance vocabulary uptake from reading? *System, 66*, 113–129. [https://doi.org/10.1016/j.system.2017.03.017](https://doi.org/10.1016/j.system.2017.03.017)"
     author: "Boers, F., Warren, P., He, L., & Deconinck, J."
     q: 3
-    i: "?"
+    i: 2
     n: 48, 48 and 29 university students in three trials
     kind: causal
     rigour: 2
@@ -59,7 +59,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies (5 entries) · 2 causal `r2`, 2 quant-synthesis `r2` · `q2`–`q3` · `i2`–`i3`
-> **Currency** · newest study 2025 · 1 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · 3 of 5 entries checked against their sources (automated) · not reviewed by a person
 <!-- title before 2026-10-15: Glossing yields medium-to-large positive effects on L2 vocabulary learning, with multiple-mode glosses outperforming single-mode -->
 
 ## Subclaims
@@ -67,7 +67,7 @@ sources:
 `q2 i?` Combined text-and-graphics glosses are more effective than single-mode glosses; effectiveness varies with proficiency, text type, and assessment task. [→ A. Pradheepa 2025 (2)](#a-pradheepa-2025-2)
 `q3 i3` Glosses in either language raised word learning over no glosses, with much of the gain lost after two weeks. [→ Arpacı 2016](#arpac-2016)
 `q3 i2` Across 22 studies, glosses with text and pictures beat text-only glosses on average, with very mixed results between studies. [→ Yang 2024](#yang-2024)
-`q3 i?` Adding pictures to text glosses did not improve recognition of word meanings in three trials and made recall of word forms worse in two. [→ Boers et al. 2017](#boers-et-al-2017)
+`q3 i2` Adding pictures to text glosses did not reliably improve recognition of word meanings in three trials and made recall of word forms worse in two. [→ Boers et al. 2017](#boers-et-al-2017)
 
 ## Evidence
 
@@ -115,26 +115,26 @@ This meta-analysis pooled 84 effect sizes from 22 studies that compared glosses 
 
 Boers, F., Warren, P., He, L., & Deconinck, J. (2017). Does adding pictures to glosses enhance vocabulary uptake from reading? *System, 66*, 113–129. [https://doi.org/10.1016/j.system.2017.03.017](https://doi.org/10.1016/j.system.2017.03.017)
 
-`q3 · experiment repeated in three groups of learners` · `i? · no effect size reported` · `n=48, 48 and 29 university students in three trials` · `causal · r2`
+`q3 · experiment repeated in three groups of learners` · `i2 · medium effect against pictures on recall of word forms, d = 0.516, 0.555 and 0.515` · `n=48, 48 and 29 university students in three trials` · `causal · r2`
 
-In three trials, 48 Chinese, 48 Malaysian and 29 Belgian university students read an English text with six invented words. The words were explained in the margin with text only or with text and a picture. Straight after reading, matching words to meanings was no better with pictures in any trial (mean scores per word 0.31, 0.59 and 0.45 with pictures, against 0.35, 0.67 and 0.44 without). Recall of the written word was significantly worse with pictures in the first two trials. The groups were small and there was no delayed test.
+In three trials, 48 Chinese, 48 Malaysian and 29 Belgian university students read an English text with six invented words. The words were explained in the margin with text only or with text and a picture. Straight after reading, matching words to meanings was no better with pictures in any trial (mean scores per word 0.31, 0.59 and 0.45 with pictures, against 0.35, 0.67 and 0.44 without). Recall of the written word was significantly worse with pictures in the first two trials (d = 0.516 and 0.555); the third showed a similar gap that was not significant (d = 0.515). The groups were small and there was no delayed test.
 
 > "the experiment furnished no evidence that the addition of pictures helped the learners to retain the glossed words’ form-meaning association any better than providing glosses containing only verbal explanations."
 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do glosses and look-up helps beside second-language material help learners learn its words and understand it, and for whom?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (4 causal, 3 quant-synthesis, 1 review), `q2`–`q3`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do glosses and look-up helps beside second-language material help learners learn its words and understand it, and for whom?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (4 causal, 3 quant-synthesis, 1 review), `q2`–`q3`, 5 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [A. Pradheepa 2025](https://doi.org/10.29140/ajal.v8n1.2073) | q2 · quant-synthesis · r2 | i? | this claim |
 | [Arpacı 2016](https://doi.org/10.32601/ejal.460988) | q3 · causal · r2 | i3 · large main effect of gloss condition, partial eta squared = .33 | this claim |
 | [Yang 2024](https://doi.org/10.29140/dal.v1.2308) | q3 · quant-synthesis · r2 | i2 · medium effect, g = .727 | this claim |
-| [Boers et al. 2017](https://doi.org/10.1016/j.system.2017.03.017) | q3 · causal · r2 | i? | this claim |
+| [Boers et al. 2017](https://doi.org/10.1016/j.system.2017.03.017) | q3 · causal · r2 | i2 · medium effect against pictures on recall of word forms, d = 0.516, 0.555 and 0.515 | this claim |
 | [Cheng 2009](https://doi.org/10.64152/10125/66828) | q2 / q3 · causal · r2 | i? | [Only L1-gloss-L2-ex and L1-in-text-gloss conditions significantly outperform the no-gloss ](gloss-l2-ex-and-in-text-gloss-beat-control-scheffe.md) (supports); [In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 bu](proficiency-moderates-gloss-vocabulary-effects.md) (qualifies); [Learners hold positive attitudes toward glosses, but whether they can judge which gloss ty](gloss-perceptions-mismatch-performance.md) (qualifies); [All three L1 gloss conditions significantly improve immediate vocabulary recall over a no-](l1-glosses-improve-immediate-vocabulary-recall.md) (supports); [L1 glosses do not significantly improve EFL reading comprehension compared with no glosses](l1-glosses-no-reading-comprehension-gain.md) (qualifies) |
 | [Hung & Hoang 2023](https://doi.org/10.63023/2525-2445/jfs.ulis.5052) | q3 · causal · r2 | i3 · large interaction of proficiency and gloss language, partial eta squared = .232 | [In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 bu](proficiency-moderates-gloss-vocabulary-effects.md) (qualifies) |
-| [Zhu et al. 2023](https://doi.org/10.1007/s10639-023-11969-1) | q3 · quant-synthesis · r2 | i? | [In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 bu](proficiency-moderates-gloss-vocabulary-effects.md) (qualifies) |
+| [Zhu et al. 2023](https://doi.org/10.1007/s10639-023-11969-1) | q3 · quant-synthesis · r2 | i3 · large pooled effects against a comparison group, d = 1.42 for beginning and 3.73 for intermediate learners | [In one study, the vocabulary benefits of glosses appeared at proficiency Levels 2 and 3 bu](proficiency-moderates-gloss-vocabulary-effects.md) (qualifies) |
 | [Restrepo Ramos 2015](https://doi.org/10.15446/profile.v17n1.43957) | q2 / q3 · review · r2 | i? | [Marginal glosses, dictionary use, and repeated occurrence of unknown words each positively](marginal-glosses-dictionary-recurrence-improve-incidental-learning.md) (supports); [Tasks with higher involvement load, involving search and evaluation, are conducive to bett](involvement-load-tasks-improve-word-retention.md) (supports) |
 <!-- synthesis:end -->
 

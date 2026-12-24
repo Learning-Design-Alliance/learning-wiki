@@ -46,4 +46,4 @@ Statement in the brief about the evaluation partnership: the article reports the
 
 
 ## Related Claims
-- [A national randomized study of the impacts of charter schools on student achievement was conducted (2003-2010), prepared for the U.S. Department of Education](first-national-randomized-study-charter-achievement.md) — related
+- [In the first national randomized study of charter schools, 36 oversubscribed charter middle schools were on average neither more nor less successful than traditional public schools in improving student achievement](first-national-randomized-study-charter-achievement.md) — related

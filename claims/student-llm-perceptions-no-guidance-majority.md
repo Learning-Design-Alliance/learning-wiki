@@ -59,3 +59,4 @@ Narrative synthesis of 28 perception studies (surveys, focus groups, mixed metho
 - [Assessment across five prespecified AI-concern domains identifies no major concerns except student-reported preparation time burden](custom-gpt-concern-domains-time-burden.md) — related
 - [Nursing students most often use generative AI for homework assistance, knowledge expansion, and course preparation](ai-learning-tasks-nursing-survey.md) — related
 - [A majority of undergraduate students use GenAI tools with little or no formal institutional guidance on ethical and effective AI use](undergraduates-use-genai-without-institutional-guidance.md) — possibly the same claim (merge candidate)
+- [Reviewed articles raise academic integrity threats and inaccurate output as major concerns about generative AI in medical education](genai-integrity-accuracy-challenges.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students in a college electricity and magnetism course completed 83% of graded online warm-up assignments set before class"
-description: "Students in a college electricity and magnetism course completed 83% of graded online warm-up assignments set before class"
+title: "Students in a college electricity and magnetism course took part in 83% of the graded online warm-up assignments set before class"
+description: "Students in a college electricity and magnetism course took part in 83% of the graded online warm-up assignments set before class"
 id: flip-jitt-83-percent-participation
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2012
+source_checked: 2026-12-24
 sources:
   - id: nathaniel-lasry-2012
     resource: "https://doi.org/10.48550/arXiv.1309.0852"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Students in a college electricity and magnetism course completed 83% of graded online warm-up assignments set before class
+# Students in a college electricity and magnetism course took part in 83% of the graded online warm-up assignments set before class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` When online warm-ups counted toward the grade, 83% were completed (631 of 759 assignments, from 69 students and 11 warm-ups). [→ Nathaniel Lasry 2012](#nathaniel-lasry-2012)
+`q1 i?` When online warm-ups counted toward the grade, the participation rate was 83% (grades were assigned to 631 of 759 assignments, from 69 students and 11 warm-ups). [→ Nathaniel Lasry 2012](#nathaniel-lasry-2012)
 
 ## Evidence
 

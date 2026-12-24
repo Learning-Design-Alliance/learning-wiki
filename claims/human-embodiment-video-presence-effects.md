@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: mixed
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: chorianopoulos-2018
     resource: "https://doi.org/10.19173/irrodl.v19i1.2920"
@@ -67,7 +68,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies (6 entries) · 3 causal `r1`–`r3`, 1 review `r2` · `q2`–`q3` · `i0`–`i2`
-> **Currency** · newest study 2024 · 3 of 6 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 6 of 6 entries) · not reviewed by a person
 > **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
@@ -146,7 +147,7 @@ The studies compare different things. The review reports a comparison of a face 
 
 ## Related Claims
 
-- [Social presence shows the strongest association with metacognition in an online case-based course, while teaching presence shows no significant relationship](social-presence-strongest-metacognition-association-cbi.md) — the general claim this finding bears on, with the studies behind it
+- [In one online case-based course social presence had the strongest association with metacognition and teaching presence no reliable one, but two other surveys found teaching presence related to regulation](social-presence-strongest-metacognition-association-cbi.md) — the general claim this finding bears on, with the studies behind it
 - [A conceptual framework paper reports, citing a meta-analysis (Roesler et al., 2021), that anthropomorphism benefits human-robot interaction with effects varying across task contexts and design implementations](anthropomorphism-benefits-vary-by-context.md) — related
 - [Guo et al. found engagement depends on video production style: short videos, talking heads on slides, Khan-style drawing more engaging than slides or coding, classroom recording weak online](guo-video-style-engagement-findings.md) — related
 - [A 2024 vendor white paper cites research that avatars provide social presence and that realistic avatars in intelligent tutoring systems can increase student-tutor engagement](avatar-social-presence-increases-tutor-engagement.md) — related
@@ -192,3 +193,4 @@ The studies compare different things. The review reports a comparison of a face 
 - [Temporary instructor presence on lecture slides did not enhance retention or transfer learning outcomes across two preregistered experiments](temporary-instructor-presence-no-learning-benefit.md) — the Kühl et al. experiments
 - [Showing the instructor's face in a foreign-language vocabulary video produced no statistically significant difference in vocabulary retention](instructor-presence-no-retention-effect-vocabulary-video.md) — another independent null result, in vocabulary learning
 - [A visible instructor increased social presence in an exploratory field study (d = 0.85)](visible-instructor-social-presence-study1.md) — social presence rose in one small study only
+- [Whether to include a presenter's face in instructional video shows no reliable pattern of effect](presenters-face-no-reliable-pattern.md) — related

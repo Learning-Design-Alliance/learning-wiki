@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Most grant-funded residency programs have not yet broadened funding sources or adopted cost-reduction strategies beyond the one-time grant
-description: Most grant-funded residency programs have not yet broadened funding sources or adopted cost-reduction strategies beyond the one-time grant
+title: "In spring 2021, most programs funded by California's Teacher Residency Grant were not yet broadening their funding sources or cost-reduction strategies beyond the one-time grant"
+description: "In spring 2021, most programs funded by California's Teacher Residency Grant were not yet broadening their funding sources or cost-reduction strategies beyond the one-time grant"
 id: programs-not-broadening-funding-sources
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 recheck_by: 2027
 sources:
   - id: hirschboeck-2022
@@ -30,15 +30,15 @@ sources:
     rigour: 2
 ---
 
-# Most grant-funded residency programs have not yet broadened funding sources or adopted cost-reduction strategies beyond the one-time grant
+# In spring 2021, most programs funded by California's Teacher Residency Grant were not yet broadening their funding sources or cost-reduction strategies beyond the one-time grant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2027: baselines and conditions change
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2027: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Federal Title I, Title II, and other federal grant funds did not factor into most program leads' financial models, revealing a gap between available funding sources and uptake. [→ Hirschboeck 2022](#hirschboeck-2022)
-`q2 i?` Only a minority of program leads used or considered IHE-focused cost-reduction strategies such as coursework redesign or residency-specific financial aid. [→ Hirschboeck 2022 (2)](#hirschboeck-2022-2)
+`q2 i?` Federal Title I, Title II, and other federal grant funds did not factor into the financial models of most of the 26 California program leads surveyed, revealing a gap between available funding sources and uptake. [→ Hirschboeck 2022](#hirschboeck-2022)
+`q2 i?` Only a minority of the 26 California program leads used or considered IHE-focused cost-reduction strategies such as coursework redesign or residency-specific financial aid. [→ Hirschboeck 2022 (2)](#hirschboeck-2022-2)
 
 ## Evidence
 
@@ -48,7 +48,7 @@ Hirschboeck, K., Eiler White, M., Brannegan, A., & Reade, F. (2022). Teacher res
 
 `q2 · i?` · `associational · r1`
 
-Spring 2021 Partnership Lead Survey (n=26), Exhibit 2: federal and other nongrant sources "did not factor into most program leads' thinking" — e.g., ESSA Title I at 4 percent currently used, 30 percent not considering.
+Spring 2021 Partnership Lead Survey of California Teacher Residency Grant Program grantees (n=26), Exhibit 2: federal and other nongrant sources "did not factor into most program leads' thinking" — e.g., ESSA Title I at 4 percent currently used, 30 percent not considering.
 
 > "Several key potential funding sources and strategies—for example, federal Title I or Title II funds or other federal grants (which could potentially be strategically "braided" together to support residencies)—did not factor into most program leads' thinking regarding their program models"
 

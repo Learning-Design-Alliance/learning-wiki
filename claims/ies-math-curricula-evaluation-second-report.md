@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The curriculum evaluation was the second report from a multi-year (2005-2013) IES-funded study of mathematics curricula
-description: The curriculum evaluation was the second report from a multi-year (2005-2013) IES-funded study of mathematics curricula
+title: "The 2010 curriculum evaluation report updated the first report of a large-scale IES-sponsored study of four early elementary mathematics curricula"
+description: "The 2010 curriculum evaluation report updated the first report of a large-scale IES-sponsored study of four early elementary mathematics curricula"
 id: ies-math-curricula-evaluation-second-report
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2010
-source_checked: 2026-10-08
+source_checked: 2026-12-24
 sources:
   - id: agodini-2010
     resource: "https://ies.ed.gov/ncee"
@@ -21,14 +21,14 @@ sources:
     rigour: "?"
 ---
 
-# The curriculum evaluation was the second report from a multi-year (2005-2013) IES-funded study of mathematics curricula
+# The 2010 curriculum evaluation report updated the first report of a large-scale IES-sponsored study of four early elementary mathematics curricula
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2010 · checked against its sources 2026-10-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` This report is the second from a large-scale study for the U.S. Department of Education's Institute of Education Sciences, under the Evaluation of Mathematics Curricula project spanning 2005-2013. [→ Agodini 2010](#agodini-2010)
+`q2 i?` This report updates the first report of a large-scale study of four elementary school math curricula, sponsored by the U.S. Department of Education's Institute of Education Sciences. [→ Agodini 2010](#agodini-2010)
 
 ## Evidence
 
@@ -38,9 +38,9 @@ Agodini, R., Harris, B., Thomas, M., Murphy, R., & Gallagher, L. (2010). Achieve
 
 `q2 · i?` · `causal · r?`
 
-Descriptive context from the publication page: the report is "the second from a large-scale study" of four early math programs, prepared for the U.S. Department of Education's Institute of Education Sciences under the associated Evaluation of Mathematics Curricula project (2005-2013).
+Descriptive context from the report's introduction: it presents results from a large-scale study of four elementary school math curricula, sponsored by the U.S. Department of Education's Institute of Education Sciences. The first report covered first-grade effects in the 39 schools that joined in 2006–2007. This one adds the schools that joined in 2007–2008 and examines second-grade effects.
 
-> "This report, the second from a large-scale study for the U.S. Department of Education's Institute of Education Sciences of four early math programs"
+> "The current report updates the first report in two ways."
 
 ## Discussion
 

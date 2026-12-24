@@ -55,3 +55,4 @@ Figure 2 analysis for District A middle school math teachers (N=235 teachers as 
 - [Growth rates varied tremendously between schools regardless of poverty, with top-quartile schools producing more than double the growth of the worst quartile](school-growth-variance-exceeds-poverty-effect.md) — related
 - [Disparities in access to effective teaching between disadvantaged and non-disadvantaged students varied widely across the 29 districts studied](access-effective-teaching-varies-across-districts.md) — a broader claim this one bears on
 - [Schools with lower percentages of Proficient and Distinguished observation ratings tend to be higher-poverty schools](lower-rated-schools-tend-higher-poverty.md) — related
+- [Opportunity to learn mathematics content varies across schools, districts, and states, with the greatest variation in middle-income districts and between classrooms](curricular-inequality-opportunity-to-learn.md) — related

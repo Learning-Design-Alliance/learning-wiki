@@ -69,7 +69,7 @@ The review reports, citing Grinschgl et al. (2020), a pattern-copy task in which
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Yufei Guo & Qun Ye 2026](https://doi.org/10.1057/s41599-026-06621-5) | q2 · review · r2 | i? | this claim |
-| [Ceri Ngai and Sam J. Gilbert 2026](https://doi.org/10.1186/s41235-026-00714-0) | q3 · causal · r3 | i1 | [Five practice trials of predicting one's memory score and getting feedback made later reminder use closer to optimal; the drop in over-use of reminders appeared in only one of two experiments](metacognitive-feedback-reduces-reminder-bias.md) (supports) |
+| [Ceri Ngai and Sam J. Gilbert 2026](https://doi.org/10.1186/s41235-026-00714-0) | q3 · causal · r3 | i1 | [Five practice trials of predicting one's memory score and getting feedback made later remi](metacognitive-feedback-reduces-reminder-bias.md) (supports) |
 | [Sebastian Maier 2026](https://doi.org/10.48550/arxiv.2609.20143) | q2 / q3 · causal · r3 | i? | [In one preregistered experiment, metacognitive feedback on learners' own LLM use lowered t](metacognitive-feedback-reduces-llm-answer-offloading-improves-unaided-performance.md) (supports); [Metacognitive feedback disrupted the tendency to repeat answer offloading across consecuti](metacognitive-feedback-disrupts-repeated-answer-offloading.md) (supports); [An effort-based reward did not significantly reduce answer offloading or improve unaided p](effort-based-reward-no-effect-offloading-or-unaided-performance.md) (qualifies) |
 <!-- synthesis:end -->
 

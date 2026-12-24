@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-10-09
+source_checked: 2026-12-24
 recheck_by: 2028
 sources:
   - id: greg-king-2023
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2023 · checked against its sources 2026-10-09 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: baselines and conditions change
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims
 `q1 i?` The visualization provides state-level insights into how students performed on MAP Growth in the 2020–2021 school year, with the stated goal of informing academic recovery efforts. [→ Greg King 2023](#greg-king-2023)

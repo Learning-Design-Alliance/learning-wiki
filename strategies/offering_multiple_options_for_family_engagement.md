@@ -88,6 +88,7 @@ Family engagement functions like a motivational and access problem: participatio
 - [Combine written take-home packets, make-and-take workshops, and supervised parent training programs](three-component-parent-training-strategy.md)
 - [Combine mandatory and optional intervention components so organizations can adapt the intervention to their circumstances](mandatory-optional-components-adaptability-strategy.md)
 - [Adapt Clever Kids to increase parent involvement, offer time-efficient delivery modes, and extend to other priority age groups](clever-kids-parent-involvement-and-delivery-adaptations.md)
+- [Researcher-offered adaptive strategies for increasing student engagement with app and trifold materials](adaptive-engagement-strategies-app-trifolds.md)
 
 ## Examples
 - **Epstein's Six Types of Involvement framework (Johns Hopkins NNPS, [National Network of Partnership Schools](https://nnps.jhucsos.com))** — organizes engagement into parenting, communicating, volunteering, learning at home, decision-making, and collaborating with the community; schools use it to build a written partnership plan with multiple option types.

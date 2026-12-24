@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: carl-wieman-and-ng-holmes-2015
     resource: "https://doi.org/10.1119/1.4931717"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students who took physics lab 2 showed no measurable advantage on lab-related final exam questions after normalization (difference between ratios -0.01 ± 0.07; t(201.81)=-0.15, p=.883). [→ Carl Wieman and N.G. Holmes 2015](#carl-wieman-and-ng-holmes-2015)

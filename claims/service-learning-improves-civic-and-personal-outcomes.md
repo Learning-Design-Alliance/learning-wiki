@@ -59,14 +59,14 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies (5 entries) · 2 causal `r1`–`r2`, 1 quant-synthesis `r2`, 1 review `r2` · `q2`–`q3` · `i0` negligible
-> **Currency** · newest study 2024 · 1 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · 4 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students in integrated quality projects using service-learning reported improvements in self-efﬁcacy, self-esteem, positive attitudes towards school, and increased community-participation behaviors. [→ Naval 2022](#naval-2022)
 `q2 i?` Students also showed greater social responsibility, community awareness, teamwork skills, commitment to their community, self-esteem, and personal satisfaction. [→ Naval 2022 (2)](#naval-2022-2)
 `q3 i0` Pooling the two sound school studies that measured self-esteem gave a small and unreliable difference in favour of service learning. [→ Filges et al. 2022](#filges-et-al-2022)
 `q3 i0` A service-learning science programme did not reliably raise fourth graders' general civic efficacy and skills or their social skills, though it raised energy-saving attitudes and behaviour. [→ Rimm-Kaufman et al. 2021](#rimm-kaufman-et-al-2021)
-`q2 i?` European secondary students in service-learning rated their civic responsibility and efficacy higher afterwards than students in ordinary classes, partly because their ratings fell less. [→ Brozmanová Gregorová et al. 2024](#brozmanova-gregorova-et-al-2024)
+`q2 i?` European secondary students in service-learning rated their civic responsibility and efficacy higher afterwards than students in ordinary classes; ratings of social responsibility values fell in both groups, but less with service-learning. [→ Brozmanová Gregorová et al. 2024](#brozmanova-gregorova-et-al-2024)
 
 ## Evidence
 
@@ -114,9 +114,9 @@ In this trial 868 United States fourth graders in 41 classrooms were taught scie
 
 Brozmanová Gregorová, A., Heinzová, Z., Subasi Singh, S., Laven, R., Vamos-Karandish, M., Arco-Tirado, J., Fernández-Martín, F., Gleeson, T., & Ryan, P. (2024). The impact of service-learning on secondary school students’ social and civic competencies, and engagement and motivation in school - perspectives from Europe. *International Journal of Research on Service-Learning and Community Engagement, 12*(1). [https://doi.org/10.37333/001c.127553](https://doi.org/10.37333/001c.127553)
 
-`q2 · quasi-experiment with a non-equivalent control group` · `i? · no effect size reported` · `n=232 secondary students in five countries` · `causal · r1`
+`q2 · quasi-experiment with a non-equivalent control group` · `i? · effect sizes printed only as values labelled common-language effect size (.22 and .23 for civic responsibility and efficacy)` · `n=232 secondary students in five countries` · `causal · r1`
 
-232 secondary students in five European countries took part, 138 in service-learning and 94 in ordinary classes at the same schools. The groups did not differ before. After the school year the service-learning group rated itself higher on civic responsibility (4.35 against 4.03), civic efficacy (3.57 against 3.27), social responsibility values and well-being. Ratings of social responsibility values fell in both groups during the year (from 4.03 to 3.89 with service-learning), so the difference there is a smaller decline, not a gain. Assignment was not random and all measures are self-reports.
+232 secondary students in five European countries took part, 138 in service-learning and 94 in ordinary classes at the same schools. The groups did not differ reliably before. After the school year the service-learning group rated itself higher on civic responsibility (4.35 against 4.03), civic efficacy (3.57 against 3.27), social responsibility values and well-being. Ratings of social responsibility values fell in both groups during the year (from 4.03 to 3.89 with service-learning), so the difference there is a smaller decline, not a gain. Assignment was not random and all measures are self-reports.
 
 > "The analysis of post-test differences showed statistically significant differences in the following variables: well-being, global trait emotional intelligence, civic responsibility, civic efficacy, social responsibility personal values, and school belonging"
 

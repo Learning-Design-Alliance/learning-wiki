@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: nogueira-rodrigo-de-melo-2026
     resource: "https://doi.org/10.1590/1806-9282.20261096"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Among the 363 specialty-specific competencies that reached consensus (at least 75% agreement), most were classified as perform independently (n=274), followed by perform under supervision (n=55) and master the technique (n=34). [→ Nogueira Rodrigo de Melo 2026](#nogueira-rodrigo-de-melo-2026)

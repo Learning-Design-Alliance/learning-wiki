@@ -126,3 +126,4 @@ The article reports (Introduction) Hake's large multi-course survey as backgroun
 - [Normalized gain is correlated with pretest mean and pretest standard deviation while Cohen's d is not, indicating bias in favor of high pretest populations](g-correlated-with-pretest-statistics.md) — reports the opposite
 - [Combining peer discussion with instructor explanation yields larger learning gains than peer discussion alone](pi-instructor-explanation-adds-gains.md) — related
 - [Students using the integrated STM32Lab platform reported greater perceived conceptual improvement (40.09% Hake gain) than students using traditional breadboard methods (16.22%)](stm32lab-higher-hake-gain-than-breadboard.md) — a narrower finding that bears on this claim
+- [Active instruction raises college humanities and social science students' assessment scores by about half a standard deviation compared with traditional lecturing](active-learning-hss-achievement-gain-0-489.md) — related

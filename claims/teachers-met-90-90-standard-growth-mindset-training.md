@@ -69,3 +69,4 @@ Problems in the article itself, found on checking this page against it: The text
 - [Nine teachers' coaching-skills test scores rose significantly from before to after the Teacher Self-Development Project, meeting the 90/90 standard](coach-program-teachers-meet-90-90-standard.md) — possibly the same claim (merge candidate)
 - [Students rated their teachers' coaching behavior significantly higher after teachers applied the program](coach-program-student-ratings-significantly-higher.md) — related
 - [Students' self-assessed growth mindset scores rose significantly from pre-test to post-test after teachers applied the program](student-growth-mindset-scores-rose-post-experiment.md) — related
+- [Eight teachers scored higher on a test of positive-thinking knowledge after a one-month online self-training project than before it, in a study with no comparison group](teacher-learning-project-meets-90-90-criteria.md) — related

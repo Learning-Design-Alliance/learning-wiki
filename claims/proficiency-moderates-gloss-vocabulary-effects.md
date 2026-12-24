@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: cheng-2009
     resource: "https://doi.org/10.64152/10125/66828"
@@ -32,7 +33,7 @@ sources:
     title: "Zhu, T., Zhang, Y., & Irwin, D. (2023). Second and Foreign Language Vocabulary Learning through Digital Reading: A Meta-Analysis. *Education and Information Technologies, 29*(4), 4531–4563. [https://doi.org/10.1007/s10639-023-11969-1](https://doi.org/10.1007/s10639-023-11969-1)"
     author: "Zhu, T., Zhang, Y., & Irwin, D."
     q: 3
-    i: "?"
+    i: 3
     n: 21 studies
     kind: quant-synthesis
     rigour: 2
@@ -42,12 +43,12 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i3` large
-> **Currency** · newest study 2023 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Significant differences among gloss conditions on vocabulary recall tests were found only for Level 2 and Level 3 subjects, not for Levels 1 and 4. [→ Cheng 2009](#cheng-2009)
 `q3 i3` Intermediate learners recalled more words with first-language glosses and advanced learners more with second-language glosses. [→ Hung & Hoang 2023](#hung-hoang-2023)
-`q3 i?` Digital reading support, including glosses, helped both beginning and intermediate learners, and intermediate learners more. [→ Zhu et al. 2023](#zhu-et-al-2023)
+`q3 i3` Digital reading support, including glosses, helped both beginning and intermediate learners, and intermediate learners more. [→ Zhu et al. 2023](#zhu-et-al-2023)
 
 ## Evidence
 
@@ -75,9 +76,9 @@ In this Vietnamese experiment, 90 intermediate and 90 advanced eleventh graders 
 
 Zhu, T., Zhang, Y., & Irwin, D. (2023). Second and Foreign Language Vocabulary Learning through Digital Reading: A Meta-Analysis. *Education and Information Technologies, 29*(4), 4531–4563. [https://doi.org/10.1007/s10639-023-11969-1](https://doi.org/10.1007/s10639-023-11969-1)
 
-`q3 · meta-analysis of 21 studies (not pre-registered)` · `i? · no effect size reported` · `n=21 studies` · `quant-synthesis · r2`
+`q3 · meta-analysis of 21 studies (not pre-registered)` · `i3 · large pooled effects against a comparison group, d = 1.42 for beginning and 3.73 for intermediate learners` · `n=21 studies` · `quant-synthesis · r2`
 
-This meta-analysis pooled 21 studies of second-language reading on screen, many with glosses, and tested proficiency as a moderator of word learning. In studies with a comparison group, effects were large for beginning (d = 1.42) and intermediate learners (d = 3.73), and they differed by proficiency (Q = 78.63, p < 0.01). In studies without one, beginners gained less (d = 0.40) than intermediate learners (d = 1.35). The analysis covers digital reading as a whole and not glosses alone, and some single effects were implausibly large (up to 11.18). No: Cheng and Good (2009) is not cited anywhere in the text, and this analysis covers reading on screen only.
+This meta-analysis pooled 21 studies of second-language reading on screen, many with glosses, and tested proficiency as a moderator of word learning. In studies with a comparison group, effects were large for beginning (d = 1.42) and intermediate learners (d = 3.73), and they differed by proficiency (Q = 78.63, p < 0.01). In studies without one, beginners gained less (d = 0.40) than intermediate learners (d = 1.35). The analysis covers digital reading as a whole and not glosses alone, and some single effects were implausibly large (up to 11.18). No eligible study covered advanced learners.
 
 > "digital reading had a statistically significant and large effect on learners at both the beginning (d = 1.42, p < 0.01) and intermediate (d = 3.73, p < 0.01) levels of L2 proficiency"
 

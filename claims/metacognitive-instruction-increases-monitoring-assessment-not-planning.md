@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: habibian-2015
     resource: "https://eric.ed.gov/?id=EJ1081318"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After twelve weeks of instruction, the experimental group's self-reported use of monitoring and assessment strategies was significantly higher, while planning strategy use was not. [→ Habibian 2015](#habibian-2015)

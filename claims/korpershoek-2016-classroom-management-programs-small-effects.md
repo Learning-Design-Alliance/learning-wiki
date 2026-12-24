@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2023
 sources:
   - id: patall-2023
-    resource: "https://eric.ed.gov/?id=ED631356"
-    title: "Patall, E. A., Yates, N., Lee, J., Chen, M., Bhat, B. H., Lee, K., Beretvas, S. N., Lin, S., Yang, S. M., Jacobson, N. G., Harris, E., & Hanson, D. J. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356"
+    resource: "https://doi.org/10.1080/00461520.2023.2274104"
+    title: "Patall, E. A., Yates, N., Lee, J., Chen, M., Bhat, B. H., Lee, K., Beretvas, S. N., Lin, S., Yang, S. M., Jacobson, N. G., Harris, E., & Hanson, D. J. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356. [doi:10.1080/00461520.2023.2274104](https://doi.org/10.1080/00461520.2023.2274104)"
     author: "Patall, E. A., Yates, N., Lee, J., Chen, M., Bhat, B. H., Lee, K., Beretvas, S. N., Lin, S., Yang, S. M., Jacobson, N. G., Harris, E., & Hanson, D. J."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Patall 2023
 
-Patall, E. A., Yates, N., Lee, J., Chen, M., Bhat, B. H., Lee, K., Beretvas, S. N., Lin, S., Yang, S. M., Jacobson, N. G., Harris, E., & Hanson, D. J. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356
+Patall, E. A., Yates, N., Lee, J., Chen, M., Bhat, B. H., Lee, K., Beretvas, S. N., Lin, S., Yang, S. M., Jacobson, N. G., Harris, E., & Hanson, D. J. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356. [doi:10.1080/00461520.2023.2274104](https://doi.org/10.1080/00461520.2023.2274104)
 
 `q2 · i?` · `quant-synthesis · r2`
 

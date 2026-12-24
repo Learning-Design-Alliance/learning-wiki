@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Seventh graders taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest"
-description: "Seventh graders taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest"
+title: "Junior high school students taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest"
+description: "Junior high school students taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest"
 id: pbl-higher-problem-solving-than-direct-instruction-social-studies
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: surur-2020
     resource: "https://doi.org/10.29333/iji.2020.1343a"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Seventh graders taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest
+# Junior high school students taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a 2x2 nonequivalent control group quasi-experiment (n=120), students learning with PBL scored significantly higher on problem-solving posttests than students learning with Direct Instruction, but the groups also differed significantly on the pretest and the comparison did not adjust for it. [→ Surur 2020](#surur-2020)
@@ -37,7 +38,7 @@ Surur, M., Degeng, I. N. S., Setyosari, P., & Kuswandi, D. (2020). The Effect of
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experiment with 120 seventh-grade students in intact classes (60 PBL, 60 Direct Instruction), analyzed with MANOVA. The groups already differed on the pretest (F = 6.959, significance 0.009). The posttest between-subjects test gave F = 10.250, significance 0.002; descriptive means were 6.47 (PBL) versus 5.38 (Direct Instruction), so "students who learn with PBL strategies have an average value of 6.47 and students with Direct Instruction strategies have an average value of 5.38."
+Quasi-experiment with 120 junior high school students in intact classes (60 PBL, 60 Direct Instruction), analyzed with MANOVA. The groups already differed on the pretest (F = 6.959, significance 0.009). The posttest between-subjects test gave F = 10.250, significance 0.002; descriptive means were 6.47 (PBL) versus 5.38 (Direct Instruction), so "students who learn with PBL strategies have an average value of 6.47 and students with Direct Instruction strategies have an average value of 5.38."
 
 > "Considering the value of Fcount > Ftable (10 .250 > 3.920) with the significance level of 0.002 <0.05, thus H 1 is accepted and H 0 is rejected"
 

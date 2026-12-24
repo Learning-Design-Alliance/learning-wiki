@@ -73,3 +73,4 @@ The essay reports, citing Zhang et al. (2006), Guo et al. (2014), and Ibrahim et
 - [In studies one essay cites, students given guiding questions while watching a video scored higher on a later test, and students who could control movement through a video learned more and were more satisfied](guiding-questions-and-video-control-improve-learning.md) — related
 - [Segmentation improves learning from dynamic visualizations, but because studies always used pauses, whether the pause's processing time or its segment-end signal drives the effect is unclear](segmentation-effect-cause-unclear.md) — related
 - [Students who use recorded lectures strategically do so actively, chiefly by pausing recordings to take notes or consult other resources](strategic-active-use-pausing-recordings.md) — related
+- [Shorter videos and segmenting longer videos into meaningful chunks improve learning from instructional video](shorter-segmented-videos-improve-learning.md) — related

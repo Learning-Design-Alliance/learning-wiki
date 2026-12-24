@@ -50,3 +50,4 @@ One-way ANOVA on teacher-made collocation posttest scores of 65 female high-scho
 - [Proactive intensive FFI significantly improves the grammatical knowledge of both intermediate and advanced Iranian EFL learners](proactive-intensive-ffi-improves-grammar-intermediate-advanced.md) — related
 - [Task with highest involvement load produced lower collocation learning gains than lower-load tasks, contradicting the ILH](ilh-fails-verb-noun-collocations.md) — related
 - [Chatbot-assisted self-regulated learning improves EFL learners' receptive knowledge of collocations more than traditional instruction](chatbot-srl-improves-collocation-knowledge.md) — related
+- [Upper-intermediate EFL learners who studied words in collocation sentences on Quizlet scored higher on a gap-fill test of those collocations than learners who studied the same words with synonyms](collocation-quizlet-sets-outperform-synonym-sets.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2007
+source_checked: 2026-12-24
 sources:
   - id: schunk-1996
     resource: "https://eric.ed.gov/?id=ED394663"
@@ -41,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 1 causal `r2`, 1 review `r2` · `q2`–`q3` · n=192 eighth graders weak in mathematics
-> **Currency** · newest study 2007 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2007 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 5 design pages cite it; treat it as a lead to check, not an established finding.
 <!-- deprecated title (2026-10-05, overstated its evidence): Proximal goals, ability attributional feedback, and peer models raise self-efficacy for learning more than distant goals, effort feedback, and teacher models -->
 
@@ -96,17 +97,17 @@ Jain, S., Bruce, M. A., Stellern, J., & Srivastava, N. (2007). Self-efficacy as 
 | [Ramadoni 2022](https://doi.org/10.47750/pegegog.12.03.17) | q2 · causal · r2 | i? | [Peer-teaching flipped classroom students show higher calculus self-efficacy than conventio](ptfc-beats-cfc-self-efficacy.md) (supports); [In one flipped calculus study, prior achievement level had no significant main effect on s](prior-achievement-null-self-efficacy.md) (qualifies) |
 | [Fabriz 2014](https://doi.org/10.1007/s10212-013-0196-z) | q2 · causal · r1 | i? | [Combining a structured learning diary with instruction on self-regulated learning increase](diary-plus-srl-instruction-raises-strategy-use-self-efficacy.md) (supports) |
 | [Oladayo 2026](https://doi.org/10.70232/jrmste.v3i4.72) | q2 · causal · r1 | i? | [Secondary students mildly agreed (mean 2.61 of 4) that AI-generated responses supported th](ai-generated-responses-positive-self-efficacy.md) (supports) |
-| Andrew Leichsenring 2010 | q1 · qualitative · r2 | i? | [One Japanese learner's account linked years in an English speaking club and a teacher's encouragement to less classroom anxiety and more confidence](speaking-practice-reduced-flca-increased-self-efficacy.md) (supports) |
+| Andrew Leichsenring 2010 | q1 · qualitative · r2 | i? | [One Japanese learner's account linked years in an English speaking club and a teacher's en](speaking-practice-reduced-flca-increased-self-efficacy.md) (supports) |
 | [Xinfei Cen 2026](https://doi.org/10.48550/arxiv.2606.17470) | q2 · causal · r2 | i? | [Post-training self-efficacy did not differ significantly between ITS-based and paper-based](its-practice-no-self-efficacy-gain.md) (counts against) |
 | [Ethan Dickey 2026](https://doi.org/10.48550/arxiv.2607.27586) | q3 · causal · r2 | i? | [Midterm self-efficacy (comfort and confidence) did not differ between conditions after thr](genai-condition-no-self-efficacy-difference.md) (qualifies) |
 | [McKim 2016](https://doi.org/10.5032/jae.2016.01073) | q2 · review · r2 | i? | [Vicarious experiences are positively related to agriculture student teachers' general teac](vicarious-experiences-positive-teaching-efficacy.md) (supports); [Mastery experiences may not be the optimal method for initially increasing preservice agri](mastery-experiences-not-optimal-initially-preservice-efficacy.md) (qualifies); [How social persuasion relates to student teacher efficacy depends on its form: verbal feed](social-persuasion-form-moderates-efficacy-effect.md) (qualifies) |
 | [Sung 2026](https://doi.org/10.19173/irrodl.v27i2.9140) | q2 · causal · r1 | i? | [An online PD program using unplugged explainable machine-learning activities increased K–1](unplugged-ml-pd-raises-teacher-ai-self-efficacy.md) (supports) |
-| Sutcher 2017 | q2 · review · r2 | i? | [A review of principal training describes problem-based learning that links coursework and practice as building candidates' skills and sense of self-efficacy](problem-based-principal-preparation-self-efficacy.md) (supports) |
+| Sutcher 2017 | q2 · review · r2 | i? | [A review of principal training describes problem-based learning that links coursework and ](problem-based-principal-preparation-self-efficacy.md) (supports) |
 | [selfefficacy-yahaira](https://doi.org/10.51388/20.500.12265/217) | q2 · qualitative · r? | i? | [Authentic, challenging projects in the Learning Studio developed students' self-efficacy f](authentic-projects-build-career-self-efficacy.md) (supports) |
 | [Babineau 2025](https://doi.org/10.51388/20.500.12265/263) | q1 · design · r2 | i? | [Early exposure to career pathways in high school is reported to enhance students' self-eff](early-career-pathway-exposure-enhances-self-efficacy.md) (supports) |
-| [Daniel M. Oppenheimer 2025](https://doi.org/10.1007/s40593-025-00521-6) | q2 · causal · r1 | i? | [Students' self-reported confidence in using generative AI was higher after the fifth LLM assignment of a semester than after the first, in one class with no comparison group](self-efficacy-growth-generative-ai-semester.md) (supports) |
-| [Bellhäuser 2022](https://doi.org/10.3389/fpsyg.2022.813381) | q3 · causal · r2 | i? | [Students given web-based SRL training, a diary and small peer feedback groups (Group TDP) showed statistically significant pre-post gains in SRL knowledge, self-reported SRL, self-efficacy and the mathematics focus score; only the mathematics gain was absent in Group TD, which had no peer feedback](peer-feedback-groups-added-to-web-based-srl-training-raise-srl-self-efficacy-and-math-focus-score.md) (supports) |
-| [Elaheh Sanoubari 2026](https://doi.org/10.48550/arxiv.2604.00300) | q2 · design · r2 | i2 | [Children's perceived self-efficacy for defending peers was higher after playing REMind than before, in one group of 18 without a comparison](remind-increased-self-efficacy-for-defending.md) (supports) |
+| [Daniel M. Oppenheimer 2025](https://doi.org/10.1007/s40593-025-00521-6) | q1 · causal · r1 | i? | [Students' self-reported confidence in using generative AI was higher after the fifth LLM a](self-efficacy-growth-generative-ai-semester.md) (supports) |
+| [Bellhäuser 2022](https://doi.org/10.3389/fpsyg.2022.813381) | q3 · causal · r2 | i? | [Students given web-based SRL training, a diary and small peer feedback groups (Group TDP) ](peer-feedback-groups-added-to-web-based-srl-training-raise-srl-self-efficacy-and-math-focus-score.md) (supports) |
+| [Elaheh Sanoubari 2026](https://doi.org/10.48550/arxiv.2604.00300) | q2 · design · r2 | i2 | [Children's perceived self-efficacy for defending peers was higher after playing REMind tha](remind-increased-self-efficacy-for-defending.md) (supports) |
 | [Zain Naboulsi 2026](https://doi.org/10.48550/arxiv.2604.17460) | q2 · causal · r? | i3; i? | [A within-subjects pilot with 27 professional software engineers found statistically signif](cc-self-train-pilot-self-efficacy-gains.md) (supports); [Pilot self-efficacy gains decreased with self-reported expertise: beginners gained most (+](cc-self-train-gains-by-expertise-level.md) (qualifies) |
 <!-- synthesis:end -->
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 recheck_by: 2030
 sources:
   - id: lemke-2025
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2030: baselines and conditions change
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Students from low income backgrounds were 2.5 times as likely to be repeatedly classified as at significant risk as students without low income backgrounds, and, among students not from low income backgrounds, Hispanic White students were about 1.8 times as likely to be at significant risk as non-Hispanic White students. [→ Lemke 2025](#lemke-2025)
@@ -79,3 +80,4 @@ Report's key findings summary of statewide screening benchmark analysis by stude
 - [School-level concentration of low income students and racial isolation are associated with higher early literacy risk rates](school-segregation-associated-higher-literacy-risk.md) — related
 - [English learner students were more often identified at risk overall, but those with low English proficiency on ACCESS were not necessarily below benchmark; a little over one third of English learners meeting benchmark scored at the two lowest ACCESS proficiency levels](el-low-access-proficiency-not-always-below-benchmark.md) — related
 - [Assessments like PISA-VET risk reinforcing inequalities in VET if underlying socioeconomic inequities are unaddressed](pisa-vet-equity-risk.md) — a broader claim this one bears on
+- [Low-income, Black, and Hispanic students move far more frequently, particularly within district and multiple times per year](mobility-rates-higher-disadvantaged-students.md) — related

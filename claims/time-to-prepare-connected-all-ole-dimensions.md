@@ -57,3 +57,4 @@ Discussion synthesis of a convergent mixed-method study of 19 students in one on
 - [The three-site synchronous format made spontaneous questioning difficult and divided the teacher's attention between face-to-face and online groups](synchronous-format-limited-spontaneous-questions.md) — related
 - [Synchronous tools are more effective than asynchronous tools for developing collaborative learning skills in online group activities](synchronous-tools-collaborative-skills-online-groups.md) — reports the opposite
 - [Emotional engagement showed the smallest difference, suggesting affective connection to the course was less responsive to the AI tool](edubot-emotional-engagement-smallest-difference.md) — related
+- [Students using a wiki for online group activities rated their collaborative learning higher than students using Skype](asynchronous-wiki-beats-synchronous-skype-collaborative-skills.md) — related

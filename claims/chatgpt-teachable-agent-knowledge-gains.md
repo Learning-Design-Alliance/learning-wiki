@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: angxuan-chen-2024
     resource: "https://doi.org/10.48550/arxiv.2412.15226"
@@ -42,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r1`–`r2` · `q2` · `i1`–`i3`
-> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` In a controlled experiment on the eight queens puzzle, the experimental group that taught a ChatGPT agent scored significantly higher on the knowledge post-test than the video-only control group (adjusted means 11.86 vs 10.53, η2 = 0.74). [→ Angxuan Chen 2024](#angxuan-chen-2024)
@@ -77,7 +78,7 @@ Jin, L., Lin, B., Hong, M., Zhang, K., & So, H.-J. (2025). Exploring the Impact 
 
 `q2 · small controlled experiment (workshop preprint)` · `i3 · large effect, eta squared = 0.35` · `n=28 university students` · `causal · r1`
 
-University students with some music training had the same two days of teaching and then analysed a Mozart sonata, either in dialogue with a language-model tutee or alone with the materials. Adjusted posttest scores were higher with the tutee (59.65 against 46.94, p < .001, eta squared = 0.35). Four of the 16 control students dropped out, and how students were assigned is not stated. The comparison was independent analysis of a music score, not learning from videos.
+University students with some music training had the same two days of teaching and then analysed a Mozart sonata, either in dialogue with a language-model tutee or alone with the teaching materials and recorded lecture videos. Adjusted posttest scores were higher with the tutee (59.65 against 46.94, p < .001, eta squared = 0.35). Four of the 16 control students dropped out, and how students were assigned is not stated. The comparison was independent analysis of a music score with lecture videos to refer to, not a lesson taught by video.
 
 > "The adjusted mean post-test scores were 59.65 (𝑆𝐸 = 1.69) for the experimental group and 46.94 (𝑆𝐸 = 2.00) for the control group."
 

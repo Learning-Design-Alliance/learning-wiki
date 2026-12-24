@@ -55,6 +55,7 @@ The review recommends that future research and implementation move beyond simula
 - [Embed simulation within competency-based curricula with validated assessments and patient-level outcomes in adequately powered multicentre trials](ir-simulation-curriculum-integration-recommendation.md)
 - [Prioritise prospective simulator-score validation studies and controlled training studies to establish predictive and translational validity](prospective-validation-and-controlled-training-studies-strategy.md)
 - [Design recommendations for school-based VR studies: physical outcomes, time-matched active comparisons, masked assessors, delayed retention tests, untrained transfer tasks, adequate samples, and separating VR from gamification](school-based-vr-study-design-recommendations.md)
+- [Evaluate educational technology with methodologically rigorous experimental studies of adequate sample size, including cost data, focused on resource-constrained contexts](rigorous-experimental-evaluation-tele-education-strategy.md)
 
 ## Examples
 -

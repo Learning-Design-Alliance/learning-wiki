@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: guntur-2024
     resource: "https://doi.org/10.24059/olj.v28i3.4025"
@@ -51,12 +52,12 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`–`r3`, 2 quant-synthesis `r2` · `q2`–`q4` · `i1`–`i2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Across 15 studies combined under a random effects model, self-regulated learning showed a moderate pooled effect size of 0.65 on learning outcomes in online and blended environments. [→ Guntur 2024](#guntur-2024)
 `q3 i2` Across 46 controlled studies in any setting, scaffolding for regulated learning raised academic performance by g = 0.500, somewhat below the 0.65 pooled for online and blended environments. [→ Shao et al. 2023](#shao-et-al-2023)
-`q4 i?` In 247 online courses, brief planning prompts raised early activity but not course completion, so light-touch self-regulation support should not be expected to match the pooled effect. [→ Kizilcec et al. 2020](#kizilcec-et-al-2020)
+`q4 i?` In 247 online courses, brief planning prompts raised early activity but did not reliably raise course completion among committed English-fluent students, so light-touch self-regulation support should not be expected to match the pooled effect. [→ Kizilcec et al. 2020](#kizilcec-et-al-2020)
 `q2 i1` A short digital self-regulated learning training did not reliably improve essay scores, knowledge gains or transfer among 69 students in grades seven and eight in an online learning environment. [→ Athavale et al. 2026](#athavale-et-al-2026)
 
 ## Evidence
@@ -89,7 +90,7 @@ Kizilcec, R. F., Reich, J., Yeomans, M., Dann, C., Brunskill, E., Lopez, G., Tur
 
 `q4 · preregistered randomised field experiment` · `i? · no effect size reported` · `n=about one-quarter million students in 247 online courses` · `causal · r3`
 
-About one-quarter million students (269,169) in 247 online courses from Harvard, MIT and Stanford were randomly assigned to a short activity at the start of the course or to no activity. The self-regulation activities asked students to plan when and how they would do the coursework. Long-term planning prompts raised activity in the first weeks but did not improve course completion for committed English-fluent students (year 1: 0.19 percentage points, 95% CI -0.69 to 1.07; year 2: -0.23 points). The outcome was finishing the course, not test or course performance, and the activities were very brief.
+About one-quarter million students (269,169) in 247 online courses from Harvard, MIT and Stanford were randomly assigned to one of several short activities at the start of the course or to no activity. The activities covered planning, writing about personal values, weighing goals against obstacles, and social accountability. The planning activities asked students to plan when and how they would do the coursework. Long-term planning prompts raised activity in the first weeks but did not reliably raise course completion for committed English-fluent students (year 1: 0.19 percentage points, 95% CI -0.69 to 1.07; year 2: -0.23 points). The outcome was finishing the course, not test or course performance, and the activities were very brief.
 
 > "Self-regulation interventions raised student engagement in the first few weeks but not final completion rates."
 
@@ -106,7 +107,7 @@ In two private schools in Germany, classes in grades seven and eight were assign
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does building self-regulation support (planning, if-then plans, self-checks) into an online course improve learning and completion?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **7 distinct studies** (4 quant-synthesis, 3 causal), `q2`–`q4`, 4 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does building self-regulation support (planning, if-then plans, self-checks) into an online course improve learning and completion?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **7 distinct studies** (4 quant-synthesis, 3 causal), `q2`–`q4`, 5 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -116,7 +117,7 @@ In two private schools in Germany, classes in grades seven and eight were assign
 | [Athavale et al. 2026](https://doi.org/10.1007/s11409-026-09500-1) | q2 · causal · r2 | i1 · learning gain d = 0.37 and essay score d = 0.08, neither significant | this claim |
 | [Gollwitzer & Sheeran 2006](<https://doi.org/10.1016/s0065-2601(06)38002-1>) | q3 · quant-synthesis · r? | i2 · medium-to-large effect, d = .65, 95% CI .60 to .70 | [Forming implementation intentions (if-then plans) improves goal attainment](implementation-intentions-improve-goal-attainment.md) (supports) |
 | [Kizilcec & Cohen 2017](https://doi.org/10.1073/pnas.1611898114) | q3 · causal · r? | i? | [Forming implementation intentions (if-then plans) improves goal attainment](implementation-intentions-improve-goal-attainment.md) (supports) |
-| [Jansen 2019](https://doi.org/10.1016/j.edurev.2019.100292) | q4 · quant-synthesis · r? | i? | [Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education](srl-interventions-improve-activity-achievement.md) (supports) |
+| [Jansen 2019](https://doi.org/10.1016/j.edurev.2019.100292) | q4 · quant-synthesis · r? | i2 | [Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL](srl-interventions-improve-activity-achievement.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

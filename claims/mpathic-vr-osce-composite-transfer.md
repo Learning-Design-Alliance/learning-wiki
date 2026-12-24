@@ -55,7 +55,7 @@ ANOVA on the global composite of four OSCE rating items (coefficient alpha = 0.8
 - [The largest OSCE-domain improvement from multi-agent scaffolding was in communication performance](communication-largest-osce-gain.md) — related
 - [CLT-aligned e-learning modules improved cognitive load profiles and OSCE performance in simulation-based medical training (review-attributed to Gutierrez et al., 2023)](clt-aligned-e-learning-modules-improve-osce-performance.md) — related
 - [The 4C/ID group scored higher on consent-taking OSCEs than the lecture group, but the difference was not statistically significant](osce-advantage-4cid-not-significant.md) — related
-- [Multi-agent AI standardized patient training improved final OSCE-aligned examination scores compared with a structured non-LLM control condition](ma-scaffolding-improves-osce-exam-score.md) — related
+- [In one randomised trial, multi-agent AI standardized patient training gave higher final OSCE-aligned examination scores than a structured non-LLM control condition](ma-scaffolding-improves-osce-exam-score.md) — related
 - [Second-year medical students scored better on their second run-through of each MPathic-VR communication scenario than on their first, after personalised feedback, with no comparison group repeating the scenarios](mpathic-vr-repeat-runthrough-improvement.md) — related
 - [No longitudinal studies or RCTs demonstrate that AI-acquired skills transfer to the operating room](no-longitudinal-evidence-ai-skill-transfer-or.md) — reports the opposite
 - [Faculty and standardized patient evaluations of student professionalism differed significantly in relationship-building and information-sharing domains](faculty-sp-professionalism-score-discrepancies.md) — related

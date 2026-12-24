@@ -23,7 +23,7 @@ sources:
 # Retrieval Practice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 176 claims (83 for, 83 mixed, 10 against) · 113 studies (69 causal, 17 review, 10 quant-synthesis, 9 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 43 of 113 report an effect size · 155 claims rest on one study
+> **Evidence** · 176 claims (83 for, 83 mixed, 10 against) · 113 studies (69 causal, 17 review, 10 quant-synthesis, 9 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 48 of 113 report an effect size · 155 claims rest on one study
 
 ## Conditional relationship
 
@@ -198,14 +198,14 @@ A within-session quiz score, delayed recall, transfer to new questions and value
 
 ### For whom, and with what material?
 - **Default:** use it beyond college students; benefits have been reported for children aged 9–11, adults aged 55–65 and memory-impaired patients — [Retrieval practice benefits have been observed in children, healthy older adults, and memory-impaired patient groups, not only college students](../claims/retrieval-practice-benefits-generalize-to-children-older-adults-and-memory-impaired-patients.md) [+M]
-- **Changes when:** learners are anxious or the quiz feels high-stakes → benefits held for high and low trait anxiety, but effects were smaller with higher trait anxiety and when performance anxiety was induced, by a review's account; one nursing course found larger effects for more test-anxious students; keep it low-stakes — [Retrieval practice benefits learners regardless of trait anxiety level, but higher trait or induced anxiety is associated with smaller testing effects](../claims/higher-anxiety-is-associated-with-smaller-testing-effects.md) [~M]
+- **Changes when:** learners are anxious or the quiz feels high-stakes → benefits held for high and low trait anxiety, but effects were smaller with higher trait anxiety and when performance anxiety was induced, by a review's account; one nursing course found larger effects for more test-anxious students; keep it low-stakes — [A review reports that retrieval practice helps learners at any trait anxiety level but helps less when anxiety is high; two experiments did not find the smaller benefit](../claims/higher-anxiety-is-associated-with-smaller-testing-effects.md) [~M]
 - **Changes when:** learners are younger children → a few studies suggest benefits are clearer at age 8 than at 6 — [Retrieval practice benefits have been observed in children, healthy older adults, and memory-impaired patient groups, not only college students](../claims/retrieval-practice-benefits-generalize-to-children-older-adults-and-memory-impaired-patients.md) [~M]
 - **Tested with:** evidence reported second-hand in one review chapter ([Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9)).
 - **Not settled:** whether retrieval practice works for material high in element interactivity is contested — one study found effects with randomly ordered but not intact text, another found them for both — [The argument that retrieval practice effects do not occur with materials high in element interactivity is contested, and the chapter judges its research base not convincing](../claims/whether-element-interactivity-limits-retrieval-practice-effects-is-contested.md) [~M].
 
 ## Claims
 
-- [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course](../claims/classroom-pretesting-exam-gains.md) [+W]
+- [In classroom studies, questions asked before teaching raised later scores on the same content: by 8–9% on the final exam of one course, and from 68.8% to 73.7% on graded tests across 30 classes](../claims/classroom-pretesting-exam-gains.md) [+W]
 - [Whether initial retrieval practice enhances semantic organization in final free recall is unclear, with results that may depend on how retrieval practice is implemented](../claims/effects-of-retrieval-practice-on-semantic-organization-are-unclear.md) [~W]
 - [Whether prompting students to construct explanations during retrieval adds benefit beyond initial free recall is mixed across studies](../claims/adding-explanation-prompts-to-free-recall-retrieval-has-mixed-effects.md) [~W]
 - [Retrieval practice instructions led students to recall items to a criterion of about three correct retrievals before dropping them](../claims/instructions-promote-three-recall-criterion.md) [+W]
@@ -239,7 +239,7 @@ A within-session quiz score, delayed recall, transfer to new questions and value
 - [Spaced recall quizzing significantly improves overall post-test performance on fundamental mathematics, with no significant difference on the exam covering current material](../claims/spaced-recall-improves-posttest-without-harming-new-learning.md) [+W]
 - [Spaced recall quizzing improves long-term retention even when immediate feedback is not provided](../claims/testing-effect-persists-without-immediate-feedback.md) [+W]
 - [Retention scores showed no significant class-hour effect (p = 0.093) in a spaced recall quiz experiment, and the treatment effect stayed significant with hour in the model](../claims/spaced-recall-effective-regardless-class-hour.md) [+W]
-- [Without feedback, more practice-test participation predicts lower specificity (worse detection of incorrect answers); with corrective feedback this negative relation disappears](../claims/practice-test-specificity-negative-without-feedback.md) [~W]
+- [Without feedback, more practice-test participation predicts lower specificity (worse detection of incorrect answers); in a second study with corrective feedback, no reliable relation was detected](../claims/practice-test-specificity-negative-without-feedback.md) [~W]
 - [Feedback on a multiple-choice test removes the effect of prior study on later lure intrusions, and delayed feedback also removes it for correct cued recall responses](../claims/feedback-neutralizes-prior-study-effects.md) [~W]
 - [Incorrect information learned from a multiple-choice test is applied and reasoned with on conceptually related transfer questions](../claims/lures-transfer-erroneous-reasoning.md) [~W]
 - [Taking a multiple-choice test boosts performance on later tests compared with nontested control conditions, including with complex SAT II materials](../claims/mc-testing-boosts-later-performance.md) [+W]
@@ -363,7 +363,7 @@ Retrieval practice works because the act of remembering strengthens future acces
 - [The benefits of retrieval practice do not depend on an exact match between initial retrieval practice conditions and the final test format](../claims/retrieval-practice-benefits-do-not-require-matching-initial-and-final-test-formats.md) [+M]
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](../claims/classroom-quizzing-improves-exam-performance-across-grades-and-content.md) [+M]
 - [Retrieval practice benefits have been observed in children, healthy older adults, and memory-impaired patient groups, not only college students](../claims/retrieval-practice-benefits-generalize-to-children-older-adults-and-memory-impaired-patients.md) [+M]
-- [Retrieval practice benefits learners regardless of trait anxiety level, but higher trait or induced anxiety is associated with smaller testing effects](../claims/higher-anxiety-is-associated-with-smaller-testing-effects.md) [~M]
+- [A review reports that retrieval practice helps learners at any trait anxiety level but helps less when anxiety is high; two experiments did not find the smaller benefit](../claims/higher-anxiety-is-associated-with-smaller-testing-effects.md) [~M]
 - [The argument that retrieval practice effects do not occur with materials high in element interactivity is contested, and the chapter judges its research base not convincing](../claims/whether-element-interactivity-limits-retrieval-practice-effects-is-contested.md) [~M]
 -->
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2019
+recheck_by: 2022
 sources:
   - id: ying-cui-2019
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/397"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` A standard Bayesian knowledge tracing (BKT) model of 460 Grade 5 students' first attempts in the game Raging Skies had an RMSE of 0.39 and an accuracy of 0.77, averaged over 10 cross-validation folds. [→ Ying Cui 2019](#ying-cui-2019)

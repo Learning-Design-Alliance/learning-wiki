@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Presentation pacing moderates the modality effect: large under system-paced conditions and not significant under self-paced conditions, where it may disappear or reverse"
-description: "Presentation pacing moderates the modality effect: large under system-paced conditions and not significant under self-paced conditions, where it may disappear or reverse"
+title: "Pacing moderated the modality effect in one meta-analysis, large when the system set the pace and not significant when learners did, but a later learner-paced study still found better retention with narration"
+description: "Pacing moderated the modality effect in one meta-analysis, large when the system set the pace and not significant when learners did, but a later learner-paced study still found better retention with narration"
 id: modality-effect-moderated-by-pacing
 status: review
 generated:
@@ -38,11 +38,11 @@ sources:
     rigour: 2
 ---
 
-# Presentation pacing moderates the modality effect: large under system-paced conditions and not significant under self-paced conditions, where it may disappear or reverse
+# Pacing moderated the modality effect in one meta-analysis, large when the system set the pace and not significant when learners did, but a later learner-paced study still found better retention with narration
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i1`–`i3`
-> **Currency** · newest study 2023 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 <!-- title before 2026-10-14: Presentation pacing moderates the modality effect: strong under system-paced conditions, reversed under self-paced conditions -->
 <!-- title before 2026-10-15: Presentation pacing moderates the modality effect: large under system-paced conditions and absent under self-paced conditions -->

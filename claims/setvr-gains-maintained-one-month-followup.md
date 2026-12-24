@@ -48,6 +48,6 @@ T2-to-T3 analyses in the trial found no significant within-group change on any o
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Clinicians' self-efficacy rose and their negative beliefs about exposure fell after VR practice with a distressed virtual patient that followed didactic training, while their exposure knowledge did not change](setvr-experiential-improves-self-efficacy-beliefs-not-knowledge.md) — related
+- [Clinicians' self-efficacy rose after VR practice with a distressed virtual patient that followed didactic training, and their negative beliefs about exposure fell reliably only in the headset group, while no reliable change in exposure knowledge was detected](setvr-experiential-improves-self-efficacy-beliefs-not-knowledge.md) — related
 - [High-immersion HMD virtual reality shows no outcome advantage over low-immersion desktop delivery for exposure-therapy training targets](hmd-no-advantage-over-desktop-exposure-training.md) — related
 - [Within the experimental group, self-efficacy rose significantly from pretest to posttest and follow-up, with no significant drop from posttest to follow-up](experimental-group-within-group-self-efficacy-gain.md) — related

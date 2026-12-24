@@ -150078,5 +150078,1165 @@
  "?\tposttest score on one EFL writing subskill\tposttest score on another EFL writing subskill": {
   "label": "one EFL writing subskill vs another EFL writing subskill",
   "treatment_is_a": true
+ },
+ "autonomy-support\t12-week elective physical education with interest-based sport choice\t12-week conventional teacher-directed physical education": {
+  "label": "interest-based elective physical education vs teacher-directed physical education",
+  "treatment_is_a": true
+ },
+ "autonomy-support\t12-week interest-based elective PE modules\t12-week conventional teacher-directed PE": {
+  "label": "interest-based elective physical education vs teacher-directed physical education",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tEight-week self-directed-learning instructional design with learner choice and fading instructor guidance\tLecture and question-and-answer instruction": {
+  "label": "self-directed, learner-choice instruction vs lecture and question-and-answer instruction",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tPBL strategy aligned with students’ learning preferences and conditions\tstrategy not aligned with students’ learning preferences and conditions": {
+  "label": "learning-preference-aligned PBL vs non-aligned PBL",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSDT-based teaching concept\tpreexisting didactic concept": {
+  "label": "SDT-based teaching vs didactic teaching",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSelf-After feedback choice\tYoked-After schedule": {
+  "label": "self-chosen after-feedback schedule vs yoked after-feedback schedule",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSelf-After feedback schedule\tYoked Self-After schedule": {
+  "label": "self-controlled after-feedback schedule vs yoked after-feedback schedule",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSelf-After feedback schedule\tYoked-After feedback schedule": {
+  "label": "self-controlled after-feedback schedule vs yoked after-feedback schedule",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSelf-Before feedback choice\tYoked-Before schedule": {
+  "label": "self-chosen before-feedback schedule vs yoked before-feedback schedule",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSelf-Before feedback schedule\tYoked Self-Before schedule": {
+  "label": "self-controlled before-feedback schedule vs yoked before-feedback schedule",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSelf-Before feedback schedule\tYoked-Before feedback schedule": {
+  "label": "self-controlled before-feedback schedule vs yoked before-feedback schedule",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSelf-Both feedback choice\tYoked-Both schedule": {
+  "label": "self-chosen before-and-after feedback schedule vs yoked before-and-after feedback schedule",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSelf-Both feedback schedule\tYoked-Both feedback schedule": {
+  "label": "self-controlled before-and-after feedback schedule vs yoked before-and-after feedback schedule",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tTeacher assigns, student chooses role\tStudents are able to reject partners": {
+  "label": "student role choice vs partner-rejection choice",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tTeacher decides\tStudent decides": {
+  "label": "student decision vs teacher decision",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tWhen students are ready\tStudents decide": {
+  "label": "readiness-based timing vs student-decided timing",
+  "treatment_is_a": false
+ },
+ "autonomy-support\tWhen students are ready\tStudents propose, teacher decides": {
+  "label": "readiness-based timing vs teacher-decided timing after student proposal",
+  "treatment_is_a": false
+ },
+ "autonomy-support\tWhen students are ready\tTeacher decides": {
+  "label": "readiness-based timing vs teacher-decided timing",
+  "treatment_is_a": false
+ },
+ "autonomy-support\tabundant choices with little structure\tmore structured, less choice": {
+  "label": "abundant choice with little structure vs structured, limited choice",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tautonomous exercise\tnot stated": {
+  "label": "autonomous exercise vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tautonomous small-group hands-on experiments\tnot stated": {
+  "label": "autonomous small-group experiments vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tautonomy\tnot stated": {
+  "label": "autonomy support vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tautonomy and choice emphasized in a retention program\tcurrent retention programs with little or no autonomy emphasis": {
+  "label": "autonomy-emphasizing retention program vs low-autonomy retention program",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tautonomy-supportive teaching\tlow autonomy-supportive teaching": {
+  "label": "high autonomy-supportive teaching vs low autonomy-supportive teaching",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tautonomy-supportive teaching and autonomous action\tcontrolled students": {
+  "label": "autonomy-supportive teaching and action vs controlled instruction",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tautonomy-supportive teaching strategies\tcontrolling teaching strategies": {
+  "label": "autonomy-supportive teaching strategies vs controlling teaching strategies",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tcapacity-building digital regulation\trestrictive exposure-control approaches": {
+  "label": "capacity-building digital regulation vs restrictive exposure control",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tcaring teacher who attends to ideas and challenges students to figure things out\tteacher giving students the answers": {
+  "label": "teacher support with student thinking vs teacher-provided answers",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchild-centered instructions interacting with grade\tthe corresponding grade-specific comparison": {
+  "label": "child-centered instruction vs grade-specific comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchildren as primary knowers\tteacher-initiated, explicit exchanges": {
+  "label": "children as primary knowers vs teacher-initiated explicit exchange",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchildren assume complete ownership of the activity\tno comparison reported": {
+  "label": "complete student ownership vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchildren dictated game rules to a teacher acting as scribe\tnot stated": {
+  "label": "child-dictated game rules vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchoosing ownership acquisition\tassigned ownership acquisition": {
+  "label": "chosen ownership acquisition vs assigned ownership acquisition",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchose to look at the catalog of charts\tcounterparts who did not choose to look at the catalog": {
+  "label": "choosing to inspect the chart catalog vs not choosing to inspect it",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tcloud-chamber project with student freedom\tusual class": {
+  "label": "student-freedom project vs usual class",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tcognitive autonomy support\tnot specified in study text": {
+  "label": "cognitive autonomy support vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tcomplete ownership of the dance activity\tnot stated": {
+  "label": "complete ownership of the dance activity vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tcourse allowing community-partner voice in project design\tother courses without this voice": {
+  "label": "community-partner voice in project design vs no partner voice",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tdynamic narrative path\ttheoretical midpoint": {
+  "label": "dynamic narrative path vs theoretical midpoint",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tdynamic narrative path allowing self-directed browsing and retracement\tstatic narrative path with fixed sequential browsing": {
+  "label": "self-directed, retraceable narrative browsing vs fixed sequential browsing",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tdynamic narrative path with self-directed exploration\tstatic narrative path with a predetermined sequential route": {
+  "label": "self-directed narrative exploration vs predetermined sequential route",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tdynamic narrative path with self-directed exploration\tstatic narrative path with predetermined sequential route": {
+  "label": "self-directed narrative exploration vs predetermined sequential route",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tdynamic self-directed narrative path\tstatic predetermined narrative path": {
+  "label": "dynamic self-directed narrative path vs static predetermined narrative path",
+  "treatment_is_a": true
+ },
+ "autonomy-support\teducational framing and enactment of EPAs\tcompliance-driven documentation framing": {
+  "label": "educational framing and enactment of EPAs vs compliance-driven documentation",
+  "treatment_is_a": true
+ },
+ "autonomy-support\telective physical education\tconventional physical education": {
+  "label": "elective physical education vs conventional physical education",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tflexible simulation features supporting learner choice\tmore directed learning environments": {
+  "label": "choice-supportive flexible simulation vs directed learning environment",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tfocused lab\topen-project lab with complete autonomy": {
+  "label": "open-project lab with complete autonomy vs focused lab",
+  "treatment_is_a": false
+ },
+ "autonomy-support\tfollowing interests beyond the curriculum during school time\tstaying within the curriculum and original challenge structure": {
+  "label": "interest-following beyond the curriculum vs curriculum-bound activity",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tgreater user control\tlower user control": {
+  "label": "greater user control vs lower user control",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tlarge autonomy of participation\tlower autonomy of participation": {
+  "label": "high autonomy of participation vs low autonomy of participation",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tlearner chooses which object to study and for how long\tyoked selections and durations imposed": {
+  "label": "learner-chosen object and study duration vs yoked object and duration",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tlearner control over studying\tless or no learner control": {
+  "label": "learner control over studying vs little or no learner control",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tlearner control within comprehensive technology instructional programs\tno learner control": {
+  "label": "learner control in technology-supported instruction vs no learner control",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tlearner control within educational technology\tno learner control": {
+  "label": "learner control in educational technology vs no learner control",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tlearner control within educational technology in social studies/history\tno learner control": {
+  "label": "learner control in technology-supported social studies/history vs no learner control",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tlearner-centered cooperative and collaborative teacher-learner partnership\tnon-learner-centered or non-collaborative teaching": {
+  "label": "learner-centered collaborative partnership vs non-learner-centered teaching",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tless teacher-centered forms of learning\tteacher as “sage on the stage”": {
+  "label": "less teacher-centered learning vs sage-on-the-stage teaching",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tless teacher-centered learning with greater student independence\tteacher as sage on the stage and single central source": {
+  "label": "student-independent learning vs sage-on-the-stage teaching",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tlow-autonomy-support climate for students associated with low expectations\thigh expectations and/or high-autonomy-support climate": {
+  "label": "high autonomy-supportive, high-expectation climate vs low-autonomy-supportive, low-expectation climate",
+  "treatment_is_a": false
+ },
+ "autonomy-support\tlower user control\tgreater user control": {
+  "label": "greater user control vs lower user control",
+  "treatment_is_a": false
+ },
+ "autonomy-support\tmeaningful choice about learning tasks\tnot stated": {
+  "label": "meaningful choice of learning tasks vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tmore child-centered instructional practices\tless child-centered instructional practices": {
+  "label": "more child-centered instruction vs less child-centered instruction",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tmore child-centered instructions\tless child-centered instructions": {
+  "label": "more child-centered instruction vs less child-centered instruction",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tmore student autonomy\tless student autonomy": {
+  "label": "more student autonomy vs less student autonomy",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tmore teacher-directed instructional practices\tless teacher-directed instructional practices": {
+  "label": "less teacher-directed instruction vs more teacher-directed instruction",
+  "treatment_is_a": false
+ },
+ "autonomy-support\tmultidimensional intrinsic-motivation strategies\tconventional teaching and management": {
+  "label": "intrinsic-motivation-supportive teaching vs conventional teaching and management",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tneed-supportive condition\tbaseline condition": {
+  "label": "need-supportive condition vs baseline condition",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tnegotiated learner agency in HDL\ttraditional curriculum": {
+  "label": "negotiated learner agency vs traditional curriculum",
+  "treatment_is_a": true
+ },
+ "autonomy-support\toffering a choice between requesting a hint and attempting the problem independently\tproviding a full solution or not offering that choice": {
+  "label": "choice of hint request or independent attempt vs full solution or no choice",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tone group\tthe other group": {
+  "label": "study condition A vs study condition B",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tone study condition\tthe other study condition": {
+  "label": "study condition A vs study condition B",
+  "treatment_is_a": true
+ },
+ "autonomy-support\topen chatbot (DIVINA)\tconstrained chat system (EMERGE)": {
+  "label": "open chatbot vs constrained chat system",
+  "treatment_is_a": true
+ },
+ "autonomy-support\topen computational-essay assignment\tnot stated": {
+  "label": "open computational-essay assignment vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\topen-project lab\tfocused-lab": {
+  "label": "open-project lab vs focused lab",
+  "treatment_is_a": true
+ },
+ "autonomy-support\topen-project lab with complete autonomy\tfocused lab": {
+  "label": "open-project lab with complete autonomy vs focused lab",
+  "treatment_is_a": true
+ },
+ "autonomy-support\topen-project labs with student-developed setups\tfocused-lab students": {
+  "label": "student-developed experimental setup vs focused lab",
+  "treatment_is_a": true
+ },
+ "autonomy-support\topportunity to actively control what and how to learn\tconditions without active control": {
+  "label": "active control over what and how to learn vs no active control",
+  "treatment_is_a": true
+ },
+ "autonomy-support\torganizational autonomy support\tnot specified in study text": {
+  "label": "organizational autonomy support vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tprocedural autonomy support\tnot specified in study text": {
+  "label": "procedural autonomy support vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tproject-based learning\trecipe-based traditional laboratory": {
+  "label": "project-based learning vs recipe-based laboratory",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tself-chosen computational-essay project\tcompulsory weekly assignments": {
+  "label": "self-chosen computational-essay project vs compulsory weekly assignments",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tself-chosen identity-embedded turtle project\tno comparison reported": {
+  "label": "self-chosen identity-embedded project vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tself-controlled feedback schedules\tyoked feedback schedules": {
+  "label": "self-controlled feedback schedule vs yoked feedback schedule",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tself-determined integration\tmandatory integration": {
+  "label": "self-determined integration vs mandatory integration",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tself-paced, optional participation\tscheduled sessions": {
+  "label": "self-paced optional participation vs scheduled participation",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tself-planned projects\tprojects not self-planned": {
+  "label": "self-planned projects vs non-self-planned projects",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tsense of agency in learning\tnot stated": {
+  "label": "sense of agency in learning vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tsocial conditions satisfying autonomy, competence, and relatedness needs\tsocial conditions thwarting those needs": {
+  "label": "need-supportive social conditions vs need-thwarting social conditions",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tsocial conditions that facilitate self-regulation\tsocial conditions that forestall self-regulation": {
+  "label": "self-regulation-facilitating social conditions vs self-regulation-forestalling conditions",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstructured student ownership of program elements\tformal coursework without structured student ownership": {
+  "label": "structured student ownership vs formal coursework without ownership",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent choice\tother options": {
+  "label": "student choice vs other options",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent choice of music and choreography\tordinary dance-class conditions without this choice": {
+  "label": "student choice of music and choreography vs ordinary dance class",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent generates the research question\tquestion not generated by the student": {
+  "label": "student-generated research question vs non-student-generated question",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent-chosen final projects\tno comparison stated": {
+  "label": "student-chosen final project vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent-chosen final projects\tnot stated": {
+  "label": "student-chosen final project vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent-designed autonomous project lab\tnot stated": {
+  "label": "student-designed autonomous project lab vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent-designed outreach project\tother courses": {
+  "label": "student-designed outreach project vs other courses",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent-directed synchronization of two models\tinstructors' advice against synchronization": {
+  "label": "student-directed model synchronization vs instructor-directed non-synchronization",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent-led projects with student interactions during topic choice\tnot stated": {
+  "label": "student-led project with student topic-choice interaction vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudents choose the outreach topic and format\ttraditional fixed-format outreach": {
+  "label": "student choice of outreach topic and format vs fixed-format outreach",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudents develop their own experimental setup and choose the physics topic\tnot stated": {
+  "label": "student-developed experimental setup and topic choice vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tteacher participant-driven professional development\tnot stated": {
+  "label": "participant-driven professional development vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tteacher-directed instruction\tchild-centered instruction": {
+  "label": "child-centered instruction vs teacher-directed instruction",
+  "treatment_is_a": false
+ },
+ "autonomy-support\tteacher-driven professional development with participant-chosen goals\tfirst inquiry-survey administration": {
+  "label": "professional development with participant-chosen goals vs inquiry-survey administration",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tteacher-driven professional development with self-chosen goals\tnot stated": {
+  "label": "professional development with self-chosen goals vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tuse independently\tuse under clinical supervision": {
+  "label": "independent use vs clinically supervised use",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tviewer control\tdirector control": {
+  "label": "viewer control vs director control",
+  "treatment_is_a": true
+ },
+ "case-comparison\tB2 contrast-based instruction\tB3 instruction": {
+  "label": "contrast-based instruction vs non-contrast instruction",
+  "treatment_is_a": true
+ },
+ "case-comparison\tB3 instruction\tB2 contrast-based instruction": {
+  "label": "contrast-based instruction vs non-contrast instruction",
+  "treatment_is_a": false
+ },
+ "case-comparison\tContrast between dependent and independent pronouns based on pupils’ pre-understanding\tSystematic structure using tables with personal and possessive pronouns": {
+  "label": "contrast based on pupils’ pre-understanding vs systematic pronoun tables",
+  "treatment_is_a": true
+ },
+ "case-comparison\tSuperflu group's cooperation-focused interpretation of H1N1\tFlucorp Inc. group's militant criticism of pharmaceutical companies": {
+  "label": "cooperation-focused interpretation vs militant criticism",
+  "treatment_is_a": true
+ },
+ "case-comparison\tT4’s intervention, with balanced cognitive and social focus and more diagnosing\tT2’s intervention, focused mainly on cognitive activities and with less diagnosing": {
+  "label": "balanced cognitive-social intervention with more diagnosing vs mainly cognitive intervention with less diagnosing",
+  "treatment_is_a": true
+ },
+ "case-comparison\talternative MWP solutions\tconventional MWP solutions": {
+  "label": "alternative MWP solutions vs conventional MWP solutions",
+  "treatment_is_a": true
+ },
+ "case-comparison\tanalogical learning by comparing cases\tno case study": {
+  "label": "analogical case comparison vs no case study",
+  "treatment_is_a": true
+ },
+ "case-comparison\tanalysis of contrasting discussion cases\tpre-instruction baseline": {
+  "label": "contrasting-case instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "case-comparison\tanalysis of transcript-based contrasting cases\tpre-instruction noticing": {
+  "label": "transcript-based contrasting-case instruction vs pre-instruction noticing",
+  "treatment_is_a": true
+ },
+ "case-comparison\tbalanced local and global cases\tU.S.-focused cases": {
+  "label": "balanced local-global cases vs U.S.-focused cases",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcase comparison\tcomparison condition not described": {
+  "label": "case comparison vs undescribed comparison condition",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcase comparison\tunspecified comparison condition": {
+  "label": "case comparison vs unspecified comparison condition",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcase comparison learning\tbeliefs before learning": {
+  "label": "case-comparison learning vs pre-learning beliefs",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcase comparison with provided key features\tcase comparison without provided key features": {
+  "label": "case comparison with provided key features vs case comparison without provided key features",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcase comparisons with perceptual content\tcase comparisons with other content": {
+  "label": "case comparisons with perceptual content vs case comparisons with other content",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcase-comparison activities\tother case-study formats, traditional instruction, or control": {
+  "label": "case-comparison activities vs other case-study formats or control",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcase-comparison activities\tsequential, single-case, nonanalogous case study, traditional instruction, or control": {
+  "label": "case-comparison activities vs sequential or single-case instruction or control",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcompare and contrast alternative solution methods\treflect on the same solution methods one at a time": {
+  "label": "comparing alternative solution methods vs considering methods one at a time",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcompare and contrast pairs of worked examples\tread worked examples with provided explanations": {
+  "label": "comparing pairs of worked examples vs reading worked examples with explanations",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcompare two cases together\tstudy the two cases separately": {
+  "label": "studying two cases together vs studying them separately",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcomparing cases while finding similarities\tcase comparison without an emphasis on finding similarities": {
+  "label": "case comparison emphasizing similarities vs case comparison without that emphasis",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcomparing correct and incorrect examples\tcomparing correct examples only": {
+  "label": "comparing correct and incorrect examples vs comparing correct examples only",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcomparing original writing with model paragraph feedback\toriginal writing before model comparison": {
+  "label": "comparing original writing with a model and feedback vs original writing before model comparison",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcompletely student-led Dialog E\tDialog C with extensive teacher eliciting of student ideas": {
+  "label": "student-led dialogue vs teacher-led elicitation",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcompleting a think sheet\tsolely reading the misconceptions and correct information": {
+  "label": "think-sheet completion vs reading misconceptions and correct information only",
+  "treatment_is_a": true
+ },
+ "case-comparison\tconsistently contingent mothers\tinconsistently contingent mothers": {
+  "label": "consistently contingent mothers vs inconsistently contingent mothers",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasted addition and multiplication examples\tsequential addition then multiplication examples": {
+  "label": "contrasting addition and multiplication examples vs sequential presentation",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasted addition and multiplication examples with comparison prompts\tsequential addition then multiplication examples": {
+  "label": "contrasted examples with comparison prompts vs sequential presentation",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasted comparisons\tsequential presentation": {
+  "label": "contrasted comparisons vs sequential presentation",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting cases\tno contrasting cases": {
+  "label": "contrasting cases vs no contrasting cases",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting cases during problem solving\tno contrasting cases during problem solving": {
+  "label": "contrasting cases during problem solving vs no contrasting cases during problem solving",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting correct and erroneous examples\tcorrect examples, erroneous examples, or practice problems": {
+  "label": "contrasting correct and erroneous examples vs correct examples, erroneous examples, or practice problems",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting erroneous examples\tcorrect examples": {
+  "label": "contrasting erroneous examples vs correct examples",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting erroneous examples\terroneous examples": {
+  "label": "contrasting erroneous examples vs non-contrasted erroneous examples",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting erroneous examples\tproblem solving": {
+  "label": "contrasting erroneous examples vs problem solving",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting evidence-based and pseudoscientific sensory products\tnot stated": {
+  "label": "contrasting evidence-based and pseudoscientific products vs unspecified condition",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting examples\tcorrect examples": {
+  "label": "contrasting examples vs correct examples",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting examples\tcorrect examples, erroneous examples, or practice problems": {
+  "label": "contrasting examples vs correct examples, erroneous examples, or practice problems",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting examples\tcorrect, erroneous, or practice problems (pooled)": {
+  "label": "contrasting examples vs pooled correct, erroneous, or practice problems",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting examples\terroneous examples": {
+  "label": "contrasting examples vs erroneous examples",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting examples\tpractice problems": {
+  "label": "contrasting examples vs practice problems",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting game interpretations of the same event\ttechnical design skills alone": {
+  "label": "contrasting game interpretations vs technical design skills alone",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting single-student and class data sets\tsingle-student or class data considered alone": {
+  "label": "contrasting single-student and class data sets vs considering either data set alone",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasts used in instruction\tlessons without contrasts": {
+  "label": "contrast-based instruction vs instruction without contrasts",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcorrect and incorrect worked examples\tcorrect worked examples only": {
+  "label": "correct and incorrect worked examples vs correct worked examples only",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcorrect and incorrect worked solutions\tcorrect solutions only": {
+  "label": "correct and incorrect worked solutions vs correct solutions only",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcorrect examples\tcontrasting examples": {
+  "label": "correct examples vs contrasting examples",
+  "treatment_is_a": false
+ },
+ "case-comparison\tcorrect examples\tpractice problems": {
+  "label": "correct examples vs practice problems",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcorrect examples (CorrEx)\terroneous examples (ErrEx)": {
+  "label": "correct examples vs erroneous examples",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcorrect solutions only\tcorrect and incorrect worked solutions": {
+  "label": "correct solutions only vs correct and incorrect worked solutions",
+  "treatment_is_a": false
+ },
+ "case-comparison\tcreating contrasting newsgames about current events\tno comparison stated": {
+  "label": "creating contrasting newsgames vs no comparison stated",
+  "treatment_is_a": true
+ },
+ "case-comparison\tdistinguishing variables, knowns, and unknowns in symbolic equations\ttreating symbolic quantities with numeric-problem-solving cues": {
+  "label": "distinguishing variables, knowns, and unknowns vs applying numeric-problem-solving cues",
+  "treatment_is_a": true
+ },
+ "case-comparison\tdynamic frames comparing older and new paradigms\tnot stated": {
+  "label": "dynamic frames comparing older and new paradigms vs unspecified condition",
+  "treatment_is_a": true
+ },
+ "case-comparison\tdynamic model with fx = 10 N\treal video-analysis data": {
+  "label": "dynamic model vs real video-analysis data",
+  "treatment_is_a": true
+ },
+ "case-comparison\terroneous examples\tcontrasting examples": {
+  "label": "erroneous examples vs contrasting examples",
+  "treatment_is_a": false
+ },
+ "case-comparison\terroneous examples\tcorrect examples": {
+  "label": "erroneous examples vs correct examples",
+  "treatment_is_a": true
+ },
+ "case-comparison\terroneous examples\tpractice problems": {
+  "label": "erroneous examples vs practice problems",
+  "treatment_is_a": true
+ },
+ "case-comparison\terroneous examples\tproblem solving": {
+  "label": "erroneous examples vs problem solving",
+  "treatment_is_a": true
+ },
+ "case-comparison\terroneous examples\tsupported problem solving": {
+  "label": "erroneous examples vs supported problem solving",
+  "treatment_is_a": true
+ },
+ "case-comparison\terroneous examples (ErrEx)\tcorrect examples (CorrEx)": {
+  "label": "erroneous examples vs correct examples",
+  "treatment_is_a": true
+ },
+ "case-comparison\texpert example standards\tno expert example standards": {
+  "label": "expert example standards vs no expert example standards",
+  "treatment_is_a": true
+ },
+ "case-comparison\texpert example standards provided\texpert example standards not provided": {
+  "label": "expert example standards provided vs not provided",
+  "treatment_is_a": true
+ },
+ "case-comparison\texpert example standards provided\tno expert example standards": {
+  "label": "expert example standards provided vs no expert example standards",
+  "treatment_is_a": true
+ },
+ "case-comparison\textreme or special cases\tother cases": {
+  "label": "extreme or special cases vs other cases",
+  "treatment_is_a": true
+ },
+ "case-comparison\tfacilitated comparison of Neptune and Saturn tactile models\tfacilitated contrast with the Mercury tactile model": {
+  "label": "comparison of Neptune and Saturn models vs contrast with a Mercury model",
+  "treatment_is_a": true
+ },
+ "case-comparison\tgreater comparison support\tless comparison support": {
+  "label": "greater comparison support vs less comparison support",
+  "treatment_is_a": true
+ },
+ "case-comparison\tinstruction using contrasts\tinstruction without contrasts": {
+  "label": "contrast-based instruction vs instruction without contrasts",
+  "treatment_is_a": true
+ },
+ "case-comparison\tinstruction using contrasts\tlessons without contrasts": {
+  "label": "contrast-based instruction vs instruction without contrasts",
+  "treatment_is_a": true
+ },
+ "case-comparison\tinteractive erroneous examples\ttraditional supported problem solving": {
+  "label": "interactive erroneous examples vs traditional supported problem solving",
+  "treatment_is_a": true
+ },
+ "case-comparison\tinteractive erroneous examples\ttraditional supported problems to solve": {
+  "label": "interactive erroneous examples vs traditional supported problems to solve",
+  "treatment_is_a": true
+ },
+ "case-comparison\tmeasurement-variation lessons\tdifferent assessment scenario": {
+  "label": "measurement-variation lessons vs a different assessment scenario",
+  "treatment_is_a": true
+ },
+ "case-comparison\tmeasuring one student's arm span repeatedly\tmeasuring each student's arm span once": {
+  "label": "repeated measurement of one student vs one measurement of each student",
+  "treatment_is_a": true
+ },
+ "case-comparison\tmore guidance during case comparison\tless guidance during case comparison": {
+  "label": "more guidance during case comparison vs less guidance",
+  "treatment_is_a": true
+ },
+ "case-comparison\tnegative example standards\tno negative example standards": {
+  "label": "negative example standards vs no negative example standards",
+  "treatment_is_a": true
+ },
+ "case-comparison\tnegative example standards provided\tnegative example standards not provided": {
+  "label": "negative example standards provided vs not provided",
+  "treatment_is_a": true
+ },
+ "case-comparison\tone game condition\tother game conditions": {
+  "label": "one game condition vs other game conditions",
+  "treatment_is_a": true
+ },
+ "case-comparison\tpost-instruction after contrasting-cases analysis\tpre-instruction": {
+  "label": "post-instruction after contrasting-case analysis vs pre-instruction",
+  "treatment_is_a": true
+ },
+ "case-comparison\tpost-instruction contrasting-case activity\tpre-instruction": {
+  "label": "post-instruction contrasting-case activity vs pre-instruction",
+  "treatment_is_a": true
+ },
+ "case-comparison\tpost-instruction contrasting-cases activity\tpre-instruction": {
+  "label": "post-instruction contrasting-case activity vs pre-instruction",
+  "treatment_is_a": true
+ },
+ "case-comparison\tprinciples presented after case comparisons\tprinciples presented at another time or not after the comparisons": {
+  "label": "principles presented after case comparisons vs presented at another time or not after comparisons",
+  "treatment_is_a": true
+ },
+ "case-comparison\tproblem solving with contrasting cases before instruction\tproblem solving without contrasting cases before instruction": {
+  "label": "problem solving with contrasting cases before instruction vs problem solving without contrasting cases before instruction",
+  "treatment_is_a": true
+ },
+ "case-comparison\tproblem-solving material with contrasting cases\tproblem-solving material without contrasting cases": {
+  "label": "problem-solving material with contrasting cases vs material without contrasting cases",
+  "treatment_is_a": true
+ },
+ "case-comparison\trevised textbook with correct and incorrect example problems and prompts to explain\treformed textbook": {
+  "label": "textbook with correct and incorrect examples plus explanation prompts vs reformed textbook",
+  "treatment_is_a": true
+ },
+ "case-comparison\tself-generated, vicarious, or no errors\tthe other intervention conditions": {
+  "label": "self-generated, vicarious, or no-error conditions vs other intervention conditions",
+  "treatment_is_a": true
+ },
+ "case-comparison\tsingle student measured repeatedly\teach student measured once": {
+  "label": "repeated measurement of one student vs one measurement of each student",
+  "treatment_is_a": true
+ },
+ "case-comparison\tsingle student measured repeatedly\teach student's arm span measured once": {
+  "label": "repeated measurement of one student vs one measurement of each student",
+  "treatment_is_a": true
+ },
+ "case-comparison\tsingle-type Con-ErrEx\tmerged CorrEx and ErrEx": {
+  "label": "single-type Con-ErrEx vs merged CorrEx and ErrEx",
+  "treatment_is_a": true
+ },
+ "case-comparison\tsymbolic problem solving\tnumeric problem solving": {
+  "label": "symbolic problem solving vs numeric problem solving",
+  "treatment_is_a": true
+ },
+ "case-comparison\tteacher modeling with contrasting cases\tinitial authority bias and prompt paralysis": {
+  "label": "teacher modeling with contrasting cases vs authority bias and prompt paralysis",
+  "treatment_is_a": true
+ },
+ "case-comparison\tvariation observed in the measurement lessons\tvariation in a different assessment context": {
+  "label": "variation observed in measurement lessons vs variation in a different assessment context",
+  "treatment_is_a": true
+ },
+ "case-comparison\tverbal aggression scenarios\trelational aggression scenarios": {
+  "label": "verbal aggression scenarios vs relational aggression scenarios",
+  "treatment_is_a": true
+ },
+ "debriefing\tAI feedback with utterance-level reflection\tno feedback with session-level reflection": {
+  "label": "AI feedback with utterance-level reflection vs no feedback with session-level reflection",
+  "treatment_is_a": true
+ },
+ "debriefing\tBorton-structured reflection integrated into morning reports\tobservation and conventional morning reports": {
+  "label": "Borton-structured reflection integrated into morning reports vs observation and conventional morning reports",
+  "treatment_is_a": true
+ },
+ "debriefing\tChatGPT-4o-generated debriefing design\tNRP® debriefing design": {
+  "label": "ChatGPT-4o-generated debriefing design vs NRP debriefing design",
+  "treatment_is_a": true
+ },
+ "debriefing\tDebriefing for Meaningful Learning\tGather–Analyze–Summarize debriefing": {
+  "label": "Debriefing for Meaningful Learning vs Gather–Analyze–Summarize debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tDebriefing for Meaningful Learning (DML)\tGather–Analyze–Summarize (GAS) debriefing": {
+  "label": "Debriefing for Meaningful Learning vs Gather–Analyze–Summarize debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tFocus–Action–Reflection use of analogy\tnot stated": {
+  "label": "Focus–Action–Reflection use of analogy vs no stated comparison",
+  "treatment_is_a": true
+ },
+ "debriefing\tGibbs reflective-cycle humanistic care training\tconventional humanistic care training": {
+  "label": "Gibbs reflective-cycle humanistic care training vs conventional humanistic care training",
+  "treatment_is_a": true
+ },
+ "debriefing\tGibbs’ reflective-cycle humanistic care workshop with structured reflection\tconventional lectures and case discussions": {
+  "label": "Gibbs reflective-cycle humanistic care workshop with structured reflection vs conventional lectures and case discussions",
+  "treatment_is_a": true
+ },
+ "debriefing\tIVR followed by individualized debriefing\tIVR without debriefing": {
+  "label": "Individualized debriefing after IVR vs no debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tIVR instruction with individual debriefing\tIVR instruction without debriefing": {
+  "label": "Individualized debriefing after IVR vs no debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tNo-feedback utterance-level reflection\tNo-feedback session-level reflection": {
+  "label": "Utterance-level reflection vs session-level reflection",
+  "treatment_is_a": true
+ },
+ "debriefing\tReflective phase with data visualizations\tControl cohort without the intervention": {
+  "label": "Visualization-supported reflective phase vs no reflective intervention",
+  "treatment_is_a": true
+ },
+ "debriefing\tReflective phase with data visualizations of generated performance data\tNo reflective phase": {
+  "label": "Visualization-supported reflective phase vs no reflective phase",
+  "treatment_is_a": true
+ },
+ "debriefing\tReflective phase with visualizations of trial-1 data\tNo Reflective phase": {
+  "label": "Visualization-supported reflective phase vs no reflective phase",
+  "treatment_is_a": true
+ },
+ "debriefing\tSST-stimulating activity books with weekly reflections\tno comparison condition reported": {
+  "label": "SST-stimulating activity books with weekly reflections vs no comparison condition reported",
+  "treatment_is_a": true
+ },
+ "debriefing\tVPs with role modelling, varied cases, and structured what-if discussions\tpre-assessment before the intervention": {
+  "label": "Role modelling, varied cases, and structured what-if discussions vs pre-assessment before the intervention",
+  "treatment_is_a": true
+ },
+ "debriefing\tVR training with guided reflection\tVR-group pre-test": {
+  "label": "VR training with guided reflection vs VR-group pre-test",
+  "treatment_is_a": true
+ },
+ "debriefing\tVR training with post-training reflection and implementation planning\tno stated comparison": {
+  "label": "VR training with post-training reflection and implementation planning vs no stated comparison",
+  "treatment_is_a": true
+ },
+ "debriefing\tco-debriefing after SIMBIE\tpre-co-debriefing SIMBIE performance": {
+  "label": "Co-debriefing after SIMBIE vs pre-co-debriefing SIMBIE performance",
+  "treatment_is_a": true
+ },
+ "debriefing\tcollegial debriefing involving deficit narratives\tnot stated": {
+  "label": "Collegial debriefing involving deficit narratives vs no stated comparison",
+  "treatment_is_a": true
+ },
+ "debriefing\tcompleted the follow-up homework reflection\tdid not complete the follow-up homework reflection": {
+  "label": "Completed follow-up homework reflection vs did not complete follow-up homework reflection",
+  "treatment_is_a": true
+ },
+ "debriefing\tcriterion-based reflection on ChatGPT answers\tpre-reflection questionnaire": {
+  "label": "Criterion-based reflection on ChatGPT answers vs pre-reflection questionnaire",
+  "treatment_is_a": true
+ },
+ "debriefing\tcultural-awareness online workshop with scenario analysis and reflection\tpre-workshop baseline": {
+  "label": "Cultural-awareness online workshop with scenario analysis and reflection vs pre-workshop baseline",
+  "treatment_is_a": true
+ },
+ "debriefing\tdirect reflection prompts\tgeneric reflection prompts": {
+  "label": "Direct reflection prompts vs generic reflection prompts",
+  "treatment_is_a": true
+ },
+ "debriefing\texplicit post-tutorial debriefing and a key tutorial question answered aloud in unison\tprevious post-tutorial clicker sequence without these changes": {
+  "label": "Explicit post-tutorial debriefing with an aloud-answered key question vs previous post-tutorial clicker sequence",
+  "treatment_is_a": true
+ },
+ "debriefing\tfour online professionalism workshops with scenario analysis and reflection\tno professionalism education": {
+  "label": "Professionalism workshops with scenario analysis and reflection vs no professionalism education",
+  "treatment_is_a": true
+ },
+ "debriefing\tindividual debriefing after IVR challenge\tno debriefing": {
+  "label": "Individual debriefing after IVR vs no debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tindividual debriefing after IVR challenges\tno debriefing; 5-min break": {
+  "label": "Individual debriefing after IVR vs no debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tindividual debriefing after IVR experience\tno debriefing; 5-minute break": {
+  "label": "Individual debriefing after IVR vs no debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tindividual debriefing after the first IVR experience\tno debriefing session; 5-min break": {
+  "label": "Individual debriefing after the first IVR experience vs no debriefing session",
+  "treatment_is_a": true
+ },
+ "debriefing\tmodelling results presented and discussed\tstudents' understanding before the session": {
+  "label": "Presented and discussed modelling results vs students' understanding before the session",
+  "treatment_is_a": true
+ },
+ "debriefing\tmore time for structured debriefing linking TTX data to actionable outputs\tlimited debriefing time": {
+  "label": "More time for structured debriefing linking TTX data to actionable outputs vs limited debriefing time",
+  "treatment_is_a": true
+ },
+ "debriefing\tno feedback with utterance-level reflection\tno feedback with session-level reflection": {
+  "label": "Utterance-level reflection vs session-level reflection",
+  "treatment_is_a": true
+ },
+ "debriefing\tpost-game debriefing with reflective discussions\tparticipation in the wargame without reflective unpacking": {
+  "label": "Post-game reflective debriefing vs participation without reflective unpacking",
+  "treatment_is_a": true
+ },
+ "debriefing\tpost-round debrief and justification by a pediatrician moderator\tno post-round debrief": {
+  "label": "Post-round debrief and justification by a pediatrician moderator vs no post-round debrief",
+  "treatment_is_a": true
+ },
+ "debriefing\tpost-wargaming reflective debriefing\tparticipation in the wargame alone": {
+  "label": "Post-wargaming reflective debriefing vs participation in the wargame alone",
+  "treatment_is_a": true
+ },
+ "debriefing\tpost-wargaming reflective debriefing\tparticipation in the wargame without reflective unpacking": {
+  "label": "Post-wargaming reflective debriefing vs participation without reflective unpacking",
+  "treatment_is_a": true
+ },
+ "debriefing\traising-concerns online workshop with scenario analysis and reflection\tpre-workshop baseline": {
+  "label": "Raising-concerns online workshop with scenario analysis and reflection vs pre-workshop baseline",
+  "treatment_is_a": true
+ },
+ "debriefing\treflection on AI prediction failure\tnot stated": {
+  "label": "Reflection on AI prediction failure vs no stated comparison",
+  "treatment_is_a": true
+ },
+ "debriefing\treflection on interactions during co-design\tnot stated; no comparison condition": {
+  "label": "Reflection on interactions during co-design vs no comparison condition",
+  "treatment_is_a": true
+ },
+ "debriefing\treflection phases\tcomparison condition": {
+  "label": "Reflection phases vs comparison condition",
+  "treatment_is_a": true
+ },
+ "debriefing\treflective discussion following online situation-based simulations\tpre-training baseline": {
+  "label": "Situation-based simulations with reflective discussion vs pre-training baseline",
+  "treatment_is_a": true
+ },
+ "debriefing\treflective mediation activity\tstandard teaching without the practical and reflective activity": {
+  "label": "Reflective mediation activity vs standard teaching without the practical and reflective activity",
+  "treatment_is_a": true
+ },
+ "debriefing\treflective mediation activity with collaborative case analysis and shared reflection\tpre-intervention baseline": {
+  "label": "Reflective mediation activity with collaborative case analysis and shared reflection vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "debriefing\tregular debriefing\tnon-regular or no debriefing": {
+  "label": "Regular debriefing vs non-regular or no debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tscenario-based simulation with structured debriefing\ttraditional teaching": {
+  "label": "Scenario-based simulation with structured debriefing vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "debriefing\tscenario-based simulation with structured debriefing\ttraditional teaching with independent practice and reactive feedback": {
+  "label": "Scenario-based simulation with structured debriefing vs traditional teaching with independent practice and reactive feedback",
+  "treatment_is_a": true
+ },
+ "debriefing\tscenario-based simulation with structured debriefing\ttraditional teaching without structured scenario simulation or formal debriefing": {
+  "label": "Scenario-based simulation with structured debriefing vs traditional teaching without structured scenario simulation or formal debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tself-care online workshop with scenario analysis and reflection\tpre-workshop baseline": {
+  "label": "Self-care online workshop with scenario analysis and reflection vs pre-workshop baseline",
+  "treatment_is_a": true
+ },
+ "debriefing\tservice-learning with guided reflection\tno service-learning": {
+  "label": "Service-learning with guided reflection vs no service-learning",
+  "treatment_is_a": true
+ },
+ "debriefing\tsituation-based simulations with structured reflective discussion\tbaseline before training": {
+  "label": "Situation-based simulations with structured reflective discussion vs baseline before training",
+  "treatment_is_a": true
+ },
+ "debriefing\tstrengthened critical reflection content\texisting critical reflection content": {
+  "label": "Strengthened critical reflection content vs existing critical reflection content",
+  "treatment_is_a": true
+ },
+ "debriefing\tstructured reflection on analogy limits\tnot stated": {
+  "label": "Structured reflection on analogy limits vs no stated comparison",
+  "treatment_is_a": true
+ },
+ "debriefing\tvideo-assisted debriefing\tpostscenario oral debriefing": {
+  "label": "Video-assisted debriefing vs postscenario oral debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tvideo-assisted debriefing\ttraditional oral debriefing": {
+  "label": "Video-assisted debriefing vs traditional oral debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tvideo-assisted debriefing\ttraditional verbal debriefing": {
+  "label": "Video-assisted debriefing vs traditional verbal debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tvideo-assisted debriefing after viewing recorded intervention\ttraditional verbal debriefing after the intervention": {
+  "label": "Video-assisted debriefing after viewing recorded intervention vs traditional verbal debriefing after the intervention",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tDT-CSFT ordering of instruction categories\tDEITA ordering of instructions": {
+  "label": "DT-CSFT ordering of instruction categories vs DEITA ordering of instructions",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tPS-only condition\tErrEx, ErrEx/PS, and PS/ErrEx conditions": {
+  "label": "Error-based/example–problem sequences vs problem-solving only",
+  "treatment_is_a": false
+ },
+ "example-problem-sequencing\tRandom problem selection\tall other problem-selection strategies": {
+  "label": "Random problem selection vs nonrandom problem-selection strategies",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tVR-first, then mannequin\tMannequin-first, then VR": {
+  "label": "VR first, then mannequin vs mannequin first, then VR",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\talternative grouping and presentation of arithmetic combinations\teffective-instruction intervention without alternative grouping": {
+  "label": "Alternative grouping and presentation of arithmetic combinations vs effective instruction without alternative grouping",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tbasic emotions before complex emotions\tcomplex emotions without basic emotions as a prerequisite": {
+  "label": "Basic emotions before complex emotions vs complex emotions without basic-emotion prerequisite",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tbasketball problems first\tschool problems first": {
+  "label": "Basketball problems first vs school problems first",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tconceptual and quantitative isomorphic problems back to back\tcorresponding conceptual problem only": {
+  "label": "Conceptual and quantitative isomorphic problems back to back vs conceptual problem only",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tconceptual and quantitative questions back to back\tquantitative question only": {
+  "label": "Conceptual and quantitative questions back to back vs quantitative question only",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\teasier box-moving task before a more complex task\tmore complex log-moving task": {
+  "label": "Simpler tasks before more complex tasks vs more complex tasks first",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\texample-first presentation\tproblem-first presentation": {
+  "label": "Example first vs problem first",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\texample-first presentation\tsimultaneous presentation": {
+  "label": "Example first vs simultaneous example and problem presentation",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\texample/problem-format manipulation\tthe other format conditions, omnibus comparison": {
+  "label": "Example/problem-format manipulation vs other format conditions",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\texamples only\texample–problem pairs": {
+  "label": "Examples only vs example–problem pairs",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\texamples only\tproblem solving and problem-example pairs": {
+  "label": "Examples only vs problem solving and problem–example pairs",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\texamples only\tproblems only": {
+  "label": "Examples only vs problems only",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\texample–problem pairs\tproblem solving and problem-example pairs": {
+  "label": "Example–problem pairs vs problem solving and problem–example pairs",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\texample–problem pairs\tproblems only": {
+  "label": "Example–problem pairs vs problems only",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\texample–problem–example–problem\tproblem–example–problem–example": {
+  "label": "Example–problem–example–problem vs problem–example–problem–example",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tfemale students receiving the formatted version first, followed by the unformatted version\ttheir pretest performance": {
+  "label": "Formatted version first vs pretest performance",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tmachine-learning-determined question sequencing\tnot specified in the abstract": {
+  "label": "Machine-learning-determined question sequencing vs unspecified sequencing",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tproblem–example ordering\tproblem solving only": {
+  "label": "Problem–example ordering vs problem solving only",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tproblem–example pairs\tproblems only": {
+  "label": "Example–problem pairs vs problems only",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\trule-example-incomplete-example sequence\tunspecified alternative sequence": {
+  "label": "Rule–example–incomplete-example sequence vs unspecified alternative sequence",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tsequence with an on-ramp module and Example 2 practice module\toriginal tutorial sequence": {
+  "label": "On-ramp module plus Example 2 practice module vs original tutorial sequence",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tsimpler tasks before complex tasks\tcomplex tasks earlier": {
+  "label": "Simpler tasks before complex tasks vs complex tasks earlier",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tsimpler-to-more-difficult training-data sequence\tnot stated": {
+  "label": "Simpler-to-more-difficult training-data sequence vs unspecified sequence",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tsolve a quantitative problem before the qualitative problem\tsolve only the qualitative problem": {
+  "label": "Quantitative problem before qualitative problem vs qualitative problem only",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tsolve both conceptual and quantitative problems in a pair\tsolve only the conceptual problem": {
+  "label": "Conceptual and quantitative problems paired vs conceptual problem only",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tsolve conceptual and quantitative isomorphic problems back to back\tsolve only one problem in the pair": {
+  "label": "Conceptual and quantitative isomorphic problems back to back vs one problem only",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\ttasks sequenced from simplest to most complex\tless structured or usual task sequencing": {
+  "label": "Tasks sequenced from simplest to most complex vs less structured or usual sequencing",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\ttheoretical teaching first, then practical teaching\tpractical teaching first, then theoretical teaching": {
+  "label": "Theoretical teaching first, then practical teaching vs practical teaching first, then theoretical teaching",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tworked example instruction followed by paired practice\timmediate post-test": {
+  "label": "Worked example followed by paired practice vs immediate post-test",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tworked example paired with a similar practice problem\tpre-test before the intervention": {
+  "label": "Worked example paired with similar practice problem vs pretest",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tworked example–practice problem pairs\tpre-test before intervention": {
+  "label": "Worked example–practice problem pairs vs pretest",
+  "treatment_is_a": true
  }
 }

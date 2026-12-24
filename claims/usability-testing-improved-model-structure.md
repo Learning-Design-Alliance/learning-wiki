@@ -9,6 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: lee-2017
     resource: "https://doi.org/10.1007/s11423-016-9502-1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q1`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Feedback from the first model usability test led to dividing course level and lesson level design and adding a formative evaluation step at the center of the model; the second test led to rapid prototyping at both levels and a clearer description of the process. [→ Lee 2017](#lee-2017)

@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 1997
+recheck_by: 2000
 sources:
   - id: flowers-1997
     resource: "https://eric.ed.gov/?id=ED410300"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 1997 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1997 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2000**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` The NCDIF false-alarm rate was .04 to .07 (nominal .05) in most conditions and rose to .09 to .14 when four of the 20 items carried large bias (a .25 shift in difficulty). [→ Flowers 1997](#flowers-1997)

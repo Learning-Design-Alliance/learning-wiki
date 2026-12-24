@@ -51,3 +51,4 @@ Nonparametric Sum of Ranks (Mann–Whitney) test on final grades converted to fi
 - [Students taught Elementary Algebra with e-books showed significantly higher mathematical critical thinking gains than students taught with conventional textbooks](ebooks-higher-critical-thinking-gain-than-textbooks.md) — related
 - [Computational concepts (sequences, loops, conditionals, parallel execution, events, robot programming) improved significantly versus control](mbot-computational-concepts-improve.md) — related
 - [Students in a constructively aligned management information systems course rated their course experience higher than the previous, traditionally taught cohort on 14 of 16 questionnaire items](constructive-alignment-improves-course-experience-mis.md) — related
+- [Coached interns received higher overall consultation grades than controls (median B+ vs B−/C+)](coached-interns-higher-consultation-grades.md) — related

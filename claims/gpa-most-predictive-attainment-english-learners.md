@@ -10,11 +10,11 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-10-13
+source_checked: 2026-12-24
 sources:
   - id: allensworth-2025
-    resource: "https://edworkingpapers.com/ai25-1241"
-    title: "Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J. (2025). Identifying Indicators to Support Educational Attainment for Different Groups of English Learners in High School. (Working Paper). Providence, RI: Annenberg EdExchange. https://edworkingpapers.com/ai25-1241"
+    resource: "https://doi.org/10.26300/yf35-e829"
+    title: "Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J. (2025). Identifying Indicators to Support Educational Attainment for Different Groups of English Learners in High School. (Working Paper). Providence, RI: Annenberg EdExchange. https://edworkingpapers.com/ai25-1241. [doi:10.26300/yf35-e829](https://doi.org/10.26300/yf35-e829)"
     author: "Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J."
     q: 2
     i: "?"
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-10-13 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -37,13 +37,13 @@ sources:
 
 ### Allensworth 2025
 
-Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J. (2025). Identifying Indicators to Support Educational Attainment for Different Groups of English Learners in High School. (Working Paper). Providence, RI: Annenberg EdExchange. https://edworkingpapers.com/ai25-1241
+Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J. (2025). Identifying Indicators to Support Educational Attainment for Different Groups of English Learners in High School. (Working Paper). Providence, RI: Annenberg EdExchange. https://edworkingpapers.com/ai25-1241. [doi:10.26300/yf35-e829](https://doi.org/10.26300/yf35-e829)
 
 `q2 · i?` · `associational · r2`
 
-Logistic regression analyses of administrative records and National Student Clearinghouse data for 185,441 CPS first-time ninth graders, about 67,600 of them former or active English Learners, compared McFadden pseudo-R2 across models to identify the best predictors. The study reports that "GPAs were the most predictive" of all three attainment outcomes, followed by attendance and course failures. Its table of ninth grade indicators shows an exception: for long-term English Learners with an IEP, attendance had a higher pseudo-R2 than GPA for college enrollment (0.068 against 0.033) and degree completion (0.067 against 0.059).
+Logistic regression analyses of administrative records and National Student Clearinghouse data for 185,441 CPS first-time ninth graders, about 67,600 of them former or active English Learners, compared McFadden pseudo-R2 across models to identify the best predictors. The study reports that GPAs had the strongest relationships with all three attainment outcomes, and that attendance and course failures also tended to be strongly related to high school graduation. Its table of ninth grade indicators shows an exception: for long-term English Learners with an IEP, attendance had a higher pseudo-R2 than GPA for college enrollment (0.068 against 0.033) and degree completion (0.067 against 0.059).
 
-> "GPAs were the most predictive of high school graduation, college enrollment, and degree completion for all English Learner groups, followed by attendance and course failure rates."
+> "Across all three attainment outcomes, students’ GPAs have the strongest relationships with later educational attainment compared to the other potential indicators."
 
 <!-- merged 2026-10-13 from gpa-most-predictive-indicator-el-groups: that page's entry for this study, which differed from the one above, kept verbatim.
 ### Allensworth 2025
@@ -54,7 +54,7 @@ Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J. (2025). Predictive po
 
 Logistic regression analysis of 185,441 CPS first-time ninth graders (fall 2008–2017), comparing McFadden pseudo-R2 across models fit separately for each EL subgroup. The study finds "GPAs were the most predictive of high school graduation, college enrollment, and degree completion."
 
-> "GPAs were the most predictive of high school graduation, college enrollment, and degree completion for all English Learner groups, followed by attendance and course failure rates."
+> "Across all three attainment outcomes, students’ GPAs have the strongest relationships with later educational attainment compared to the other potential indicators."
 -->
 
 <!-- merged duplicate entry 2026-10-15: the Consortium report and the Annenberg working paper are two versions of one Allensworth et al. (2025) study of the same 185,441 ninth graders; that entry, verbatim, with its subclaim:

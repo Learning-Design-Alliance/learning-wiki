@@ -62,6 +62,7 @@ The article's three practical implications for AI-supported writing instruction.
 - [Guidance strategies for responsible, critical, and AI-literate student use of writing chatbots](responsible-ai-literacy-chatbot-strategies.md)
 - [Embed a four-week information ethics module with structured dilemma discussion, authorship practice, and privacy content into existing university courses](four-week-information-ethics-module-strategy.md)
 - [Teach prompt literacy and critical reflection for academic writing with chatbots](teach-prompt-literacy-and-critical-reflection-with-clear-ai-rules-for-academic-writing.md)
+- [Embed adaptive NLP-based writing feedback with social comparison nudging in common writing environments to train metacognitive skills at scale](embed-nlp-writing-feedback-nudge-common-environments.md)
 
 ## Examples
 -

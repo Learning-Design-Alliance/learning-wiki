@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-24
 sources:
   - id: cekiso-2012
     resource: "https://doi.org/10.4102/rw.v3i1.23"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Self-reported post-test use of some strategies was significantly higher in the experimental group, with small to large effect sizes; other strategies did not differ. [→ Cekiso 2012](#cekiso-2012)

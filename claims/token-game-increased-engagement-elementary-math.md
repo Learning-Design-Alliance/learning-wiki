@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: eckert-m-2023
     resource: "https://doi.org/10.3389/fpsyg.2023.1077406"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 > **Design limits** · Eckert M 2023: groups were assigned but students were analysed as independent · Eckert M 2023 (2): groups were assigned but students were analysed as independent · Eckert M 2023 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims

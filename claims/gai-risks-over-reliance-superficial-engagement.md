@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, which the authors read as risks of over-reliance and superficial engagement"
-description: "Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, which the authors read as risks of over-reliance and superficial engagement"
+title: "Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, and the authors warn that overreliance may impede deeper analytical thinking"
+description: "Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, and the authors warn that overreliance may impede deeper analytical thinking"
 id: gai-risks-over-reliance-superficial-engagement
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: gohar-rahman-2025
     resource: "https://doi.org/10.53761/srkt0510"
@@ -21,14 +22,14 @@ sources:
     rigour: "?"
 ---
 
-# Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, which the authors read as risks of over-reliance and superficial engagement
+# Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, and the authors warn that overreliance may impede deeper analytical thinking
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q1` · n=100
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Students described inaccurate or outdated AI output, trouble understanding how the tool works, and biased or oversimplified answers, which the authors read as risks of over-reliance and superficial engagement. [→ Gohar Rahman 2025](#gohar-rahman-2025)
+`q1 i?` Students described inaccurate or outdated AI output, trouble understanding how the tool works, and biased or oversimplified answers, and the authors warn that overreliance may impede deeper analytical thinking. [→ Gohar Rahman 2025](#gohar-rahman-2025)
 
 ## Evidence
 
@@ -38,9 +39,9 @@ Gohar Rahman, Eqab Ali A. Almutairi, Mohammad Almutairi, and Badri Abdulhakim Mu
 
 `q1 · i?` · `n=100` · `causal · r?`
 
-Thematic analysis of open-ended survey answers in a study of 100 undergraduates at one Pakistani university; the risks were not measured, and the only cultural-bias example given is one student's observation about Nigerian literature. The authors' summary: 'challenges such as AI "hallucinations" (fabricated outputs), digital literacy gaps, and cultural biases' were reported, which the authors read as underscoring risks of over-reliance and superficial engagement.
+Thematic analysis of open-ended survey answers in a study of 100 undergraduates at one Pakistani university; the risks were not measured, and the only cultural-bias example given is one student's observation about Nigerian literature. The authors group the challenges students reported as reliability and accuracy, ethical concerns such as the loss of human contact, digital literacy, and bias and oversimplification. They suggest that overreliance may impede deeper analytical thinking.
 
-> "However, challenges such as AI "hallucinations" (fabricated outputs), digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement."
+> "while AI text generators offer new opportunities for learning, students face significant challenges related to accuracy, ethical concerns, digital literacy, and bias."
 
 ## Discussion
 Problems in the article itself, found on checking this page against it: Printed statistics look wrong: in Table 3 the ChatGPT group's post-test SDs are 0.12 to 0.18 (pre-test 1.25 to 1.40), and the printed t values (4.10, 3.75, 2.95) do not follow from the printed means and SDs with 50 per group (about 7.6, 7.3 and 5.0). The two qualitative tallies (33 and 72 'of 100') exceed 100, and include the control group, which did not use ChatGPT. The abstract sentences quoted on the claims come from an earlier abstract and are not in the published article.

@@ -52,6 +52,7 @@ The article recommends deploying its encoding-plus-classification approach as an
 - [Use the four-pattern classification of fraction arithmetic performance, obtainable from accuracy data alone, as a diagnostic tool in educational settings](accuracy-only-fraction-arithmetic-diagnostic.md)
 - [Use k-mer gaze patterns to assess a trainee's current stage of expertise during skill training](gaze-pattern-expertise-stage-assessment.md)
 - [Use eye-tracking as a screening method to sample students and target interventions in classrooms](et-classroom-screening-for-interventions.md)
+- [Plan teacher training in device handling and Educational Data Mining before deploying eye tracking in natural educational settings](teacher-training-edm-eye-tracking-deployment.md)
 
 ## Examples
 -

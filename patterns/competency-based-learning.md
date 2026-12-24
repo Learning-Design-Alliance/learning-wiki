@@ -25,7 +25,7 @@ sources:
 # Competency-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 80 claims (32 for, 41 mixed, 7 against) · 110 studies (46 causal, 20 quant-synthesis, 13 associational, 10 review, 8 design, 7 qualitative, 6 theoretical), `q1`–`q4` · 27 of 110 report an effect size · 56 claims rest on one study
+> **Evidence** · 80 claims (32 for, 41 mixed, 7 against) · 110 studies (46 causal, 20 quant-synthesis, 13 associational, 10 review, 8 design, 7 qualitative, 6 theoretical), `q1`–`q4` · 28 of 110 report an effect size · 56 claims rest on one study
 
 ## Description and scope
 
@@ -187,7 +187,7 @@ This pattern is scoped to a course organised around a competency map with criter
 
 - [The ELA placement test was most precise for students whose scores would place them into developmental courses, with precision declining above the 40th percentile](../claims/cmi-ela-test-precision-declines-above-40th-percentile.md) [~W]
 - [Teachers viewed district pacing calendars and standardized assessments as impediments when they pressured rushing through material regardless of mastery](../claims/pacing-calendars-standardized-assessments-impediments.md) [~W]
-- [Self-paced mastery programs (PSI) reduce college course completion, though not by enough to explain their examination advantage](../claims/self-paced-mastery-programs-reduce-college-course-completion.md) [-M]
+- [Self-paced mastery programs (PSI) tend to have lower college course completion than conventional classes, a gap that did not explain their examination advantage in a meta-analysis](../claims/self-paced-mastery-programs-reduce-college-course-completion.md) [-M]
 - [El uso de IA para evaluaciones basadas en competencias no es actualmente la mejor práctica](../claims/ai-assessment-not-best-practice-microcredentials.md) [~W]
 - [Competency-focused internships improved the depth, clarity, and practicality of principal preparation internships compared with hour-accumulation models](../claims/competency-focused-internships-improved-experience.md) [+W]
 - [The age-graded system was built on an assumption of uniform progress that a substantial number of students never met, creating organizational deviants and stigma](../claims/age-graded-system-uniform-progress-assumption.md) [+W]

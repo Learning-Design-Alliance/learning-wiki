@@ -48,6 +48,7 @@ The article recommends the flipped classroom as an overload-limiting format: "Co
 - [Flipped Learning](flipped-learning.md)
 - [Embed an endeavour-based gamification layer on the VLE to raise timely engagement with pre-lecture activities in flipped courses](endeavour-based-vle-gamification-strategy.md)
 - [Use Camtasia Studio to produce pre-class interactive videos that free class time for active learning](camtasia-pre-class-videos-strategy.md)
+- [Flipped climate change class design: pre-class videos and materials plus in-class student-centered problem-solving activities](flipped-climate-change-class-design-strategy.md)
 
 ## Examples
 -

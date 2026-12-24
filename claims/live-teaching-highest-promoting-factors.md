@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: tolonen-m-2024
     resource: "https://doi.org/10.1186/s12909-024-05864-7"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` 97.2% of Live-group students reported high concentration versus 54.7% (Live-stream), 73.6% (Vodcast) and 45.6% (Podcast), P < 0.01. [→ Tolonen M 2024](#tolonen-m-2024)

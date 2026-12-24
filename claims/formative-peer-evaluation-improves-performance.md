@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: mentzer-2017
     resource: "https://eric.ed.gov/?id=EJ1164703"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2` · `i1` small
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i1` Students in the formative peer evaluation semester scored higher on the final project planning component than students in the previous year's semester, after controlling for SAT scores (partial η2 = .050, p < .001). [→ Mentzer 2017](#mentzer-2017)

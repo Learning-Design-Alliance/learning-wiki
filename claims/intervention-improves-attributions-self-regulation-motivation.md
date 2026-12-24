@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: meshesha-yeshitla-meaza-2026
     resource: "https://doi.org/10.1186/s40359-026-04357-0"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1` · `i2` medium
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i2` Participants showed significant pre-post changes on self-report scales in the intended direction across most psychological variables (effort attributions rose while ability, luck and task-difficulty attributions fell; self-regulation and most motivation components rose), with effect sizes ranging from medium to large (Cohen's d = 0.41 to 1.10), and only task intrinsic value unchanged. [→ Meshesha Yeshitla Meaza 2026](#meshesha-yeshitla-meaza-2026)

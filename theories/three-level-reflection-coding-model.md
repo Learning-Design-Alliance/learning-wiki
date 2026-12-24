@@ -17,7 +17,7 @@ sources:
 # Three-level ordinal model of written reflection: descriptive, analytic, and integrative
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 3 claims (3 for) · 5 studies (4 causal, 1 associational), `q2`–`q3` · 1 of 5 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 5 studies (4 causal, 1 associational), `q2`–`q3` · 2 of 5 report an effect size · 2 claims rest on one study
 
 ## Description
 The article operationalizes reflection quality as a three-level ordinal scale modeled on Bradley's (1995) rubric for professional thinking. "Levels of reflection were operationalized as descriptive, analytical, and integrative": descriptive writing delineates activities, analytic writing assesses effects on the project or partner, and integrative writing assesses impact on issues larger than the project, such as the student's education, career, or global issues. Each paragraph is coded by its highest level of thinking shown.

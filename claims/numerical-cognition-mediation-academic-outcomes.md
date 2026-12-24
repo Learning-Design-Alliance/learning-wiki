@@ -68,3 +68,4 @@ Path analysis mediation model (final pruned model) fitted to longitudinal data f
 - [A domain-general factor explains most of the covariance between reading and mathematics, leaving only 8% residual variance](domain-general-factor-explains-reading-math-covariance.md) — related
 - [Simple addition fact retrieval predicted early word reading scores, the only mathematical cognition predictor of reading](addition-retrieval-predicts-word-reading.md) — related
 - [Performance in all five cognitive tests is associated with better mathematics and reading comprehension scores](cognitive-tests-associated-math-reading-performance.md) — related
+- [Posttest WM mediated some intervention effects on delayed word-problem solving but none on arithmetic in second graders with mathematics difficulties](wm-causal-in-wps-not-arithmetic.md) — related

@@ -50,9 +50,9 @@ One-year longitudinal SoCQ study of the concerns of Kansas elementary teachers w
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Loucks 1977 | q1 / q2 · associational · r1 | i? | this claim; [After a two-week SCIS workshop, participants' concerns were lower at the early stages and higher at the later stages than before it, with no comparison group](workshop-shifts-concerns-toward-user-profile.md) (supports); [Individual teachers' concern profiles vary widely and can diverge from group trends during](individual-concern-profiles-vary-widely.md) (qualifies) |
-| Olsen 1990 | q2 · associational · r1 | i? | [Teacher concern development is better characterized as progression and retreat than linear](teacher-concern-progression-and-retreat.md) (qualifies); [In a small volunteer study, unmentored teachers voiced impact concerns by the end of the year more often than mentored ones, but only among teachers returning to the job, not first-year teachers](mentors-may-inhibit-concern-development.md) (qualifies) |
-| Wesley 1996 | q2 · qualitative · r2 | i? | [Early self- and task-related concerns are maintained alongside later impact concerns as ad](early-concerns-maintained-alongside-later-concerns.md) (qualifies) |
+| Loucks 1977 | q1 / q2 · associational · r1 | i? | this claim; [After a two-week SCIS workshop, participants' concerns were lower at the early stages and ](workshop-shifts-concerns-toward-user-profile.md) (supports); [Individual teachers' concern profiles vary widely and can diverge from group trends during](individual-concern-profiles-vary-widely.md) (qualifies) |
+| Olsen 1990 | q2 · associational · r1 | i? | [Teacher concern development is better characterized as progression and retreat than linear](teacher-concern-progression-and-retreat.md) (qualifies); [In a small volunteer study, unmentored teachers voiced impact concerns by the end of the y](mentors-may-inhibit-concern-development.md) (qualifies) |
+| Wesley 1996 | q1 · qualitative · r2 | i? | [Early self- and task-related concerns are maintained alongside later impact concerns as ad](early-concerns-maintained-alongside-later-concerns.md) (qualifies) |
 | Hall 1983 | q1 · theoretical · r2 | i? | [Not all educators develop impact concerns even when colleagues do; concern change cannot b](not-all-educators-develop-impact-concerns.md) (qualifies) |
 <!-- synthesis:end -->
 

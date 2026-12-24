@@ -52,3 +52,4 @@ Random effects meta-analysis of 33 randomized experiments (k = 33) comparing rea
 - [Readers have better calibrated (more accurate) judgement of their performance when reading from paper compared to screens (g = .20)](paper-better-calibration-metacognition.md) — related
 - [No reliable difference in reading time between screens and paper (g = .08, p = .45)](no-reading-time-difference-medium.md) — related
 - [Reading comprehension is significantly better on paper than on digital devices in between-participants comparisons (Hedges' g = -0.21)](paper-advantage-between-participants-meta-analysis.md) — related
+- [Third graders show no significant difference in text comprehension between reading on screen and on paper](third-graders-no-medium-effect-comprehension.md) — reports the opposite

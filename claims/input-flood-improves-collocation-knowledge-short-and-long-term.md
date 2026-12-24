@@ -75,3 +75,4 @@ Within-group paired comparison in the same quasi-experiment: the experimental gr
 - [Input flood may be just as salient and beneficial as input enhancement for short, simplified texts.](input-flood-as-salient-as-input-enhancement.md) — related
 - [Experimental groups outperformed control groups on post-experiment test by 6.45%](culture-activities-posttest-gain-6-45-percent.md) — related
 - [Chatbot-assisted self-regulated learning improves EFL learners' receptive knowledge of collocations more than traditional instruction](chatbot-srl-improves-collocation-knowledge.md) — related
+- [Upper-intermediate EFL learners who studied words in collocation sentences on Quizlet scored higher on a gap-fill test of those collocations than learners who studied the same words with synonyms](collocation-quizlet-sets-outperform-synonym-sets.md) — related

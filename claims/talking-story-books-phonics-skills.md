@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: alsamadani-2017
     resource: "https://doi.org/10.5539/elt.v10n5p204"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group scored significantly higher on reading-based phonics, F(2,76) = 125.34, partial eta squared = 0.77. [→ Alsamadani 2017](#alsamadani-2017)
@@ -37,7 +38,7 @@ Hashem Ahmed Alsamadani. (2017). The Effect of Talking Story Books on Saudi Youn
 
 `q2 · i?` · `causal · r1`
 
-MANCOVA between-subjects result from the four-week intervention. The article reports "F (2, 76) = 125.34, p = 0.00, partial eta squared = .77", an effect size of partial eta squared = 0.77, the largest univariate effect among the four outcomes, stating 77% of variance explained. The printed effect sizes (partial η² of .56 to .96 after four weeks) are implausibly large, so no impact is coded from them.
+MANCOVA between-subjects result from the four-week intervention. The article reports "F (2, 76) = 125.34, p = 0.00, partial eta squared = .77", an effect size of partial eta squared = 0.77, the largest univariate effect among the four outcomes, stating 77% of variance explained. The printed effect sizes (partial η² of .56 to .77 for the four outcomes and a multivariate η² of .96, after four weeks) are implausibly large, so no impact is coded from them.
 
 > "the results of MANCOV A proved that there was a significant difference between the mean scores of the two groups on post-reading test scores at the students’ reading-based phonics skills, F (2, 76) = 125.34, p = 0.00, partial eta squared = .77."
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: pensabene-marco-2026
     resource: "https://doi.org/10.1007/s00383-026-06510-7"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Among six consultants, reported overall operative time was 59 minutes before and 50 minutes after porcine-model training (p = 0.007); varicocelectomy (61 to 49 minutes) and hernia repair (58 to 50 minutes) were shorter, while orchiopexy (91 to 85 minutes) did not differ significantly. [→ Pensabene Marco 2026](#pensabene-marco-2026)

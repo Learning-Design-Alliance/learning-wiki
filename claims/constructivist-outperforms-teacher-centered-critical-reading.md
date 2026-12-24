@@ -67,3 +67,4 @@ Linear mixed model on the same quasi-experimental scores, with group and test ti
 - [Both Groups Significant Gains Critical Reading](both-groups-significant-gains-critical-reading.md)
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Instructing critical thinking through debate significantly improves EFL learners' reading comprehension compared to lecturing](debate-improves-efl-reading-comprehension.md) — related
+- [The thinking-aloud group's reading comprehension gain scores significantly exceed the control group's](thinking-aloud-gain-scores-exceed-control.md) — related

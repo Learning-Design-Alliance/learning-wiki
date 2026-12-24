@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: arnold-2025
     resource: "https://eric.ed.gov/?id=ED673562"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Research shows outcomes of students with disabilities improve with specially designed instruction responsive to assessment data, per studies the brief cites. [→ Arnold 2025](#arnold-2025)
@@ -54,7 +54,7 @@ The brief asserts, citing four studies (Al Otaiba et al., 2014; Hurwitz et al., 
 | [Wolgemuth et al. 2008](https://doi.org/10.1111/j.1540-5826.2007.00258.x) | q3 · review · r? | i? | [Mnemonic Instruction Improves Recall For Students With Disabilities](mnemonic-instruction-improves-recall-for-students-with-disabilities.md) (supports) |
 | What Works Clearinghouse 2014 | q3 · quant-synthesis · r2 | i? | [Repeated reading has potentially positive effects on reading comprehension for students wi](repeated-reading-potentially-positive-comprehension-learning-disabilities.md) (supports) |
 | Self-Regulated Strategy Development: WWC Intervention Report 2017 | q2 · review · r3 | i? | [SRSD had potentially positive effects on writing achievement for students with a specific ](srsd-potentially-positive-writing-achievement-sld.md) (supports) |
-| Fore III 2007 | q2 · causal · r2 | i? | [All six seventh-grade students with learning disabilities scored higher on weekly mathematics vocabulary tests under the concept model than under the definition/sentence-writing model](concept-model-beats-definition-model-vocabulary-ld.md) (supports) |
+| Fore III 2007 | q2 · causal · r2 | i? | [All six seventh-grade students with learning disabilities scored higher on weekly mathemat](concept-model-beats-definition-model-vocabulary-ld.md) (supports) |
 | [Davis 2016](https://doi.org/10.1007/s40489-016-0076-y) | q3 · quant-synthesis · r? | i? | [Self-monitoring interventions produce strong effects for students with ASD across behavior](self-monitoring-strong-effects-asd-tau-u-083.md) (supports) |
 | [Smith 2022](https://doi.org/10.1002/cl2.1223) | q3 · quant-synthesis · r3 | i? | [Single-case effects of self-management interventions are moderated by student race and spe](sm-effects-moderated-race-special-education.md) (supports) |
 | [Ganz 2012](https://doi.org/10.1007/s10803-011-1212-2) | q3 · quant-synthesis · r2 | i? | [Aided AAC interventions had large effects on targeted behavioral outcomes in individuals w](aided-aac-large-effects-asd-single-case-meta-analysis.md) (supports); [AAC interventions showed positive effects on all targeted behavioral outcomes, with greate](aac-positive-all-outcomes-communication-skills-greater.md) (supports) |

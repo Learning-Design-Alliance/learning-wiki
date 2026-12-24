@@ -61,6 +61,6 @@ The review's cross-section comparison: studies with rereading, review-sheet, or 
 
 ## Related Claims
 - [Quizzing outperforms no/filler activity, fewer-question testing and restudying, with a larger advantage over no/filler activity (low reexposure) than over restudying (high reexposure); against other elaborative strategies its advantage is small and not significant.](quizzing-beats-restudying-and-elaborative-controls.md) — related
-- [Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) — related
+- [Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no reliable difference from concept mapping once concept mappers had equal time to memorise](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) — related
 - [Rereading is less effective than retrieval practice](rereading-less-effective-than-retrieval-practice.md) — related
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — related

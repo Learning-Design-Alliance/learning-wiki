@@ -13,7 +13,7 @@ generated:
 # Visual Processing
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 121 claims (76 show a difference, 25 mixed, 20 no difference) · 84 studies (43 causal, 13 review, 13 associational, 8 quant-synthesis, 3 design, 2 qualitative, 2 theoretical), `q1`–`q4` · 20 of 84 report an effect size · 117 claims rest on one study
+> **Evidence** · 124 claims (77 show a difference, 26 mixed, 21 no difference) · 85 studies (43 causal, 14 associational, 13 review, 8 quant-synthesis, 3 design, 2 qualitative, 2 theoretical), `q1`–`q4` · 21 of 85 report an effect size · 120 claims rest on one study
 
 ## Description
 Visual processing is what the brain does with the input that comes through vision: recognising, ordering and interpreting visual information. It lets learners recognise letters, numbers and symbols, read quickly and accurately, copy and solve problems correctly, and work with diagrams, drawings and geometric shapes; visual-motor integration, the coordination of hand and eye, is part of it and supports handwriting. Learners with dyslexia or dyscalculia may process words and numbers visually in different ways, which the LVN traces in many cases to phonological difficulties that disrupt visual attention during reading. It is measured with visual discrimination and matching tasks, figure-copying and design-copying tests, block design and mental rotation tasks, and computer-based tasks that use non-linguistic symbols so language skills do not affect scores. It overlaps closely with [spatial ability](spatial-ability.md), and is distinct from eyesight itself, which [access](access.md) covers.
@@ -157,6 +157,9 @@ Visual processing is what the brain does with the input that comes through visio
 - [Children given visual-search training showed greater gains in visual attention span than controls, particularly on the Arabic partial-report task](../claims/intervention-improved-vas-partial-report.md) [+M] — measured as an outcome of the instruction studied
 - [The integrated STEM group scored higher than the comparison group at posttest on four of five Frostig visual perception subtests and the total raw score; the fifth, Position in Space, differed only after adjustment for pretest scores](../claims/integrated-stem-visual-perception-subtests.md) [+M] — measured as an outcome of the instruction studied
 - [Experienced nurses tend to show more focused attention and more organised visual search than less experienced nurses, though patterns vary across studies](../claims/experienced-nurses-more-focused-visual-search-than-novices-review.md) [~M] — learners who differ on it differ in outcomes
+- [Spatial and mathematics composite scores are significantly correlated in kindergarten, third grade, and sixth grade](../claims/spatial-math-composite-correlation-elementary.md) [+M] — learners who differ on it differ in outcomes
+- [The overall strength of the spatial-mathematics relation does not differ significantly between kindergarten, third grade, and sixth grade](../claims/spatial-math-relation-stable-across-grades.md) [-M] — learners who differ on it differ in outcomes
+- [Which spatial tasks overlap most with mathematics differs by grade: mental rotation and block design in kindergarten, visual-spatial working memory and figure copying in sixth grade](../claims/cross-domain-factor-loadings-vary-with-age.md) [~M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **NAB Visual Discrimination Task** (Stern & White, 2003): a match-to-sample task measuring adults' visual perception and visual-spatial skill.

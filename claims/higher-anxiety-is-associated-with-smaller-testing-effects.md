@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Retrieval practice benefits learners regardless of trait anxiety level, but higher trait or induced anxiety is associated with smaller testing effects
-description: Retrieval practice benefits learners regardless of trait anxiety level, but higher trait or induced anxiety is associated with smaller testing effects
+title: "A review reports that retrieval practice helps learners at any trait anxiety level but helps less when anxiety is high; two experiments did not find the smaller benefit"
+description: "A review reports that retrieval practice helps learners at any trait anxiety level but helps less when anxiety is high; two experiments did not find the smaller benefit"
 id: higher-anxiety-is-associated-with-smaller-testing-effects
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: mixed
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -31,7 +32,7 @@ sources:
     title: "Messineo, L., Gentile, M., & Allegra, M. (2015). Test-enhanced learning: analysis of an experience with undergraduate nursing students. *BMC Medical Education, 15*(1), 182. [https://doi.org/10.1186/s12909-015-0464-5](https://doi.org/10.1186/s12909-015-0464-5)"
     author: "Messineo, L., Gentile, M., & Allegra, M."
     q: 3
-    i: "?"
+    i: 1
     n: 161 undergraduate nursing students (149 in the anxiety analysis)
     kind: causal
     rigour: 1
@@ -40,23 +41,23 @@ sources:
     title: "Tse, C.-S., Chan, M. H.-M., Tse, W.-S., & Wong, S. W.-H. (2019). Can the Testing Effect for General Knowledge Facts Be Influenced by Distraction due to Divided Attention or Experimentally Induced Anxious Mood? *Frontiers in Psychology, 10*, 969. [https://doi.org/10.3389/fpsyg.2019.00969](https://doi.org/10.3389/fpsyg.2019.00969)"
     author: "Tse, C.-S., Chan, M. H.-M., Tse, W.-S., & Wong, S. W.-H."
     q: 3
-    i: "?"
+    i: 1
     n: 96 undergraduates (48 per mood condition)
     kind: causal
     rigour: 2
 ---
 
-# Retrieval practice benefits learners regardless of trait anxiety level, but higher trait or induced anxiety is associated with smaller testing effects
+# A review reports that retrieval practice helps learners at any trait anxiety level but helps less when anxiety is high; two experiments did not find the smaller benefit
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 3 studies (4 entries) · 2 causal `r1`–`r2`, 1 review `r2`–`r3` · `q2`–`q3`
-> **Currency** · newest study 2019 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 3 studies (4 entries) · 2 causal `r1`–`r2`, 1 review `r2`–`r3` · `q2`–`q3` · `i1` small
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Tse and Pu (2012) and Mok and Chan (2016), benefits regardless of anxiety scores, but smaller testing effects for higher trait anxiety. [→ Karpicke 2017](#karpicke-2017)
 `q2 i?` The chapter reports, citing Hinze and Rapp (2014), that inducing performance anxiety reduced the size of the testing effect. [→ Karpicke 2017 (2)](#karpicke-2017-2)
-`q3 i?` In one nursing course, students with higher test anxiety gained more, not less, on the final exam from weekly tests compared with rereading. [→ Messineo et al. 2015](#messineo-et-al-2015)
-`q3 i?` Inducing an anxious mood during practice did not significantly change the benefit of testing over restudying general knowledge facts. [→ Tse et al. 2019](#tse-et-al-2019)
+`q3 i1` In one nursing course, students with higher test anxiety gained more, not less, on the final exam from weekly tests compared with rereading. [→ Messineo et al. 2015](#messineo-et-al-2015)
+`q3 i1` Inducing an anxious mood during practice did not significantly change the benefit of testing over restudying general knowledge facts. [→ Tse et al. 2019](#tse-et-al-2019)
 
 ## Evidence
 
@@ -84,7 +85,7 @@ The chapter reports Hinze and Rapp (2014), who "found that inducing test anxiety
 
 Messineo, L., Gentile, M., & Allegra, M. (2015). Test-enhanced learning: analysis of an experience with undergraduate nursing students. *BMC Medical Education, 15*(1), 182. [https://doi.org/10.1186/s12909-015-0464-5](https://doi.org/10.1186/s12909-015-0464-5)
 
-`q3 · randomised classroom experiment` · `i? · no effect size reported` · `n=161 undergraduate nursing students (149 in the anxiety analysis)` · `causal · r1`
+`q3 · randomised classroom experiment` · `i1 · small interaction, β = 0.15, with 2% more variance explained` · `n=161 undergraduate nursing students (149 in the anxiety analysis)` · `causal · r1`
 
 Nursing students in a general psychology course were randomly assigned to weekly multiple-choice tests with feedback or to rereading question and answer pairs, for eight topics; 40 rereading students were then lost to a technical fault, leaving 161. Test anxiety was measured by questionnaire at the start. On the final oral exam, analysed for 149 students, the benefit of testing was larger for students with higher test anxiety (interaction β = 0.15, p < 0.05), although more anxious students scored lower in both groups.
 
@@ -94,7 +95,7 @@ Nursing students in a general psychology course were randomly assigned to weekly
 
 Tse, C.-S., Chan, M. H.-M., Tse, W.-S., & Wong, S. W.-H. (2019). Can the Testing Effect for General Knowledge Facts Be Influenced by Distraction due to Divided Attention or Experimentally Induced Anxious Mood? *Frontiers in Psychology, 10*, 969. [https://doi.org/10.3389/fpsyg.2019.00969](https://doi.org/10.3389/fpsyg.2019.00969)
 
-`q3 · randomised laboratory experiment` · `i? · no effect size reported` · `n=96 undergraduates (48 per mood condition)` · `causal · r2`
+`q3 · randomised laboratory experiment` · `i1 · small interaction, partial η2 = 0.04, not statistically significant` · `n=96 undergraduates (48 per mood condition)` · `causal · r2`
 
 In the second of two experiments, 96 undergraduates practised general knowledge facts by testing with feedback and by restudying, 48 after an anxious mood was induced with pictures and music and 48 in a neutral mood. Final tests came immediately and two days later. Testing beat restudying overall, and the size of that benefit did not differ significantly between moods, F(1,93) = 3.66, p = 0.06; it was numerically larger in the anxious group (0.07 against 0.05). Trait test anxiety did not reliably shrink the benefit either.
 

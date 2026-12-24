@@ -71,7 +71,7 @@ sources:
 # Spaced Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 122 claims (73 for, 47 mixed, 2 against) · 96 studies (62 causal, 14 review, 10 quant-synthesis, 6 associational, 3 theoretical, 1 design), `q1`–`q4` · 27 of 96 report an effect size · 106 claims rest on one study
+> **Evidence** · 122 claims (73 for, 47 mixed, 2 against) · 97 studies (63 causal, 14 review, 10 quant-synthesis, 6 associational, 3 theoretical, 1 design), `q1`–`q4` · 30 of 97 report an effect size · 105 claims rest on one study
 
 ## Description
 

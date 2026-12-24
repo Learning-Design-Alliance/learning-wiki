@@ -9,6 +9,7 @@ id: multimedia-principle-improves-learning
 aliases: [multimedia-learning-more-effective-with-words-and-pictures, multimedia-principle, multimedia-words-plus-images-beat-words-alone, words-and-pictures-better-than-words-alone]
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: seufert-et-al-2025
     resource: "https://doi.org/10.3389/fpsyg.2025.1480935"
@@ -34,7 +35,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i0`–`i2`
-> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 Presenting words and corresponding pictures together produces better learning than words alone, because learners can use both verbal and visual channels to build integrated mental representations.
 
@@ -65,7 +66,7 @@ Adults (Experiment 1, N=207) and youth (Experiment 2, N=193) were each randomly 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do words with a relevant picture beat words alone?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **25 distinct studies** (14 causal, 7 review, 2 theoretical, 2 quant-synthesis), `q1`–`q4`, 9 of 25 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do words with a relevant picture beat words alone?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **26 distinct studies** (14 causal, 8 review, 2 theoretical, 2 quant-synthesis), `q1`–`q4`, 9 of 26 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -81,7 +82,7 @@ Adults (Experiment 1, N=207) and youth (Experiment 2, N=193) were each randomly 
 | Kurt 2011 | q2 · causal · r1 | i? | [Generative processing principles: words with pictures and conversational-style words impro](generative-processing-principles-mayer-2008.md) (supports) |
 | Alty 2002 | q3 · causal · r? | i? | [Learners score higher when words come with pictures than with words alone, as Dual Coding ](media-combinations-affect-recall-and-retention.md) (supports) |
 | [Fenesi et al. 2015](https://doi.org/10.3389/fpsyg.2015.01076) | q3 · causal · r2 | i? | [Learners score higher when words come with pictures than with words alone, as Dual Coding ](media-combinations-affect-recall-and-retention.md) (supports) |
-| Kutbay 2020 | q2 · causal · r2 | i2 | [In all ten multimedia conditions, post-test electricity scores were higher than pre-test s](all-treatments-produced-significant-gains.md) (supports) |
+| [Kutbay 2020](https://doi.org/10.46328/ijemst.v8i2.710) | q2 · causal · r2 | i2 | [In all ten multimedia conditions, post-test electricity scores were higher than pre-test s](all-treatments-produced-significant-gains.md) (supports) |
 | [Guo et al. 2020](https://doi.org/10.1177/2332858420901696) | q4 · quant-synthesis · r2 | i1 · small-to-moderate effect, g=0.39 | [Adding relevant pictures or graphics to text improves learning from it, with a small poole](dual-coding-improves-learning.md) (supports) |
 | [Carney and Levin 2002](https://doi.org/10.1023/a:1013176309260) | q2 · review · r? | i? | [Adding relevant pictures or graphics to text improves learning from it, with a small poole](dual-coding-improves-learning.md) (supports) |
 | [Higdon et al. 2025](https://doi.org/10.1177/17470218241235520) | q3 · causal · r? | i? | [Adding relevant pictures or graphics to text improves learning from it, with a small poole](dual-coding-improves-learning.md) (supports) |
@@ -94,6 +95,7 @@ Adults (Experiment 1, N=207) and youth (Experiment 2, N=193) were each randomly 
 | [Sweller 2019](https://doi.org/10.1007/s10648-019-09465-5) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Tetzlaff et al. 2025](https://doi.org/10.1016/j.learninstruc.2025.102142) | q4 · quant-synthesis · r3 | i3 · large interaction effect, d = 0.971 | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Bichler et al. 2022](https://doi.org/10.1007/s11251-022-09579-4) | q3 · causal · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
+| [Sweller 2010](https://doi.org/10.1007/s10648-010-9128-5) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -175,7 +177,7 @@ Open questions include how the effect scales across media formats (static illust
 - [Sketching and viewing animations produced the best understanding of a geoscience text, while the photograph condition produced the worst](sketching-animation-best-understanding-photograph-worst.md) — related
 - [Media-rich videos combining text, pictures and voiceovers are rated more engaging than text-only videos](media-rich-videos-more-engaging-than-text-only.md) — related
 - [Multimedia learning principles are not clearly attributable to the multicomponent model or to applied multimedia theories](multimedia-principles-not-attributable-to-multicomponent-model.md) — related
-- [Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text](voice-media-outperform-picture-text-overall.md) — related
+- [Voice-based multimedia settings (animation+voice and picture+voice) beat picture+text in one small experiment, but in later studies voice with pictures helped only on some measures or paces, or showed no reliable advantage](voice-media-outperform-picture-text-overall.md) — related
 - [In the owl game, being shown the solids and working with pictures and labels did not help two boys distinguish solids; body-based experience with contrastive guidance was needed](owl-game-body-based-experience-needed-for-solids.md) — reports the opposite
 - [Generative processing principles: words with pictures and conversational-style words improve transfer over words alone and formal style](generative-processing-principles-mayer-2008.md) — related
 - [Congruent pictures paired with text facilitate reading comprehension better than text alone or pictures alone](congruent-pictures-with-text-facilitate-comprehension.md) — possibly the same claim (merge candidate)

@@ -69,7 +69,7 @@ The synthesis's overall judgment on the few mathematics studies: they give "some
 |---|---|---|---|
 | Fulton 2010 | q2 · review · r3 | i? | this claim |
 | Professional Learning Communities at Work (PLC at Work) 2020 | q2 · causal · r2 | i? | [PLC at Work has a statistically significant positive effect on state-administered ACT Aspi](plc-at-work-significant-math-effect.md) (supports) |
-| Huang 2025 | q2 · causal · r2 | i?; i1 | [vPLC-augmented ASSISTments did not significantly improve overall middle school math achiev](vplc-assistments-no-significant-overall-effect.md) (qualifies); [Low-performing students (below the 50th pretest percentile) showed significant improvement](vplc-assistments-low-performing-significant-gain.md) (qualifies); [Rural students overall did not show a significant effect, but low-performing rural student](vplc-assistments-rural-subgroup-effects.md) (qualifies) |
+| Huang 2025 | q2 · causal · r2 | i0; i1; i? | [vPLC-augmented ASSISTments did not significantly improve overall middle school math achiev](vplc-assistments-no-significant-overall-effect.md) (qualifies); [Low-performing students (below the 50th pretest percentile) showed significant improvement](vplc-assistments-low-performing-significant-gain.md) (qualifies); [Rural students overall did not show a significant effect, but low-performing rural student](vplc-assistments-rural-subgroup-effects.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

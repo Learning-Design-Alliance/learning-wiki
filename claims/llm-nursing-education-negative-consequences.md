@@ -56,3 +56,4 @@ The concept analysis reports emerging rather than empirically established concer
 - [A minority of surveyed students reported that ChatGPT reduced their critical or independent thinking or provided inaccurate physics information](minority-students-report-reduced-critical-thinking.md) — related
 - [Students raised concerns about over-reliance on AI, technical and networking issues, and unreliable AI-generated content](ai-writing-concerns-overreliance-technical-unreliable.md) — related
 - [Interviews with ChatBot-group students highlighted increased confidence, motivation, and engagement, alongside concerns about over-reliance and plagiarism](chatbot-interviews-confidence-motivation-engagement.md) — related
+- [Reviewed articles raise academic integrity threats and inaccurate output as major concerns about generative AI in medical education](genai-integrity-accuracy-challenges.md) — possibly the same claim (merge candidate)

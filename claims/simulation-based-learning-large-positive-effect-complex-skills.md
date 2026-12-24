@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulation-based learning has a large positive overall effect on complex skills in higher education (g = 0.85)
-description: Simulation-based learning has a large positive overall effect on complex skills in higher education (g = 0.85)
+title: "In one meta-analysis of 145 studies, simulation-based learning had a large positive overall effect on complex skills in higher education (g = 0.85)"
+description: "In one meta-analysis of 145 studies, simulation-based learning had a large positive overall effect on complex skills in higher education (g = 0.85)"
 id: simulation-based-learning-large-positive-effect-complex-skills
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: olga-chernikova-2020
     resource: "https://doi.org/10.3102/0034654320933544"
@@ -47,11 +48,11 @@ sources:
     rigour: 2
 ---
 
-# Simulation-based learning has a large positive overall effect on complex skills in higher education (g = 0.85)
+# In one meta-analysis of 145 studies, simulation-based learning had a large positive overall effect on complex skills in higher education (g = 0.85)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 quant-synthesis `r2`–`r3`, 1 causal `r2` · `q3` · `i1`–`i3`
-> **Currency** · newest study 2024 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Simulation-based learning had a large positive effect on fostering complex skills compared with waiting control, instructed control, and baseline conditions. [→ Olga Chernikova 2020](#olga-chernikova-2020)
@@ -78,7 +79,7 @@ La Cerra, C., Dante, A., Caponnetto, V., Franconi, I., Gaxhja, E., Petrucci, C.,
 
 `q3 · meta-analysis of controlled studies` · `i2 · medium effect, d = 0.50 for performance` · `n=33 studies of nursing students` · `quant-synthesis · r2`
 
-This meta-analysis pooled 33 controlled studies of nursing students who trained with realistic manikins on life-threatening conditions, measured just after the session. Compared with any other teaching method, simulation gave better performance (d = 0.50, 95% CI 0.19 to 0.81) and knowledge (d = 0.49, 95% CI 0.17 to 0.81). These are medium effects. Pooled effects on self-confidence, satisfaction and self-efficacy were not reliable, and results varied a great deal between studies. Both reviews cover controlled nursing studies published before mid-2017, so some primary studies are probably shared.
+This meta-analysis pooled 33 controlled studies of nursing students who trained with realistic manikins on life-threatening conditions, measured just after the session. Compared with any other teaching method, simulation gave better performance (d = 0.50, 95% CI 0.19 to 0.81) and knowledge (d = 0.49, 95% CI 0.17 to 0.81). These are medium effects. Pooled effects on self-confidence, satisfaction and self-efficacy were not reliable, and results varied a great deal between studies. The literature search ran to July 2017.
 
 > "HFPS sessions showed significantly larger effects sizes for knowledge (d=0.49, 95% CI [0.17 to 0.81]) and performance (d=0.50, 95% CI [0.19 to 0.81]) when compared with any other teaching method."
 

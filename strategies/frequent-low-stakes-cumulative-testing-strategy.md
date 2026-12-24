@@ -44,7 +44,7 @@ The commentary recommends that instructors "use frequent, low-stakes, cumulative
 ## Claims
 
 - [Cued-recall testing can impair later memory for competitive, related but non-practiced information (retrieval-induced forgetting)](../claims/retrieval-induced-forgetting-cued-recall.md) [-W]
-- [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective](../claims/feedback-after-multiple-choice-tests-halves-lure-intrusions.md) [+W]
+- [A review reports that feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective](../claims/feedback-after-multiple-choice-tests-halves-lure-intrusions.md) [+W]
 - [More frequent exams are associated with better learning outcomes, including better grades and lower dropout, in classroom comparisons](../claims/frequent-exams-better-outcomes-leeming.md) [+M]
 - [Pretesting before instruction enhances learning of subsequently presented material even when pretest answers are wrong, with multiple-choice pretesting more effective than cued-recall pretesting](../claims/pretesting-enhances-learning-mc-beats-cued-recall.md) [+M]
 - [Competitive true-false questions can produce benefits similar to competitive multiple-choice questions for previously asked and related questions](../claims/competitive-true-false-similar-benefits.md) [+W]

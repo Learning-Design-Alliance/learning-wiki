@@ -48,7 +48,7 @@ Three-condition between-subjects Prolific experiment (247 participants with two 
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Classes using open AI collaboration had the highest supported writing quality, while classes using bounded AI support had the highest independent no-AI Week 8 performance](genai-supported-performance-independent-divergence.md) — related
+- [In a six-class writing study, open AI collaboration went with the highest supported writing quality and bounded AI support with the highest independent no-AI performance in Week 8](genai-supported-performance-independent-divergence.md) — related
 - [Essay quality was highest for AI-generated drafts and lowest with no AI, negatively correlated with ownership, suggesting an ownership-quality tradeoff.](ai-draft-quality-ownership-tradeoff.md) — related
 - [Single-LLM writing assistance increased idea-level homogenization across writers, while a role-specialized duo of architecturally distinct LLMs preserved baseline diversity](role-specialized-duo-preserves-idea-diversity.md) — related
 - [Adding a second writing agent increased reported cognitive load, and writing confidence did not increase monotonically with support, with the Single condition reporting the lowest confidence](second-agent-increases-cognitive-load-writing.md) — related

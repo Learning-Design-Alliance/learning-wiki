@@ -50,3 +50,4 @@ Cross-sectional survey analysis of 305 fifth- and sixth-grade students after a t
 ## Related Claims
 - [Students' user experience with the blended course platform is significantly and moderately positively correlated with their perceived learning engagement and with situational interest](ux-correlates-engagement-and-si.md) — related
 - [Situational interest and user experience jointly predict perceived learning engagement, accounting for 40.7% of its variance](si-ux-predict-engagement-regression.md) — related
+- [Students' situational interest in energy is strongly positively correlated with their learning outcomes](interest-achievement-correlation-energy.md) — related

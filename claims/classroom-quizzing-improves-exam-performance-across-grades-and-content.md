@@ -75,7 +75,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies (7 entries) · 3 causal `r1`–`r2`, 1 review `r3` · `q2`–`q3` · `i3` large
-> **Currency** · newest study 2025 · 4 of 7 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · 6 of 7 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing McDaniel et al. (2011), that clicker quizzes in eighth grade science produced positive effects on all exams, even at the end of the school year. [→ Karpicke 2017](#karpicke-2017)
@@ -84,7 +84,7 @@ sources:
 `q2 i?` The chapter reports, citing Lindsey et al. (2014), that a personalized spaced review system enhanced end-of-semester exam performance in a middle school foreign language course. [→ Karpicke 2017 (4)](#karpicke-2017-4)
 `q3 i3` In one small undergraduate course, short in-class quizzes raised unit-exam scores on the quizzed chapters, on exam questions drawn from the same set as the quizzes. [→ Glodowski & Hayashi 2025](#glodowski-hayashi-2025)
 `q3 i?` Compared with rereading summaries, one round of end-of-lecture questions without feedback helped later test scores only for short-answer questions on easily recalled material; multiple-choice questions made no reliable difference. [→ Greving & Richter 2018](#greving-richter-2018)
-`q2 i?` In one college class, daily review questions raised final-exam scores only for topics that had also been on a unit exam; review questions alone made no reliable difference. [→ Kenney & Bailey 2021](#kenney-bailey-2021)
+`q2 i?` In one college class, final-exam scores were higher only for topics covered both in daily review questions and on a unit exam; topics with review questions alone did not differ reliably from topics with neither. [→ Kenney & Bailey 2021](#kenney-bailey-2021)
 
 ## Evidence
 
@@ -152,7 +152,7 @@ In seven lectures of an introductory psychology course, students were randomly g
 
 Kenney, K. L., & Bailey, H. (2021). Low-Stakes Quizzes Improve Learning and Reduce Overconfidence in College Students. *Journal of the Scholarship of Teaching and Learning, 21*(2), 79-92. [https://doi.org/10.14434/josotl.v21i2.28650](https://doi.org/10.14434/josotl.v21i2.28650)
 
-`q2 · within-student comparison of exam items in one course` · `i? · no effect size reported` · `n=45 undergraduates` · `causal · r1`
+`q2 · within-student comparison of exam items in one course` · `i? · partial eta squared = .24 across all four topic conditions; none reported for daily review alone` · `n=45 undergraduates` · `causal · r1`
 
 One cognitive psychology class answered two to four short review questions at the start of each lesson. The final exam compared topics that had been on a daily review, on a unit exam, on both or on neither. Scores were higher only for topics covered on both (80.90%). Topics on a daily review alone (68.11%) did not differ reliably from topics tested on neither (68.81%). Topics were not randomly assigned to conditions.
 
@@ -171,8 +171,8 @@ One cognitive psychology class answered two to four short review questions at th
 | [Kenney & Bailey 2021](https://doi.org/10.14434/josotl.v21i2.28650) | q2 · causal · r1 | i? | this claim |
 | [Dana L. Kirkwood-Watts 2022](https://doi.org/10.1128/jmbe.00038-22) | q3 · associational · r2 | i? | [Overall, students with any clicker vote pattern scored higher on related exam questions th](any-clicker-pattern-beats-absence-except-lowest-quartile.md) (qualifies); [Clicker participation and homework completion each significantly predict performance on is](clicker-participation-and-homework-completion-predict-exam-performance.md) (supports); [Being present for a clicker question predicts a higher likelihood of providing a homework ](clicker-presence-predicts-homework-explanation-quality.md) (supports) |
 | [Rosa Tavares Rodrigues 2024](https://doi.org/10.17918/00010620) | q2 · associational · r2 | i? | [Overall, students with any clicker vote pattern scored higher on related exam questions th](any-clicker-pattern-beats-absence-except-lowest-quartile.md) (qualifies) |
-| [Steven C. Pan 2023](https://doi.org/10.1007/s10648-023-09814-5) | q3 · review · r3 | i? | [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% ov](classroom-pretesting-exam-gains.md) (supports) |
-| [Motz et al. 2026](https://doi.org/10.1037/edu0000978) | q4 · causal · r3 | i? | [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% ov](classroom-pretesting-exam-gains.md) (supports) |
+| [Steven C. Pan 2023](https://doi.org/10.1007/s10648-023-09814-5) | q3 · review · r3 | i? | [In classroom studies, questions asked before teaching raised later scores on the same cont](classroom-pretesting-exam-gains.md) (supports) |
+| [Motz et al. 2026](https://doi.org/10.1037/edu0000978) | q4 · causal · r3 | i? | [In classroom studies, questions asked before teaching raised later scores on the same cont](classroom-pretesting-exam-gains.md) (supports) |
 | [Yang 2020](https://doi.org/10.1037/bul0000309) | q4 · quant-synthesis · r? | i2 | [The classroom testing effect transfers to mismatched test formats, but consistent quiz–exa](format-consistency-moderates-classroom-testing-effect.md) (qualifies) |
 | [Deborah K. Anderson 2023](https://doi.org/10.1128/jmbe.00151-22) | q3 · causal · r2 | i2 | [HOCS clicker questions during learning improve performance on LOCS exam questions more tha](hocs-clickers-improve-locs-exam-performance.md) (qualifies) |
 | Woods & Andre 1978 | q3 · causal · r2 | i? | [HOCS clicker questions during learning improve performance on LOCS exam questions more tha](hocs-clickers-improve-locs-exam-performance.md) (qualifies) |
@@ -200,7 +200,7 @@ The added studies are all from college courses, so the middle school part of the
 - [HOCS clicker questions during learning improve performance on LOCS exam questions more than LOCS clicker questions do](hocs-clickers-improve-locs-exam-performance.md) — a narrower finding that bears on this claim
 - [Instructors of one behavioural genetics laboratory course judged students better prepared for independent final research projects after a two-week TBL module; no measure or comparison is reported](tbl-module-prepares-independent-projects.md) — related
 - [Quiz-level first-attempt performance analysis across cohorts identifies persistently challenging topics in online biomedical science courses](quiz-level-cross-cohort-analysis-identifies-persistent-challenging-topics.md) — related
-- [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course](classroom-pretesting-exam-gains.md) — related
+- [In classroom studies, questions asked before teaching raised later scores on the same content: by 8–9% on the final exam of one course, and from 68.8% to 73.7% on graded tests across 30 classes](classroom-pretesting-exam-gains.md) — related
 - [Test-enhanced learning generalizes across education levels, from elementary school (g = 0.328) through university/college (g = 0.486).](testing-effect-generalizes-education-levels.md) — related
 - [A significant but negligible benefit of peer assessment (d = .122) persisted to the final exam in one college statistics course](peer-assessment-gains-persist-to-final-exam.md) — related
 - [Participating in peer assessment causes a small but significant improvement in short-term achievement on unit quizzes in a college statistics course](peer-assessment-improves-unit-quiz-achievement.md) — related

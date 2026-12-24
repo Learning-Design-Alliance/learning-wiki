@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: alavinia-2019
     resource: "https://doi.org/10.29333/iji.2019.12196a"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Groups given any of the four output tasks (writing, definition, fill in the blank, combining) scored significantly higher than the control group on receptive vocabulary; on productive vocabulary the printed comparisons cover only the writing group, which outscored every other group. [→ Alavinia 2019](#alavinia-2019)

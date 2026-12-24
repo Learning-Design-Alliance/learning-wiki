@@ -50,3 +50,4 @@ Subgroup meta-analysis of five studies of students in the five-year system (269 
 - [PBL's examination-score advantage holds across student majors, publication years, and class sizes, but heterogeneity remains high in all subgroups](pbl-exam-subgroup-analyses-heterogeneity.md) — a broader claim this one bears on
 - [PBL advantage on knowledge scores holds in the five-year school-system subgroup (SMD = 0.90)](pbl-knowledge-five-year-system-subgroup.md) — related
 - [PBL advantage on skill scores holds in the five-year school-system subgroup (SMD = 1.08)](pbl-skill-five-year-system-subgroup.md) — related
+- [Students taught with audience response systems (ARS) score slightly higher on examinations than control groups (pooled g = 0.29)](ars-positive-moderate-small-pooled-effect-exam-scores.md) — related

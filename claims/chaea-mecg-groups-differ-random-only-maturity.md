@@ -43,4 +43,4 @@ Same paired real-classroom experiment, CHAEA arm: paired t-tests on the Navarro 
 
 
 ## Related Claims
-- [Master's students rated teams formed by a learning-patterns (LML) grouping algorithm higher than randomly formed teams on 4 of 6 scales of how the team worked](lml-mecg-groups-outperform-random-four-scales.md) — related
+- [Master's students rated teams formed by a learning-patterns (LML) grouping algorithm better than randomly formed teams on 4 of 6 scales of how the team worked](lml-mecg-groups-outperform-random-four-scales.md) — related

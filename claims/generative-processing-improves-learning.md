@@ -52,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i1`–`i2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Generative processing improves learning -->
 
 Generative processing means learners actively construct connections between new material and their prior knowledge, by summarizing, self-explaining, mapping or generating answers. The one entry recorded, a meta-analysis of 64 reports (Bisra et al. 2018), tests self-explanation prompts only, and finds a moderate average benefit (g = 0.55) over conditions without them; whether summarizing, mapping or generating answers do the same is not shown here. <!-- deprecated (2026-10-05, overstated its evidence): Learners who actively construct connections between new material and their prior knowledge — by summarizing, self-explaining, mapping, or generating answers — learn more than learners who passively receive the same material. --> The claim concerns the *act of generation itself*; comparisons must control for study time, since generative activities typically take longer than passive study.
@@ -133,7 +133,7 @@ In a Dutch critical-thinking course, 79 first-year students were taught to avoid
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does having learners generate their own elaborations improve learning, compared with no elaboration or with elaborations supplied to them?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **18 distinct studies** (8 causal, 4 quant-synthesis, 3 review, 1 theoretical, 1 associational, 1 design), `q1`–`q4`, 7 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does having learners generate their own elaborations improve learning, compared with no elaboration or with elaborations supplied to them?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **18 distinct studies** (8 causal, 4 quant-synthesis, 3 review, 1 theoretical, 1 associational, 1 design), `q1`–`q4`, 8 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -153,7 +153,7 @@ In a Dutch critical-thinking course, 79 first-year students were taught to avoid
 | [Chi 2018](https://doi.org/10.1111/cogs.12626) | q2 · design · r2 | i? | [Generative (Constructive) engagement by young children produces better learning than atten](constructive-beats-passive-young-children.md) (supports) |
 | [Fiorella 2016](https://doi.org/10.1007/s10648-015-9348-9) | q1 · review · r? | i? | [Generative learning involves mentally reorganizing and integrating to-be-learned informati](generative-learning-reorganizing-integrating-prior-knowledge.md) (supports); [The effectiveness of each generative learning strategy is subject to potential boundary co](generative-strategies-boundary-conditions.md) (qualifies) |
 | [Schroeder et al. 2018](https://doi.org/10.1007/s10648-017-9403-9) | q4 · quant-synthesis · r? | i2 · medium effect, g=0.58 | [Concept mapping improves learning over most comparison conditions by a moderate average am](concept-mapping-improves-learning.md) (qualifies) |
-| [Nesbit & Adesope 2006](https://doi.org/10.3102/00346543076003413) | q4 · quant-synthesis · r? | i? | [Concept mapping improves learning over most comparison conditions by a moderate average am](concept-mapping-improves-learning.md) (qualifies) |
+| [Nesbit & Adesope 2006](https://doi.org/10.3102/00346543076003413) | q4 · quant-synthesis · r? | i2 · medium effect, g=0.60 overall | [Concept mapping improves learning over most comparison conditions by a moderate average am](concept-mapping-improves-learning.md) (qualifies) |
 | [Karpicke & Blunt 2011](https://doi.org/10.1126/science.1199327) | q3 · causal · r2 | i3 · large effect favoring retrieval practice over concept mapping, d=1.50 | [Concept mapping improves learning over most comparison conditions by a moderate average am](concept-mapping-improves-learning.md) (qualifies) |
 <!-- synthesis:end -->
 

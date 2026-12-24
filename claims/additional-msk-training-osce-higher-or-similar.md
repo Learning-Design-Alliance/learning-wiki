@@ -46,7 +46,7 @@ Synthesis of five included studies of supplemental MSK training formats (lecture
 
 ## Related Claims
 - [Teaching musculoskeletal examination skills by trained patient educators produced no significant OSCE score difference compared with physician teaching](patient-educators-no-osce-difference.md) — related
-- [Multi-agent AI standardized patient training improved final OSCE-aligned examination scores compared with a structured non-LLM control condition](ma-scaffolding-improves-osce-exam-score.md) — related
+- [In one randomised trial, multi-agent AI standardized patient training gave higher final OSCE-aligned examination scores than a structured non-LLM control condition](ma-scaffolding-improves-osce-exam-score.md) — related
 - [Only a small fraction of published OSCE research in musculoskeletal and sport medicine was actually conducted in a Sport and Exercise Medicine setting](few-sem-setting-osce-studies-published.md) — related
 - [EyeSi virtual reality simulator training produces statistically higher OSCE scores than control in Boden et al.'s randomised trial](eyesi-simulator-higher-osce-scores-boden.md) — related
 - [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](simulation-higher-osce-scores-zhang.md) — related

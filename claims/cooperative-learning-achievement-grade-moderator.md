@@ -53,3 +53,5 @@ Problems in the article itself, found on checking this page against it: Attitude
 - [The effect of multiple intelligence practices does not differ significantly by instructional level](mi-effect-no-difference-instructional-level.md) — related
 - [The article reports prior studies found cooperative learning more effective than traditional methods across grades including preschool](cooperative-learning-literature-more-effective.md) — related
 - [Peer instruction embedded in traditional classroom instruction shows the largest cooperative-learning effect on achievement, but peer instruction as a substitute for faculty instruction does not differ from faculty instruction](peer-instruction-embedded-traditional-instruction.md) — related
+- [The effect of computer-supported education on attitudes differs significantly by educational level, largest at middle school (ES = 0.625) and negligible at university (ES = -0.018)](cse-attitude-effect-educational-level.md) — related
+- [The effect of simulation on academic achievement does not differ significantly by teaching level (QB = 3.334, p = 0.343)](simulation-effect-no-teaching-level-difference.md) — related

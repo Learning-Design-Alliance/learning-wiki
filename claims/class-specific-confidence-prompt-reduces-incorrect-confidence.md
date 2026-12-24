@@ -46,7 +46,7 @@ Computational Experiment #1 comparing two confidence elicitation prompts across 
 
 
 ## Related Claims
-- [A brief metacognitive reflection prompt reduces acceptance of incorrect AI advice compared with open ChatGPT support alone](reflection-reduces-incorrect-ai-advice-acceptance.md) — related
+- [In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect AI advice compared with open ChatGPT support alone](reflection-reduces-incorrect-ai-advice-acceptance.md) — related
 - [Warning labels alone did not improve performance or reduce reliance on GenAI advice, and students sometimes adopted incorrect AI answers](genai-warning-labels-insufficient-reliance.md) — related
 - [Automation bias toward fluent LLM output may lead learners to stop checking whether it is true, a proposed loss of epistemic agency](automation-bias-surrenders-epistemic-agency.md) — related
 - [State-of-the-art LLMs are overconfident in incorrect judgments of stereotypical bias in tutoring conversations, with most errors made at high or very high confidence](llm-overconfidence-incorrect-bias-judgments-tutoring.md) — related

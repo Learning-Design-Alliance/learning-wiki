@@ -46,4 +46,4 @@ The article reports the authors' approach to generating problems automatically f
 
 ## Related Claims
 - [Building c-rater scoring models with an automatically generated lexicon gave kappa comparable to manually built models in 11 of 12 scenarios](c-rater-automated-concept-scoring-comparable-kappa.md) — related
-- [Manual adaptation is judged slightly superior to automatic adaptation in training manual control because two of the three conditions with significant transfer were manual, but the two were not compared directly](manual-adaptation-slightly-superior-automatic-adaptive-training.md) — related
+- [Manual adaptation is judged slightly superior to automatic adaptation in training manual control because two of the three conditions with significant transfer were manual, but no significance test of one against the other was reported](manual-adaptation-slightly-superior-automatic-adaptive-training.md) — related

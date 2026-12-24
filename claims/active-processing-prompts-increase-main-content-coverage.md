@@ -47,5 +47,5 @@ ANCOVA on instructional explanation processing in Experiment 2, controlling for 
 ## Related Claims
 - [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — related
 - [Self-explanation substantially increases time on task, raising questions about its efficiency](self-explanation-time-on-task-cost.md) — related
-- [Closed-book self-explanation prompts show no added value on delayed posttest performance, even with prior active processing of instructional explanations](closed-book-no-delayed-posttest-added-value.md) — related
+- [Closed-book self-explanation prompts showed no reliable advantage over open-book prompts on a delayed posttest, even after active processing of instructional explanations, whereas closed-book practice questions in university seminars did improve later test scores](closed-book-no-delayed-posttest-added-value.md) — related
 - [Learners report more positive attitudes toward externally regulated prompts than self-regulated prompts](external-prompt-regulation-more-positive-attitudes.md) — related

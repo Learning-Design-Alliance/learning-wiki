@@ -46,6 +46,7 @@ Because transfer from Newton's Race was limited to situations closely resembling
 ## Related Strategies
 
 - [Hugging and Bridging for Transfer](hugging-and-bridging-for-transfer.md)
+- [Hugging and bridging: two instructional strategies for fostering transfer](hugging-and-bridging-strategies.md)
 
 ## Examples
 -

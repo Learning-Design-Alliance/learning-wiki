@@ -47,7 +47,7 @@ Bayesian network meta-analysis (R/JAGS, MCMC, random-effects) of 50 randomized c
 ## Related Claims
 - [Compared to lecture-based learning, PACS-CBL produced the greatest improvement in practical skills exam scores, with 3D-PBL and PBL-CBL next at high evidence quality](pacs-cbl-greatest-skills-exam-gains.md) — related
 - [Compared to lecture-based learning, PACS-CBL produced the greatest improvement in theoretical exam scores, with 3D-PBL and 3D-CBL next, but PACS-CBL evidence was low quality](pacs-cbl-greatest-theoretical-exam-gains.md) — related
-- [3D-PBL showed the greatest improvement in communication skills versus lecture-based learning, rated high-quality evidence](3d-pbl-greatest-communication-skills-gains.md) — a narrower finding that bears on this claim
+- [3D-supported problem-based learning improved communication skills more than lectures in two meta-analyses of orthopaedic teaching, with the evidence rated high quality in one and very low in the other](3d-pbl-greatest-communication-skills-gains.md) — a narrower finding that bears on this claim
 - [3D-PBL showed the greatest improvement in self-directed learning ability versus lecture-based learning, rated high-quality evidence](3d-pbl-greatest-self-directed-learning-gains.md) — a narrower finding that bears on this claim
 - [MDT-CBL showed the best improvement in clinical reasoning versus lecture-based learning, with 3D-CBL and 3D-PBL next, but only 3D-PBL had high-quality evidence](mdt-cbl-best-clinical-reasoning-gains.md) — reports the opposite
 - [MDT-CBL produced the greatest increase in learning interest versus lecture-based learning, but 3D-PBL was the only top-ranked option with high-quality evidence](mdt-cbl-greatest-learning-interest-gains.md) — reports the opposite

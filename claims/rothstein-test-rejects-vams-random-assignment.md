@@ -55,3 +55,4 @@ Simulation conditions constructed by the authors in which students are "randomly
 - [Detecting that students are tracked to teachers does not necessarily imply bias in teacher effectiveness estimates](tracking-detection-does-not-imply-vam-bias.md) — related
 - [Student growth modeling and teacher value-added modeling are complex due to non-random assignment, measurement error, multidimensionality, and covariates](growth-value-added-modeling-complexity-sources.md) — related
 - [Falsification tests based on future teachers' inability to influence past achievement can be used to evaluate value-added model specifications](falsification-tests-future-teachers-vam.md) — related
+- [Under selection on unobservables, even well-controlled VAMs may be substantially biased, with bias increasing in the principal's information](unobservable-selection-bias-increases-with-information.md) — related

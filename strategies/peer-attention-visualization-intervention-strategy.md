@@ -54,6 +54,7 @@ The article recommends leveraging peer attention modelling in adaptive online le
 - [Integrate AOI-dependent eye-tracking and motion metrics into training sessions for real-time formative feedback and personalized training](eye-tracking-real-time-formative-feedback-laparoscopic-training.md)
 - [Use real-time eye-tracking in adaptive learning systems to personalize feedback and pacing](real-time-eye-tracking-adaptive-learning-strategy.md)
 - [Attention cues before or during expert-gaze videos](attention-cues-before-or-during-expert-gaze-videos.md)
+- [Design eye-tracking-informed didactic materials: adaptive textbooks, effective visual cues, and attention-tracking online environments](eye-tracking-informed-didactic-material-design.md)
 
 ## Examples
 -

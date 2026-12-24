@@ -96,7 +96,8 @@ Small randomized experimental studies (Mueller and Dweck 1998) cited under Recom
 | [Henderlong & Lepper 2002](https://doi.org/10.1037/0033-2909.128.5.774) | q3 · review · r? | i? | this claim |
 | Halpern 2007 | q3 · review · r2 | i? | this claim |
 | Schunk 1996 | q2 · review · r2 | i? | [Proximal goals and ability attributional feedback for early learning raise self-efficacy m](proximal-goals-feedback-peer-models-build-learning-efficacy.md) (qualifies) |
-| Walker 1989 | q2 · theoretical · r2 | i? | [Fifth-grade poor readers credited success to luck or task ease more, and to ability less, than better readers did; Walker argues that repeated failure teaches them that reading ability is fixed](reading-failure-fixed-ability-attribution.md) (supports) |
+| Jain et al. 2007 | q3 · causal · r2 | i? | [Proximal goals and ability attributional feedback for early learning raise self-efficacy m](proximal-goals-feedback-peer-models-build-learning-efficacy.md) (qualifies) |
+| Walker 1989 | q2 · theoretical · r2 | i? | [Fifth-grade poor readers credited success to luck or task ease more, and to ability less, ](reading-failure-fixed-ability-attribution.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

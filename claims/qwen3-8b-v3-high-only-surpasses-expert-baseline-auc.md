@@ -50,3 +50,5 @@ NeuralCDM fit comparison of locally deployed open-weight model outputs; Qwen3-8B
 - [Iterative prompt refinement from V1 to V3 improved NeuralCDM model fit across both cloud and local model classes](prompt-refinement-v1-v3-improves-neuralcdm-fit.md) — a broader claim this one bears on
 - [Domain-adapted small math models outperform much larger general-purpose LLMs on mathematical reasoning benchmarks](small-math-tuned-models-beat-large-llms.md) — related
 - [In the fine-tuning experiments, increasing base model size up to 32B parameters improved performance, and larger LLMs consistently outperformed smaller MLMs](model-size-and-llm-vs-mlm-performance-vocabulary-difficulty.md) — related
+- [Removing the Q-matrix or the monotonicity assumption from NeuralCDM makes its diagnosis results much less interpretable, as measured by Degree of Agreement](qmatrix-and-monotonicity-needed-for-interpretability.md) — related
+- [Refining the Q-matrix with exercise text improves prediction performance of NeuralCDM+ over NeuralCDM](qmatrix-text-refining-improves-prediction.md) — related

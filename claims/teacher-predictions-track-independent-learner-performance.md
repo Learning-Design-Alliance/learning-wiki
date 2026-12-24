@@ -45,7 +45,7 @@ Mixed-effects linear model on data from 140 online learners (Amazon Mechanical T
 
 
 ## Related Claims
-- [Teacher expectation bias predicted Dutch secondary students' performance up to five years later, after controls for prior achievement, IQ and motivation, in one large correlational cohort study](teacher-expectation-effects-on-achievement.md) — related
+- [Teacher expectation bias predicted students' later performance in three correlational studies, for up to five years in a Dutch secondary cohort, though not in reading in a United States cohort](teacher-expectation-effects-on-achievement.md) — related
 - [Bilateral TPJ and middle and dorsal MPFC track learners' posterior belief in the correct answer during teaching decisions](tpj-mpfc-track-learner-posterior-belief.md) — related
 - [LLM-assigned difficulty labels fail to predict empirical item difficulty in classroom retrieval practice (ρ=0.06), as do co-generated Bloom levels (ρ=0.02)](llm-difficulty-labels-fail-to-predict-empirical-item-difficulty.md) — related
 - [Teachers' beliefs about where students look during math problems do not necessarily match students' actual gaze patterns](teacher-gaze-beliefs-mismatch-student-heatmaps.md) — related

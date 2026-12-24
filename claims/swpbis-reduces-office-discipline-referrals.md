@@ -45,7 +45,7 @@ Multilevel logistic regression in the 4-year group RCT on aggregated dichotomous
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does school-wide PBIS reduce office discipline referrals and exclusions compared with schools not running it?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **6 distinct studies** (5 causal, 1 design), `q2`–`q3`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does school-wide PBIS reduce office discipline referrals and exclusions compared with schools not running it?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **6 distinct studies** (5 causal, 1 design), `q1`–`q3`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -53,8 +53,8 @@ Multilevel logistic regression in the 4-year group RCT on aggregated dichotomous
 | [Catherine P. Bradshaw 2010](https://doi.org/10.1177/1098300709334798) | q3 · causal · r2 | i? | [In SWPBIS-trained schools the share of students with an office discipline referral fell sl](swpbis-reduced-odr-percentage.md) (supports); [School suspension rates declined significantly within SWPBIS schools but not within compar](swpbis-reduced-suspensions-not-comparisons.md) (qualifies) |
 | [Bradshaw 2015](https://doi.org/10.1037/a0037630) | q3 · causal · r2 | i0 | [At-risk children in SWPBIS schools are slightly less likely to receive an office disciplin](swpbis-reduces-odr-at-risk-high-risk.md) (qualifies) |
 | Gage 2025 | q2 · causal · r2 | i2; i? | [Schools implementing all three PBIS tiers with fidelity had significantly fewer students w](pbis-three-tiers-fidelity-fewer-oss-pandemic.md) (supports); [Implementing PBIS with at least Tier 1 fidelity showed no statistically significant effect](pbis-tier1-fidelity-no-effect-pandemic-disciplinary-exclusions.md) (qualifies) |
-| Gage 2024 | q3 · causal · r2 | i2 | [Students in MTSS-coached schools were significantly less likely than matched students in uncoached schools to have at least one behavior incident](mtss-coaching-lower-likelihood-behavior-incident.md) (supports) |
-| [Brundidge 2025](https://doi.org/10.20429/nyarj.2025.080103) | q2 · design · r2 | i? | [Out-of-school suspensions fell 41%, from 976 to 580, at one middle school using PBIS alongside mentoring and family engagement programs, with no comparison school](pbis-suspensions-decreased-41-percent.md) (supports) |
+| Gage 2024 | q2 · causal · r2 | i2 | [Students in MTSS-coached schools were significantly less likely than matched students in u](mtss-coaching-lower-likelihood-behavior-incident.md) (supports) |
+| [Brundidge 2025](https://doi.org/10.20429/nyarj.2025.080103) | q1 · design · r2 | i? | [Out-of-school suspensions fell 41%, from 976 to 580, at one middle school using PBIS along](pbis-suspensions-decreased-41-percent.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

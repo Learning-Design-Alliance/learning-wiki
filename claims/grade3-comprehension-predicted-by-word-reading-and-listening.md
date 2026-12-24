@@ -57,3 +57,4 @@ Path analysis results for grade 3 outcomes among at-risk first graders (the mode
 - [Attention is more strongly associated with reading and cognitive measures than hyperactivity, which correlates mainly with phonemic decoding and memory](attention-more-associated-reading-than-hyperactivity.md) — related
 - [Reading comprehension variance is fully shared with listening comprehension and word reading](reading-comprehension-variance-fully-shared.md) — related
 - [Pretest word reading significantly predicted end-of-year reading comprehension among third- and fourth-grade students with reading difficulties, controlling for condition](pretest-word-reading-predicts-posttest-comprehension.md) — related
+- [Attention, working memory, and reading comprehension skills each positively correlate with third graders' text comprehension](cognitive-correlates-third-grade-comprehension.md) — reports the opposite

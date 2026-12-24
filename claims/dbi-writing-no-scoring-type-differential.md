@@ -50,3 +50,4 @@ RM-MANOVA within-subjects results (Tables 4): scoring type and subtest type inte
 ## Related Claims
 - [On the standardized WJ III measure, effects varied by special education status, with a significant Condition × Special Education Status interaction favoring treatment students with disabilities](dbi-writing-wj3-sped-interaction.md) — related
 - [No statistically significant treatment difference on the WJ III was found for students at risk](dbi-writing-wj3-at-risk-null.md) — related
+- [In the parent RCT, students of DBI-TLC treatment teachers showed stronger writing performance than control students, with effect sizes of 0.23–0.40](dbi-tlc-rct-writing-effect-sizes-023-040.md) — related

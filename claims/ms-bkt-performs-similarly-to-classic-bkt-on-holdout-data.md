@@ -9,6 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2020
+recheck_by: 2023
 sources:
   - id: agarwal-2020
     resource: "https://eric.ed.gov/?id=ED607821"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` On held-out data from six skill datasets in two tutoring systems, classic BKT had a higher AUC than MS-BKT (a version with recency weights and 21 knowledge states) on four datasets and a lower one on two (G6_207 and WNO021_57), with gaps of .005 to .038; its RMSE was slightly lower on all six. No significance test is reported. [→ Agarwal 2020](#agarwal-2020)

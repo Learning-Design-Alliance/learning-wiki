@@ -9,7 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-10-17
+source_checked: 2026-12-24
 sources:
   - id: karp-2021
     resource: "https://ies.ed.gov/ncee/wwc/PracticeGuide/28"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i1` small
-> **Currency** · newest study 2021 · checked against its sources 2026-10-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Comprehensive, integrated advising interventions demonstrated statistically significant and positive average effects on progressing in college (g = 0.23), academic achievement (g = 0.26), and postsecondary degree attainment (g = 0.39). [→ Karp 2021](#karp-2021)

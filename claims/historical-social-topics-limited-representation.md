@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2023
+recheck_by: 2028
 sources:
   - id: tanji-reed-marshall-2023
     resource: "https://eric.ed.gov/?id=ED641895"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims
 `q1 i?` Of the 137 books (46% of a 300-book sample) that include historical or social topics, reviewers using the authors' tool rated 16% as complex, 4% as partial and 80% as limited: sanitized, without a marginalized perspective, or not connected to laws, history or students' experience. In grades 6-8, half were rated limited. [→ Tanji Reed Marshall 2023](#tanji-reed-marshall-2023)

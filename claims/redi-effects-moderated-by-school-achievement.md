@@ -96,3 +96,4 @@ Moderation analysis (Figure 1, bottom right) found the intervention group had ag
 - [One year after REDI, children showed sustained reductions in aggressive-disruptive behavior at both school and home](redi-sustained-aggression-reduction-kindergarten.md) — related
 - [One year after REDI, kindergarten teachers rated intervention children as more engaged and motivated learners than control children](redi-sustained-learning-engagement-kindergarten.md) — related
 - [One year after REDI, children showed sustained improvement in competent social problem-solving skills, amplified in higher-quality classrooms](redi-sustained-social-problem-solving-kindergarten.md) — related
+- [In an exploratory analysis, teacher-rated attentive behavior interacted with a fraction intervention on fraction concepts at posttest, suggesting the intervention may buffer the effect of low attention](attentive-behavior-intervention-interaction-fraction-concepts.md) — related

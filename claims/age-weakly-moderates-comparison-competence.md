@@ -67,3 +67,4 @@ Meta-regression with mean age as a continuous level-1 predictor, which the artic
 - [The estimation-competence correlation increases with age, mainly because fractions are used more often in older children](number-line-competence-correlation-increases-with-age.md) — related
 - [Fine motor skills show a significant moderate overall correlation (r = .329) with academic-cognitive skills in children and adolescents](fms-moderate-correlation-academic-cognitive.md) — related
 - [Numerical magnitude comparison is reliably but weakly associated with mathematical competence (overall r = .278)](magnitude-comparison-competence-overall-r-278.md) — related
+- [Meta-analysis finds a small but reliable correlation (r = .22) between non-symbolic magnitude knowledge and math achievement, strongest before age six](meta-nonsymbolic-achievement-small-correlation.md) — related

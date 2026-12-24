@@ -54,3 +54,4 @@ Moderator analysis by subject discipline of the achievement test, reported in Ta
 - [Digital games showed positive effects across science, mathematics, and technology/engineering, with science highest (ES = 0.750) but no significant between-discipline difference](science-highest-es-subject-discipline.md) — related
 - [STEM subject area significantly moderates game-based learning effects: very large for computer courses (g = 1.077), small for mathematics (g = 0.179) and engineering (g = 0.271)](moderator-subject-area-meta1.md) — related
 - [The effect of STEM practices on scientific process skills was larger in science lessons than in other lessons, and larger at university than in high school, in a meta-analysis](stem-sps-moderators-lesson-type-education-level.md) — related
+- [Course subject matter significantly moderates the effect of active instruction in humanities and social sciences](subject-matter-moderates-active-learning-hss.md) — related

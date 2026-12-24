@@ -96,6 +96,7 @@ Peer tutoring works largely because explaining material to another person forces
 - [Implement same-age reciprocal peer tutoring in mathematics with trained pairs and structured sessions to lower anxiety](same-age-reciprocal-peer-tutoring-protocol.md)
 - [Dyad practice protocol with alternating active and observer roles](dyad-practice-alternating-roles-protocol.md)
 - [Structured peer-tutoring program using vetted volunteer tutors, micro-teaching sessions, small tutor-to-tutee ratios, and preparatory training](structured-peer-tutoring-program-nursing-research-strategy.md)
+- [Increase cognitive demand for tutees by allowing them to ask questions during paired reading](tutees-ask-questions-increase-cognitive-demand.md)
 
 ## Examples
 - **[Classwide Peer Tutoring](../products/classwide-peer-tutoring.md)** (Juniper Gardens Children's Project, University of Kansas) — weekly role switching, point systems, and teacher monitoring; extensively validated in elementary reading and math, including with students with disabilities.

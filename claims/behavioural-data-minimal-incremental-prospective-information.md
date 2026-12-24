@@ -46,4 +46,4 @@ Prospective incremental analysis on City A data comparing a model with Year 1 an
 
 
 ## Related Claims
--
+- [Prior test scores strongly predict students' later scores and gains, giving principals substantial information for class assignment, while demographic and behavioural variables add almost nothing beyond them](prior-achievement-predicts-future-gains.md) — possibly the same claim (merge candidate)

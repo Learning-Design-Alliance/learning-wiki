@@ -85,3 +85,4 @@ Reasons experimental-group participants gave for including AI: beyond supporting
 ## Related Claims
 - [Medical students report willingness to adopt ALERT STUDENT as a reference study tool](alert-student-adoption-willingness.md) — related
 - [Learners selectively filtered and adopted AI-generated feedback while maintaining pedagogical agency](learners-selectively-filter-ai-feedback-agency.md) — related
+- [Experimental-group pre-service teachers report stronger intentions to use digital game based learning in their future careers](magdaire-future-dgbl-intentions.md) — related

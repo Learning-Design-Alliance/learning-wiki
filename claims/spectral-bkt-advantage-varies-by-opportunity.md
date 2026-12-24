@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2015
+recheck_by: 2018
 sources:
   - id: falakmasir-2015
     resource: "https://eric.ed.gov/?id=ED560760"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` At a student's first practice of a skill the two models were about equal (accuracy near 74%, RMSE near 0.41); at the second, Spectral BKT was more accurate by about 8 points (0.89 against 0.81), and from the third on by 5 to 6 points (0.93 against 0.87 to 0.88). [→ Falakmasir 2015](#falakmasir-2015)

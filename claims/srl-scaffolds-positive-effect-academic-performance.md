@@ -9,6 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: lanqin-zheng-2016
     resource: "https://doi.org/10.1007/s12564-016-9426-9"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Across 29 studies with 2648 subjects, computer-mediated SRL scaffolds had a medium but significantly positive effect on academic performance (ES = 0.438, random effects model). [→ Lanqin Zheng 2016](#lanqin-zheng-2016)

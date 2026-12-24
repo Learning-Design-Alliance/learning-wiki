@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2017
-source_checked: 2026-10-10
+source_checked: 2026-12-24
 sources:
   - id: cowhy-2017
     resource: "https://consortium.uchicago.edu/publications/success-project-implementation-and-early-outcomes-middle-grade-program"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-10-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Student survey measures of academic priorities, peer behavior toward achievement, teacher relationships and support, and school connectedness improved compared to prior years. [→ Cowhy 2017](#cowhy-2017)

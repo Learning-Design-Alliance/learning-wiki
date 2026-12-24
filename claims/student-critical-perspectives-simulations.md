@@ -53,3 +53,4 @@ Content analysis of the same 208 reflections; the critical theme included catego
 - [Students considered real patients' feedback useful but less beneficial than supervisor or trained-actor feedback](real-patient-feedback-vs-supervisor-feedback.md) — related
 - [Computer simulations are usually not very effective in classroom practice because students may perceive them as artificial](simulations-not-effective-classroom.md) — related
 - [Students reported MASK-ED™ simulation was an enjoyable way to learn and more realistic than practising on peers, though some found the character unrealistic](masked-ed-enjoyable-realistic-themes.md) — related
+- [Students criticized the curriculum as too focused on transmitting numerical information, which may not suit all patients](curriculum-too-numerical-criticism.md) — related

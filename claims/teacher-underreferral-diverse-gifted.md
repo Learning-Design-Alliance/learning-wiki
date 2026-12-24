@@ -52,7 +52,7 @@ Problems in the article itself, found on checking this page against it: The brie
 
 ## Related Claims
 
-- [Teacher expectation bias predicted Dutch secondary students' performance up to five years later, after controls for prior achievement, IQ and motivation, in one large correlational cohort study](teacher-expectation-effects-on-achievement.md) — the general claim this finding bears on, with the studies behind it
+- [Teacher expectation bias predicted students' later performance in three correlational studies, for up to five years in a Dutch secondary cohort, though not in reading in a United States cohort](teacher-expectation-effects-on-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Measured cognitive styles differ between cultural groups, so cultural and linguistic background should be considered in style assessment](cultural-background-influences-learning-style-measurement.md) — related
 - [Culturally and linguistically diverse students, except Asian students, are underrepresented in gifted identification nationwide](gifted-underrepresentation-diverse-students.md) — related
 - [An essay extending sociocultural theory to gifted education, citing Ford (2003), attributes the underrepresentation of culturally and linguistically diverse students in gifted education to identification measures biased toward another cultural background](culturally-diverse-underrepresentation-biased-measures.md) — related

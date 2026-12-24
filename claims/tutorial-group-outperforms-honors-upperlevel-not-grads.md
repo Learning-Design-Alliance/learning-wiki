@@ -45,7 +45,7 @@ Cumulative multiple-choice test administered to different populations: tutorial 
 
 
 ## Related Claims
-- [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no untreated comparison)](electrostatics-tutorials-pre-post-gains.md) — related
+- [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no comparison group for these gains)](electrostatics-tutorials-pre-post-gains.md) — related
 - [Graduate students significantly outperform undergraduates overall on the test but show similar misconceptions on Problems 13 and 17](graduate-students-75-percent-similar-misconceptions.md) — related
 - [Physics graduate students benchmark an average MCS score of 83% with KR-20 of 0.87](mcs-graduate-student-benchmark.md) — related
 - [Upper-level E&M students do not perform significantly better than introductory students on the symmetry and Gauss's law concept test](upper-level-em-no-significant-gain.md) — related

@@ -53,3 +53,4 @@ Preregistered Experiment 1 (n = 48), one-tailed Mann–Whitney U-test on a six-i
 - [LDI structure does not significantly affect cued recall of picture details or of interpretations themselves](ldi-structure-no-effect-recall-details-interpretations.md) — related
 - [Audio explanations with an LDI integrated structure lead to longer fixation times on referred-to picture elements during interpretation phases than LDI separated structures](ldi-integrated-longer-fixations-interpretation.md) — related
 - [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) — related
+- [Spatial audio configuration shows no statistically significant main effect on immediate recall in a WebXR virtual classroom learning task](no-main-effect-spatial-audio-immediate-recall-vrle.md) — related

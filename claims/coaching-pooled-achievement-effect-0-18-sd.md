@@ -59,7 +59,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies (5 entries) · 3 causal `r2`–`r3`, 1 quant-synthesis `r2`–`r3` · `q3`–`q4` · `i0`–`i1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 2 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q4 i0` Across causal studies, coaching raised student performance on standardized tests by 0.18 SD, with substantial between-program variation (random-effect SD 0.18). [→ Kraft 2018](#kraft-2018)
@@ -114,7 +114,7 @@ In 14 United States districts, 107 elementary schools were randomly assigned to 
 
 Kabugo, D. (2026). Structured Luganda literacy support and the added contribution of coaching. *Frontiers in Education, 11*, 1945498. [https://doi.org/10.3389/feduc.2026.1945498](https://doi.org/10.3389/feduc.2026.1945498)
 
-`q3 · cluster randomised trial, three arms` · `i0 · negligible for the coaching added, 0.106 SD` · `n=1,367 pupils in 30 schools` · `causal · r2`
+`q3 · cluster randomised trial, three arms` · `i0 · 0.106 SD for the coaching added, below 0.2 and not reliable` · `n=1,367 pupils in 30 schools` · `causal · r2`
 
 Thirty schools in Kampala and Wakiso, Uganda, were randomly assigned to usual teaching, to a package of Luganda teacher guides, pupil materials and a brief orientation, or to the same package plus six fortnightly coaching cycles. The trial assessed 1,367 Primary 1 to 4 pupils after one term. Compared with usual teaching, literacy scores were 0.244 SD higher with the package alone and 0.350 SD higher with the package plus coaching. The difference made by adding coaching was 0.106 SD and was not reliable (95% CI −0.075 to 0.287, p = 0.2295), so the trial can rule out neither no benefit nor a useful one.
 
@@ -123,19 +123,18 @@ Thirty schools in Kampala and Wakiso, Uganda, were randomly assigned to usual te
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does coaching or sustained professional development raise the achievement of the teachers' students?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **9 distinct studies** (4 causal, 3 review, 1 quant-synthesis, 1 design), `q2`–`q4`, 5 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does coaching or sustained professional development raise the achievement of the teachers' students?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (4 causal, 3 review, 1 quant-synthesis), `q2`–`q4`, 5 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Kraft 2018](https://doi.org/10.3102/0034654318759268) | q2 / q4 · quant-synthesis · r2 | i0 · d=0.18 (below 0.2); i0 · d=0.12 (below 0.2); i? | this claim; [Coaching effects on instruction and achievement are positively correlated, but large instr](instruction-achievement-weak-link-coaching.md) (qualifies) |
 | [Cilliers et al. 2018](https://doi.org/10.35489/bsg-rise-wp_2018/024) | q4 · causal · r3 | i1 · small effect, 0.24 SD | this claim |
 | Clark et al. 2022 | q4 · causal · r3 | i0 · below 0.2, 0.08 SD in English and 0.07 SD in maths for five cycles | this claim |
-| [Kabugo 2026](https://doi.org/10.3389/feduc.2026.1945498) | q3 · causal · r2 | i0 · negligible for the coaching added, 0.106 SD | this claim |
+| [Kabugo 2026](https://doi.org/10.3389/feduc.2026.1945498) | q3 · causal · r2 | i0 · 0.106 SD for the coaching added, below 0.2 and not reliable | this claim |
 | Tina Ehsanipour & Florencia Gomez Zaccarelli 2017 | q3 · review · r2 | i? | [A practitioner review reports a meta-analysis of causal coaching studies as finding positi](coaching-meta-analysis-positive-effects-instruction-achievement.md) (supports) |
-| [Philip Oreopoulos 2024](https://doi.org/10.3386/w32388) | q3 · causal · r2 | i1 | [Weekly coaching of teachers in using computer-assisted learning raised grade 3-6 math scores by 0.12-0.17 standard deviations over a year, with no significant effect in grades 7-8](cal-teacher-coaching-itt-math-gains-012-022-sd.md) (supports) |
+| [Philip Oreopoulos 2024](https://doi.org/10.3386/w32388) | q3 · causal · r2 | i0 | [Weekly coaching of teachers in using computer-assisted learning raised grade 3-6 math scor](cal-teacher-coaching-itt-math-gains-012-022-sd.md) (supports) |
 | [Darling-Hammond 2017](https://doi.org/10.54300/122.311) | q2 / q4 · review · r2 | i? | [Coaching and expert support appeared in 30 of 35 studies, with coached classrooms showing ](pd-coaching-expert-support-gains.md) (supports) |
 | Gall 1994 | q2 · review · r2 | i? | [Experimental staff development programs mostly raised student achievement relative to cont](experimental-staff-development-raises-student-achievement.md) (supports) |
-| Perry 2019 | q2 · design · r1 | i? | Long Beach schools with assigned math coaches showed markedly and disproportionately risin (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -160,3 +159,4 @@ Later independent trials fit a small average effect that varies between programm
 - [Coaching program effects shrink substantially at scale: effectiveness trials of larger programs show only a fraction of efficacy-trial effects](coaching-scale-up-diminishing-effects.md) — smaller effects in larger programmes
 - [Coaching dosage shows precisely estimated null effects: more coaching hours are not associated with larger program effects](coaching-dosage-null-effect.md) — whether more coaching gives more achievement
 - [Students of teachers randomly assigned to Instructional Conversation scored 0.12 standard deviations higher in English Language Arts than control students, with no reliable difference in four other subjects](ic-treatment-ela-gain-full-sample.md) — a narrower finding that bears on this claim
+- [Students of middle school teachers randomly assigned to an interactive, AI-tutored online PD program on ratios scored 0.18 SD higher on a ratios and proportional relationships test than students of teachers given no PD](ai-opd-program-improves-student-math-performance-rct.md) — a narrower finding that bears on this claim

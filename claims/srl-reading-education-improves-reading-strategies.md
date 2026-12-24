@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: türkben-2019
     resource: "https://doi.org/10.29329/ijpe.2019.203.3"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The test group taught with the self-regulation based program scored significantly higher than the control group on the Reading Strategies Cognitive Awareness Scale, a Likert-type self-report, at post-test. [→ Türkben 2019](#turkben-2019)
@@ -51,3 +52,4 @@ Independent samples t-test on Reading Strategies Cognitive Awareness Scale post-
 - [A metacognition-based instructional practice produced higher post-test metacognitive awareness than current training in planning, awareness, regulation and questioning sub-dimensions and scale-wide among prospective teachers](metacognition-practice-posttest-group-differences.md) — related
 - [Tenth graders in a class taught simple harmonic motion with problem-solving based self-regulated learning scored higher on the essay post-test than a Discovery Learning class, which the authors read as an effect on metacognitive ability](srl-problem-solving-metacognitive-effect.md) — a narrower finding that bears on this claim
 - [A teacher-led SRL and reading intervention did not increase 5th and 6th graders' reported SRL activities at post-test or follow-up](teacher-led-srl-reading-intervention-no-reported-srl-gain.md) — related
+- [Formative assessment practices did not significantly affect fifth-graders' self-regulation skills relative to the control group](formative-assessment-no-significant-self-regulation-effect.md) — related

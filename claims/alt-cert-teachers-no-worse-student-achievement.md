@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students with alternatively certified teachers did no worse on achievement tests than students with traditionally certified teachers
-description: Students with alternatively certified teachers did no worse on achievement tests than students with traditionally certified teachers
+title: "A random assignment study detected no reliable difference in achievement between students of alternatively certified and traditionally certified teachers"
+description: "A random assignment study detected no reliable difference in achievement between students of alternatively certified and traditionally certified teachers"
 id: alt-cert-teachers-no-worse-student-achievement
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2009
-source_checked: 2026-10-08
+source_checked: 2026-12-24
 sources:
   - id: jill-constantine-2009
     resource: "https://ies.ed.gov/ncee"
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Students with alternatively certified teachers did no worse on achievement tests than students with traditionally certified teachers
+# A random assignment study detected no reliable difference in achievement between students of alternatively certified and traditionally certified teachers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2009 · checked against its sources 2026-10-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In a random assignment study, students placed with an alternatively certified teacher showed no statistically significant difference in reading or math achievement compared with students whose teacher came through the traditional route. [→ Jill Constantine 2009](#jill-constantine-2009)
+`q3 i?` In a random assignment study, students placed with an alternatively certified teacher showed no statistically significant difference in reading or math achievement compared with students whose teacher came through the traditional route; average differences were generally negative. [→ Jill Constantine 2009](#jill-constantine-2009)
 
 ## Evidence
 
@@ -38,9 +38,9 @@ Jill Constantine, Daniel Player, Tim Silva, Kristin Hallgren, Mary Grider, John 
 
 `q3 · i?` · `causal · r2`
 
-Mathematica's random assignment study of alternative routes to teacher certification tracked 2,600 students in 63 schools in 20 medium and large school districts in 7 states during the 2004-2005 and 2005-2006 school years. The study "found no statistically significant difference in reading or math achievement" between the two teacher routes.
+Mathematica's random assignment study of alternative routes to teacher certification tracked 2,600 students in 63 schools in 20 medium and large school districts in 7 states during the 2004-2005 and 2005-2006 school years. Average differences in reading and math between students of the two groups of teachers were generally negative but not statistically significant.
 
-> "Researchers found no statistically significant difference in reading or math achievement for students placed in a classroom with traditionally or alternatively certified teachers."
+> "Students of AC teachers did not perform statistically differently from students of TC teachers."
 
 ## Discussion
 
@@ -48,7 +48,7 @@ Mathematica's random assignment study of alternative routes to teacher certifica
 ## Related Claims
 - [In some cases, Teach For America and Teaching Fellows secondary math teachers are more effective than traditionally certified math teachers](tfa-teaching-fellows-math-teachers-sometimes-more-effective.md) — related
 - [Students of alternatively certified teachers taking coursework while teaching scored lower in math than students of traditionally certified counterparts](coursework-while-teaching-lower-math.md) — reports the opposite
-- [Secondary math teachers from Teach For America and the Teaching Fellows programs are as effective as teachers receiving traditional certification](tfa-teaching-fellows-math-teachers-as-effective-as-traditional-certification.md) — a narrower finding that bears on this claim
+- [In a random assignment study, secondary math students of Teach For America teachers scored slightly higher than students of other teachers in the same schools, and no reliable difference was detected for Teaching Fellows](tfa-teaching-fellows-math-teachers-as-effective-as-traditional-certification.md) — a narrower finding that bears on this claim
 - [A randomized controlled trial found TFA secondary math teachers outperformed non-TFA comparison teachers in mathematics achievement](clark-2013-tfa-secondary-math-rct-positive.md) — related
 - [An elementary-school RCT found no statistically significant difference between TFA and non-TFA teachers in mathematics or reading achievement](clark-2015-elementary-tfa-indeterminate.md) — a narrower finding that bears on this claim
 - [Alternative and traditionally certified teachers were similar on academic credentials but differed in race, education major, concurrent coursework, and first-year mentoring](teacher-characteristics-differ-by-certification-route.md) — related

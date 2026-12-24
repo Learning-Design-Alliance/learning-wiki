@@ -51,7 +51,7 @@ Random-effects inverse-variance meta-analysis of 44 studies (n = 7813) comparing
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Naing 2023](https://doi.org/10.1002/cl2.1339) | q3 · quant-synthesis · r3 | i2 | this claim; [The academic performance advantage of flipped classrooms persists when studies with impute](flipped-classroom-performance-sensitivity-imputed-data.md) (supports) |
-| [Liu YJ 2026](https://doi.org/10.1186/s12909-026-09608-7) | q2 · causal · r1 | i? | [International pharmacology students in flipped and AI-enhanced flipped cohorts answered in-class questions more accurately than an earlier traditionally taught cohort](flipped-models-higher-question-accuracy.md) (supports) |
+| [Liu YJ 2026](https://doi.org/10.1186/s12909-026-09608-7) | q2 · causal · r1 | i? | [International pharmacology students in flipped and AI-enhanced flipped cohorts answered in](flipped-models-higher-question-accuracy.md) (supports) |
 | [Means et al. 2013](https://doi.org/10.1177/016146811311500307) | q3 · quant-synthesis · r? | i2 · medium effect, g+=0.35, p<.0001 | [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) (qualifies) |
 | Means 2009 | q3 · quant-synthesis · r2 | i1 | [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) (qualifies) |
 | Martella 2021 | q2 · review · r2 | i? | [Time-on-task is frequently unequal across compared conditions, with active learning condit](time-on-task-unequal-in-active-learning-comparisons.md) (qualifies) |

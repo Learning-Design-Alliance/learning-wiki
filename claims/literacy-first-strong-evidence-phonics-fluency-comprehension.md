@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-10-20
+source_checked: 2026-12-24
 sources:
   - id: porowski-2024
     resource: "https://eric.ed.gov/?id=ED661914"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Literacy First had strong evidence of positive effects in phonics and related alphabetics, reading fluency, and reading comprehension, but uncertain evidence on literacy achievement. [→ Porowski 2024](#porowski-2024)

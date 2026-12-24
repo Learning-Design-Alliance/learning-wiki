@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
+recheck_by: 2029
 sources:
   - id: moiz-imran-2026
     resource: "https://doi.org/10.48550/arXiv.2606.23205"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Across three prompt variants for detecting misconceptions in maths explanations, on the same model and test set, balanced accuracy differed by only 1 percentage point for minor wording changes but dropped 27 percentage points when the rubric was redesigned as a holistic one. [→ Moiz Imran 2026](#moiz-imran-2026)

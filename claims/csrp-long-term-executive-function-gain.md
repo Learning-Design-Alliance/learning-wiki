@@ -53,3 +53,5 @@ Adolescent follow-up (10–11 years post-treatment) of the cluster-randomized CS
 - [CSRP-treated adolescents showed faster reaction times to angry and sad faces, suggesting heightened sensitivity to negative emotional stimuli](csrp-heightened-emotional-sensitivity.md) — related
 - [CSRP showed no long-run effects on adolescent internalizing or externalizing behavioral problems](csrp-no-long-term-behavior-effects.md) — related
 - [Regression models controlling for a strong set of baseline covariates produce more accurate forecasts of long-run intervention effects than regression models without controls](baseline-covariates-improve-long-run-forecasts.md) — related
+- [The adolescent 2-dose mindset intervention administered during the CSRP follow-up produced largely null effects on student outcomes](csrp-mindset-re-randomization-null.md) — related
+- [The CSRP preschool intervention showed little evidence of lasting impacts on late-adolescent achievement, executive functioning, emotional regulation, or behavioral outcomes 11–14 years after the program](csrp-null-late-adolescent-impacts.md) — reports the opposite

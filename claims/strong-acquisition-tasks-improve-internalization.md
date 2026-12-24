@@ -42,12 +42,12 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r1`–`r2` · `q2`–`q3` · `i3` large
-> **Currency** · newest study 2025 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 > **Evidence quality** · The claim was first written from an ERIC document (a report, conference paper or thesis). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q2 i?` All subjects answered questions and marked items on an organizational chart while reading; those whose final tasks were more chart marking and arranging items into a chart (strong treatment) significantly outperformed those who instead wrote a structured summary (weak treatment). [→ Eylon 1979](#eylon-1979)
-`q3 i3` Building a concept map gave better recall a week later than writing a summary, but sorting given concepts into a map did not. [→ Amante et al. 2025](#amante-et-al-2025)
+`q3 i3` Building a concept map gave better recall a week later than writing a summary, mainly when students built it alone and then discussed it in pairs; sorting given concepts into a map gave no such advantage. [→ Amante et al. 2025](#amante-et-al-2025)
 `q2 i?` Filling in a partly drawn map gave better reading comprehension than summarizing, but building a map from scratch did not. [→ Soleimani & Nabizadeh 2012](#soleimani-nabizadeh-2012)
 
 ## Evidence
@@ -66,9 +66,9 @@ Experiment 2 two-way ANOVA (input version x acquisition tasks) on the sum of com
 
 Amante, C., Lucero, M., & Montanero, M. (2025). Learning with concept maps: the effect of activity structure and the type of task. *Instructional Science, 54*(1), 12. [https://doi.org/10.1007/s11251-025-09764-1](https://doi.org/10.1007/s11251-025-09764-1)
 
-`q3 · randomised experiment with 12 conditions` · `i3 · large effect across the four tasks, η2 = 0.20` · `n=226 undergraduates` · `causal · r2`
+`q3 · factorial experiment with students randomly assigned to 12 conditions, called quasi-experimental by its authors` · `i3 · large main effect of task on recall, η2 = 0.20` · `n=226 undergraduates` · `causal · r2`
 
-First-year education students (226) read two academic texts and then filled in a concept map, sorted given concepts into a map, built a map themselves, or wrote a summary, alone or partly in pairs. On free recall a week later the students who built their own map did best, F (3, 223) = 7.1, p < .001, η2 = 0.20. Those who sorted given concepts scored about the same as those who wrote a summary (means of 35.5 and 35.3). Comprehension did not differ significantly between tasks. Sorting given concepts is the task most like the chart task in the physics experiment, and here it had no advantage.
+First-year education students (226) read two academic texts and then filled in a concept map, sorted given concepts into a map, built a map themselves, or wrote a summary, alone or partly in pairs. On free recall a week later the students who built their own map did best, F (3, 223) = 7.1, p < .001, η2 = 0.20. The advantage depended on how the work was organised (interaction F (6, 223) = 2.71, p = .019, η2 = 0.18): map builders averaged 83.6 against 34.4 for summary writers when students worked alone and then in pairs, but 37.4 against 35.1 when they worked only alone. Those who sorted given concepts scored about the same as those who wrote a summary (means of 35.5 and 35.3). Comprehension did not differ significantly between tasks. Sorting given concepts is the task most like the chart task in the physics experiment, and here it had no advantage.
 
 > "this advantage was only statistically significant, once again, in the recall scores: F (3, 223) = 7.1, p <.001, η2 = 0.20."
 

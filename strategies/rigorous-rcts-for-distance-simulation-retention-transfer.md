@@ -72,6 +72,7 @@ Based on the evidence gaps it identifies, the review recommends that future work
 - [Priority research and implementation directions for VR in emergency nursing education](vr-emergency-nursing-research-priorities-strategy.md)
 - [Improve classroom digital-learning evaluations with longer interventions, delayed post-tests, blinded raters, language-specific outcomes, and cluster-adjusted analysis](cluster-adjusted-blinded-digital-study-design.md)
 - [Design the next evaluation as a cluster-randomised 2×2 factorial trial with linked individual records and a blinded transfer-task outcome](cluster-randomised-factorial-trial-design-strategy.md)
+- [Evaluate educational technology with methodologically rigorous experimental studies of adequate sample size, including cost data, focused on resource-constrained contexts](rigorous-experimental-evaluation-tele-education-strategy.md)
 
 ## Examples
 -

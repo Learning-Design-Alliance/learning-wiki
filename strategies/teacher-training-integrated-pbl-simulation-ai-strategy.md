@@ -49,6 +49,7 @@ The article recommends that teacher preparation incorporate the developed model 
 - [Integrate AI tools such as ChatGPT into PBL as a research and documentation aid](chatgpt-ai-pbl-future-strategy.md)
 - [Formally integrate and sustain digital-age teaching modules in pre-service teacher education with monitoring, capacity building, and tool provision](formal-integration-digital-age-teacher-education-strategy.md)
 - [Integrate real school STEM cases, artifact-based pedagogical analysis, and pre-service teachers as co-mentors into master's curricula](school-stem-cases-in-masters-curricula.md)
+- [Integrate game-based learning and gamification training into initial teacher education curricula, following a TPACK-based intervention approach](integrate-gbl-into-initial-teacher-training.md)
 
 ## Examples
 -

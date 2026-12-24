@@ -9,18 +9,19 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: kutbay-2020
-    resource: "https://eric.ed.gov/?id=EJ1255527"
-    title: "Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527"
+    resource: "https://doi.org/10.46328/ijemst.v8i2.710"
+    title: "Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527. [doi:10.46328/ijemst.v8i2.710](https://doi.org/10.46328/ijemst.v8i2.710)"
     author: "Kutbay, E. & Akpınar, Y."
     q: 2
     i: "?"
     kind: causal
     rigour: 2
   - id: kutbay-2020-2
-    resource: "https://eric.ed.gov/?id=EJ1255527"
-    title: "Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527"
+    resource: "https://doi.org/10.46328/ijemst.v8i2.710"
+    title: "Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527. [doi:10.46328/ijemst.v8i2.710](https://doi.org/10.46328/ijemst.v8i2.710)"
     author: "Kutbay, E. & Akpınar, Y."
     q: 2
     i: "?"
@@ -50,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (4 entries) · 3 causal `r1`–`r2` · `q2`–`q3` · `i1` small
-> **Currency** · newest study 2020 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 > **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 <!-- title before 2026-10-14: The redundancy effect does not hold for middle school students: adding written text to spoken narration did not significantly change achievement with either abstract or concrete animation -->
@@ -65,7 +66,7 @@ sources:
 
 ### Kutbay 2020
 
-Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527
+Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527. [doi:10.46328/ijemst.v8i2.710](https://doi.org/10.46328/ijemst.v8i2.710)
 
 `q2 · i?` · `causal · r2`
 
@@ -75,7 +76,7 @@ Independent-sample t-test in the quasi-experiment comparing spoken-text-only ver
 
 ### Kutbay 2020 (2)
 
-Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527
+Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527. [doi:10.46328/ijemst.v8i2.710](https://doi.org/10.46328/ijemst.v8i2.710)
 
 `q2 · i?` · `causal · r2`
 

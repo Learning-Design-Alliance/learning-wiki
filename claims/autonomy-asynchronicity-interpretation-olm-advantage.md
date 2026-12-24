@@ -58,3 +58,4 @@ Authors' theoretical interpretation in the Discussion, not a tested result; they
 - [Physiotherapy students prefer a combination of online e-learning and lecture-style learning formats for chronic disease management](physiotherapy-students-prefer-blended-e-learning-lecture-formats.md) — related
 - [Students held mixed attitudes toward asynchronous learning but overwhelmingly valued its flexibility](mixed-attitudes-asynchronous-flexibility.md) — related
 - [Tutors and students identified advantages of the fully online format, including participation from across Africa, cost-effectiveness and learning at one's own time and pace](online-ebm-module-advantages-global-access-flexibility.md) — related
+- [The authors attribute the asynchronous (wiki) group's advantage to reflection time, organization, and documented history of interactions](wiki-reflection-organization-explain-advantage.md) — related

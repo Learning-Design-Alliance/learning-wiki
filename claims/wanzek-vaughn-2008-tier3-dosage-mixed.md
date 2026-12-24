@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: austin-2017
     resource: "https://doi.org/10.1177/0731948717714446"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The two-session Tier 3 condition failed to produce positive effects (printed d from −0.05 to −0.66), while the one-session condition showed a significant gain on Word Attack (d = 0.81) but no significant effects on word identification or oral reading fluency. [→ Austin 2017](#austin-2017)

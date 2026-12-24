@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In a randomized experiment on fraction problems, participants who used an AI assistant solved fewer unassisted test problems and skipped more than control participants
-description: In a randomized experiment on fraction problems, participants who used an AI assistant solved fewer unassisted test problems and skipped more than control participants
+title: "Online participants who had practised fractions with an AI assistant solved fewer unaided test problems than a control group in two randomised experiments by one team, and skipped more in the first; another team's experiment detected no reliable difference in solving"
+description: "Online participants who had practised fractions with an AI assistant solved fewer unaided test problems than a control group in two randomised experiments by one team, and skipped more in the first; another team's experiment detected no reliable difference in solving"
 id: ai-assistance-impairs-unassisted-fraction-performance-exp1
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: grace-liu-2026
     resource: "https://doi.org/10.48550/arxiv.2604.04721"
@@ -31,7 +32,7 @@ sources:
     title: "Maier, S., Schwabe, K., Schneider, M., & Feuerriegel, S. (2026). Designing Against Deskilling: Metacognitive Feedback Reduces Cognitive Offloading to LLM Assistants. arXiv. [https://doi.org/10.48550/arxiv.2609.20143](https://doi.org/10.48550/arxiv.2609.20143)"
     author: "Maier, S., Schwabe, K., Schneider, M., & Feuerriegel, S."
     q: 3
-    i: "?"
+    i: 0
     n: 283 adults in the two groups compared (704 in five groups)
     kind: causal
     rigour: 3
@@ -46,17 +47,17 @@ sources:
     rigour: 2
 ---
 
-# In a randomized experiment on fraction problems, participants who used an AI assistant solved fewer unassisted test problems and skipped more than control participants
+# Online participants who had practised fractions with an AI assistant solved fewer unaided test problems than a control group in two randomised experiments by one team, and skipped more in the first; another team's experiment detected no reliable difference in solving
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 3 studies (4 entries) · 3 causal `r2`–`r3` · `q3` · `i1`–`i2`
-> **Currency** · newest study 2026 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 3 studies (4 entries) · 3 causal `r2`–`r3` · `q3` · `i0`–`i2`
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 > **Design limits** · Grace Liu 2026: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
 `q3 i2` After AI removal, the AI condition had a lower unassisted solve rate than controls (Cohen's d = -0.45). [→ Grace Liu 2026](#grace-liu-2026)
-`q3 i1` The AI condition also skipped more test problems than controls (Cohen's d = 0.27), indicating reduced persistence. [→ Grace Liu 2026 (2)](#grace-liu-2026-2)
-`q3 i?` In a preregistered experiment on fraction problems, access to a language model assistant during practice did not reliably lower unaided test scores. [→ Maier et al. 2026](#maier-et-al-2026)
+`q3 i1` The AI condition also skipped more test problems than controls (Cohen's d = 0.27), which the authors read as reduced persistence; the difference was not reliable in their second experiment. [→ Grace Liu 2026 (2)](#grace-liu-2026-2)
+`q3 i0` In a preregistered experiment on fraction problems, access to a language model assistant during practice did not reliably lower unaided test scores. [→ Maier et al. 2026](#maier-et-al-2026)
 `q3 i?` In an online experiment, an AI tutor that gave hints after the learner's own attempt raised unassisted maths scores over practice with no feedback. [→ Kumar et al. 2026](#kumar-et-al-2026)
 
 ## Evidence
@@ -67,7 +68,7 @@ Grace Liu, Brian Christian, Tsvetomira Dumbalska, Michiel A. Bakker, Rachit Dube
 
 `q3 · i2` · `causal · r2`
 
-Randomized controlled experiment (N=354 recruited; 49 excluded, 305 analyzed: 185 AI, 120 control) on Prolific; the AI condition was presented with 12 fraction learning problems with a GPT-5 sidebar assistant available (problems could be skipped), then 3 unassisted test problems. The AI condition's test solve rate was lower, "Cohen's d=− 0.45".
+Randomized controlled experiment (N=354 recruited; 49 excluded, 305 analyzed: 185 AI, 120 control) on Prolific; the AI condition was presented with 12 fraction learning problems with a GPT-5 sidebar assistant available (problems could be skipped), then 3 unassisted test problems. The AI condition's test solve rate was lower, "Cohen's d=− 0.45". More control participants were excluded, which may have inflated this gap. A second experiment by the same team (585 analyzed) screened people with a pretest instead and again found a lower solve rate, by a smaller margin (0.71 against 0.77, p = 0.019, d = −0.20).
 
 > "Participants in the AI condition had a lower solve rate (mean 0.57, s.d. 0.41) than participants in the control condition (mean 0.74, s.d. 0.34; t(303) =− 3.87, P< 0.001; Cohen's d=− 0.45, 95% CI [−0.69, −0.22])."
 
@@ -77,7 +78,7 @@ Grace Liu, Brian Christian, Tsvetomira Dumbalska, Michiel A. Bakker, Rachit Dube
 
 `q3 · i1` · `causal · r2`
 
-Same RCT; skipping was a deliberate decision not to engage since there was no penalty for wrong answers. The AI condition's test skip rate was higher, "Cohen's d= 0.27".
+Same RCT; skipping was a deliberate decision not to engage since there was no penalty for wrong answers. The AI condition's test skip rate was higher, "Cohen's d= 0.27". In a second experiment by the same team (585 analyzed), the skip rates did not differ reliably (0.10 against 0.07, p = 0.239, d = 0.10).
 
 > "Additionally, participants in the AI condition had a higher skip rate (mean 0.20, s.d. 0.36) than participants in the control condition (mean 0.11, s.d. 0.28; t(303) =2.34, P= 0.020; Cohen's d= 0.27, 95% CI [0.04, 0.51])."
 
@@ -85,7 +86,7 @@ Same RCT; skipping was a deliberate decision not to engage since there was no pe
 
 Maier, S., Schwabe, K., Schneider, M., & Feuerriegel, S. (2026). Designing Against Deskilling: Metacognitive Feedback Reduces Cognitive Offloading to LLM Assistants. arXiv. [https://doi.org/10.48550/arxiv.2609.20143](https://doi.org/10.48550/arxiv.2609.20143)
 
-`q3 · preregistered randomised experiment` · `i? · no effect size reported` · `n=283 adults in the two groups compared (704 in five groups)` · `causal · r3`
+`q3 · preregistered randomised experiment` · `i0 · negligible difference, odds ratio 0.80, not statistically reliable` · `n=283 adults in the two groups compared (704 in five groups)` · `causal · r3`
 
 Adults in the UK recruited online practised 10 fraction problems and then took six new fraction problems without help. This entry compares the 137 people who could ask a language model assistant for help with the 146 who had none. The assistant gave a full solution only when asked, and everyone saw the correct answer after each practice item. Unaided scores were similar and not reliably different (M = 0.62 with the assistant, 0.65 without; OR = 0.80, 95% CI 0.42 to 1.51, one-sided p = .244). Skipping was not tested as an outcome, and the wide interval does not rule out harm.
 

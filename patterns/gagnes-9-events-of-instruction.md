@@ -16,7 +16,7 @@ grain_size: lesson
 # Gagné's 9 Events of Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 14 claims (5 for, 9 mixed) · 39 studies (15 causal, 11 review, 8 quant-synthesis, 3 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 10 of 39 report an effect size · 5 claims rest on one study
+> **Evidence** · 14 claims (5 for, 9 mixed) · 39 studies (15 causal, 11 review, 8 quant-synthesis, 3 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 11 of 39 report an effect size · 5 claims rest on one study
 
 ## Description and scope
 

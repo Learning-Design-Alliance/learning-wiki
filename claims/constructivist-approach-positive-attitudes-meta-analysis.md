@@ -57,3 +57,4 @@ Meta-analysis of 43 studies (28 theses, 15 articles) conducted in Turkey between
 - [Constructivist instruction shows a medium random-effects effect size on learner attitudes (ES = 0.4394)](constructivist-approach-attitude-es-0-4394.md) — related
 - [Undergraduate students' attitude toward research conduction was significantly higher after implementing the STEM lesson plans than before](research-attitude-increase-after-stem.md) — related
 - [STEM practices improved students' attitudes toward the course more than traditional teaching in a meta-analysis (mean effect 0.62)](stem-practices-moderate-attitude-effect.md) — related
+- [Computer-supported education has a moderate, positive, significant effect on student attitude scores (ES = 0.449, random effects model)](cse-moderate-positive-attitude-effect.md) — related

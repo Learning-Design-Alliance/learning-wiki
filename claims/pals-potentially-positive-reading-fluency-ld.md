@@ -9,7 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-10-20
+source_checked: 2026-12-24
 sources:
   - id: what-works-clearinghouse-2012
     resource: "http://kc.vanderbilt.edu/pals/"
@@ -25,11 +25,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q3` · `i1` small
-> **Currency** · newest study 2012 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- title before 2026-10-15: PALS shows potentially positive effects on reading fluency for students with learning disabilities (average effect size 0.36, not statistically significant) -->
 
 ## Subclaims
-`q3 i1` WWC calculations found no statistically significant effects on reading fluency in either qualifying study, but the WWC-calculated average effect size across the two fluency measures in Saenz et al. (2005) was 0.41, large enough to be substantively important, yielding a potentially positive effects rating; the entry also reports a domain average across both studies of 0.36 (improvement index +14), a figure not in the quoted passage. [→ What Works Clearinghouse 2012](#what-works-clearinghouse-2012)
+`q3 i1` WWC calculations found no statistically significant effects on reading fluency in either qualifying study, but the WWC-calculated average effect size across the two fluency measures in Saenz et al. (2005) was 0.41, large enough to be substantively important, yielding a potentially positive effects rating. The average across both studies was 0.36 (improvement index +14), with no significance result given. [→ What Works Clearinghouse 2012](#what-works-clearinghouse-2012)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ What Works Clearinghouse, U.S. Department of Education. (2012). Peer-Assisted Le
 
 `q3 · i1` · `quant-synthesis · r1`
 
-WWC synthesis of two studies (Fuchs et al., 1997, 40 students; Saenz et al., 2005, 20 ELL students with learning disabilities), both against business-as-usual: Saenz et al. (2005) is a randomized controlled trial; Fuchs et al. (1997) randomized schools, but the WWC reviewed it as a quasi-experimental design (meeting standards with reservations) because teachers knew their condition when they selected students. The Saenz et al. (2005) fluency effect size was 0.41; the "domain average for reading fluency across all studies" was 0.36, improvement index +14, not statistically significant.
+WWC synthesis of two studies (Fuchs et al., 1997, 40 students; Saenz et al., 2005, 20 ELL students with learning disabilities), both against business-as-usual: Saenz et al. (2005) is a randomized controlled trial; Fuchs et al. (1997) randomized schools, but the WWC reviewed it as a quasi-experimental design (meeting standards with reservations) because teachers knew their condition when they selected students. The Saenz et al. (2005) fluency effect size was 0.41; the "domain average for reading fluency across all studies" was 0.36, improvement index +14; the report gives no significance result for this combined average. The fluency average within each study was not statistically significant.
 
 > "However, the WWC-calculated average effect size across these two measures was 0.41—large enough to be considered substantively important by the WWC. The WWC characterizes these study findings as a substantively important positive effect."
 

@@ -50,3 +50,4 @@ Secondary analysis of the RCT's checklist items compared each skill between inte
 - [Communication skills training improves clinician communication behaviors and confidence in goals-of-care conversations, with effects varying by skill and measure](gopc-training-improves-clinician-communication.md) — a broader claim this one bears on
 - [CPS professionals ask a higher proportion of open-ended questions than non-professionals, and interview quality does not differ across training environments](cps-professionals-higher-open-ended-questions.md) — related
 - [Anesthesia practitioners' checklist-scored difficult-conversation skills rose after a SPIKES/NURSE simulation curriculum in both immediate and delayed training groups](spikes-nurse-simulation-improves-checklist-skills.md) — related
+- [No individual checklist behavior was performed significantly more often by either group](no-individual-checklist-item-significant.md) — related

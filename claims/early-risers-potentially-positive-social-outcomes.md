@@ -9,7 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: mixed
 newest_evidence: 2012
-source_checked: 2026-10-17
+source_checked: 2026-12-24
 sources:
   - id: early-risers-2012
     resource: "http://www.med.umn.edu/psychiatry/research/earlyrisers/home.html"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i0`–`i1`
-> **Currency** · newest study 2012 · checked against its sources 2026-10-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Early Risers 2012: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims

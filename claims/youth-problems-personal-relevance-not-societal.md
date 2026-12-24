@@ -9,6 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2016
+recheck_by: 2021
 sources:
   - id: gitari-2016
     resource: "https://eric.ed.gov/?id=EJ1118432"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: baselines and conditions change
 
 ## Subclaims
 `q1 i?` The problems ten high school students recalled were personal ones, at home or in play and recreation, rather than societal ones, and some students did not carry their attempts through. [→ Gitari 2016](#gitari-2016)

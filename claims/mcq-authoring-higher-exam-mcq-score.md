@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students who authored MCQs scored higher on an exam MCQ test drawn from their own question bank than the previous year's traditionally taught class scored on an instructor-written test"
-description: "Students who authored MCQs scored higher on an exam MCQ test drawn from their own question bank than the previous year's traditionally taught class scored on an instructor-written test"
+title: "A class in which 10 of 11 students wrote MCQs scored higher on an exam MCQ test drawn from their own question bank than the previous year's traditionally taught class scored on an instructor-written test"
+description: "A class in which 10 of 11 students wrote MCQs scored higher on an exam MCQ test drawn from their own question bank than the previous year's traditionally taught class scored on an instructor-written test"
 id: mcq-authoring-higher-exam-mcq-score
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: enrique-abad-2015
     resource: "https://doi.org/10.48550/arXiv.1501.06439"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# Students who authored MCQs scored higher on an exam MCQ test drawn from their own question bank than the previous year's traditionally taught class scored on an instructor-written test
+# A class in which 10 of 11 students wrote MCQs scored higher on an exam MCQ test drawn from their own question bank than the previous year's traditionally taught class scored on an instructor-written test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Enrique Abad 2019: the intervention came bundled with another change (read from the study by two models, 2026-11-17)
 
 ## Subclaims

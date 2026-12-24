@@ -9,6 +9,7 @@ generated:
   at: 2026-10-23
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 recheck_by: 2029
 sources:
   - id: oudman-2024
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2029: baselines and conditions change
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: baselines and conditions change
 
 ## Subclaims
 `q1 i?` Before self-scoring, students reported high confidence in their monitoring judgments (means between 4 and 5 out of 6) and regulation judgments (means around 5); after self-scoring, confidence in their regulation judgments was higher still (means between 5 and 6). [→ Oudman 2024](#oudman-2024)

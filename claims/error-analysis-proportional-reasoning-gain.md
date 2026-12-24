@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: khasawneh-aa-2022
     title: Khasawneh AA 2022
@@ -34,7 +35,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 > **Design limits** · Khasawneh AA 2022: groups were assigned but students were analysed as independent · Khasawneh AA 2022 (2): groups were assigned but students were analysed as independent · Khasawneh AA 2022 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-10)
 
 ## Subclaims

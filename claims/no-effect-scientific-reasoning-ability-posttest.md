@@ -48,7 +48,7 @@ Contrast analysis of the 12-item scientific reasoning posttest with pretest as c
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Video modeling examples improve hypothesis and argumentation quality in an inquiry training task compared to unguided inquiry](video-modeling-improves-inquiry-products-training.md) — related
+- [In one randomised experiment, university students who saw video modeling examples wrote better hypotheses and arguments in an inquiry training task than students in unguided inquiry; a small study of primary pupils detected no reliable gain in forming hypotheses](video-modeling-improves-inquiry-products-training.md) — related
 - [Video modeling examples improve hypothesis quality but not argumentation quality in a transfer task](video-modeling-transfer-hypothesis-not-argumentation.md) — related
 - [Video modeling conditions show stronger co-occurrence of self-regulation with scientific reasoning processes than unguided inquiry (ENA)](ena-stronger-reasoning-selfregulation-cooccurrence-vm.md) — related
 - [Primary students taught with worked examples were reported to gain more in reasoning skills for scientific argumentation than a class taught with question prompts](worked-examples-beat-question-prompts-reasoning-skills.md) — related

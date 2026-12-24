@@ -80,7 +80,7 @@ Problems in the article itself, found on checking this page against it: src_001.
 - [Benefits of retrieval practice have persisted for 6 months in medical students and 9 months in middle-school students](retrieval-practice-benefits-persist-six-to-nine-months.md) — related
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — related
 - [Test-enhanced learning generalizes across education levels, from elementary school (g = 0.328) through university/college (g = 0.486).](testing-effect-generalizes-education-levels.md) — related
-- [Retrieval practice benefits learners regardless of trait anxiety level, but higher trait or induced anxiety is associated with smaller testing effects](higher-anxiety-is-associated-with-smaller-testing-effects.md) — related
+- [A review reports that retrieval practice helps learners at any trait anxiety level but helps less when anxiety is high; two experiments did not find the smaller benefit](higher-anxiety-is-associated-with-smaller-testing-effects.md) — related
 - [Culture-based activities reduce student anxiety and stress](culture-activities-reduce-anxiety.md) — related
 - [Students reported positive experience with the tutor-web: 92% said they learned from it, but 82% preferred a mixture of tutor-web and written homework](tutor-web-student-survey-positive-mixed-preference.md) — related
 - [Most surveyed students said short assignments after every lecture helped them keep up, learn and prepare, but only 37% said they reduced midterm test anxiety](eol-assignments-student-feedback-confidence-anxiety.md) — related

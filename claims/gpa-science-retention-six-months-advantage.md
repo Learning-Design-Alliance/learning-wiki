@@ -73,3 +73,4 @@ Bonferroni tests on the retention test showed all three experimental groups sign
 - [Students taught with the reform-based instructional method retained significantly more mathematics knowledge than those taught with the traditional method](reform-based-method-better-math-retention.md) — a narrower finding that bears on this claim
 - [Seventh graders taught with jigsaw scored higher on a retention test after 11 weeks than a traditionally taught class](jigsaw-better-retention-eleven-weeks.md) — related
 - [The SML+AI group showed significantly higher 5-month retention of anatomical knowledge than the control and SML groups](chatgpt-virtual-manipulatives-higher-retention.md) — related
+- [A ninth-grade class that reviewed a biology unit with educational games still scored higher than a question-and-answer review class six months later](educational-games-retain-knowledge-six-months.md) — related

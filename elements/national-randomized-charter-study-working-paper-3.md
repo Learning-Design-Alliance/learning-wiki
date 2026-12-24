@@ -17,7 +17,7 @@ sources:
 # National randomized study of charter school effectiveness (Working Paper 3, Mathematica Policy Research)
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A working paper (Working Paper 3), published December 30, 2011 by Mathematica Policy Research in Princeton, NJ, and prepared for the U.S. Department of Education under the associated project "Charter Schools: Are They Effective?" with a stated time frame of 2003-2010. The paper "looks at findings from the first national randomized study of the impacts of charter schools on student achievement." The landing page provides only bibliographic and project context, not the study's results.
@@ -38,7 +38,7 @@ A working paper (Working Paper 3), published December 30, 2011 by Mathematica Po
 
 ## Claims
 
-- [A national randomized study of the impacts of charter schools on student achievement was conducted (2003-2010), prepared for the U.S. Department of Education](../claims/first-national-randomized-study-charter-achievement.md) [+W]
+- [In the first national randomized study of charter schools, 36 oversubscribed charter middle schools were on average neither more nor less successful than traditional public schools in improving student achievement](../claims/first-national-randomized-study-charter-achievement.md) [+W]
 
 ## Related Elements
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A national randomized study of the impacts of charter schools on student achievement was conducted (2003-2010), prepared for the U.S. Department of Education
-description: A national randomized study of the impacts of charter schools on student achievement was conducted (2003-2010), prepared for the U.S.
+title: "In the first national randomized study of charter schools, 36 oversubscribed charter middle schools were on average neither more nor less successful than traditional public schools in improving student achievement"
+description: "In the first national randomized study of charter schools, 36 oversubscribed charter middle schools were on average neither more nor less successful than traditional public schools in improving student achievement"
 id: first-national-randomized-study-charter-achievement
 status: review
 generated:
@@ -9,26 +9,26 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2011
-source_checked: 2026-10-09
+source_checked: 2026-12-24
 sources:
   - id: melissa-a-clark-2011
     resource: "https://www.mathematica.org/publications/do-charter-schools-improve-student-achievement-evidence-from-a-national-randomized-study"
     title: "Melissa A. Clark, Philip Gleason, Christina Clark Tuttle, Marsha K. Silverberg. (2011). Do Charter Schools Improve Student Achievement? Evidence from a National Randomized Study. Princeton, NJ: Mathematica Policy Research. https://www.mathematica.org/publications/do-charter-schools-improve-student-achievement-evidence-from-a-national-randomized-study"
     author: Melissa A. Clark, Philip Gleason, Christina Clark Tuttle, Marsha K. Silverberg
     q: 2
-    i: "?"
+    i: 0
     kind: causal
     rigour: "?"
 ---
 
-# A national randomized study of the impacts of charter schools on student achievement was conducted (2003-2010), prepared for the U.S. Department of Education
+# In the first national randomized study of charter schools, 36 oversubscribed charter middle schools were on average neither more nor less successful than traditional public schools in improving student achievement
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2011 · checked against its sources 2026-10-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r?` · `q2` · `i0` negligible
+> **Currency** · newest study 2011 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The first national randomized study of the impacts of charter schools on student achievement examined charter school effects on achievement. [→ Melissa A. Clark 2011](#melissa-a-clark-2011)
+`q2 i0` Students offered a place by lottery at the charter middle schools studied scored no reliably different in reading or maths over two years from applicants who were not offered one. [→ Melissa A. Clark 2011](#melissa-a-clark-2011)
 
 ## Evidence
 
@@ -36,11 +36,11 @@ sources:
 
 Melissa A. Clark, Philip Gleason, Christina Clark Tuttle, Marsha K. Silverberg. (2011). Do Charter Schools Improve Student Achievement? Evidence from a National Randomized Study. Princeton, NJ: Mathematica Policy Research. https://www.mathematica.org/publications/do-charter-schools-improve-student-achievement-evidence-from-a-national-randomized-study
 
-`q2 · i?` · `causal · r?`
+`q2 · i0` · `causal · r?`
 
-Publisher's abstract-style description of the working paper, which reports findings from "the first national randomized study of the impacts of charter schools on student achievement." No effect sizes or results are printed on the page.
+The study compared applicants who won and lost admission lotteries at 36 charter middle schools in 15 states, for the 2005–2006 and 2006–2007 school years, and followed each cohort for two years. In the main analysis (2,150 students, 29 sites), lottery winners scored 0.04 to 0.07 standard deviations lower in reading and maths, and no difference was significant after adjustment for multiple testing. Impacts varied across schools, with positive impacts for more disadvantaged schools and students and negative impacts for more advantaged ones. The authors say the results do not generalise beyond the schools studied.
 
-> "This paper looks at findings from the first national randomized study of the impacts of charter schools on student achievement."
+> "This paper presents findings from the first national randomized study of the impacts of charter schools on student achievement"
 
 ## Discussion
 

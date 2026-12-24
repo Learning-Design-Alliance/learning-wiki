@@ -60,3 +60,4 @@ Across four scenario-based laboratory experiments with adolescent participants, 
 - [A single student's interview dialogue can contain both fixed-mindset-aligned and growth-mindset-aligned descriptions of physics challenge, so student talk does not neatly fit one mindset category](mixed-mindset-dialogue-within-interviews.md) — related
 - [Self-reflection worsens performance and perceived self-competence for fixed-mindset learners in an experimental task (Study 2)](self-reflection-harms-fixed-mindset-performance.md) — related
 - [Students given a fixed mindset message plus effort encouragement performed as well as students given only effort encouragement](fixed-mindset-message-effort-encouragement-performed-as-well.md) — related
+- [A brief online intervention differentially shifts pre-service teachers' motivation beliefs across four experimental conditions](online-beliefs-intervention-omnibus-belief-effect.md) — related

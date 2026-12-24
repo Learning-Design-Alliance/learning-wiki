@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: anne-van-der-linden-2023
     resource: "https://doi.org/10.48550/arXiv.2307.01714"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Posttest scores on transfer questions did not differ significantly from scores on matched game-related questions, which the authors take to indicate that transfer was fostered. [→ Anne van der Linden 2023](#anne-van-der-linden-2023)

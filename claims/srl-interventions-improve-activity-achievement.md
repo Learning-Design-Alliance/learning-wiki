@@ -9,6 +9,7 @@ generated:
   at: 2026-10-15
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: jansen-2019
     resource: "https://doi.org/10.1016/j.edurev.2019.100292"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i2` medium
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i2` Across the meta-analyzed studies, SRL interventions improved achievement (d = 0.488, 61 studies) and students' engagement in SRL activities (d = 0.499, 41 studies). [→ Jansen 2019](#jansen-2019)

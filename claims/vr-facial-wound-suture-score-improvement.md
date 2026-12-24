@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: zhang-yan-2025
     resource: "https://doi.org/10.1186/s12909-025-08151-1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The mean total score rose from 74.61 on the formative test to 98.33 on the final test after five days of daily VR practice (P < 0.001), levelling off after two to four practices. [→ Zhang Yan 2025](#zhang-yan-2025)

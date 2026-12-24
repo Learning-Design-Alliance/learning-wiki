@@ -48,5 +48,5 @@ Randomized comparison of 19 intervention-group and 17 control-group students. Th
 - [The brief AI literacy intervention significantly increased under-reliance, with students more likely to reject correct ChatGPT recommendations](brief-ai-literacy-intervention-increases-under-reliance.md) — related
 - [High school students show widespread over-reliance on ChatGPT recommendations, adopting incorrect advice in 52.1% of trials](widespread-over-reliance-chatgpt-math-puzzles.md) — related
 - [Decision time is negatively associated with over-reliance and positively associated with under-reliance on ChatGPT recommendations](decision-time-reliance-associations.md) — related
-- [A brief metacognitive reflection prompt reduces acceptance of incorrect AI advice compared with open ChatGPT support alone](reflection-reduces-incorrect-ai-advice-acceptance.md) — related
+- [In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect AI advice compared with open ChatGPT support alone](reflection-reduces-incorrect-ai-advice-acceptance.md) — related
 - [Warning labels alone did not improve performance or reduce reliance on GenAI advice, and students sometimes adopted incorrect AI answers](genai-warning-labels-insufficient-reliance.md) — related

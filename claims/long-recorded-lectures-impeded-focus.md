@@ -9,7 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-10-15
+source_checked: 2026-12-24
 sources:
   - id: means-2020
     resource: "https://digitalpromise.dspacedirect.org/items/7900cb79-6ea5-44d0-aad6-34aa81e9bf4b"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2020 · checked against its sources 2026-10-15 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- title before 2026-10-15: Students reported that long recorded lectures impeded focus, while instructors who broke lectures into shorter segments were appreciated -->
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 5 design pages cite it; treat it as a lead to check, not an established finding.
 
@@ -71,3 +71,4 @@ Case study data: a biology student described retaining little across 20-minute v
 - [Interviewed students rated micro-lectures highly but online exercises poorly, and most preferred traditional face-to-face teaching](mbfl-interviews-lectures-vs-exercises.md) — related
 - [Nearly all students appreciate instructor-generated videos, mainly because they perceive improved understanding](students-appreciate-instructor-generated-videos.md) — related
 - [Interviewed deaf students confirmed the quantitative findings and reported preferring video-based learning over traditional face-to-face instruction](interviews-confirm-video-preference-deaf.md) — related
+- [Shorter videos and segmenting longer videos into meaningful chunks improve learning from instructional video](shorter-segmented-videos-improve-learning.md) — related

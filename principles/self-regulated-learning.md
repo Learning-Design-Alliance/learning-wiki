@@ -280,7 +280,7 @@ Gains in strategy knowledge, self-reported regulation, self-efficacy, study time
 - [Among 53 quantitative SRL interventions for pre-service teachers, effect sizes were distributed evenly across highly effective (n = 17), moderately effective (n = 16) and less effective (n = 20) categories](../claims/srl-pst-interventions-balanced-effectiveness-distribution.md) [~W]
 - [General pre-warnings mostly show null effects, but monitoring with susceptibility feedback reduces susceptibility](../claims/pre-warnings-null-effects-susceptibility-feedback-effective.md) [+W]
 - [Monitoring tools show low effects on learning motivation (d = 0.17)](../claims/monitoring-tools-motivation-d017.md) [~W]
-- [Descriptively, monitoring interventions with teacher feedback on entries and direct revision opportunities showed higher effects](../claims/teacher-feedback-and-revision-descriptive-advantage.md) [~W]
+- [In a meta-analysis (descriptively) and two small randomised studies of journals, feedback on learners' self-monitoring entries went with higher outcomes than monitoring without feedback](../claims/teacher-feedback-and-revision-descriptive-advantage.md) [~W]
 - [Monitoring tool effects were larger in shorter interventions, contrary to the duration hypothesis](../claims/monitoring-effects-larger-shorter-interventions.md) [~W]
 - [Contemporary SRL models largely omit the broader social context and implicitly assume all learners are available to learn](../claims/srl-models-assume-availability-omit-context.md) [~W]
 - [The study examines the development of motivational regulation strategy knowledge and its longitudinal relationship with academic procrastination over the course of study](../claims/motivational-regulation-knowledge-longitudinal-procrastination.md) [~W]

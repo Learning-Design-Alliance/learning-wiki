@@ -9,7 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: mixed
 newest_evidence: 2009
-source_checked: 2026-10-17
+source_checked: 2026-12-24
 sources:
   - id: curiosity-corner-2009
     resource: "https://www.successforall.org/early/early_curiosity.htm"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2009 · checked against its sources 2026-10-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Curiosity Corner 2009: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims

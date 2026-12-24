@@ -53,3 +53,4 @@ Class-size moderator analysis across the 35 studies, with class size coded as sm
 - [Sampling size is not an effective moderator of AR effects, with large samples (50+) at 0.647 and small samples (1-49) at 0.262](ar-effect-sample-size-not-effective.md) — related
 - [SEM effectiveness is greatest in small class sizes and non-significant in large classes](sem-class-size-moderator.md) — reports the opposite
 - [Small classes show significantly greater positive belief shifts than large classes](small-classes-greater-belief-shifts.md) — reports the opposite
+- [The effect of simulation on academic achievement differs significantly by sample size, with large samples (n≥101) showing the greatest effect (QB = 8.252, p = 0.016)](simulation-effect-varies-by-sample-size.md) — related

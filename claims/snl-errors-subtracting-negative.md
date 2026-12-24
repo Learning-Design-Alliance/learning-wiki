@@ -48,3 +48,6 @@ Observational error tally from the same 15-student pilot, reported in the Result
 - [Some students who got stuck on a desk-scale number line used the walking number line, or their memory of it, to work out or check their answers](returning-to-bnl-perspectival-mutuality.md) — related
 - [Some students who solved integer problems correctly on a walking number line fell back on earlier rules and misconceptions when they moved to a desk-scale number line](walking-disrupts-misconceptions-which-resurface.md) — related
 - [Students' initial correct answers can mask reasoning based on a subtraction strategy not previously reported for integer order comparisons](nicole-subtraction-strategy-order-relation.md) — related
+- [Teachers reported that modeling with counters made learning integers difficult, particularly subtracting a negative integer](counters-modeling-difficulties-teachers.md) — related
+- [The number line model is criticized as inadequate for explaining integer subtraction operations such as 3-(-5) and -3-(-5)](number-line-inadequate-integer-subtraction.md) — related
+- [Within the opposite model, subtracting a negative integer can be modeled meaningfully, which directional models cannot explain](opposite-model-subtracting-negatives-meaningful.md) — related

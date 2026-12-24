@@ -67,3 +67,4 @@ Table 2 NAEP-scale correlations show "the correlation of growth and eighth-grade
 ## Related Claims
 - [District growth rates vary considerably, and a one standard deviation growth difference over five years equals 70 percent of a district standard deviation in grade-three levels](reardon-2019-growth-rate-variation-considerable.md) — related
 - [District socioeconomic status is positively associated with both third-grade scores and growth rates, but much more strongly with third-grade scores](reardon-2019-ses-weaker-growth-association.md) — related
+- [Opportunity to learn mathematics content varies across schools, districts, and states, with the greatest variation in middle-income districts and between classrooms](curricular-inequality-opportunity-to-learn.md) — related

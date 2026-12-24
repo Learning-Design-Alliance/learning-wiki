@@ -58,7 +58,7 @@ Example problem pairs reduce unguided search during early skill acquisition whil
 - [The worked example effect holds for the schema-acquisition goal, but other instructional goals may be better served by other means](../claims/worked-example-effect-goal-dependent.md) [~W]
 - [Solving an isomorphic practice problem after studying a worked example improves prospective monitoring accuracy, with mixed effects on regulation accuracy](../claims/practice-problem-after-example-improves-monitoring.md) [~W]
 - [Alternating examples and problems yielded more learning than examples alone and more conceptual knowledge than problem-solving alone](../claims/examples-plus-problems-beat-examples-alone.md) [+W]
-- [Giving Algebra I teachers supplemental worked-example pairs to compare produced no reliable difference in students' algebra scores after a year, when most used them less than once a week](../claims/comparison-curriculum-negligible-impact-algebra-i.md) [~W]
+- [Giving Algebra I teachers supplemental worked-example pairs to compare produced no reliable difference in students' algebra scores after a year in which teachers used them less than once a week on average](../claims/comparison-curriculum-negligible-impact-algebra-i.md) [~W]
 - [Algebra assignments pairing worked examples with practice problems showed no reliable overall gain over problem-only assignments, with a non-significant trend toward better procedural scores in high-minority classrooms](../claims/example-based-assignments-high-minority-classrooms-procedural-gains.md) [~W]
 
 ## Related Elements

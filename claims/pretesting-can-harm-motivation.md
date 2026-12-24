@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "Pre-tests reduced adult learners' persistence in a MOOC, though they improved post-test scores among those who completed it"
+title: "Questions asked before instruction reduced adult learners' persistence in a MOOC and made students in regular classes less likely to start a video, though later test scores were higher among MOOC completers and in the classes"
 status: review
 generated:
   by: claude/unspecified
@@ -29,11 +29,11 @@ sources:
     rigour: 3
 ---
 
-# Pre-tests reduced adult learners' persistence in a MOOC, though they improved post-test scores among those who completed it
+# Questions asked before instruction reduced adult learners' persistence in a MOOC and made students in regular classes less likely to start a video, though later test scores were higher among MOOC completers and in the classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r3` · `q3`–`q4`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Pretesting Can Harm Motivation -->
 
 Pretesting — attempting to answer questions about not-yet-learned material before instruction — reduced persistence in one randomized MOOC experiment. The study measured persistence and post-test learning, not motivation itself; that pre-test failure discourages learners is the proposed explanation (see Discussion), not a recorded finding.
@@ -59,7 +59,7 @@ Janelli, M., & Lipnevich, A. A. (2021). Effects of pre-tests and feedback on per
 
 Motz, B. A., Chinni, A., de Leeuw, J. R., Jankowski, H. E., Aggarwal, A., Amato, M., Berlin, K., Britten, K., Brown, A., Cerchiaro, M. L., Evans, N. J., Findley, A., Gorman, R., Gregg, K. D., Hansen, K., Hollender, H., Hullinger, R. A., Larkin, P., Lion, M., ... Fyfe, E. R. (2026). ManyClasses 2: The effects of prequestions on media interactions and learning. *Journal of Educational Psychology, 118*(2), 153-175. [https://doi.org/10.1037/edu0000978](https://doi.org/10.1037/edu0000978)
 
-`q4 · pre-registered randomised crossover experiment in 30 classes` · `i? · no effect size reported` · `n=1,571 students in 30 classes` · `causal · r3`
+`q4 · pre-registered randomised crossover experiment in 30 classes` · `i? · no standardised mean difference; estimates of 4.9 percentage points less of the video watched and −0.42 in log odds for starting it` · `n=1,571 students in 30 classes` · `causal · r3`
 
 Students from sixth grade to college were assigned two online lecture videos, one of them preceded by ungraded multiple-choice questions without feedback, in random order. After the questions, 21.6% of students never started the video, against 16.5% without them, and students watched less of the video overall (64.5% against 69.2%). They still did better on later class test items about the video with questions (73.7% against 68.8%). Credit for completing the assignment did not differ in practice (89.6% against 90.1%). The outcome was starting one assigned video, not staying in a course.
 
@@ -113,4 +113,4 @@ Motz et al. 2026 found a similar pattern on a smaller scale: questions given fir
 - [Participant-level factors affecting MOOC completion include learners' motivation and engagement, background knowledge and skills, and time-management skills](mooc-participant-level-effectiveness-factors.md) — related
 - [High-stakes examinations reduce intrinsic motivation and harm student self-regulation](high-stakes-exams-reduce-intrinsic-motivation.md) — related
 - [Students reported low confidence and knowledge when answering prequestions, and rated prequestioning less comfortable than retrieval practice (p = .00042)](prequestioning-metacognitive-ratings.md) — students found prequestions less comfortable than retrieval practice
-- [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course](classroom-pretesting-exam-gains.md) — the learning benefit that comes with the cost
+- [In classroom studies, questions asked before teaching raised later scores on the same content: by 8–9% on the final exam of one course, and from 68.8% to 73.7% on graded tests across 30 classes](classroom-pretesting-exam-gains.md) — the learning benefit that comes with the cost

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: p-g-kubendran-amos-2023
     resource: "https://doi.org/10.2139/ssrn.4484188"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Among the thirteen groups, the majority adopted the probing approach, posing different, re-phrased or clarifying questions to ChatGPT across numerous prompts; a few prompted it once per question and one mainly repeated the same prompt. [→ P G Kubendran Amos 2023](#p-g-kubendran-amos-2023)

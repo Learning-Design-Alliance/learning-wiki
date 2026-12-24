@@ -57,3 +57,4 @@ Questionnaire statements S5 and S6 (33 respondents): "the majority 79% believes 
 - [Students in ChatGPT-integrated classroom activities found ChatGPT easy to use and beneficial for learning, but did not believe it could replace instructors in addressing individual needs](chatgpt-easy-use-beneficial-not-instructor-replacement.md) — related
 - [Students rated real-time VR as more replaceable by actual clinical practice (Q12), and text mining extracted 'realistic' as the VR group's characteristic word](vr-more-realistic-clinical-experience.md) — related
 - [Students view video recordings as a useful aid to live demonstrations but not a replacement](video-useful-aid-not-replacement-live-demonstration.md) — possibly the same claim (merge candidate)
+- [Students regard a combination of conventional instruction and video instruction as the most suitable preparation for surgical hand disinfection](students-prefer-combined-video-and-conventional-instruction.md) — related

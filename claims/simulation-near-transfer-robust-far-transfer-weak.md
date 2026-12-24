@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: kelly-mcneil-2026
     resource: "https://doi.org/10.51388/20.500.12265/284"
@@ -51,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r1`–`r2`, 1 quant-synthesis `r2`, 1 review `r2` · `q1`–`q3` · `i1`–`i2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Games are generally effective for near transfer, but evidence of long-term or far transfer is less robust, per meta-analyses the review cites. [→ Kelly McNeil 2026](#kelly-mcneil-2026)

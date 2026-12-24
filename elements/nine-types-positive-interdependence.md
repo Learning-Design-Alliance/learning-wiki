@@ -44,7 +44,7 @@ Digest 4 examines nine types of positive interdependence and how teachers can in
 ### Claims
 
 - [Three practitioner digests report, second-hand, Johnson and Johnson's finding that cooperative learning tends to promote higher achievement than competitive and individualistic learning across ages, subjects, and types of learning](../claims/cooperative-learning-higher-achievement-than-competitive-individualistic.md) [+W]
-- [Structuring positive interdependence (role, reward, or both) did not affect posttest achievement for undergraduate business majors in asynchronous online small group work](../claims/interdependence-type-no-achievement-effect-asynchronous.md) [~W]
+- [No reliable difference in posttest achievement was detected between role, reward, combined or no structured interdependence for undergraduate business majors in asynchronous online small group work](../claims/interdependence-type-no-achievement-effect-asynchronous.md) [~W]
 
 ## Related Patterns
 

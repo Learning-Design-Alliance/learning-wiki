@@ -48,7 +48,7 @@ Preliminary test class (15 students from both physics-major and general-educatio
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Moore 2011](https://doi.org/10.48550/arxiv.1110.2764) | q2 · causal · r1 | i? | this claim; [In physics-based courses for non-science majors taught with active-engagement pedagogy, no](reformed-pedagogy-content-gains-but-no-reasoning-gains.md) (supports) |
+| [Moore 2011](https://doi.org/10.48550/arxiv.1110.2764) | q1 / q2 · causal · r1 | i? | this claim; [In physics-based courses for non-science majors taught with active-engagement pedagogy, no](reformed-pedagogy-content-gains-but-no-reasoning-gains.md) (supports) |
 | [Matlen 2013](https://doi.org/10.1007/s11251-012-9248-z) | q3 · causal · r1 | i? | [High-then-high guidance produced stronger understanding of CVS than low-then-low guidance ](hh-guidance-beats-ll-cvs-children.md) (supports); [Preceding high guidance with low guidance conferred no advantage for children's CVS learni](no-advantage-low-before-high-guidance.md) (supports) |
 | [Alfieri et al. 2011](https://doi.org/10.1037/a0021017) | q4 · quant-synthesis · r? | i1 · small effect, d=0.38 favouring explicit instruction over unassisted discovery | [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) (supports) |
 | [Klahr & Nigam 2004](https://doi.org/10.1111/j.0956-7976.2004.00737.x) | q3 · causal · r? | i? | [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) (supports) |

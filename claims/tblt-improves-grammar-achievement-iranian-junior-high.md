@@ -49,5 +49,5 @@ Islam NamazianDost, Ghassem Bohloulzadeh, Abdolreza Pazhakh. (2017). The Effect 
 
 ## Related Claims
 - [The experimental group's grammar scores rose significantly from pretest to posttest under TBLT](tblt-within-group-grammar-gain.md) — related
-- [Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult beginners in English](flipped-vs-nonflipped-grammar-posttest.md) — related
+- [Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult basic users of English](flipped-vs-nonflipped-grammar-posttest.md) — related
 - [No reliable difference in English achievement was detected between 16 Iranian junior-high students taught in two parallel groups in the same room and 16 taught by a single teacher over two months](parallel-teaching-no-significant-proficiency-gain-efl.md) — related

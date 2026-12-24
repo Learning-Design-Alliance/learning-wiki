@@ -10,7 +10,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2010
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: james-burdumy-2010
     resource: "https://eric.ed.gov/?id=ED579176"
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
-> **Currency** · newest study 2010 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 
@@ -65,7 +65,7 @@ First-year (2006-2007) results of the school-level randomized evaluation, report
 ## Related Claims
 
 - [Student subgroup impact differences were rarely statistically significant: six of 288 differences in the second cohort and eight of 360 subgroup analyses in the follow-up year.](few-student-subgroup-impact-differences-significant.md) — related
-- [Four supplemental reading comprehension curricula had no positive impact on fifth-grade students' test scores, with negative impacts in some cases](reading-comprehension-curricula-no-positive-impact-fifth-grade.md) — a broader claim this one bears on
+- [Four supplemental reading comprehension curricula produced no reliable gain in fifth-grade students' test scores, with negative impacts in some cases](reading-comprehension-curricula-no-positive-impact-fifth-grade.md) — a broader claim this one bears on
 - [The four supplemental reading comprehension curricula had no statistically significant impacts on students one year after the end of their implementation (Cohort 1 follow-up in sixth grade).](reading-curricula-no-impacts-one-year-after-implementation.md) — related
 - [Impacts of the curricula were not statistically significantly larger after schools had one year of experience using them (Cohort 2 fifth graders).](school-experience-did-not-enlarge-curriculum-impacts.md) — related
 - [Project CRISS, ReadAbout, and Read for Real showed no significant impacts on reading comprehension in the study's first year](three-curricula-no-significant-impacts-year-one.md) — a narrower finding that bears on this claim

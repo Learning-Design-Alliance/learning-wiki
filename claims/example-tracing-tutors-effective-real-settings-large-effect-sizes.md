@@ -9,6 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: aleven-2016
     resource: "https://doi.org/10.1007/s40593-015-0088-2"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across the 18 reviewed example-tracing tutors, many evaluations in real educational settings found statistically significant pretest-to-posttest gains, often with large effect sizes; these are before-after gains, not comparisons with other instruction. [→ Aleven 2016](#aleven-2016)

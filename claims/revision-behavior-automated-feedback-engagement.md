@@ -71,3 +71,4 @@ Exploratory hand-coding of revision logs from a stratified sample of 20 experime
 - [Interactive dialogue with the AI tool, available only in some sites, promoted deeper engagement and student agency during revision](interactive-genai-dialogue-promotes-engagement.md) — related
 - [In one optional extra-credit physics assignment, students used iterative feedback (Evaluate My Work) far more than solution-revealing tools, and participation fell across the problems](evaluate-my-work-dominant-formative-usage.md) — related
 - [Qualitatively, AI-peer integrated feedback was associated with a broader repertoire of revision operations and more agentive cognitive strategies than peer feedback alone](ai-peer-feedback-agentive-revision-strategies.md) — related
+- [Automated argumentation feedback alone does not significantly improve argumentation quality compared to general syntactic feedback](automated-feedback-alone-no-effect-argumentation.md) — related

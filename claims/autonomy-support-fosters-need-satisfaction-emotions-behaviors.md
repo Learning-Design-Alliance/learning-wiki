@@ -9,6 +9,7 @@ generated:
   at: 2026-10-25
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: flunger-2019
     resource: "https://doi.org/10.1037/edu0000284"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Students in the autonomy-supportive classes reported higher need satisfaction (ES = 0.29 to 1.36), joy (0.96), interest (0.76), monitoring (0.36) and effort (0.56), and less distractibility (-0.44). [→ Flunger 2019](#flunger-2019)

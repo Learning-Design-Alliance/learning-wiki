@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Classes using open AI collaboration had the highest supported writing quality, while classes using bounded AI support had the highest independent no-AI Week 8 performance"
-description: "Classes using open AI collaboration had the highest supported writing quality, while classes using bounded AI support had the highest independent no-AI Week 8 performance"
+title: "In a six-class writing study, open AI collaboration went with the highest supported writing quality and bounded AI support with the highest independent no-AI performance in Week 8"
+description: "In a six-class writing study, open AI collaboration went with the highest supported writing quality and bounded AI support with the highest independent no-AI performance in Week 8"
 id: genai-supported-performance-independent-divergence
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: chen-x-2026
     title: Chen X 2026
@@ -45,11 +46,11 @@ sources:
     rigour: 3
 ---
 
-# Classes using open AI collaboration had the highest supported writing quality, while classes using bounded AI support had the highest independent no-AI Week 8 performance
+# In a six-class writing study, open AI collaboration went with the highest supported writing quality and bounded AI support with the highest independent no-AI performance in Week 8
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 4 causal `r2`–`r3` · `q2`–`q3` · `i1` small
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` During supported assignments, observed writing means were highest in the open collaboration condition and increased across assignments in all conditions. [→ Chen X 2026](#chen-x-2026)
@@ -96,9 +97,9 @@ Undergraduates were randomised to one of four ways of sharing report writing wit
 
 Sankaranarayanan, S. (2026). Mitigating "Epistemic Debt" in Generative AI-Scaffolded Novice Programming using Metacognitive Scripts. arXiv. [https://doi.org/10.48550/arxiv.2602.20206](https://doi.org/10.48550/arxiv.2602.20206)
 
-`q3 · randomised experiment (preprint)` · `i? · no effect size reported` · `n=78 novice programmers recruited online` · `causal · r2`
+`q3 · randomised experiment (preprint)` · `i? · Cramér's V = 0.42 for repair across all three groups; none printed for the two AI groups alone` · `n=78 novice programmers recruited online` · `causal · r2`
 
-Novice programmers were randomised to build an app by hand, with unrestricted AI, or with AI that let code in only after they had explained it. The two AI groups did not differ in the quality of the supported product (92.4% and 89.1%, p = .64). When AI was then removed, 23.1% of the unrestricted group repaired a fault planted in their own app within 30 minutes, against 61.5% of the scaffolded group and 69.2% of the manual group. The task was coding, not writing, and the test followed at once.
+Novice programmers were randomised to build an app by hand, with unrestricted AI, or with AI that let code in only after they had explained it. No reliable difference was detected between the two AI groups in the quality of the supported product (92.4% and 89.1%, p = .64, d = 0.37). When AI was then removed, 23.1% of the unrestricted group repaired a fault planted in their own app within 30 minutes, against 61.5% of the scaffolded group and 69.2% of the manual group. The task was coding, not writing, and the test followed at once.
 
 > "yet unrestricted AI users suffered a 77% failure rate in a subsequent 30- minute AI-black out maintenance task, compared to only 39% in the scaffolded group."
 
@@ -106,9 +107,9 @@ Novice programmers were randomised to build an app by hand, with unrestricted AI
 
 Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences, 122*(26), e2422633122. [https://doi.org/10.1073/pnas.2422633122](https://doi.org/10.1073/pnas.2422633122)
 
-`q3 · preregistered class-randomised trial` · `i? · no effect size reported` · `n=nearly 1,000 high school students in about fifty classes` · `causal · r3`
+`q3 · preregistered class-randomised trial` · `i? · no standardised effect size; differences from control on a 0 to 1 score scale only` · `n=nearly 1,000 high school students in about fifty classes` · `causal · r3`
 
-Classes in a Turkish high school were randomised to practise mathematics with a standard GPT-4 chat, with a GPT-4 tutor limited to teacher-designed hints, or with books and notes only, and then sat an exam without help. The limited tutor, not the open chat, gave the highest supported scores: 0.361 above control on a 0 to 1 scale, against 0.137 for the open chat. On the unaided exam the open chat group scored 0.054 below control, while the limited tutor group did not differ from control (-0.004). So the unaided ranking fits the claim, the supported ranking does not, and limited AI was no better than no AI.
+Classes in a Turkish high school were randomised to practise mathematics with a standard GPT-4 chat, with a GPT-4 tutor limited to teacher-designed hints, or with books and notes only, and then sat an exam without help. The limited tutor, not the open chat, gave the highest supported scores: 0.361 above control on a 0 to 1 scale, against 0.137 for the open chat. On the unaided exam the open chat group scored 0.054 below control, while the limited tutor group did not differ from control (-0.004). So limited AI avoided the open chat's loss on the unaided exam but was no better than no AI, and the open chat did not have the highest supported scores.
 
 > "These results imply that GPT Base and GPT Tutor would increase performance on the assisted practice sessions by 48% and 127%, respectively, on average relative to the control arm."
 

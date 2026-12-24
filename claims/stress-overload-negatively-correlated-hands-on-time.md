@@ -50,6 +50,6 @@ Problems in the article itself, found on checking this page against it: Table 2 
 
 ## Related Claims
 - [Task-focusing stress-coping instruction did not significantly improve CPR performance measures](task-focusing-instruction-no-significant-performance-gain.md) — related
-- [A brief task-focusing stress-coping instruction slightly lowers self-reported stress/overload averaged across a simulated CPR scenario, but not at the resuscitation itself](task-focusing-instruction-reduces-cpr-stress.md) — related
+- [A brief task-focusing stress-coping instruction slightly lowered overall self-reported stress/overload in a simulated CPR trial, but no reliable difference was detected at any single time point](task-focusing-instruction-reduces-cpr-stress.md) — related
 - [More leadership statements are associated with earlier CPR start and more hands-on time, but the stress-coping instruction did not increase leadership statements](leadership-statements-associated-cpr-performance.md) — related
 - [Perceived stress/overload rises significantly during the resuscitation period compared with periods before and after](stress-overload-peaks-during-resuscitation.md) — related

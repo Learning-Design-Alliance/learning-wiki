@@ -9,6 +9,7 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: nick-naujoks-2022
     resource: "https://doi.org/10.1007/s11409-022-09295-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In both studies, students who engaged in more practice tests provided more accurate judgments (higher absolute accuracy) in the posttest. [→ Nick Naujoks 2022](#nick-naujoks-2022)
@@ -47,5 +48,5 @@ Hierarchical regression in Study 1 (N = 201, no feedback) predicting posttest ab
 ## Related Claims
 - [More frequent practice-test participation predicts higher sensitivity (better detection of correct answers) in final-exam judgments, with and without feedback](practice-tests-improve-judgment-sensitivity.md) — related
 - [In authentic undergraduate courses, taking more voluntary practice tests predicts higher final-exam performance, with and without corrective feedback](practice-test-frequency-predicts-exam-performance.md) — related
-- [Without feedback, more practice-test participation predicts lower specificity (worse detection of incorrect answers); with corrective feedback this negative relation disappears](practice-test-specificity-negative-without-feedback.md) — related
+- [Without feedback, more practice-test participation predicts lower specificity (worse detection of incorrect answers); in a second study with corrective feedback, no reliable relation was detected](practice-test-specificity-negative-without-feedback.md) — related
 - [Students who received corrective feedback post-processed practice tests more intensely and rated the tests as more useful for monitoring than students without feedback](feedback-raises-post-processing-and-perceived-usefulness.md) — related

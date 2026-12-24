@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The participatory simulation group achieved significantly larger application gains than the problem-based group
-description: The participatory simulation group achieved significantly larger application gains than the problem-based group
+title: "Learners taught by simulation outscored problem-based or case-discussion groups on application or simulated-performance tests in three studies, and on a knowledge test in a fourth"
+description: "Learners taught by simulation outscored problem-based or case-discussion groups on application or simulated-performance tests in three studies, and on a knowledge test in a fourth"
 id: simulation-larger-application-gains
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: newell-2008
     resource: "https://www.ala.org/aasl/slmr"
@@ -41,24 +42,24 @@ sources:
     title: "Larsen, T., Jackson, N. J., & Napolitano, J. (2020). A comparison of simulation-based education and problem-based learning in pre-clinical medical undergraduates. *MedEdPublish, 9*, 172. [https://doi.org/10.15694/mep.2020.000172.1](https://doi.org/10.15694/mep.2020.000172.1)"
     author: "Larsen, T., Jackson, N. J., & Napolitano, J."
     q: 3
-    i: "?"
+    i: 2
     n: 162 medical students
     kind: causal
     rigour: 2
 ---
 
-# The participatory simulation group achieved significantly larger application gains than the problem-based group
+# Learners taught by simulation outscored problem-based or case-discussion groups on application or simulated-performance tests in three studies, and on a knowledge test in a fourth
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 4 studies · 4 causal `r1`–`r2` · `q2`–`q3` · `i3` large
-> **Currency** · newest study 2024 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 4 studies · 4 causal `r1`–`r2` · `q2`–`q3` · `i2`–`i3`
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 > **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q3 i?` PS learners' application-section gains significantly exceeded PB learners' (T = 3.873, p = .00) after the four-week period. [→ Newell 2008](#newell-2008)
 `q3 i3` Nursing students taught by simulation performed better in simulated patient care than students taught by problem-based learning, in a test that used the simulator itself. [→ Ma et al. 2024](#ma-et-al-2024)
 `q2 i3` Medical students trained by simulation outperformed a case-discussion group on a simulated emergency checklist but not on a written knowledge test. [→ Moliterno et al. 2024](#moliterno-et-al-2024)
-`q3 i?` Medical students answered more knowledge questions correctly after a short simulation than after covering the same points in problem-based learning, so the simulation advantage there was on knowledge and not on application. [→ Larsen et al. 2020](#larsen-et-al-2020)
+`q3 i2` Medical students answered more knowledge questions correctly after a short simulation than after covering the same points in problem-based learning, so the simulation advantage there was on knowledge and not on application. [→ Larsen et al. 2020](#larsen-et-al-2020)
 
 ## Evidence
 
@@ -90,13 +91,13 @@ Moliterno, N. V., Paravidino, V. B., Robaina, J. R., Lima-Setta, F., da Cunha, A
 
 Quasi-experiment with 33 medical students in Brazil, grouped by timetable convenience, who studied seven paediatric emergencies by simulation (18) or by case-based discussion (15). Afterwards all were scored with a checklist in two simulated emergencies, where the simulation group did better on most dimensions (Hedges g varying from 1.15 to 2.20). Scores on a written knowledge test rose in both groups and did not differ between them (p = 0.272). The comparison was case discussion, not full problem-based learning, and the performance test resembled the simulation training.
 
-> "The HFS group performed significantly better than the CBD group in all dimensions with large effect sizes (Hedges g varying from 1.15 to 2.20)"
+> "The HFS group performed significantly better than the CBD group in all dimensions with large effect sizes (Hedges g varying from 1.15 to 2.20), except in correct diagnosis in both scenarios and anamnesis in the second scenario."
 
 ### Larsen et al. 2020
 
 Larsen, T., Jackson, N. J., & Napolitano, J. (2020). A comparison of simulation-based education and problem-based learning in pre-clinical medical undergraduates. *MedEdPublish, 9*, 172. [https://doi.org/10.15694/mep.2020.000172.1](https://doi.org/10.15694/mep.2020.000172.1)
 
-`q3 · randomised crossover trial` · `i? · no effect size reported` · `n=162 medical students` · `causal · r2`
+`q3 · randomised crossover trial` · `i2 · medium effect, odds ratios 3.1 and 2.6 (about d = 0.62 and 0.53, calculated from the odds ratios; the article prints no d)` · `n=162 medical students` · `causal · r2`
 
 Randomised crossover with 162 second-year medical students at one US school, in 20 groups. Each group covered one emergency by a 10-minute simulation with debriefing and another by adding it to its problem-based learning case. On three multiple-choice questions per topic, answered within days, students scored higher after simulation: 83% against 70% on one topic and 73% against 51% on the other (p = 0.009 and p < 0.001). The questions tested recall of teaching points, not application, and were open book.
 

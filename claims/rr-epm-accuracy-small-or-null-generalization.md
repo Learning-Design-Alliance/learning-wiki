@@ -51,3 +51,4 @@ Accuracy outcome from the same single-case study. Table 4 B–G EPM values (0.19
 - [Automaticity gains from repeated reading generalize and are maintained on untrained texts with large effect sizes](rr-automaticity-gains-generalize-untrained-texts.md) — related
 - [Reading automaticity (CWPM) rose from pre-test to post-test on trained texts after an adapted repeated reading intervention in one group of adolescents with intellectual disability without a comparison group](rr-intervention-increases-cwpm-trained-texts-id.md) — related
 - [A multicomponent peer-mediated intervention (PALS: repeated reading with error correction, summarizing, and predicting) produced a large effect on comprehension questions for students with LD](pals-multicomponent-comprehension-gains.md) — related
+- [Reading mistakes fell for one of three students during a tablet-based reading package and stayed low and stable for the other two](tablet-intervention-reduced-reading-mistakes.md) — related

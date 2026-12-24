@@ -9,6 +9,7 @@ generated:
   at: 2026-11-20
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: wengxi-li-2024
     resource: "https://doi.org/10.48550/arXiv.2405.12946"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Quiz scores rose from 61.9% before to 76.6% after a session in which every participant used both Tutorly and YouTube with ChatGPT, so the gain cannot be credited to Tutorly alone. [→ Wengxi Li 2024](#wengxi-li-2024)

@@ -52,3 +52,4 @@ Descriptive comparison of mean RIT score gains for the treatment school with the
 - [Elementary students in blended learning schools using Core5 obtained significantly higher posttest reading scores than control students after controlling for pretest differences](core5-blended-learning-higher-posttest-reading.md) — related
 - [The A4L impact on grade 4 CCU outcomes did not differ significantly between free/reduced-price lunch and non-FRL students](a4l-frl-subgroup-no-difference.md) — related
 - [The interventions did not consistently benefit any baseline subgroup more than another](no-consistent-subgroup-benefit-reading-interventions.md) — related
+- [Students in the lowest-SES (100% free/reduced-price lunch) treatment schools improved significantly faster than their control peers, outperforming them by 9.2% at the end of Grade 3](early-algebra-low-ses-schools-benefit.md) — related

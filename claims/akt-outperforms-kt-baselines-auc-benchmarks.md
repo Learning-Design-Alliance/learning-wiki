@@ -73,3 +73,4 @@ Robustness check on ASSISTments2009 under an alternative setting that averages c
 - [DKT achieved a 25% AUC gain over the previous best reported result on the Assistments benchmark (AUC 0.86 vs 0.69)](dkt-25-percent-auc-gain-assistments.md) — related
 - [SINKT significantly outperforms 12 existing transductive KT models across four real-world datasets on both accuracy and AUC](sinkt-outperforms-transductive-kt-baselines.md) — related
 - [A knowledge-tracing model that treats a question's knowledge components as one set beat AKT, which repeats the question for each component, by most where questions carry several components](ktst-gains-largest-high-kc-ratio-datasets.md) — related
+- [IKT-3 has better average AUC and RMSE than well-known knowledge tracing models, including deep learning ones, across three public datasets, though AKT-R beats it on ASSISTments 2012](ikt-outperforms-kt-models-auc-rmse.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-10-09
+source_checked: 2026-12-24
 recheck_by: 2024
 sources:
   - id: steven-wise-2021
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-10-09 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` E-M scoring is intended to estimate how well a disengaged test taker would have performed had they been fully engaged, by excluding disengaged responses from scoring and estimating performance from the remaining responses. [→ Steven Wise 2021](#steven-wise-2021)

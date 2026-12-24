@@ -49,3 +49,4 @@ One-way ANOVA on mental-effort ratings collected after each specific-instruction
 - [Transfer-test problems demanded more perceived mental effort after conventional training than after worked or completion training](mental-effort-transfer-test-conventional-higher.md) — related
 - [Studying worked examples is more effective and more efficient than problem solving for novice learners (the worked example effect)](worked-example-effect-novices-review.md) — a broader claim this one bears on
 - [Cognitive load ratings rise and interest and self-assessed understanding fall in sections introducing new content knowledge compared with introductory sections of worked examples](load-higher-interest-lower-in-content-knowledge-sections.md) — related
+- [Novice engineering students rated their mental effort significantly higher with problem-based learning than with example-based learning](pbl-higher-cognitive-load-than-ebl.md) — related

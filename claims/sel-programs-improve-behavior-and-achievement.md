@@ -43,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 quant-synthesis `r?` · `q3`–`q4` · `i0`–`i1`
-> **Currency** · newest study 2025 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): SEL Programs Improve Behavior And Achievement -->
 
 School-based social-emotional learning (SEL) programs that explicitly teach self-regulation, social skills, and responsible decision-making improve students' behavioral outcomes. Their effect on academic achievement is positive but small in the 2011 synthesis (ES 0.27), smaller in a 2023 synthesis (g = 0.109) and negligible in a 2025 synthesis restricted to rigorous designs (g = 0.08; 0.063 in randomised trials).
@@ -106,12 +106,12 @@ A meta-analysis of 22 studies (17 universal, 5 targeted programs; 2011–2021) o
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do SEL programmes also improve conduct, distress and academic achievement, and by how much?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (4 review, 3 quant-synthesis, 1 design), `q2`–`q4`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do SEL programmes also improve conduct, distress and academic achievement, and by how much?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (4 review, 3 quant-synthesis, 1 design), `q2`–`q4`, 4 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Durlak et al. 2011](https://doi.org/10.1111/j.1467-8624.2010.01564.x) | q4 · quant-synthesis · r? | i1 · small effect, ES=0.27 academic performance, ES=0.22 conduct problems | this claim |
-| [Cipriano et al. 2023](https://doi.org/10.1111/cdev.13968) | q4 · quant-synthesis · r? | i? | this claim |
+| [Cipriano et al. 2023](https://doi.org/10.1111/cdev.13968) | q4 · quant-synthesis · r? | i0 · g=0.109 academic achievement, g=0.162 externalizing behaviours | this claim |
 | [Zhao and Sang 2025](https://doi.org/10.3390/bs15111527) | q3 · quant-synthesis · r? | i0 · negligible effect, g=0.08 | this claim |
 | [Greenberg 2023](https://doi.org/10.54300/928.269) | q3 · review · r2 | i1; i? | [SEL programs reduce disruptive behavior problems and emotional distress and foster prosoci](sel-programs-reduce-behavior-problems-distress.md) (supports); [SEL programs improve students' engagement and academic performance, with an 11-percentile-](sel-programs-improve-academic-performance.md) (supports) |
 | Melnick 2017 | q3 · review · r2 | i? | [SEL programs improve students' engagement and academic performance, with an 11-percentile-](sel-programs-improve-academic-performance.md) (supports) |

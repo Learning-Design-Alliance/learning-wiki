@@ -13,7 +13,7 @@ generated:
 # Socioeconomic Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 323 claims (193 show a difference, 71 mixed, 59 no difference) · 238 studies (125 associational, 66 causal, 19 review, 17 quant-synthesis, 5 theoretical, 3 qualitative, 3 design), `q1`–`q4` · 33 of 238 report an effect size · 321 claims rest on one study
+> **Evidence** · 326 claims (195 show a difference, 71 mixed, 60 no difference) · 240 studies (125 associational, 68 causal, 19 review, 17 quant-synthesis, 5 theoretical, 3 qualitative, 3 design), `q1`–`q4` · 33 of 240 report an effect size · 324 claims rest on one study
 
 ## How to read this page
 
@@ -360,6 +360,9 @@ A learner's economic and social position: family income or poverty (often measur
 - [Summer math programs raised math scores in mostly low-income samples (d = 0.11), but no reliable difference from mixed-income samples was detected](../claims/summer-math-income-moderator-between-study.md) [-W] — an instructional effect differs by group
 - [Training teachers in Incredible Years classroom management improved teacher-rated emotion regulation for kindergarteners receiving free or reduced-price lunch, with no main effect across K-2 students](../claims/iyt-emotion-regulation-kindergarten-frl-benefit.md) [~W] — an instructional effect differs by group
 - [Within the same summer programs, low-income students benefited more than higher-income students in math (difference d = 0.16) and in reading (difference d = 0.25)](../claims/summer-math-income-moderator-within-study.md) [+W] — an instructional effect differs by group
+- [MMA improved some outcomes for some student subgroups but neither narrowed nor widened gaps by race/ethnicity, Pell status or gender](../claims/mma-subgroup-gaps-unchanged.md) [-M] — an instructional effect differs by group
+- [Students in the lowest-SES (100% free/reduced-price lunch) treatment schools improved significantly faster than their control peers, outperforming them by 9.2% at the end of Grade 3](../claims/early-algebra-low-ses-schools-benefit.md) [+M] — an instructional effect differs by group
+- [The treatment effect on Grade 3 performance growth was attenuated by school SES, with students in low-SES treatment schools growing at a significantly slower rate than higher-SES treatment schools](../claims/early-algebra-ses-attenuates-treatment-effect.md) [+M] — an instructional effect differs by group
 
 ## The evidence by question
 - *Does family income predict achievement and attainment, how large are the gaps, and when do they open?* [School test score averages are strongly related to the income of the families a school serves](../claims/school-test-scores-strongly-related-to-family-income.md) [+M]

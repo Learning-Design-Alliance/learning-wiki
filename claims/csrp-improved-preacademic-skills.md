@@ -61,3 +61,4 @@ ITT HLM analysis of the CSRP cluster-randomized trial on three preacademic outco
 - [With both child and classroom covariates, Brain Games showed positive impacts on global EFs, prosocial behavior, and attention control and impulsivity](bg-model4-positive-impacts.md) — related
 - [Intervention children knew about four more upper case letters than control children by spring](intervention-greater-upper-case-letter-gains.md) — related
 - [Among children who attended high-performing schools, the CSRP Head Start intervention raised kindergarten language and literacy scores by 0.58 points (0.53 SDs), with no significant effect on mathematical thinking](csrp-language-literacy-gains-high-performing-schools.md) — related
+- [The CSRP preschool intervention showed little evidence of lasting impacts on late-adolescent achievement, executive functioning, emotional regulation, or behavioral outcomes 11–14 years after the program](csrp-null-late-adolescent-impacts.md) — related

@@ -52,3 +52,4 @@ Review synthesis of three multicomponent interventions combining PA breaks, inte
 - [Across 29 controlled studies, positive overall effects of school-based PA on mathematics performance appear in 45% of studies and neutral effects in 52%, with only one negative subgroup result](pa-interventions-45-percent-positive-math.md) — related
 - [School-based physical activity interventions show a small positive pooled effect on children's mathematics performance (d = 0.23) across 11 randomised trials](school-pa-small-positive-effect-math-meta-analysis.md) — related
 - [Theory-based, multicomponent interventions show small effects on adolescent girls' physical activity behaviour](theory-based-multicomponent-interventions-small-effects-girls.md) — related
+- [Adding physical activity to the school day did not lower academic performance in two cluster-randomised trials](pe-time-no-detriment-academic-performance.md) — related

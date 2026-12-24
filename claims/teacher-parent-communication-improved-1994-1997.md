@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 1998
-source_checked: 2026-10-18
+source_checked: 2026-12-24
 recheck_by: 2001
 sources:
   - id: roderick-1998
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
-> **Currency** · newest study 1998 · checked against its sources 2026-10-18 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2001**: local conditions change quickly
+> **Currency** · newest study 1998 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2001**: local conditions change quickly
 
 ## Subclaims
 `q2 i?` Both elementary and high school teachers reported more positive parent relationships in 1997 than 1994, with the largest gains at the high school level. [→ Roderick 1998](#roderick-1998)

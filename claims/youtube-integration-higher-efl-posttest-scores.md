@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: alwehaibi-2015
     resource: "https://eric.ed.gov/?id=EJ1061416"
@@ -25,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` EFL college students taught a classroom-observation course with YouTube videos, discussion and PowerPoint scored significantly higher on the post-test than an intact group taught the same content by lecture. [→ Alwehaibi 2015](#alwehaibi-2015)
+`q2 i?` EFL college students taught a classroom-observation course with YouTube videos, discussion and PowerPoint scored significantly higher on the post-test than a group taught the same content by lecture. [→ Alwehaibi 2015](#alwehaibi-2015)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Alwehaibi, H. O. (2015). The Impact Of Using YouTube In EFL Classroom On Enhanci
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental "Non-randomized Control Group Pretest-Posttest Design" with 45 control and 51 experimental second-year EFL students; a t-test for independent samples compared mean gain scores on a 42-item achievement test. The experimental group mean was 28.9412 versus 20.6444 for the control group, "in favour of the experimental group". The pre-test means were 4.82 (control) and 2.88 (experimental); the table prints p = 0.002 for that difference but labels it not significant. The video group also previewed videos before class and found their own as homework.
+Quasi-experimental "Non-randomized Control Group Pretest-Posttest Design" with 45 control and 51 experimental second-year EFL students; a t-test for independent samples compared mean gain scores on a 42-item achievement test. The experimental group mean was 28.9412 versus 20.6444 for the control group, "in favour of the experimental group". The article also says the two groups were randomly assigned to the conditions, which does not fit the name it gives the design. The pre-test means were 4.82 (control) and 2.88 (experimental); the table prints p = 0.002 for that difference but labels it not significant. The video group also previewed videos before class and found their own as homework.
 
 > "t-value is significant at the 0.05 level for the total test score, a result that indicates the existence of statistically significant difference between the two groups on the post -measurements, in favour of the experimental group."
 
@@ -77,3 +77,4 @@ Problems in the article itself, found on checking this page against it: Table 1 
 - [Teachers of the YouTube-integrated classes reported strong exposure to natural language use and boosted student morale and motivation](youtube-efl-teacher-reported-authentic-exposure-motivation.md) — related
 - [High-achieving Indonesian tenth graders who learned about renewable energy from a video-based biology website scored higher on a knowledge test than those taught the same content conventionally](eav-biology-website-improved-knowledge-high-achievers.md) — a narrower finding that bears on this claim
 - [Prospective teachers at one Indian college who were taught a mathematics course with a slide package using animation, video and audio scored higher on the authors' post-test than those taught with the usual active learning method](multimedia-package-higher-posttest-mathematics-prospective-teachers.md) — related
+- [Pre-service teachers in a MAGDAIRE-designed methods course scored higher on a Kodu proficiency test than peers who only had Kodu presented to them](magdaire-course-improves-kodu-proficiency.md) — related

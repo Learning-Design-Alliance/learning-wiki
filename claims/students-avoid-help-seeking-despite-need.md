@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 recheck_by: 2031
 sources:
   - id: andy-gray-2026
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
 `q1 i?` In a questionnaire given to 15 computing students before they tried a course chatbot, the majority (62.5%) indicated they sometimes avoided asking for help even when they needed it, and a greater proportion (75%) reported anxiety when they did not understand a topic. [→ Andy Gray 2026](#andy-gray-2026)

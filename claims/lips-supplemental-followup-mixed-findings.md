@@ -9,7 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: weak
 newest_evidence: 2015
-source_checked: 2026-10-07
+source_checked: 2026-12-24
 sources:
   - id: lindamood-phoneme-sequencing-lips-beginning-reading-2015
     resource: "https://ies.ed.gov/ncee/wwc/InterventionReport/280"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2015 · checked against its sources 2026-10-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` At 1-year follow-up versus comparison, the WRMT-R Passage Comprehension effect was not statistically significant after multiple-comparison correction, while several alphabetics subtests (e.g., Word Attack effect size 0.70, +26, p < .01) remained significant. [→ Lindamood Phoneme Sequencing® (LiPS®): Beginning Reading 2015](#lindamood-phoneme-sequencing-lips-beginning-reading-2015)
@@ -38,7 +38,7 @@ Lindamood Phoneme Sequencing® (LiPS®): Beginning Reading. (2015). What Works C
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Supplemental 1-year follow-up findings for 74 first-grade students in three schools. Passage Comprehension effect size 0.47 (+18, p = .05) fell below the corrected critical p of .025; GORT-3 Comprehension was 0.25 (+10, p = .28). Supplemental findings do not factor into the effectiveness rating.
+Supplemental 1-year follow-up findings for 74 first-grade students in three schools. Passage Comprehension effect size 0.47 (+18, p = .05) did not meet the corrected critical p of .025, so it was not statistically significant; GORT-3 Comprehension was 0.25 (+10, p = .28). Against Read, Write, and Type (RWT; 69 students), comprehension differences were not statistically significant right after the program (0.20, p = .41) or one year later (0.21, p = .39, and 0.27, p = .27), nor were most alphabetics differences; Word Attack at one year was an exception (0.77, p < .01). Supplemental findings do not factor into the effectiveness rating.
 
 > "a correction for multiple comparisons was needed for the 1-year follow-up of LiPS® vs. comparison contrast and resulted in a WWC-computed critical p-value of .025 for the WRMT-R Passage Comprehension subtest (vs. comparison), 1-year follow-up; therefore, the WWC does not find the result to be statistically significant."
 

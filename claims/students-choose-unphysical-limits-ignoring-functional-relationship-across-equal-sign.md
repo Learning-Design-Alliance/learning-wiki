@@ -9,7 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2009
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: black-2009
     resource: "https://doi.org/10.48550/arXiv.0902.0748"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2009 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Both miniview groups first chose unphysical limits, failing to consider the functional relationship of the upper and lower limits on either side of the equal sign. [→ Black 2009](#black-2009)

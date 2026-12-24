@@ -46,7 +46,7 @@ Correlational results (Table 1) from the same 971-student survey; learning perfo
 
 ## Related Claims
 - [Online presence significantly positively predicts positive online academic emotions and significantly negatively predicts negative online academic emotions in blended learning](online-predicts-academic-emotions-blended.md) — related
-- [Social presence shows the strongest association with metacognition in an online case-based course, while teaching presence shows no significant relationship](social-presence-strongest-metacognition-association-cbi.md) — related
+- [In one online case-based course social presence had the strongest association with metacognition and teaching presence no reliable one, but two other surveys found teaching presence related to regulation](social-presence-strongest-metacognition-association-cbi.md) — related
 - [Co-regulation correlated more strongly than self-regulation with social and cognitive presence in an online case-based course; neither correlated significantly with teaching presence](co-regulation-stronger-presence-relationships-than-self-regulation.md) — related
 - [Students in higher SRL profiles perceive significantly higher teaching, social, and cognitive presence than students in lower SRL profiles](higher-srl-profiles-higher-coi-perceptions.md) — related
 - [Cognitive presence is strongly correlated with perceived learning (r = .663), significantly more so than social presence (r = .432) and teaching presence (r = .392)](cognitive-presence-strongest-perceived-learning.md) — related

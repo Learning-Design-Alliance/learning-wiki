@@ -49,3 +49,4 @@ Repeated-measures ANOVA on the oral- and paper-based measures found "only the ma
 - [Grade 2 students playing GraphoLearn-Rime alongside classroom phonics instruction outperformed math-game controls on in-game literacy measures with large effect sizes](grapholearn-rime-in-game-gains-grade2-india.md) — related
 - [In the GraphoLearn group, in-game progress showed medium-to-large positive correlations with reading subskills](grapholearn-progress-correlates-reading-subskills.md) — related
 - [Real word reading progressed to an equivalent extent for the top-half GG Rime players and the business-as-usual control group](gg-rime-real-word-reading-equivalent-top-half.md) — related
+- [GraphoLearn English Rime produced stronger in-game effects for children with better pre-existing English literacy skills, indicating a Matthew effect](gl-stronger-effects-higher-pretest-literacy.md) — related

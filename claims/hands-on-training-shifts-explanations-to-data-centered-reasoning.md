@@ -46,5 +46,5 @@ Pre/post study in a mandatory first-year CS1 course at a Finnish university; 162
 
 ## Related Claims
 - [Attributions of model errors to training data rose from 20 to 62 mentions, with students adopting discipline-specific language about dataset size and training time](training-data-attributions-rose-20-to-62.md) — related
-- [A brief metacognitive reflection prompt reduces acceptance of incorrect AI advice compared with open ChatGPT support alone](reflection-reduces-incorrect-ai-advice-acceptance.md) — related
+- [In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect AI advice compared with open ChatGPT support alone](reflection-reduces-incorrect-ai-advice-acceptance.md) — related
 - [Misconceived explanations of language models (web searching, mistranslation) decreased substantially after the hands-on training activity](misconception-explanations-decrease-after-training-activity.md) — related

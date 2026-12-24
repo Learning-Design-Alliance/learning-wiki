@@ -42,6 +42,7 @@ The article recommends that EFL teachers provide students with humorous video cl
 ## Related Strategies
 
 - [Teach idioms through interactive, contextualized activities such as role-play and movie clips rather than isolated definitions](teach-idioms-contextualized-interactive-activities.md)
+- [Teach English idioms through a sequenced set of multimodal activities: YouTube movie-clip videos, comic-strip interpretation, paired artistic collage interpretation, and group digital video role-play](multimodal-idiom-activity-sequence.md)
 
 ## Examples
 -

@@ -43,5 +43,5 @@ Synthetic-framework analysis computing the fitness value defined by Moreno et al
 
 
 ## Related Claims
-- [Master's students rated teams formed by a learning-patterns (LML) grouping algorithm higher than randomly formed teams on 4 of 6 scales of how the team worked](lml-mecg-groups-outperform-random-four-scales.md) — related
+- [Master's students rated teams formed by a learning-patterns (LML) grouping algorithm better than randomly formed teams on 4 of 6 scales of how the team worked](lml-mecg-groups-outperform-random-four-scales.md) — related
 - [Process mining of two fitness-typical groups suggests the group with more heterogeneous yellow markers and shared red markers worked more efficiently while both achieved the same summary outcome](process-mining-heterogeneous-yellow-group-more-efficient.md) — related

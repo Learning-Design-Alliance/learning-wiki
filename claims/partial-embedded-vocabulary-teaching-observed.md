@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: vincy-2018
     resource: "https://doi.org/10.26634/jelt.8.2.14155"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Observation of Session One showed the teacher gave meanings for only six of the fifteen prescribed words, with no awareness created that learners were learning new words. [→ Vincy 2018](#vincy-2018)

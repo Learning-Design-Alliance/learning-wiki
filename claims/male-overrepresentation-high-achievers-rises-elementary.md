@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2026
+recheck_by: 2031
 sources:
   - id: kadir-bahar-2026
     resource: "https://e4.northwestern.edu/2026/02/18/longitudinal-analysis-of-gender-disparities-in-mathematics-achievement-among-elementary-students/"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Among students scoring at least one grade level above their own on i-Ready math, the ratio of boys to girls went from 0.33 in kindergarten fall to 8.00 in Grade 5 spring, though not steadily: it fell from 4.80 to 3.04 within Grade 4. [→ Kadir Bahar 2026](#kadir-bahar-2026)

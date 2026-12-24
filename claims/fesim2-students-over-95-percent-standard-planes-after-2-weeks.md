@@ -46,7 +46,7 @@ Prospective controlled FESIM II study: 11 medical students tested every 2 weeks 
 
 ## Related Claims
 - [German Ob/Gyn physicians meeting the national specialist scanning requirement performed fetal echocardiography standard planes at a rate comparable to students after 2 weeks of training](fesim2-physician-rai-comparable-to-2-week-students.md) — related
-- [After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than untrained Ob/Gyn physicians and were no longer significantly slower than experts](fesim2-students-faster-than-physicians-not-slower-than-experts-6-weeks.md) — related
+- [After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than Ob/Gyn physicians who had not had that training and were no longer significantly slower than experts](fesim2-students-faster-than-physicians-not-slower-than-experts-6-weeks.md) — related
 - [Time to completion of individual fetal echocardiography standard planes differs significantly between students, physicians, and experts for 6 of the 11 planes](fesim2-individual-plane-time-differences-six-of-eleven.md) — related
 - [Both simulator-based and traditional training significantly improved residents' routine mid-trimester fetal ultrasound performance in a randomized controlled trial](sbme-and-traditional-training-both-improve-obstetric-ultrasound-scores.md) — related
 - [The literature poorly addresses whether simulation-learned obstetric ultrasound skills transfer to clinical practice and are sustained over time](simulation-skill-transfer-to-clinic-poorly-addressed.md) — related

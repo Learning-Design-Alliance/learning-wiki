@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2015
+recheck_by: 2018
 sources:
   - id: falakmasir-2015
     resource: "https://eric.ed.gov/?id=ED560760"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` On the KDD Cup 2010 Bridge to Algebra data, Spectral BKT predicted answers with 92% accuracy (RMSE 0.24 to 0.25), against 86 to 87% for standard BKT (RMSE 0.32 to 0.33) and 85.7% from always predicting a correct answer. [→ Falakmasir 2015](#falakmasir-2015)

@@ -49,10 +49,6 @@
         [
           "reward-effects-hold-across-individual-tasks",
           "~"
-        ],
-        [
-          "good-idea-reward-no-incentive-effect",
-          "~"
         ]
       ]
     },

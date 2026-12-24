@@ -73,3 +73,4 @@ Variance-explained comparison from the multigroup SEM; R² values are printed bu
 - [Metacognitive strategies are positively associated with academic self-efficacy among STEM students of both genders](metacognitive-strategies-associated-self-efficacy-stem.md) — related
 - [Transformational leadership's protective effect against harassment operates among women but not men, while its self-efficacy effect operates among men but not women (exploratory)](transformational-leadership-gender-specific-pathways.md) — related
 - [Academic satisfaction is associated with self-efficacy and autonomy-supportive climate in the overall model, but metacognitive strategies show no association](satisfaction-associated-self-efficacy-climate-overall.md) — related
+- [No gender difference was found in how PSTs perceived the causes and effects of climate change](no-gender-difference-climate-awareness.md) — related

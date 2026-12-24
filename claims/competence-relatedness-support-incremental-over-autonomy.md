@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: slemp-2024
     resource: "https://doi.org/10.1037/pspi0000459"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q4`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q4 i?` Competence- and relatedness-supportive behaviors explained incremental variance in basic need satisfaction even after controlling for the more established effects of autonomy support; the largest addition was relatedness support for relatedness satisfaction (ΔR² = .191), and the smallest was competence support for autonomy satisfaction (ΔR² = .025). [→ Slemp 2024](#slemp-2024)
+`q4 i?` Competence- and relatedness-supportive behaviors explained incremental variance in basic need satisfaction even after controlling for the more established effects of autonomy support; the largest addition from a single support was relatedness support for relatedness satisfaction (ΔR² = .191), and the smallest was competence support for autonomy satisfaction (ΔR² = .025). [→ Slemp 2024](#slemp-2024)
 
 ## Evidence
 

@@ -31,10 +31,6 @@
           "+"
         ],
         [
-          "school-climate-setting-level-indicator-five-supports",
-          "+"
-        ],
-        [
           "organizational-gains-without-instructional-gains",
           "~"
         ],
@@ -111,32 +107,6 @@
       ]
     },
     {
-      "hub": "positive-school-climate-linked-achievement",
-      "question": "Is a school's learning climate associated with achievement and attendance beyond the students it serves?",
-      "members": [
-        [
-          "positive-school-climate-improves-attendance-achievement",
-          "+"
-        ],
-        [
-          "climate-stronger-association-than-resources",
-          "+"
-        ],
-        [
-          "sci-stronger-than-personnel-resources-for-bto",
-          "+"
-        ],
-        [
-          "school-climate-associated-with-lower-absences-post-pandemic",
-          "+"
-        ],
-        [
-          "school-climate-associated-higher-teacher-evaluation-scores",
-          "+"
-        ]
-      ]
-    },
-    {
       "hub": "strong-supports-linked-community-social-capital-low-crime",
       "question": "Do community context and relational trust condition whether a school builds the supports and improves?",
       "members": [
@@ -150,10 +120,6 @@
         ],
         [
           "teacher-principal-trust-top-vs-bottom-quartile",
-          "+"
-        ],
-        [
-          "parental-support-higher-top-quartile-schools",
           "+"
         ],
         [

@@ -53,3 +53,4 @@ Problems in the article itself, found on checking this page against it: abstract
 - [Both parental metacognitive talk gains and child metacognition gains are maintained at six-month follow-up](metacognitive-talk-effects-maintained-six-months.md) — related
 - [Increases in parental metacognitive talk during play transfer to parent–child reminiscence conversations](metacognitive-talk-transfer-to-reminiscence.md) — related
 - [A seven-week parent training program durably increases parental metacognitive talk during dyadic play with toddlers](rct-parent-training-increases-metacognitive-talk.md) — related
+- [Parental reminiscing training shows no specific effects on preschoolers' memory or metacognition when assessed outside parent-child reminiscing](reminiscing-training-no-specific-child-effects.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: tauqeer-faiz-2026
     resource: "https://doi.org/10.3390/virtualworlds5040050"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the 80-participant controlled between-group experiment (n = 40 per condition), the contextual group achieved 43% to 165% larger post-test gains, with within-group gains of 117% to 280%, versus approximately 24% to 93% in the non-contextual group. [→ Tauqeer Faiz 2026](#tauqeer-faiz-2026)

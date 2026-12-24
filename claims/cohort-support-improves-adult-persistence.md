@@ -9,7 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: weak
 newest_evidence: 2015
-source_checked: 2026-10-15
+source_checked: 2026-12-24
 sources:
   - id: deschryver-2015
     resource: "https://digitalpromise.dspacedirect.org/items/29f39d7d-87f2-4e1e-920e-0c1ce86035cc"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-10-15 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 <!-- title before 2026-10-15: Cohort membership and mentor-rich environments contribute to skill development and persistence for adult learners -->
 
@@ -68,7 +68,7 @@ The report describes early research on the two-generation approach, quoting a 20
 | DeSchryver 2015 | q2 · theoretical · r2 | i? | this claim |
 | [supports-used-1](https://doi.org/10.51388/20.500.12265/185) | q2 · qualitative · r? | i? | [People and connections were the most-used learning transition supports among HSE participa](people-connections-top-transition-support.md) (supports); [HSE learners and workers most wanted more information, skills translation services, job tr](top-wanted-transition-supports.md) (supports) |
 | [Bria Carter 2024](https://doi.org/10.51388/20.500.12265/219) | q2 · qualitative · r3 | i? | [Participants report career transitions, certifications, networking gains, financial and so](tech-program-accomplishments-gains.md) (supports) |
-| [Darder 2015](https://doi.org/10.7821/naer.2015.4.110) | q2 · design · r2 | i? | [Relying on the student-tutor relationship alone is judged sufficient but not advisable in online research supervision: students need contact with peers, which virtual communities make easier, to counter loneliness](virtual-communities-counter-supervision-isolation.md) (supports) |
+| [Darder 2015](https://doi.org/10.7821/naer.2015.4.110) | q2 · design · r2 | i? | [Relying on the student-tutor relationship alone is judged sufficient but not advisable in ](virtual-communities-counter-supervision-isolation.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

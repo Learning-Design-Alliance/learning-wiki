@@ -69,7 +69,7 @@ The review reports correlational evidence across multiple studies (Gilbert et al
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Yufei Guo & Qun Ye 2026](https://doi.org/10.1057/s41599-026-06621-5) | q2 · review · r? | i? | this claim |
-| [Ceri Ngai and Sam J. Gilbert 2026](https://doi.org/10.1186/s41235-026-00714-0) | q3 · causal · r? | i1; i? | [In Experiment 1, participants in both groups were significantly biased towards excessive r](excessive-reminder-bias-both-groups-exp1.md) (supports); [People less confident in their memory used more reminders than their performance justified; in Experiment 1 this held only without feedback, but in Experiment 2 it held in every group](confidence-predicts-offloading-no-feedback-only.md) (supports) |
+| [Ceri Ngai and Sam J. Gilbert 2026](https://doi.org/10.1186/s41235-026-00714-0) | q2 / q3 · causal · r? | i1; i? | [In Experiment 1, participants in both groups were significantly biased towards excessive r](excessive-reminder-bias-both-groups-exp1.md) (supports); [People less confident in their memory used more reminders than their performance justified](confidence-predicts-offloading-no-feedback-only.md) (supports) |
 | [Lin J and Al-Hada NM 2026](https://doi.org/10.3389/fpsyg.2026.1906070) | q2 · theoretical · r3 | i? | [Review reports a developmental shift in cognitive offloading: children under-use external ](developmental-shift-cognitive-offloading.md) (qualifies) |
 <!-- synthesis:end -->
 

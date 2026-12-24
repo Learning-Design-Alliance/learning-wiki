@@ -51,3 +51,4 @@ Meta-analysis of 284 effect sizes from 45 articles and 17,201 participants, comb
 - [Number line estimation and numerical magnitude comparison correlate with mathematics achievement (r = .24 to .44), with number line estimation more strongly related in older children](number-sense-tasks-correlate-with-math-achievement.md) — related
 - [Age only very weakly moderates the comparison-competence correlation, which decreases slightly with age](age-weakly-moderates-comparison-competence.md) — related
 - [The comparison-competence correlation is significantly higher for symbolic (r = .302) than non-symbolic (r = .241) magnitude comparison](symbolic-stronger-than-nonsymbolic-comparison-competence.md) — related
+- [Meta-analysis finds a small but reliable correlation (r = .22) between non-symbolic magnitude knowledge and math achievement, strongest before age six](meta-nonsymbolic-achievement-small-correlation.md) — possibly the same claim (merge candidate)

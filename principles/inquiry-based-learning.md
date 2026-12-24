@@ -51,7 +51,7 @@ sources:
 # Inquiry-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 119 claims (69 for, 40 mixed, 10 against) · 135 studies (66 causal, 24 quant-synthesis, 13 review, 13 theoretical, 7 qualitative, 7 design, 5 associational), `q1`–`q4` · 38 of 135 report an effect size · 95 claims rest on one study
+> **Evidence** · 119 claims (69 for, 40 mixed, 10 against) · 135 studies (66 causal, 24 quant-synthesis, 13 review, 13 theoretical, 7 qualitative, 7 design, 5 associational), `q1`–`q4` · 39 of 135 report an effect size · 95 claims rest on one study
 
 ## Conditional relationship
 
@@ -146,7 +146,7 @@ Each question below links a general claim that gathers the studies behind it int
 <!-- Restored 2026-10-02 (maintainer's decision): claims this page cited before the 2026-10-02 rewrite which are not used as core evidence above. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 The heading is kept because tools look for it; new links land here unread. Re-read against the model on 2026-10-19. Of the 27 claims listed here then, 18 are now used above (two were duplicate links to claims the model already cited). What remains is relevant but does not change the model, for the reason given beside each.
 
-- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M] — checked by the judge: all 1 entries pass (abstract). A design argument with no experiment recorded; it does not test inquiry, and its own advice to lower load early for novices is already the model's.
+- [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M] — checked by the judge: all 1 entries pass (abstract). A design argument with no experiment recorded; it does not test inquiry, and its own advice to lower load early for novices is already the model's.
 - [Students Difficulties Solar Movement Observable Changes](../claims/students-difficulties-solar-movement-observable-changes.md) [+W] — a classroom proposal whose introduction summarises secondary students' difficulties with the Sun's apparent motion from studies it does not list; it informs an astronomy design's starting point (see the shadow-to-sundial design under Examples), not the general relationship.
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — theory syntheses, not tests; consistent with step 8's self-assessment note, and no inquiry evidence.
 - [Teachers' reported weekly use of the 5E instructional model for lesson planning rose from 13 percent in 2014-15 to 42 percent in 2016-17 among participants in the California NGSS Early Implementers Initiative](../claims/ngss-early-implementers-5e-use-increased.md) [+W] — teacher uptake of the 5E model, not an effect on learners.
@@ -218,7 +218,7 @@ An engaging investigation, an immediate conceptual gain, near transfer, far tran
 - [Self-explanation-based and inquiry learning elicit more elaborative processes than hypermedia and observational learning, fully for hypothesis testing and integrating and partly for giving explanations](../claims/generation-approaches-elicit-more-elaborative-processes.md) [~W]
 - [Self-explanation-based and inquiry learning environments elicit significantly more total learning-process instances than hypermedia and observational learning environments](../claims/generation-approaches-elicit-more-learning-processes.md) [~W]
 - [Minimally guided or unguided inquiry is less effective than explicit instruction, while adequately guided inquiry outperforms expository instruction (review attribution to Alfieri et al., 2011)](../claims/minimal-guidance-inquiry-inferior-explicit-instruction.md) [+W]
-- [The relation between frequency of inquiry activities and science achievement is curvilinear, with the highest gains where inquiry combines with direct teacher-based instruction](../claims/pisa-curvilinear-inquiry-achievement.md) [~W] — in six English-speaking countries more frequent inquiry overall went with lower science scores, and a curved pattern appeared only for some activities, such as practical experiments; survey associations, not effects.
+- [A review of PISA 2015 analyses reports that science scores rise with inquiry activities only up to a point and most where inquiry goes with direct instruction, but in six English-speaking countries the overall relation was negative](../claims/pisa-curvilinear-inquiry-achievement.md) [~W] — in six English-speaking countries more frequent inquiry overall went with lower science scores, and a curved pattern appeared only for some activities, such as practical experiments; survey associations, not effects.
 - [Guided inquiry was positively associated with science achievement in all 16 PISA 2015 regions where it was applied](../claims/guided-inquiry-positive-all-regions.md) [+W]
 - [Program-based studies show mixed results: a large inquiry-curriculum study found higher achievement, while two carefully designed comparison studies found no differences](../claims/program-based-studies-mixed-results.md) [~M]
 - [Instructional approaches that include inquiry learning are more effective than direct instruction for acquiring conceptual knowledge, per the review's synthesis of meta-analyses](../claims/inquiry-more-effective-than-direct-conceptual-knowledge.md) [+W]
@@ -226,7 +226,7 @@ An engaging investigation, an immediate conceptual gain, near transfer, far tran
 - [In an analysis of PISA 2015, highly student-driven inquiry, especially investigation activities, was the dimension of inquiry least often associated with high science achievement](../claims/student-led-inquiry-least-effective-instructional-element.md) [-W]
 - [Unguided inquiry students overestimate their hypothesis quality in the transfer task more than video modeling students](../claims/control-overestimates-hypothesis-quality-transfer.md) [-W]
 - [Reviewed authentic settings typically implemented more than four design elements (never all eight), relied most on inquiry/investigation, and were usually compared to conventional teacher-led instruction](../claims/design-elements-implemented-reviewed-studies.md) [~W]
-- [Video modeling examples improve hypothesis and argumentation quality in an inquiry training task compared to unguided inquiry](../claims/video-modeling-improves-inquiry-products-training.md) [+W]
+- [In one randomised experiment, university students who saw video modeling examples wrote better hypotheses and arguments in an inquiry training task than students in unguided inquiry; a small study of primary pupils detected no reliable gain in forming hypotheses](../claims/video-modeling-improves-inquiry-products-training.md) [+W]
 - [Wavelength was hard to learn from a light-absorbance simulation: most learners did not improve and some regressed](../claims/wavelength-voltage-hard-to-learn-simulations.md) [-W]
 - [Teachers' feedback from piloting a high school AI curriculum led its designers to lengthen the teaching units by about 50 percent and add two levels of student guidance](../claims/teacher-feedback-tu-improvements.md) [+W]
 - [Desktop VR showed no significant declarative-knowledge advantage over traditional instruction after unguided exploration (d = 0.24), and a marginal, non-significant one after scaffolded guidance (d = 0.63, p = .06)](../claims/desktop-vr-scaffolded-guidance-declarative-knowledge-statics.md) [+W]
@@ -496,7 +496,7 @@ The pattern is most useful when the instructional goal is not just finding infor
 ### Claims
 #### Supporting
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]
-- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M]
+- [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M]
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M]
 #### Contradicting
 - [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
@@ -898,7 +898,7 @@ The pattern is useful when the goal is to build conceptual understanding through
 #### Supporting
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]
-- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M]
+- [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M]
 #### Contradicting
 
 - [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]

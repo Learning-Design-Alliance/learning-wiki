@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2018
+recheck_by: 2021
 sources:
   - id: benjamin-paaßen-2018
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/158"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q1 i?` In a Snap programming task and a UML diagram task, 97.23% and 82.79% of states were visited only once, so the authors could not apply hint policies that rely on how often past students visited a state. [→ Benjamin Paaßen 2018](#benjamin-paaen-2018)

@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: yow-2019
     resource: "https://doi.org/10.1177/2332858419878126"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i2` medium
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In the enhanced English condition, a significant Text Language × Phase interaction, F(1, 30) = 7.18, p = .012, partial η2 = .19, showed English attention remained higher in both phases but Mandarin looking increased post-animation, t(31) = −2.62, p = .014, d = 0.45. [→ Yow 2019](#yow-2019)
@@ -48,7 +49,7 @@ Study 1 phase analysis of the enhanced English condition: English text retained 
 
 ## Related Claims
 
-- [Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md) — the general claim this finding bears on, with the studies behind it
+- [Test scores follow whether relevant or irrelevant text is underlined, though in one of the two studies recorded here irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md) — the general claim this finding bears on, with the studies behind it
 - [Audio narration with finger-tracking animation directs bilingual preschoolers' attention to the target-language print in dual-language e-books, including the nondominant language](enhancing-features-direct-attention-dual-language-e-books.md) — related
 - [Preschoolers looked longer at pages of single-language e-books with narration and finger-tracking animation than at silent ones, in both English and Mandarin](enhancing-features-increase-attention-single-language-e-books.md) — related
 - [Multimedia features did not significantly change story comprehension: a marginal upward trend in dual-language e-books (p = .060) and no effect in single-language e-books](comprehension-benefit-dual-language-only.md) — related

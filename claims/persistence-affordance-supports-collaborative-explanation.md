@@ -9,6 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: weak
 newest_evidence: 2009
+source_checked: 2026-12-24
 sources:
   - id: gerry-stahl-friedrich-hesse-2009
     resource: "https://doi.org/10.1007/s11412-009-9065-9"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` An editorial summarising a separate case study (Cakir, Zemel & Stahl) reports that the persistence of text- and graphics-based inscriptions in VMT was consequential for students' ability to explain their postings and establish a basis for collaborative activity. [→ Gerry Stahl & Friedrich Hesse 2009](#gerry-stahl-friedrich-hesse-2009)

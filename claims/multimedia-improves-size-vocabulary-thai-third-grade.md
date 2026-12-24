@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: jingjit-2015
     resource: "https://eric.ed.gov/?id=EJ1083500"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Pupils' size-of-vocabulary scores rose from the test before each week's lessons (T1) to the tests after one lesson (T2) and two lessons (T3), a significant difference (p-value = 0.000); depth-of-vocabulary scores did not differ significantly (p-value = 0.335). [→ Jingjit 2015](#jingjit-2015)

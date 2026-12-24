@@ -44,7 +44,7 @@ A PRISMA 2020 systematic review with a narrative (not meta-analytic) synthesis. 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does flagging at-risk learners from their data and intervening on the flag improve grades, retention or completion?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **15 distinct studies** (8 review, 3 theoretical, 2 design, 1 causal, 1 qualitative), `q1`–`q3`, 0 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does flagging at-risk learners from their data and intervening on the flag improve grades, retention or completion?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **14 distinct studies** (8 review, 3 theoretical, 1 causal, 1 design, 1 qualitative), `q1`–`q3`, 0 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -54,7 +54,6 @@ A PRISMA 2020 systematic review with a narrative (not meta-analytic) synthesis. 
 | [Theodora 2026](https://doi.org/10.48550/arxiv.2605.16296) | q1 · review · r2 | i? | [Predictive learning analytics can generate early warnings of dropout risk and trigger targ](predictive-analytics-early-warning-dropout-adults.md) (supports) |
 | Sebring 2021 | q2 · review · r1 | i? | [Ninth-grade early warning systems around course grades and attendance led to substantial i](ninth-grade-early-warning-systems-improvements.md) (supports) |
 | [Prevention Science in School Settings chapter 2015](https://doi.org/10.1007/978-1-4939-3155-2_17) | q1 · review · r? | i? | [Students show signs of dropout risk early in high school, and schools that reach out in th](ninth-grade-early-outreach-keeps-students-on-track.md) (supports) |
-| Moeller 2018 | q2 · design · r1 | i? | The Freshman OnTrack indicator is more predictive of graduation than eighth-grade test sco (supports) |
 | EdResearch for Recovery Project 2020 | q2 · review · r? | i? | [Strong early-warning monitoring systems paired with strong norms and routines help student](early-warning-systems-norms-routines-support-recovery.md) (qualifies) |
 | [Wei Dai 2025](https://doi.org/10.18608/jla.2025.8735) | q2 · causal · r1 | i? | [More than 30% of identified at-risk students visited previously unengaged learning activit](relational-feedback-email-increases-activity-visits.md) (supports) |
 | Rumberger 2017 | q3 · review · r3 | i? | [Monitoring all students and proactively intervening on early warning signs has minimal-lev](proactive-monitoring-minimal-evidence.md) (counts against) |

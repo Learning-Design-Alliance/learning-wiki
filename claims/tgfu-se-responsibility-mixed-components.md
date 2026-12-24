@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: mixed
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: pan-y-h-2023
     title: Pan Y-H 2023
@@ -34,7 +35,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 > **Design limits** · Pan Y-H 2023: groups were assigned but students were analysed as independent · Pan Y-H 2023 (2): groups were assigned but students were analysed as independent · Pan Y-H 2023 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims

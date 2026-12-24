@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In the RCT, PBL students obtained significantly better final exam grades than LBL students, but the meta-analysis found no significant final-exam difference
-description: In the RCT, PBL students obtained significantly better final exam grades than LBL students, but the meta-analysis found no significant final-exam difference
+title: "In one 2024 article on pharmacy students, the problem-based learning group scored higher on the final exam than the lecture group in its trial, but its meta-analysis found no significant final-exam difference"
+description: "In one 2024 article on pharmacy students, the problem-based learning group scored higher on the final exam than the lecture group in its trial, but its meta-analysis found no significant final-exam difference"
 id: pbl-final-exam-rct-vs-meta-analysis-discrepancy
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: mixed
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: chen-tu-2024
     resource: "https://doi.org/10.1371/journal.pone.0314017"
@@ -55,11 +56,11 @@ sources:
     rigour: 1
 ---
 
-# In the RCT, PBL students obtained significantly better final exam grades than LBL students, but the meta-analysis found no significant final-exam difference
+# In one 2024 article on pharmacy students, the problem-based learning group scored higher on the final exam than the lecture group in its trial, but its meta-analysis found no significant final-exam difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies (5 entries) · 3 quant-synthesis `r1`–`r3`, 1 associational `r1` · `q2`–`q3` · `i3` large
-> **Currency** · newest study 2024 · 2 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 5 of 5 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The PBL group obtained a significantly better final exam grade (79.86±1.38) than the LBL group (68.1±1.76) in the trial. [→ Chen Tu 2024](#chen-tu-2024)
@@ -94,7 +95,7 @@ Meta-analysis of 8 randomized controlled trials involving 1819 students, analyze
 
 Galvao, T. F., Silva, M. T., Neiva, C. S., Ribeiro, L. M., & Pereira, M. G. (2014). Problem-based learning in pharmaceutical education: A systematic review and meta-analysis. *The Scientific World Journal, 2014*, 1-7. [https://doi.org/10.1155/2014/578382](https://doi.org/10.1155/2014/578382)
 
-`q3 · systematic review and meta-analysis` · `i? · no effect size reported` · `n=5 studies` · `quant-synthesis · r1`
+`q3 · systematic review and meta-analysis` · `i? · odds ratio 1.60 for final exams, no standardised effect size printed` · `n=5 studies` · `quant-synthesis · r1`
 
 A systematic review of pharmacy courses in the United States, the United Kingdom and Canada compared problem-based learning with traditional teaching and included five studies. Pooled final examination results favoured problem-based learning (OR = 1.60; IC 95%: 1.06–2.43), with high variation between studies (78%), and so did midterm results. One large trial supplies most of the students and is also in the newer meta-analysis, so the two reviews are not separate evidence. Partial overlap: it includes Romero et al. (2010), by far its largest study, which Chen et al. also pooled.
 

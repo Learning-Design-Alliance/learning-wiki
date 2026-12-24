@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Medical students trained on the HUSP ultrasound simulator did not differ significantly from traditionally taught students in success at locating nerves"
-description: "Medical students trained on the HUSP ultrasound simulator did not differ significantly from traditionally taught students in success at locating nerves"
+title: "Medical students trained on the HUSP ultrasound simulator did not differ significantly from traditionally taught students in success at locating nerves on most approaches"
+description: "Medical students trained on the HUSP ultrasound simulator did not differ significantly from traditionally taught students in success at locating nerves on most approaches"
 id: husp-kirkpatrick-level-2
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: sánchez-poveda-d-2026
     resource: "https://doi.org/10.2196/77702"
@@ -20,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Medical students trained on the HUSP ultrasound simulator did not differ significantly from traditionally taught students in success at locating nerves
+# Medical students trained on the HUSP ultrasound simulator did not differ significantly from traditionally taught students in success at locating nerves on most approaches
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Two days after training, success in locating nerves with ultrasound did not differ significantly between simulator training and a lecture with audiovisual materials (interscalene approach: 14 of 17 against 17 of 17, P=.07). [→ Sánchez-Poveda D 2026](#sanchez-poveda-d-2026)
+`q3 i?` Two days after training, success in locating nerves with ultrasound did not differ significantly between simulator training and a lecture with audiovisual materials (interscalene approach: 14 of 17 against 17 of 17, P=.07), though the article's discussion calls the simulator group's lead on one of the four approaches, the sciatic nerve division, significant. [→ Sánchez-Poveda D 2026](#sanchez-poveda-d-2026)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Sánchez-Poveda D, Vicente-Mampel J, Curto B, Moreno V, García-Esteban JA, Hern
 
 `q3 · i?` · `causal · r1`
 
-Randomized trial with 34 medical students, assessed by a blinded evaluator two days after training. Success rates did not differ significantly on any nerve approach, and the traditional group was faster on the sciatic nerve division. In the discussion the authors say the simulator brought students to Kirkpatrick level 2 (knowledge and skills); this is their interpretation, not a separately tested measure.
+Randomized trial with 34 medical students, assessed by a blinded evaluator two days after training. The abstract and results report no significant difference in success rates on any nerve approach, but the discussion calls the simulator group's lead on the sciatic nerve division (17 of 17 against 15 of 17) statistically significant, without printing a test. The article also disagrees with itself on speed there: the text says the traditional group was significantly faster (P=.02), while its table gives mean times of 10.8 seconds for the simulator group and 24.1 seconds for the traditional group. In the discussion the authors say the simulator brought students to Kirkpatrick level 2 (knowledge and skills); this is their interpretation, not a separately tested measure.
 
 > "In this study, the HUSP simulator enabled students to reach level 2 of the Kirkpatrick evaluation model, focusing on the acquisition of knowledge and skills following educational intervention. Specifically, students learned to identify the relevant anatomical landmarks for nerve block procedures using ultrasound."
 

@@ -57,3 +57,6 @@ Theoretical illustration plus simulation study by the authors showing conditions
 - [Studies using the strongest research designs find that standard teacher value-added estimates are not meaningfully biased by student-teacher sorting](vam-strong-designs-little-bias.md) — related
 - [Falsification tests based on future teachers' inability to influence past achievement can be used to evaluate value-added model specifications](falsification-tests-future-teachers-vam.md) — related
 - [ANCOVA provides an essentially unbiased estimate of treatment effect for shift effects, and a mean-baseline-patient estimate for ratio effects](ancova-treatment-effect-estimate-unbiased.md) — related
+- [Estimates of forecast bias (λ) are essentially unchanged when teachers who follow students across grades are excluded](excluding-followers-lambda-unchanged.md) — related
+- [Under selection on unobservables, even well-controlled VAMs may be substantially biased, with bias increasing in the principal's information](unobservable-selection-bias-increases-with-information.md) — related
+- [Under selection on observables, VAMs with full test score history controls are nearly unbiased while simpler models are substantially biased](vam-bias-selection-on-observables.md) — related

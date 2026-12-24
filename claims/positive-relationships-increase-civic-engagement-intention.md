@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: harkins-2020
     resource: "https://doi.org/10.3998/mjcsloa.3239521.0026.202"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Service-learners who felt positively about relationships with professors, community partners, and peer mentors reported more intention to be civically engaged in the future, including plans to volunteer and participate in community action. [→ Harkins 2020](#harkins-2020)
@@ -48,8 +49,8 @@ The discussion section synthesizes survey and focus group findings, reporting th
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Harkins 2020](https://doi.org/10.3998/mjcsloa.3239521.0026.202) | q2 / q3 · associational · r1 | i?; i1; i3 · r = −.38 and −.41 with social justice attitudes (i3 under r bins), r = −.36 with diversity attitudes (i2) | this claim; [Service-learning students with a SLAM peer mentor scored higher on posttest civic action t](peer-mentoring-increases-civic-action-service-learning.md) (supports); [Positive SLAM-student relationship qualities correlate with civic action](slam-relationship-quality-correlates-civic-action.md) (supports); [Professor-student relationship quality correlates with civic attitudes: guidance, satisfaction and reassurance of competence positively with civic action and political awareness, conflict and antagonism negatively with social justice and diversity attitudes](professor-relationship-quality-civic-engagement-bidirectional.md) (supports); [Conflict and antagonism with community partners negatively correlate with social justice a](community-partner-conflict-negatively-correlates-social-justice.md) (qualifies) |
-| Warren-Gordon 2019 | q1 · qualitative · r2 | i? | [A community partner reports that co-planning a critical service-learning course gave the community a voice in what the project would be and how it was implemented](csl-co-planning-gives-community-partners-voice-in-project.md) (qualifies) |
+| [Harkins 2020](https://doi.org/10.3998/mjcsloa.3239521.0026.202) | q2 / q3 · associational · r1 | i?; i1; i2; i3 · r = −.38 and −.41 with social justice attitudes (i3 under r bins), r = −.36 with diversity attitudes (i2) | this claim; [Service-learning students with a SLAM peer mentor scored higher on posttest civic action t](peer-mentoring-increases-civic-action-service-learning.md) (supports); [Positive SLAM-student relationship qualities correlate with civic action](slam-relationship-quality-correlates-civic-action.md) (supports); [Professor-student relationship quality correlates with civic attitudes: guidance, satisfac](professor-relationship-quality-civic-engagement-bidirectional.md) (supports); [Conflict and antagonism with community partners negatively correlate with social justice a](community-partner-conflict-negatively-correlates-social-justice.md) (qualifies) |
+| Warren-Gordon 2019 | q1 · qualitative · r2 | i? | [A community partner reports that co-planning a critical service-learning course gave the c](csl-co-planning-gives-community-partners-voice-in-project.md) (qualifies) |
 | Addison 2025 | q1 · design · r2 | i? | [Developing and delivering an integrated CBL/CEL/COIL planetary health course yielded three](planetary-health-course-three-key-lessons.md) (qualifies) |
 <!-- synthesis:end -->
 

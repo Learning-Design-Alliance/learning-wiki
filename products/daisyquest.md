@@ -34,7 +34,7 @@ DaisyQuest is a computer-assisted early-literacy software package developed to p
 - **Undersea Challenge adaptive test bundled with DaisyQuest**: Undersea Challenge is an adaptive assessment included with the DaisyQuest bundle that measures children's phonological knowledge and generates reports for adults. The report states: "Included with the program is an adaptive test called Undersea Challenge. This test measures children's knowledge of rhyming; beginning, middle, and ending sounds; and phoneme blending and segmenting." The software also generates statistical reports enabling parents and teachers to view children's performance. (DaisyQuest for Preschool Children (2006))
 
 ### Claims
-- [DaisyQuest outperformed math-oriented software on two of five phonological awareness measures, with no statistically significant difference on phonics measures](../claims/daisyquest-beats-math-software-alphabetics.md) [+M]
+- [DaisyQuest outperformed math-oriented software on two of five phonological awareness measures, while no phonics difference was statistically significant by WWC calculations](../claims/daisyquest-beats-math-software-alphabetics.md) [+M]
 - [DaisyQuest outperformed alternative reading software on phonological awareness in at-risk first graders](../claims/daisyquest-beats-reading-software-phonological-awareness.md) [+M]
 - [DaisyQuest improved phonological awareness over regular schooling in a child-care facility randomized trial](../claims/daisyquest-child-care-significant-gains.md) [+M]
 - [DaisyQuest improved phonological awareness over regular kindergarten curriculum on three of four measures](../claims/daisyquest-kindergarten-significant-gains.md) [+M]
@@ -79,7 +79,7 @@ DaisyQuest is a software bundle offering computer-assisted instruction in phonol
 
 ## Claims
 
-- [DaisyQuest outperformed math-oriented software on two of five phonological awareness measures, with no statistically significant difference on phonics measures](../claims/daisyquest-beats-math-software-alphabetics.md) [+M]
+- [DaisyQuest outperformed math-oriented software on two of five phonological awareness measures, while no phonics difference was statistically significant by WWC calculations](../claims/daisyquest-beats-math-software-alphabetics.md) [+M]
 - [DaisyQuest outperformed alternative reading software on phonological awareness in at-risk first graders](../claims/daisyquest-beats-reading-software-phonological-awareness.md) [+M]
 - [DaisyQuest improved phonological awareness over regular schooling in a child-care facility randomized trial](../claims/daisyquest-child-care-significant-gains.md) [+M]
 - [DaisyQuest improved phonological awareness over regular kindergarten curriculum on three of four measures](../claims/daisyquest-kindergarten-significant-gains.md) [+M]
@@ -130,7 +130,7 @@ Undersea Challenge is an adaptive assessment included with the DaisyQuest bundle
 - [In Foster et al. (1994), DaisyQuest produced statistically significant positive effects on both phonological processing measures in 4- to 6-year-olds](../claims/daisyquest-child-care-significant-gains.md) [+M]
 - [In Lonigan et al. (2003), DaisyQuest effects were statistically significant on four of eight phonological processing outcomes and not significant on the others](../claims/lonigan-2003-significant-four-of-eight-outcomes.md) [+M]
 - [DaisyQuest improved phonological awareness over regular kindergarten curriculum on three of four measures](../claims/daisyquest-kindergarten-significant-gains.md) [+W]
-- [DaisyQuest outperformed math-oriented software on two of five phonological awareness measures, with no statistically significant difference on phonics measures](../claims/daisyquest-beats-math-software-alphabetics.md) [+W]
+- [DaisyQuest outperformed math-oriented software on two of five phonological awareness measures, while no phonics difference was statistically significant by WWC calculations](../claims/daisyquest-beats-math-software-alphabetics.md) [+W]
 - [DaisyQuest outperformed alternative reading software on phonological awareness in at-risk first graders](../claims/daisyquest-beats-reading-software-phonological-awareness.md) [+W]
 - [DaisyQuest improved phonological awareness over regular schooling in a child-care facility randomized trial](../claims/daisyquest-child-care-significant-gains.md) [+W]
 - [DaisyQuest matched teacher-delivered phonological awareness instruction but beat other instructional software in low-progress readers](../claims/daisyquest-versus-teacher-instruction-mixed.md) [+W]

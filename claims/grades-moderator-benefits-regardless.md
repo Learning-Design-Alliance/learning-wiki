@@ -45,7 +45,7 @@ Moderator analysis of the 50 experiments, 33 of which included final test perfor
 
 
 ## Related Claims
-- [Retrieval practice benefits learners regardless of trait anxiety level, but higher trait or induced anxiety is associated with smaller testing effects](higher-anxiety-is-associated-with-smaller-testing-effects.md) — related
+- [A review reports that retrieval practice helps learners at any trait anxiety level but helps less when anxiety is high; two experiments did not find the smaller benefit](higher-anxiety-is-associated-with-smaller-testing-effects.md) — related
 - [Retrieval practice produces reliable positive effects at short delays, although some forgetting must set in so that the final test is not at ceiling](retrieval-practice-effects-occur-at-short-delays-when-final-tests-avoid-ceiling.md) — related
 - [Retrieval practice in classroom settings consistently improves student learning, with the majority of effect sizes medium or large](retrieval-practice-classroom-benefits-majority-medium-large.md) — related
 - [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) — related

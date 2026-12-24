@@ -51,3 +51,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [Digital literacy training raised students' self-ratings in all three self-leadership strategy domains: behavior-focused, natural reward and constructive thought pattern strategies](digital-literacy-training-improves-three-strategy-domains.md) — related
 - [Digital literacy training raised students' self-ratings on six self-leadership sub-strategies but showed no significant effect on the other five](differential-sub-strategy-responsiveness.md) — related
+- [South Korean college students who rate their digital literacy higher also rate their core competencies higher](digital-literacy-direct-effect-core-competencies.md) — related

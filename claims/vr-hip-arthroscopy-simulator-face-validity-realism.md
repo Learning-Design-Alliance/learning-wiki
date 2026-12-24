@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue"
-description: "Surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue"
+title: "Most surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue"
+description: "Most surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue"
 id: vr-hip-arthroscopy-simulator-face-validity-realism
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-24
 recheck_by: 2021
 sources:
   - id: bartlett-jonathan-d-2018
@@ -21,14 +22,14 @@ sources:
     rigour: 2
 ---
 
-# Surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue
+# Most surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q1 i?` Surgeons rated the diagnostic hip arthroscopy module as acceptably realistic in all parameters apart from soft-tissue tactile feedback. [→ Bartlett Jonathan D. 2018](#bartlett-jonathan-d-2018)
+`q1 i?` Most surgeons rated the diagnostic hip arthroscopy module as acceptably realistic in all parameters apart from soft-tissue tactile feedback, though agreement was only 64% for the feel of bone. [→ Bartlett Jonathan D. 2018](#bartlett-jonathan-d-2018)
 
 ## Evidence
 
@@ -38,7 +39,7 @@ Bartlett Jonathan D., Lawrence John E., Khanduja Vikas. (2018). Virtual reality 
 
 `q1 · i?` · `design · r2`
 
-Questionnaire study of 25 orthopaedic surgeons after one diagnostic arthroscopy task on the Simbionix Arthro Mentor. Agreement (Likert ≥7) was 80% for external instrumentation, 84% for the visual experience of arthroscopy, 72% for the procedure being realistic, and only 48% for "the tactile feedback from the soft tissue to be realistic".
+Questionnaire study of 25 orthopaedic surgeons after one diagnostic arthroscopy task on the Simbionix Arthro Mentor. Agreement (Likert ≥7) was 80% for external instrumentation, 84% for the visual experience of arthroscopy, 72% for the procedure being realistic, 64% for the feel of bone, and only 48% for "the tactile feedback from the soft tissue to be realistic".
 
 > "This simulator was found to have an acceptably high degree of realism in all parameters apart from the tactile feedback received from the soft tissue (Table 2). 20 (80%) of the surgeons who participated agreed (Likert score of ≥ 7) that the external instrumentation of simulator was realistic."
 

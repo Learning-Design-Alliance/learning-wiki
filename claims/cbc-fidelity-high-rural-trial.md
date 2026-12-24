@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-29
+source_checked: 2026-12-24
 sources:
   - id: sheridan-2017
     resource: "https://doi.org/10.1016/j.jsp.2016.12.002"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Teachers delivered 82% of observable plan steps on average, with a mean quality of 1.56 on a 0-2 scale, as rated by the consultants who worked with them. [→ Sheridan 2017](#sheridan-2017)

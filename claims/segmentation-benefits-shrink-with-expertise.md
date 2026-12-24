@@ -146,3 +146,4 @@ The review reports Spanjers et al.'s (2010) experiment on probability calculatio
 - [No performance benefit of isolated-interacting elements instruction for expert learners with conceptual material (Experiment 4)](exp4-no-benefit-expert-learners.md) — related
 - [Continuous presentation produced significantly higher Objective Knowledge than segmented presentation, contradicting the segmenting principle](continuous-beats-segmented-objective-knowledge.md) — related
 - [With worked examples, primary students with low prior knowledge gained more in evidence skills than those with high prior knowledge, but not in claim or reasoning skills](worked-examples-advantage-low-prior-knowledge-students.md) — related
+- [Coherence, segmenting and learner control are among the better supported principles for improving learning from instructional videos](coherence-segmenting-learner-control-robust-video.md) — a broader claim this one bears on

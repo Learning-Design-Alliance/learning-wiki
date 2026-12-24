@@ -8,6 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-12-23
 evidence_strength: moderate
+source_checked: 2026-12-24
 sources:
   - id: sánchez-polán-2027
     resource: "https://doi.org/10.29333/iji.2027.2011a"
@@ -31,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i2` medium
-> **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` After the intervention, awareness of social justice and socioeducational action both increased significantly with moderate effect sizes in the intention-to-treat analysis. [→ Sánchez-Polán 2027](#sanchez-polan-2027)

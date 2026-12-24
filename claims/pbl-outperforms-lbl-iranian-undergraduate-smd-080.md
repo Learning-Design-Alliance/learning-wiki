@@ -54,3 +54,4 @@ Random-effects meta-analysis of 21 controlled studies (quasi-experimental, inter
 - [Medical students taught with TBL scored higher on theoretical examinations than those taught with lectures across 13 Chinese studies, 11 of them nonrandomized (pooled SMD = 2.46)](tbl-increases-theoretical-examination-scores-china.md) — related
 - [Orthodontic students randomly assigned to case review-based learning scored higher on the course examination than those assigned to lecture-based learning](cbl-improves-orthodontic-exam-scores.md) — related
 - [Medical cell biology students taught with PBL scored higher on comprehensive questions than students taught with lectures (pooled SMD 0.53, 3 studies)](pbl-comprehensive-question-scores-smd-053.md) — related
+- [Students taught with audience response systems (ARS) score slightly higher on examinations than control groups (pooled g = 0.29)](ars-positive-moderate-small-pooled-effect-exam-scores.md) — related

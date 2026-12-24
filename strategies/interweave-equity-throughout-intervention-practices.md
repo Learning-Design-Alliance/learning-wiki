@@ -50,6 +50,7 @@ The article's design recommendation from its implications section is that equity
 ## Related Strategies
 
 - [Grading For Equity](grading-for-equity.md)
+- [Address motivation beliefs and approaches to instruction separately, sequencing beliefs first in teacher education](sequence-beliefs-before-approaches-separately.md)
 
 ## Examples
 -

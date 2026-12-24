@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: mixed
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: gupta-2020
     resource: "https://doi.org/10.20897/ejsteme/9252"
@@ -31,7 +32,7 @@ sources:
     title: "Tithi, S. D., Tian, X., Limke, A., Chi, M., & Barnes, T. (2026). Exploring the design and impact of interactive worked examples for learners with varying prior knowledge. *Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems*, 1–16. [https://doi.org/10.1145/3772318.3791631](https://doi.org/10.1145/3772318.3791631)"
     author: "Tithi, S. D., Tian, X., Limke, A., Chi, M., & Barnes, T."
     q: 3
-    i: "?"
+    i: 1
     n: 155 undergraduates (26 per group with low prior knowledge in the comparison used here)
     kind: causal
     rigour: 2
@@ -49,13 +50,13 @@ sources:
 # On difficult algebra tasks, lower-prior-knowledge learners scored higher on a posttest after full-worked than completion-worked examples (p = .05), while higher-prior-knowledge learners' non-significant advantage ran the other way
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 3 studies (4 entries) · 3 causal `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 3 studies (4 entries) · 3 causal `r2` · `q3` · `i1` small
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In follow-up analysis on the difficult tasks, lower-prior-knowledge learners performed better on the posttest with full-worked than completion-worked examples (t(1,26) = 1.98, p = .05, 2-tailed). [→ Gupta 2020](#gupta-2020)
 `q3 i?` On the difficult tasks, higher-prior-knowledge learners had a higher posttest mean with completion-worked (M = 11.19) than full-worked examples (M = 10.00), but the difference did not reach significance (p = .22). [→ Gupta 2020 (2)](#gupta-2020-2)
-`q3 i?` In a logic tutor, students with low prior knowledge did better after partly worked examples with step hints than after complete ones. [→ Tithi et al. 2026](#tithi-et-al-2026)
+`q3 i1` In a logic tutor, students with low prior knowledge did better after practice mixing problems with partly worked examples and step hints than after practice mixing problems with complete examples. [→ Tithi et al. 2026](#tithi-et-al-2026)
 `q3 i?` Among technical-school students, fully worked statistics problems beat partly worked ones on similar test problems but not on problems in a new format. [→ Paas 1992](#paas-1992)
 
 ## Evidence
@@ -84,9 +85,9 @@ Same factorial experiment, follow-up within the higher-prior-knowledge group: th
 
 Tithi, S. D., Tian, X., Limke, A., Chi, M., & Barnes, T. (2026). Exploring the design and impact of interactive worked examples for learners with varying prior knowledge. *Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems*, 1–16. [https://doi.org/10.1145/3772318.3791631](https://doi.org/10.1145/3772318.3791631)
 
-`q3 · randomised experiment` · `i? · no effect size reported` · `n=155 undergraduates (26 per group with low prior knowledge in the comparison used here)` · `causal · r2`
+`q3 · randomised experiment` · `i1 · small effect, A = .59 for rule accuracy (a .59 probability that a guided student scores higher)` · `n=155 undergraduates (26 per group with low prior knowledge in the comparison used here)` · `causal · r2`
 
-155 undergraduates in a discrete mathematics course practised logic proofs in a tutoring system, with random assignment stratified by pretest score. Practice problems were mixed with either complete worked examples or guided examples in which students supplied missing rules with the help of step hints. Among students with low prior knowledge, the guided group later applied rules more accurately on the posttest (78.7 against 71.8, p = 0.013, A = .59) and finished problems faster. This is the reverse of a complete-example advantage for less knowledgeable learners. The step hints, the logic content and the mixing with ordinary problems all differ from the algebra study.
+155 undergraduates in a discrete mathematics course practised logic proofs in a tutoring system, with random assignment stratified by pretest score. Training items were picked at random to be ordinary problems or examples: complete worked examples in the comparison group, and in the guided group examples in which students supplied missing rules with the help of step hints. A third group got examples with errors to fix. Among students with low prior knowledge, the guided group later applied rules more accurately on the posttest (78.7 against 71.8, p = 0.013, A = .59) and finished problems faster. So less knowledgeable learners did not do better here when the examples were complete, though practice with complete examples alone was not tested. The step hints, the logic content and the mixing with ordinary problems all differ from the algebra study.
 
 > "These results suggest that Guided examples helped novices gain a better understanding of logic rules and complete the proof in less time."
 
@@ -126,3 +127,4 @@ The studies do not agree. Paas (1992) found complete examples better only for te
 - [Complete and faded double-content examples did not differentially affect student teachers' professional vision](fading-no-differential-effect-pvcm.md) — complete and faded examples did not differ for student teachers' professional vision
 - [Completing steps in partially worked-out examples leads students to underestimate their test performance and report higher mental effort than studying fully worked examples](completion-problems-underestimation-higher-effort.md) — partly worked examples cost more effort than complete ones
 - [Algebra assignments pairing worked examples with practice problems showed no reliable overall gain over problem-only assignments, with a non-significant trend toward better procedural scores in high-minority classrooms](example-based-assignments-high-minority-classrooms-procedural-gains.md) — related
+- [Score change after worked example instruction in algebra depended on students' prior ability, with low scorers gaining more; the authors read this as expertise reversal, without a comparison condition](expertise-reversal-interaction-worked-example-algebra.md) — related

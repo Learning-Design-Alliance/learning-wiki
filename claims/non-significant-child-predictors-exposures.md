@@ -68,3 +68,4 @@ Model 1 of the crossed-random effects analysis tested five child predictors; Tab
 - [Baseline word recognition skill is a far stronger predictor of intervention response than IQ, with a unique eta2 of .33](baseline-word-recognition-stronger-response-predictor.md) — related
 - [Baseline phonological processing and rapid naming predict remedial outcomes, and initial naming speed interacts with intervention condition for word identification](baseline-phonological-naming-speed-predict-remediation.md) — related
 - [Mean rapid-naming response time shows no statistically significant relationship with phonological awareness scores in Urdu-speaking children with Down syndrome](ran-response-time-no-relationship-pa-ds-urdu.md) — related
+- [Baseline reading achievement did not predict word learning, and there was no significant interaction between treatment and baseline reading achievement](word-generation-baseline-reading-null.md) — related

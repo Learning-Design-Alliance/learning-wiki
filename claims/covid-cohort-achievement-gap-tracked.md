@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-10-09
+source_checked: 2026-12-24
 recheck_by: 2028
 sources:
   - id: karyn-lewis-2023
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-10-09 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: baselines and conditions change
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims
 `q2 i?` The analysis compared the COVID year student group's achievement with that of their pre-pandemic peers to track the gap between the cohorts. [→ Karyn Lewis 2023](#karyn-lewis-2023)

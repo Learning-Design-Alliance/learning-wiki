@@ -59,7 +59,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies (5 entries) · 3 causal `r2`, 1 review `r2`–`r3` · `q2`–`q3` · `i2`–`i3`
-> **Currency** · newest study 2025 · 1 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · 4 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Roediger and Marsh (2005), that on a later cued recall test students tended to produce incorrect responses they had selected on the initial multiple-choice test. [→ Karpicke 2017](#karpicke-2017)
@@ -127,10 +127,10 @@ In Experiment 1, undergraduates read two passages and took a true/false test, wi
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | this claim; [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
+| [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | this claim; [A review reports that feedback after initial multiple-choice tests cut lure intrusions on ](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
 | [Fazio et al. 2010](https://doi.org/10.3758/mc.38.4.407) | q3 · causal · r2 | i3 · large effect on the immediate test, partial eta squared = .25 for number of answer choices | this claim |
-| [Marsh et al. 2012](https://doi.org/10.1080/09658211.2012.708757) | q3 · causal · r2 | i3 · large effect, d = 1.59 without feedback; i3 · large effect, partial eta squared = .37 for the feedback by testing interaction | this claim; [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
-| [James & Storm 2025](https://doi.org/10.3390/bs15081060) | q3 · causal · r2 | i2 · medium effect, d = 0.75 against untested items; i? | this claim; [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
+| [Marsh et al. 2012](https://doi.org/10.1080/09658211.2012.708757) | q3 · causal · r2 | i3 · large effect, d = 1.59 without feedback; i3 · large effect, partial eta squared = .37 for the feedback by testing interaction | this claim; [A review reports that feedback after initial multiple-choice tests cut lure intrusions on ](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
+| [James & Storm 2025](https://doi.org/10.3390/bs15081060) | q3 · causal · r2 | i2 · medium effect, d = 0.75 against untested items; i? | this claim; [A review reports that feedback after initial multiple-choice tests cut lure intrusions on ](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
 | [Andrew C. Butler and Henry L. Roediger III 2008](https://doi.org/10.3758/mc.36.3.604) | q3 · causal · r2 | i3; i?; i2 | [Taking a multiple-choice test produces a testing effect on later cued recall, but testing ](mc-testing-effect-and-net-harm-boundary.md) (supports); [Feedback on a multiple-choice test sharply reduces lure intrusions on a later cued recall ](feedback-reduces-lure-intrusions.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -145,7 +145,7 @@ The added studies point the same way as the chapter: tests without feedback rais
 - [In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
 
 - [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — the general claim this finding bears on, with the studies behind it
-- [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) — related
+- [A review reports that feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) — related
 - [Initial short-answer tests outperform initial multiple-choice tests mainly when feedback follows them; without feedback, the higher initial success of multiple-choice tests can favor multiple-choice](feedback-determines-whether-short-answer-retrieval-outperforms-multiple-choice.md) — related
 - [Retrieval practice effects on mediator-cued final tests have been positive, but Coppens et al. (2016) concluded the true effect may be only about 0.10 to 0.20](mediator-cued-final-test-effects-of-retrieval-practice-may-be-small.md) — related
 - [In a Terracotta study across classes, retrieval practice review outperformed restudy review on subsequent exams](terracotta-retrieval-practice-outperforms-restudy.md) — related

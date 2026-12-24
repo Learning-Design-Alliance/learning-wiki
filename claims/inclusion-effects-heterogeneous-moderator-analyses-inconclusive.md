@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: dalgaard-2022
     resource: "https://doi.org/10.1002/cl2.1291"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Primary studies showed a wide range of both large positive and large negative effect sizes, and the moderator analyses that could be run (type of disability, mean age, co-teaching) yielded inconclusive results; the other planned moderators could not be analysed. [→ Dalgaard 2022](#dalgaard-2022)

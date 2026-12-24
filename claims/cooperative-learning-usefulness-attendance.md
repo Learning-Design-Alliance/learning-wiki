@@ -73,4 +73,4 @@ Attendance counts reported for Contemporary Biology after implementing graded co
 - [In a semester-long crossover experiment with a real teacher, learning scores under jigsaw were not higher than under teaching-as-usual in physics and chemistry](jigsaw-vs-tau-null-semester-e3a.md) — related
 - [Cooperative learning has large effects on vocational students' mathematics outcomes in both smaller (1-30) and larger (more than 30) samples, with no tested difference between them](cooperative-learning-small-class-size-more-effective.md) — related
 - [Studies cited in a medical physics teaching report link just-in-time teaching to larger cognitive gains than traditional teaching, and to lower failure and attrition rates](jitt-improves-gains-decreases-failure-attrition.md) — related
-- [Students in a college electricity and magnetism course completed 83% of graded online warm-up assignments set before class](flip-jitt-83-percent-participation.md) — related
+- [Students in a college electricity and magnetism course took part in 83% of the graded online warm-up assignments set before class](flip-jitt-83-percent-participation.md) — related

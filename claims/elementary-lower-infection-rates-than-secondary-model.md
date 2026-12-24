@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-10-17
+source_checked: 2026-12-24
 sources:
   - id: brian-p-gill-2020
     resource: "https://www.mathematica.org/publications/operating-schools-in-a-pandemic-predicted-effects-of-opening-and-quarantining-strategies"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-10-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Models predict infection rates in elementary schools are likely to be lower than in secondary schools employing the same operating strategies. [→ Brian P. Gill 2020](#brian-p-gill-2020)

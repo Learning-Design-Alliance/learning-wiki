@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: zou-2019
     resource: "https://doi.org/10.5539/elt.v12n12p39"
@@ -51,12 +52,12 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 review `r2` · `q2`–`q3` · `i2`–`i3`
-> **Currency** · newest study 2020 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In Guo's (2010) study of 93 Chinese university ESL students, both incidental and intentional learning produced significant vocabulary gains, but the combined instruction achieved greater gains and better retention. [→ Zou 2019](#zou-2019)
 `q3 i?` Adult learners of English gained more words from a word list plus reading than from either mode alone, tested nine days later. [→ Sok & Han 2020](#sok-han-2020)
-`q3 i3` Adding deliberate teaching to incidental exposure raised learning of set phrases, and the gain held for three weeks. [→ Le-Thi et al. 2017](#le-thi-et-al-2017)
+`q3 i3` Adding explicit teaching to ordinary coursebook lessons raised learning of set phrases, and the gain held for three weeks. [→ Le-Thi et al. 2017](#le-thi-et-al-2017)
 `q3 i2` Replacing a third incidental meeting with deliberate study improved recall of word combinations three weeks later. [→ Snoder 2017](#snoder-2017)
 
 ## Evidence
@@ -87,7 +88,7 @@ Le-Thi, D., Rodgers, M. P. H., & Pellicer-Sánchez, A. (2017). Teaching Formulai
 
 `q3 · classroom experiment, quasi-random assignment` · `i3 · large effects of adding explicit teaching to the coursebook, partial eta squared = .443 to .679` · `n=60 Vietnamese university students` · `causal · r2`
 
-In a six-week English course, 60 Vietnamese university students with low proficiency met 56 set phrases in their coursebook. Two groups also had 160 minutes of explicit teaching of the phrases, one with example sentences and one without. Both groups did much better than the group that only met the phrases in the coursebook, at the end of the course and three weeks later (partial eta squared .443 to .679). No group had deliberate teaching without the coursebook, so the study shows that the combination beats incidental exposure, not that it beats deliberate study.
+In a six-week English course, 60 Vietnamese university students with low proficiency met 69 set phrases in their coursebook, mostly in reading, listening and other tasks focused on meaning, and some also in exercises. Two groups also had 160 minutes of explicit teaching of 56 of them, one with example sentences and one without. Both groups did much better than the group that only met the phrases in the coursebook, at the end of the course and three weeks later (partial eta squared .443 to .679). No group had deliberate teaching without the coursebook, so the study shows that the combination beats coursebook lessons alone, not that it beats deliberate study.
 
 > "the delayed posttest showed that the significant learning gains remained stable over 3 weeks"
 
@@ -108,7 +109,7 @@ The design is known here only through the review's one-paragraph account, and th
 Greater gains from combining the two modes are now supported by one experiment that tested both modes and their combination, with only 30 learners and more exposure in the combined condition. The other two studies show that adding deliberate study to incidental exposure helps, and that this lasts three weeks, but neither had a condition with deliberate study alone. Better retention than either mode alone therefore still rests on the review’s account.
 
 ## Related Claims
-- [Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading](intentional-beats-incidental-vocabulary-gains.md) — compares the two modes singly, with no combined condition, so it does not contradict this
+- [Intentional vocabulary learning can give higher early scores than incidental learning through reading, but findings on whether the words are better retained are mixed](intentional-beats-incidental-vocabulary-gains.md) — compares the two modes singly, with no combined condition, so it does not contradict this
 - [Pairing Contextual Encounters With Explicit Instruction Produces Stronger Vocabulary Outcomes Than Either Alone](pairing-contextual-encounters-with-explicit-instruction-produces-stronger-vocabulary-outcomes-than-either-alone.md) — possibly the same claim (merge candidate)
 - [Tasks with higher involvement load, involving search and evaluation, are conducive to better word retention, with marginal glosses efficient for incidental learning](involvement-load-tasks-improve-word-retention.md) — related
 - [Highly informative contexts produce higher retention of word meaning, with context affecting knowledge of meaning rather than form](informative-contexts-produce-higher-word-meaning-retention.md) — related

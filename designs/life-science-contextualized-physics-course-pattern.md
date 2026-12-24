@@ -61,4 +61,4 @@ A course-level design pattern in which lecture questions, homework, hands-on ses
 -
 
 ## Key Sources
-- O'Shea, B., Terry, L., & Benenson, W. (2013). From F=ma to Flying Squirrels: Curricular Change in an Introductory Physics Course. CBE-Life Science Education (accepted). https://www.lifescied.org
+- O'Shea, B., Terry, L., & Benenson, W. (2013). From F=ma to Flying Squirrels: Curricular Change in an Introductory Physics Course. CBE-Life Science Education (accepted). https://www.lifescied.org. [doi:10.48550/arxiv.1305.1398](https://doi.org/10.48550/arxiv.1305.1398)

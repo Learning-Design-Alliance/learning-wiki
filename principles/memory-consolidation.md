@@ -31,7 +31,7 @@ sources:
 # Memory Consolidation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 59 claims (28 for, 27 mixed, 4 against) · 80 studies (51 causal, 13 quant-synthesis, 12 review, 3 associational, 1 theoretical), `q1`–`q4` · 21 of 80 report an effect size · 48 claims rest on one study
+> **Evidence** · 59 claims (28 for, 27 mixed, 4 against) · 80 studies (51 causal, 13 quant-synthesis, 12 review, 3 associational, 1 theoretical), `q1`–`q4` · 24 of 80 report an effect size · 48 claims rest on one study
 
 ## Conditional relationship
 
@@ -159,9 +159,9 @@ End-of-session performance, delayed recall, use in later tasks and use in the se
 - [Immediate task success does not establish learning that persists without AI support](../claims/immediate-performance-not-evidence-of-independent-learning.md) [+W]
 - [Vocabulary retention declines between immediate and first delayed recall, then rises slightly between the first and second delayed tests](../claims/vocabulary-forgetting-pattern-decline-then-rise.md) [~W]
 - [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptual questions than students in a physical lab, but the difference did not persist in later examinations](../claims/simulation-advantage-immediate-not-sustained.md) [-W]
-- [One week later, the AI-access group's lead on unaided assessments shrinks to 3.9 pp (0.21 SD), short of statistical significance (p = 0.068)](../claims/genai-learning-gain-persists-one-week.md) [+W]
+- [In one randomised experiment, the lead of students allowed to use AI shrank to 3.9 pp (0.21 SD) on an unaided test one week later, short of statistical significance (p = 0.068)](../claims/genai-learning-gain-persists-one-week.md) [+W]
 - [Falsifiable hypothesis: unrestricted AI use on deep-processing tasks will produce a product–process dissociation—higher-rated assignments but lower unaided delayed transfer](../claims/h3-product-process-dissociation-hypothesis.md) [+W]
-- [Mastery learning gains persist at follow-up examinations about eight weeks after instruction](../claims/mastery-learning-gains-persist-at-follow-up.md) [+M]
+- [In one meta-analysis, mastery learning gains persisted about eight weeks after instruction, while a review of group-based mastery teaching in schools found a median retention effect of essentially zero](../claims/mastery-learning-gains-persist-at-follow-up.md) [+M]
 - [Taking part in a relevant simulated group discussion raised immediate recall of a related text relative to an irrelevant discussion, but the difference was no longer significant one month later](../claims/relevant-discussion-immediate-recall-advantage-fades.md) [~W]
 - [Scores on practiced and transfer reasoning items were higher 9 months after critical-thinking instruction than 3 weeks after, though courses taken in between may explain the rise](../claims/ct-performance-improves-further-after-delay.md) [+W]
 - [Quiz accuracy declines from immediate to 1-week delayed testing regardless of text medium](../claims/quiz-accuracy-declines-after-one-week-delay.md) [+W]

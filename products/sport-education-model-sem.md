@@ -13,7 +13,7 @@ generated:
 # Sport Education Model (SEM)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 22 claims (22 for) · 15 studies (13 causal, 1 quant-synthesis, 1 review), `q1`–`q3` · 9 of 15 report an effect size · 20 claims rest on one study
+> **Evidence** · 23 claims (23 for) · 16 studies (13 causal, 2 review, 1 quant-synthesis), `q1`–`q3` · 9 of 16 report an effect size · 21 claims rest on one study
 
 ## Description
 A structured physical-education teaching model developed by Daryl Siedentop in which students participate in extended sport seasons, stable teams, formal competition, varied instructional roles, record keeping, and culminating festivities.
@@ -56,6 +56,7 @@ A structured physical-education teaching model developed by Daryl Siedentop in w
 - [After 20 lessons, high school students taught table tennis through the Sport Education Model performed significantly better than traditionally taught peers on all four skill indicators](../claims/sem-table-tennis-posttest-skill-advantage.md) [+M]
 - [The Sport Education Model group scored significantly higher than the control group on all three intrinsic motivation dimensions after the intervention](../claims/sem-intrinsic-motivation-posttest-advantage.md) [+M]
 - [The Sport Education Model group obtained significantly higher total social adaptation scores than the control group](../claims/sem-social-adaptation-total-score-advantage.md) [+M]
+- [Reviewed studies of the Sport Education Model report gains in game performance, tactical-technical knowledge, social skills and enthusiasm, but are inconclusive on whether gains differ by skill level or gender](../claims/sem-positive-impacts-regardless-skill-gender.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -73,3 +74,4 @@ A structured physical-education teaching model developed by Daryl Siedentop in w
 - Quiñonero-Martínez AL, Cifo-Izquierdo MI, Sánchez-Alcaraz Martínez BJ and Gómez-Mármol A (2023). Effect of the hybridization of social and personal responsibility model and sport education model on physical fitness status and physical activity practice. Front. Psychol. 14:1273513. https://doi.org/10.3389/fpsyg.2023.1273513
 - Albaloul O, Kulinna PH and van der Mars H (2024) Comparing the impact of the Sport Education model on student motivation in Kuwaiti and American students. Front. Psychol. 15:1334066. https://doi.org/10.3389/fpsyg.2024.1334066
 - Tang J, Chen X and Wang H. (2026). Effects of the sport education model on table tennis skills, sport motivation, and social adaptation in high school students. Front. Psychol. 17:1756123. https://doi.org/10.3389/fpsyg.2026.1756123
+- Carlos Evangelio, Jacob Sierra-Díaz, Sixto González-Víllora, Javier Fernández-Río. (2018). THE SPORT EDUCATION MODEL IN ELEMENTARY AND SECONDARY EDUCATION: A SYSTEMATIC REVIEW. Movimento, Porto Alegre, v. 24, n. 3, p. 931-946. https://doi.org/10.22456/1982-8918.81689

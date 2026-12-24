@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 2015
+recheck_by: 2020
 sources:
   - id: awanui-te-huia-2015
     resource: "https://eric.ed.gov/?id=EJ1135051"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q1`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2020**: baselines and conditions change
 
 ## Subclaims
 `q1 i?` In interviews with 19 learners, from beginners to advanced speakers, participants described wanting to learn because of their heritage connection to the language and to other Māori, and said that knowing more of it strengthened their sense of belonging and identity. [→ Awanui Te Huia 2015](#awanui-te-huia-2015)

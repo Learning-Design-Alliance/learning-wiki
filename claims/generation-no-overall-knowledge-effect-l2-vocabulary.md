@@ -52,5 +52,5 @@ Classroom action study: generalized linear mixed model (binomial) of Knowledge s
 
 - [Generation Effect Improves Retention](generation-effect-improves-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Treatment-by-test-type interactions in Knowledge scores significantly favor the generation condition's improvement from pre-test to post-tests](generation-knowledge-interaction-advantage.md) — related
-- [Writing original sentences with new L2 words neither harmed nor significantly helped recall compared with ordinary exercises, three and 15 weeks later](generation-no-detriment-l2-recall.md) — a broader claim this one bears on
+- [Writing original sentences with new L2 words made no reliable difference to recall at three or 15 weeks compared with ordinary exercises](generation-no-detriment-l2-recall.md) — a broader claim this one bears on
 - [Bonferroni-corrected pairwise comparisons show no significant generation-versus-baseline differences at any test point for Knowledge scores](generation-no-pairwise-differences-knowledge.md) — possibly the same claim (merge candidate)

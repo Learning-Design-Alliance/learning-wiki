@@ -82,6 +82,6 @@ The integrative review, reporting a meta-analysis by De Boer et al., gives an "E
 
 - [Year 10 teacher and parent educational expectations have consistently positive effects on student expectations, academic self-concept, GPA, and age-26 outcomes](teacher-parent-expectations-positive-effects.md) — related
 - [Effects of parent aspirations on student outcomes are predominantly small and mixed in direction](parent-aspirations-small-mixed-effects.md) — related
-- [Teacher expectation bias predicted Dutch secondary students' performance up to five years later, after controls for prior achievement, IQ and motivation, in one large correlational cohort study](teacher-expectation-effects-on-achievement.md) — related
+- [Teacher expectation bias predicted students' later performance in three correlational studies, for up to five years in a Dutch secondary cohort, though not in reading in a United States cohort](teacher-expectation-effects-on-achievement.md) — related
 - [Teacher expectations positively and significantly affect junior high school students' academic achievement](teacher-expectations-raise-junior-high-academic-achievement.md) — related
 - [Expectations and aspirations partly mediate the adverse impacts of school-average achievement on GPA and age-26 outcomes](expectations-mediate-school-composition-effects.md) — related

@@ -22,7 +22,7 @@ sources:
 # Rothstein falsification test
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 12 claims (5 for, 2 mixed, 5 against) · 3 studies (2 theoretical, 1 associational), `q1`–`q2` · 1 of 3 report an effect size · 12 claims rest on one study
+> **Evidence** · 12 claims (5 for, 2 mixed, 5 against) · 5 studies (3 associational, 2 theoretical), `q1`–`q2` · 1 of 5 report an effect size · 11 claims rest on one study
 
 ## Description
 A falsification test for teacher value-added models, introduced by Jesse Rothstein (2010) and re-assessed in this paper. It rests on the observation that standard VAMs "suggest implausible future teacher effects on past student achievement, a finding that obviously cannot be viewed as causal", which "appears to indicate bias in VAM estimates of current teacher contributions to student learning". The present paper evaluates whether a failed test truly demonstrates bias.
@@ -44,7 +44,7 @@ A falsification test for teacher value-added models, introduced by Jesse Rothste
 - [Tracking based on lagged student achievement is usually accounted for in value-added models, which is why the falsification test can mislead](../claims/lagged-achievement-tracking-accounted-for-in-vams.md) [~W] — (also cited [-W])
 - [Detecting that students are tracked to teachers does not necessarily imply bias in teacher effectiveness estimates](../claims/tracking-detection-does-not-imply-vam-bias.md) [~W] — (also cited [-W])
 - [Bias from non-random classroom assignments is large relative to estimated teacher effects in VAM1 and somewhat smaller in VAM2](../claims/vam-bias-nonrandom-assignment-magnitude.md) [+M]
-- [In North Carolina elementary data, 5th grade classroom assignments significantly predict students' 4th grade test score gains, violating the VAM1 exclusion restriction](../claims/vam1-future-teacher-assignment-predicts-past-gains.md) [+M]
+- [In North Carolina elementary data, 5th grade classroom assignments significantly predict students' 4th grade test score gains, violating the VAM1 exclusion restriction](../claims/spurious-fifth-grade-teacher-effects-on-fourth-grade-gains.md) [+M]
 - [VAM2's exclusion restriction is violated in North Carolina data: residuals are correlated across grades and 5th grade teachers predict 4th grade gains controlling for 4th grade scores](../claims/vam2-exclusion-restriction-violated-north-carolina.md) [+M]
 - [VAM3's conditional strict exogeneity assumption is rejected: 5th grade teacher coefficients for 3rd and 4th grade gains are near-zero correlated, and the restricted model fails the overidentification test](../claims/vam3-strict-exogeneity-rejected-north-carolina.md) [+M]
 

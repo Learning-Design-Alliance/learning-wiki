@@ -88,3 +88,4 @@ Bonferroni post hoc within-group pairwise comparisons of knowledge scores in the
 - [Knowledge gains from the 4-week SEMc were partly retained at one-month follow-up: scores stayed above baseline (d = 0.91) but fell from the immediate post-test (d = -0.75)](semc-knowledge-one-month-retention.md) — related
 - [Mean knowledge scores for medical students in the SEMc group rose from baseline to post-course; the within-group change was large and statistically significant (d = 2.23).](semc-within-group-knowledge-gain.md) — related
 - [One week after virtual reality dance practice ended, average performance stayed close to its end-of-training level without further practice](vr-pop-dance-performance-one-week-retention.md) — related
+- [Fluency gains partially maintained at seven- and 14-day follow-up, with performance decreasing from intervention levels](fluency-gains-partially-maintained-follow-up.md) — related

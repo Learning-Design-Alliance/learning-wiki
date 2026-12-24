@@ -68,3 +68,4 @@ Dissimilarity index analysis (Table 1) comparing segregation across schools and 
 - [Observed within-school sorting is much larger than would be expected under random classroom assignment](sorting-exceeds-random-assignment-simulation.md) — related
 - [Prior achievement differences explain much of the novice-teacher gap but little of the racial sorting of classmates](prior-achievement-partially-explains-sorting.md) — related
 - [Black, Hispanic, and poor students have more same-race and same-income classmates than white and non-poor students at the same school and grade](within-school-racial-socioeconomic-peer-sorting.md) — related
+- [Classmates' characteristics, more than measured teacher characteristics, statistically account for most of the seventh-grade test-score and grade differences between advanced and general math](classroom-composition-explains-advanced-math-effects.md) — related

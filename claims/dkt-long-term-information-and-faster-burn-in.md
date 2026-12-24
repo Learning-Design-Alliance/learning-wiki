@@ -9,18 +9,19 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2020
+recheck_by: 2023
 sources:
   - id: theophile-gervet-2020
-    resource: "https://eric.ed.gov/?id=EJ1273917"
-    title: "Gervet, T., Koedinger, K., Schneider, J., & Mitchell, T. (2020). When is Deep Learning the Best Approach to Knowledge Tracing? Journal of Educational Data Mining, 12(3). https://eric.ed.gov/?id=EJ1273917"
+    resource: "https://doi.org/10.5281/zenodo.4143614"
+    title: "Gervet, T., Koedinger, K., Schneider, J., & Mitchell, T. (2020). When is Deep Learning the Best Approach to Knowledge Tracing? Journal of Educational Data Mining, 12(3). https://eric.ed.gov/?id=EJ1273917. [doi:10.5281/zenodo.4143614](https://doi.org/10.5281/zenodo.4143614)"
     author: "Gervet, T., Koedinger, K., Schneider, J., & Mitchell, T."
     q: 2
     i: "?"
     kind: design
     rigour: 2
   - id: theophile-gervet-2020-2
-    resource: "https://eric.ed.gov/?id=EJ1273917"
-    title: "Gervet, T., Koedinger, K., Schneider, J., & Mitchell, T. (2020). When is Deep Learning the Best Approach to Knowledge Tracing? Journal of Educational Data Mining, 12(3). https://eric.ed.gov/?id=EJ1273917"
+    resource: "https://doi.org/10.5281/zenodo.4143614"
+    title: "Gervet, T., Koedinger, K., Schneider, J., & Mitchell, T. (2020). When is Deep Learning the Best Approach to Knowledge Tracing? Journal of Educational Data Mining, 12(3). https://eric.ed.gov/?id=EJ1273917. [doi:10.5281/zenodo.4143614](https://doi.org/10.5281/zenodo.4143614)"
     author: "Gervet, T., Koedinger, K., Schneider, J., & Mitchell, T."
     q: 2
     i: "?"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` On a Spanish-practice dataset, Deep Knowledge Tracing (DKT) stopped improving after about 1,000 answers per student while the best logistic regression model (Best-LR) kept improving, which the authors read as DKT losing long-term information. [→ Theophile Gervet 2020](#theophile-gervet-2020)
@@ -42,7 +43,7 @@ sources:
 
 ### Theophile Gervet 2020
 
-Gervet, T., Koedinger, K., Schneider, J., & Mitchell, T. (2020). When is Deep Learning the Best Approach to Knowledge Tracing? Journal of Educational Data Mining, 12(3). https://eric.ed.gov/?id=EJ1273917
+Gervet, T., Koedinger, K., Schneider, J., & Mitchell, T. (2020). When is Deep Learning the Best Approach to Knowledge Tracing? Journal of Educational Data Mining, 12(3). https://eric.ed.gov/?id=EJ1273917. [doi:10.5281/zenodo.4143614](https://doi.org/10.5281/zenodo.4143614)
 
 `q2 · i? · the article prints no effect size for this finding` · `design · r2`
 
@@ -52,7 +53,7 @@ AUC plotted against the number of answers available per student on the Spanish d
 
 ### Theophile Gervet 2020 (2)
 
-Gervet, T., Koedinger, K., Schneider, J., & Mitchell, T. (2020). When is Deep Learning the Best Approach to Knowledge Tracing? Journal of Educational Data Mining, 12(3). https://eric.ed.gov/?id=EJ1273917
+Gervet, T., Koedinger, K., Schneider, J., & Mitchell, T. (2020). When is Deep Learning the Best Approach to Knowledge Tracing? Journal of Educational Data Mining, 12(3). https://eric.ed.gov/?id=EJ1273917. [doi:10.5281/zenodo.4143614](https://doi.org/10.5281/zenodo.4143614)
 
 `q2 · i? · the article prints no effect size for this finding` · `associational · r2`
 

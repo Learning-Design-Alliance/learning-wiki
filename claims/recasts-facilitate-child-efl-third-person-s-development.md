@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: lihui-lv-chunyan-liu-2022
     resource: "https://doi.org/10.5539/elt.v15n9p95"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- title before 2026-10-15: Recasts facilitate child EFL learners' acquisition of the third person singular -s verb form in task-based lessons -->
 
 ## Subclaims

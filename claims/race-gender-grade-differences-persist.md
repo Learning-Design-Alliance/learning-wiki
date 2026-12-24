@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-10-16
+source_checked: 2026-12-24
 sources:
   - id: elaine-m-allensworth-and-stuart-luppescu-2016
     resource: "https://consortium.uchicago.edu"
@@ -25,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q3`
-> **Currency** · newest study 2016 · checked against its sources 2026-10-16 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Net of controls, Black and Latino students receive lower grades than White students (by 0.26 and 0.12 GPA points) and Asian students higher (by 0.26 points); boys receive about half a grade point lower than girls (0.31 after attendance controls). [→ Elaine M. Allensworth and Stuart Luppescu 2016](#elaine-m-allensworth-and-stuart-luppescu-2016)
+`q3 i?` Net of controls, Black and Latino students receive lower grades than White students (by 0.26 and 0.12 GPA points) and Asian students higher (by 0.48 points in the results table, 0.26 in the text); boys receive about half a grade point lower than girls. The differences remain after attendance is controlled. [→ Elaine M. Allensworth and Stuart Luppescu 2016](#elaine-m-allensworth-and-stuart-luppescu-2016)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Elaine M. Allensworth and Stuart Luppescu. (2016). Why do students get good grad
 
 `q3 · i?` · `associational · r3`
 
-Coefficients from Model 5a on the CPS grade dataset show these differences exist controlling for test scores, economic status, class type, school, and skills relative to classroom peers; attendance explains about one-third of the Asian difference, about 14 percent of the Black difference, and none of the Latino difference.
+Model 5a, fitted to Chicago Public Schools grades, controls for test scores, economic status, class type, school, and skills relative to classroom peers, but not attendance. Its table gives −0.257 for Black, −0.124 for Latino and 0.484 for Asian students relative to White students, and −0.466 for boys relative to girls. Model 5c adds attendance, and the coefficients become −0.219, −0.144, 0.311 and −0.423. Comparing the two models, attendance explains about one-third of the Asian difference, about 14 percent of the Black difference, and none of the Latino difference. The article's text gives 0.26 for Asian students, and 0.31 for boys after attendance is controlled, which do not match its table.
 
 > "On average, Black and Latino students get lower grades than White students (by 0.26 and 0.12 GPA points, respectively), while Asian students get higher grades (by 0.26 points)."
 
@@ -50,7 +50,7 @@ Coefficients from Model 5a on the CPS grade dataset show these differences exist
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Elaine M. Allensworth and Stuart Luppescu 2016 | q3 · associational · r3 | i? | this claim |
-| Sex and Race Differences on Standardized Tests: Oversight Hearings before the Subcommittee on Civil and Constitutional Rights of the Committee on the Judiciary 1989 | q2 · theoretical · r1 | i? | [Testimony at a 1987 congressional hearing argued that the SAT underpredicts girls' academic performance, citing averages 61 points below boys' despite higher grades](sat-underpredicts-girls-performance.md) (supports); [Testimony at a 1987 congressional hearing reported that women MIT admitted with lower SAT math scores did as well as men in freshman math classes](mit-lower-sat-math-scores-equal-performance.md) (supports); [PSAT-based National Merit scholarship selection distributes awards disproportionately to b](psat-national-merit-awards-skew-male.md) (supports) |
+| Sex and Race Differences on Standardized Tests: Oversight Hearings before the Subcommittee on Civil and Constitutional Rights of the Committee on the Judiciary 1989 | q2 · theoretical · r1 | i? | [Testimony at a 1987 congressional hearing argued that the SAT underpredicts girls' academi](sat-underpredicts-girls-performance.md) (supports); [Testimony at a 1987 congressional hearing reported that women MIT admitted with lower SAT ](mit-lower-sat-math-scores-equal-performance.md) (supports); [PSAT-based National Merit scholarship selection distributes awards disproportionately to b](psat-national-merit-awards-skew-male.md) (supports) |
 | Halpern 2007 | q2 · associational · r? | i? | [Girls score lower than boys on timed standardized math and science tests at the same cours](timed-test-gender-gap-underpredicts-college-performance.md) (supports) |
 | [Howard Wainer 1992](https://doi.org/10.17763/haer.62.3.1p1555011301r133) | q3 · associational · r2 | i? | [Women scored about 33 SAT-M points lower than men who took the same math course and receiv](women-33-sat-points-lower-matched-course-grade.md) (supports); [The score gaps constitute evidence of sex differences in the validity of the SAT-M as a pr](sex-differences-sat-m-predictive-validity.md) (supports); [Prospective regression analysis of the same data found somewhat larger sex differences in ](prospective-regression-larger-sex-differences-sat-m.md) (supports) |
 | Easton 2023 | q2 · associational · r2 | i? | [Gender differences in assessment points earned remained small but statistically significan](gender-gap-persists-controlling-course-enrollment.md) (supports); [Prior achievement, attendance, and suspensions do not explain the gender difference in nin](prior-achievement-attendance-suspensions-do-not-explain-gender-grade-gap.md) (supports); [Student self-reports of effort, social well-being, and math instruction do not explain the](survey-self-reports-do-not-explain-gender-grade-gap.md) (supports); [Gender differences in ninth-grade math grades were similar across racial/ethnic groups, wi](gender-grade-gap-similar-across-race-ethnicity-ninth-grade-math.md) (supports); [Young women outperformed young men in every grading category family in unweighted points, ](gender-gap-varies-by-grading-category-family.md) (qualifies); [Higher weights on assessments shrank, but did not eliminate, the gender difference in fina](assessment-weights-shrank-gender-grade-gap.md) (qualifies); [Differential course placement gave young men and women different grading category weights,](differential-course-placement-created-different-category-weights.md) (qualifies) |

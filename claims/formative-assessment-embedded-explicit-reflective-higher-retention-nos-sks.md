@@ -9,6 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: mustafa-metin-2022
     resource: "https://doi.org/10.17509/jsl.v5i1.33190"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Retention-test NOSS means were significantly higher in the experimental group (t = 17.286; p < 0.05). [→ Mustafa Metin 2022](#mustafa-metin-2022)
@@ -83,3 +84,4 @@ Independent samples t-test on retention-test SKS scores administered after four 
 - [Fifth graders taught an English unit with active learning still scored higher than a matched class taught by direct instruction four weeks after the post-test](active-learning-permanence-effect-my-town-unit.md) — related
 - [Pronunciation scores rose from pre-test to delayed post-test four weeks after Audio Articulation Method instruction, in one single-group pre-post study](aam-gains-persist-delayed-posttest.md) — related
 - [Knowledge retention four weeks post-intervention was sustained and superior for the AI-enhanced instruction group](ai-enhanced-instruction-knowledge-retention.md) — related
+- [8th graders' views on five nature-of-science themes did not change significantly over six weeks of regular science curriculum instruction](regular-instruction-no-nos-gains-control.md) — related

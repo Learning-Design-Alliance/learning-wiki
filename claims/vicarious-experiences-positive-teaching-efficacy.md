@@ -49,9 +49,9 @@ The review reports Wolf et al. (2010) found observing a first year teacher, anot
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [McKim 2016](https://doi.org/10.5032/jae.2016.01073) | q2 · review · r2 | i? | this claim; [How social persuasion relates to student teacher efficacy depends on its form: verbal feedback from cooperating teachers goes with higher efficacy, a structured communication tool went with lower efficacy, and pairing with a peer made no difference](social-persuasion-form-moderates-efficacy-effect.md) (qualifies) |
+| [McKim 2016](https://doi.org/10.5032/jae.2016.01073) | q2 · review · r2 | i? | this claim; [How social persuasion relates to student teacher efficacy depends on its form: verbal feed](social-persuasion-form-moderates-efficacy-effect.md) (qualifies) |
 | White 2015 | q2 · qualitative · r2 | i? | [Video-based self-observation of teaching was among the most powerful parts of the coaching](video-self-observation-powerful-coaching-component.md) (qualifies) |
-| Guided Self-Analyses Early Childhood Education Program: Teaching Young Children. Overview 1970 | q1 · design · r1 | i? | [A 1970 teacher self-analysis programme argues, without data, that knowledge gained by self-analysis is more likely to produce constructive change in teaching than insights given by an observer](self-analysis-knowledge-drives-teacher-change.md) (qualifies) |
+| Guided Self-Analyses Early Childhood Education Program: Teaching Young Children. Overview 1970 | q1 · design · r1 | i? | [A 1970 teacher self-analysis programme argues, without data, that knowledge gained by self](self-analysis-knowledge-drives-teacher-change.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

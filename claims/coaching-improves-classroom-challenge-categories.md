@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: mahsa-bakhshaei-2020
     resource: "https://digitalpromise.dspacedirect.org/items/5465e54a-b290-4210-97fb-514a3aa13e21"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q1`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` More than 90% of coached teachers said they had improved at least somewhat in each of six teaching challenges, and more than half said much or very much; reported improvement was higher among teachers who saw the coaching as a partnership (r = .43), as voluntary (r = .36) and as non-evaluative (r = .30), all p < .001. [→ Mahsa Bakhshaei 2020](#mahsa-bakhshaei-2020)
@@ -37,7 +38,7 @@ Bakhshaei, M., Hardy, A., Ravitz, J., & Seylar, J. (2020). Instructional coachin
 
 `q1 · i?` · `associational · r1`
 
-End-of-year survey of teachers coached in the Dynamic Learning Project, a US school technology coaching programme (1,784 coached teachers answered the survey). Teachers rated their own improvement on challenges they had chosen to work on with their coach. There is no comparison group for this question and no measure of teaching or of student learning. The correlations with how teachers described the coaching come from the same survey, so they are associations and do not show that these conditions caused the improvement.
+End-of-year survey of teachers coached in the Dynamic Learning Project, a US school technology coaching programme (1,784 coached teachers answered the survey). Teachers rated their own improvement on challenges they had chosen to work on with their coach. There is no comparison group for this question and no measure of teaching or of student learning beyond what teachers themselves reported. The correlations with how teachers described the coaching come from the same survey, so they are associations and do not show that these conditions caused the improvement.
 
 > "More than 90% of participating teachers reported at least some improvement in the following teaching challenges as a result of working with their coach: assessment, differentiation, instructional strategies to support a specific content area, classroom management, planning and preparation, and professional growth. Remarkably, in all six of these categories, more than half of participating teachers reported “much” or “very much” improvement."
 

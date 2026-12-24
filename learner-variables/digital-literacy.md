@@ -13,7 +13,7 @@ generated:
 # Digital Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 141 claims (105 show a difference, 19 mixed, 17 no difference) · 115 studies (43 causal, 25 associational, 15 qualitative, 13 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 24 of 115 report an effect size · 131 claims rest on one study
+> **Evidence** · 144 claims (108 show a difference, 19 mixed, 17 no difference) · 117 studies (44 causal, 26 associational, 15 qualitative, 13 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 25 of 117 report an effect size · 134 claims rest on one study
 
 ## Description
 Whether a learner can *operate* the interface — distinct from [access](access.md), which is whether they can load it at all. It covers navigation, file handling, knowing what is clickable, and the confidence to explore without fear of breaking something. Every course here is delivered digitally, so this is never out of scope, and it is the dimension most often assumed away: a designer fluent in the interface cannot see it.
@@ -150,7 +150,7 @@ Whether a learner can *operate* the interface — distinct from [access](access.
 - [The vast majority of module participants consider the module effective, especially for digital skills](../claims/educator-satisfaction-competency-module.md) [+M] — measured as an outcome of the instruction studied
 - [Students' self-rated competency in clinical informatics roles, computer knowledge and skills, applied computer skills, or wireless device skills did not significantly change from pre-test to post-test after the online course, in one uncontrolled pre-post study](../claims/sanics-practical-skill-factors-unchanged.md) [-M] — measured as an outcome of the instruction studied
 - [A deep-level reasoning questions condition outperformed interactive AutoTutor in computer literacy, with preliminary physics results showing comparable gains](../claims/deep-level-questions-vicarious-beats-interactive-computer-literacy.md) [+M] — measured as an outcome of the instruction studied
-- [Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, which the authors read as risks of over-reliance and superficial engagement](../claims/gai-risks-over-reliance-superficial-engagement.md) [+W] — learners who differ on it differ in outcomes
+- [Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, and the authors warn that overreliance may impede deeper analytical thinking](../claims/gai-risks-over-reliance-superficial-engagement.md) [+W] — learners who differ on it differ in outcomes
 - [Master's students with elementary baseline digital skills showed the largest competence gains](../claims/elementary-baseline-students-largest-dc-gains.md) [+M] — learners who differ on it differ in outcomes
 - [Five-Step Model instruction is associated with higher digital health literacy (Hedges' g = 1.02), with all DHLI components significant after Holm adjustment](../claims/five-step-model-higher-digital-health-literacy.md) [+M] — measured as an outcome of the instruction studied
 - [Higher ICT competence and craft competence were significantly associated with highly positive post-lesson emotions](../claims/competences-significant-emotion-clusters.md) [+M] — learners who differ on it differ in outcomes
@@ -174,6 +174,9 @@ Whether a learner can *operate* the interface — distinct from [access](access.
 - [In AI-enhanced entrepreneurship instruction, students with higher digital literacy showed larger learning gains (30% vs 18% and 10%); no interaction test is printed](../claims/digital-literacy-moderates-ai-learning-gains.md) [+M] — learners who differ on it differ in outcomes
 - [Digital literacy scores increased from pretest to posttest in both the CBL-AI class and the traditional teaching class](../claims/both-conditions-gained-digital-literacy.md) [+M] — measured as an outcome of the instruction studied
 - [Within the two participating classes, first-year vocational students receiving CBL-AI had higher posttest digital literacy scores than students receiving traditional teaching](../claims/cbl-ai-higher-posttest-digital-literacy-vocational.md) [+M] — measured as an outcome of the instruction studied
+- [Pre-service teachers in a MAGDAIRE-designed methods course scored higher on a Kodu proficiency test than peers who only had Kodu presented to them](../claims/magdaire-course-improves-kodu-proficiency.md) [+M] — measured as an outcome of the instruction studied
+- [Self-reported learning strategies statistically account for part of the association between college students' self-rated digital literacy and core competencies](../claims/learning-strategies-mediate-digital-literacy-core-competencies.md) [+M] — learners who differ on it differ in outcomes
+- [South Korean college students who rate their digital literacy higher also rate their core competencies higher](../claims/digital-literacy-direct-effect-core-competencies.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do learners who differ in digital literacy differ in learning, engagement and later outcomes?* [Digital skills gaps span demographic groups and shape e-learning, job performance, and earnings](../claims/digital-literacy-gaps-span-demographics.md) [+M]

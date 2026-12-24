@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than untrained Ob/Gyn physicians and were no longer significantly slower than experts"
-description: "After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than untrained Ob/Gyn physicians and were no longer significantly slower than experts"
+title: "After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than Ob/Gyn physicians who had not had that training and were no longer significantly slower than experts"
+description: "After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than Ob/Gyn physicians who had not had that training and were no longer significantly slower than experts"
 id: fesim2-students-faster-than-physicians-not-slower-than-experts-6-weeks
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: janzing-paul-2023
     resource: "https://doi.org/10.1007/s00404-023-07133-2"
@@ -28,11 +29,11 @@ sources:
     rigour: 1
 ---
 
-# After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than untrained Ob/Gyn physicians and were no longer significantly slower than experts
+# After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than Ob/Gyn physicians who had not had that training and were no longer significantly slower than experts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students' total time to completion showed a significant stepwise decrease across the 2-, 4-, and 6-week tests (p < 0.05). [→ Janzing Paul 2023](#janzing-paul-2023)

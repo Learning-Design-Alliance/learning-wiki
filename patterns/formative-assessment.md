@@ -29,7 +29,7 @@ grain_size: lesson
 # Formative Assessment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 57 claims (25 for, 30 mixed, 2 against) · 79 studies (32 causal, 16 quant-synthesis, 13 review, 5 qualitative, 5 theoretical, 4 associational, 4 design), `q1`–`q4` · 22 of 79 report an effect size · 39 claims rest on one study
+> **Evidence** · 59 claims (26 for, 31 mixed, 2 against) · 80 studies (33 causal, 16 quant-synthesis, 13 review, 5 qualitative, 5 theoretical, 4 associational, 4 design), `q1`–`q4` · 24 of 80 report an effect size · 41 claims rest on one study
 
 ## Description
 
@@ -124,6 +124,8 @@ The seventeen claims restored here on 2026-10-01 were read against the model on 
 - [In a small proof-of-concept study, the authors judged AI analysis of graduate students' explanations of BCI answers to be rapid, informative and actionable, without checking its accuracy](../claims/ai-analyzed-explanations-proof-of-concept.md) [+W] — attached 2026-11-20 from Klymkowsky et al. (2024), which proposed "Formative assessment feedback must be actionable and embraced by instructors and course designers to make a difference".
 - [Sixth graders given formative self- or peer-assessment reported better self-regulation at posttest, and the gains persisted after the transition to secondary education](../claims/formative-assessment-self-regulation-gains-persist-transition.md) [+W] — attached 2026-12-10 from Beekman K et al. (2021), which proposed "Formative assessment writing cycle: clarify criteria, checklist or rubric evaluation, revision, and feedback"; tests this page's relationship.
 - [In a constructed test case, three correct answers from one learner were enough for the ClassQuest report to suggest moving the class on](../claims/three-answers-one-learner-progression-suggestion.md) [~W] — attached 2026-12-23 from Sun (2026), which proposed "Source-linked formative quiz workflow: prepare, first attempt, review, discuss, retry, plan next lesson"; tests this page's relationship.
+- [Response-oriented and conceptually focused feedback produce higher transfer scores than right/wrong feedback on formative MCQ items](../claims/elaborated-feedback-beats-right-wrong-transfer.md) [+W] — attached 2026-12-24 from Ryan Anna et al. (2020), which proposed "Elaborate post-assessment feedback on formative MCQs beyond simple right/wrong indication to support transfer".
+- [Exploratory finding: after an incorrect parent-item answer, conceptually focused feedback outperformed right/wrong feedback on far transfer items (Cohen's D = 0.6), though the parent interaction was non-significant](../claims/conceptual-feedback-far-transfer-after-incorrect.md) [~M] — attached 2026-12-24 from Ryan Anna et al. (2020), which proposed "Elaborate post-assessment feedback on formative MCQs beyond simple right/wrong indication to support transfer".
 
 ## Design Decisions
 <!-- Restored 2026-10-01 with the claims above; written 2026-09-30 for the earlier version of this page, so its decisions predate the conditional model. Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice
@@ -152,7 +154,7 @@ The seventeen claims restored here on 2026-10-01 were read against the model on 
 - **Not settled:** whether a diagnostic pretest used to plan teaching gives the same benefit; the claim page's boundary conditions (alignment with instruction, low stakes) are stated without cited studies.
 
 ### When should the feedback come?
-- **Default:** the wiki's evidence does not favour immediate over delayed. In the one recorded comparison, reported second-hand, immediate and delayed feedback after multiple-choice tests were equally effective, each cutting later lure intrusions roughly in half (from 20% to about 10%) — [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective](../claims/feedback-after-multiple-choice-tests-halves-lure-intrusions.md) [~M]
+- **Default:** the wiki's evidence does not favour immediate over delayed. In the one recorded comparison, reported second-hand, immediate and delayed feedback after multiple-choice tests were equally effective, each cutting later lure intrusions roughly in half (from 20% to about 10%) — [A review reports that feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective](../claims/feedback-after-multiple-choice-tests-halves-lure-intrusions.md) [~M]
 - **Tested with:** laboratory studies of multiple-choice testing ([Butler et al. 2007](https://doi.org/10.1037/1076-898x.13.4.273); Butler & Roediger 2008, as reported by Karpicke 2017).
 - **Not settled:** timing for feedback on written work, revision cycles or classroom questioning has no wiki evidence; the timing notes on the feedback claim pages are discussion, not recorded studies.
 
@@ -218,7 +220,7 @@ This is the article's described classroom pattern for formative assessment in la
 - [Embedded formative assessment as classroom-embedded activities that make student thinking visible and inform subsequent instruction](../designs/embedded-formative-assessment-classroom-definition.md)
 
 ## Key Sources
-- Burnstein, R. A. and Lederman, L. M. (2007). Wireless Keypads −− A New Classroom Technology Using Enhanced Multiple-Choice Questions. Physics Education. https://iopscience.iop.org/journal/0031-9120
+- Burnstein, R. A. and Lederman, L. M. (2007). Wireless Keypads −− A New Classroom Technology Using Enhanced Multiple-Choice Questions. Physics Education. https://iopscience.iop.org/journal/0031-9120. [doi:10.48550/arxiv.0812.4492](https://doi.org/10.48550/arxiv.0812.4492)
 -->
 
 ## Claims

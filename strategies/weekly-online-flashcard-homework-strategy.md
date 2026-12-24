@@ -46,4 +46,4 @@ Based on the year-long quasi-experiment, the authors conclude that assigning Wor
 -
 
 ## Key Sources
-- McLean, S., Hogg, N., & Rush, T. W. (2013). Vocabulary learning through an online computerized flashcard site. The JALT CALL Journal, 9(1), 79-98. https://eric.ed.gov/?id=EJ1108008
+- McLean, S., Hogg, N., & Rush, T. W. (2013). Vocabulary learning through an online computerized flashcard site. The JALT CALL Journal, 9(1), 79-98. https://eric.ed.gov/?id=EJ1108008. [doi:10.29140/jaltcall.v9n1.j149](https://doi.org/10.29140/jaltcall.v9n1.j149)

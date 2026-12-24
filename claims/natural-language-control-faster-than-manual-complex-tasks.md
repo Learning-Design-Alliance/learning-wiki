@@ -50,4 +50,4 @@ Comparative simulation experiment in which five complex tasks were each executed
 
 ## Related Claims
 - [A single natural-language command can be decomposed by an LLM into coordinated sequential action sequences for multiple robots](llm-decomposes-command-into-multi-robot-action-sequences.md) — related
-- [Manual adaptation is judged slightly superior to automatic adaptation in training manual control because two of the three conditions with significant transfer were manual, but the two were not compared directly](manual-adaptation-slightly-superior-automatic-adaptive-training.md) — related
+- [Manual adaptation is judged slightly superior to automatic adaptation in training manual control because two of the three conditions with significant transfer were manual, but no significance test of one against the other was reported](manual-adaptation-slightly-superior-automatic-adaptive-training.md) — related

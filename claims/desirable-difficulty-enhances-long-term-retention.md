@@ -55,7 +55,7 @@ The article reports, citing Schneider et al. (2002), a vocabulary learning study
 - [Faster rate of learning may be negatively related to long-term retention (efficiency-effectiveness trade-off)](learning-rate-retention-tradeoff.md) — possibly the same claim (merge candidate)
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — related
 - [The GoldList Notebook Method increases long-term retention of L2 idioms compared with a vocabulary lesson alone](goldlist-method-improves-l2-vocabulary-retention.md) — related
-- [Writing original sentences with new L2 words neither harmed nor significantly helped recall compared with ordinary exercises, three and 15 weeks later](generation-no-detriment-l2-recall.md) — a narrower finding that bears on this claim
+- [Writing original sentences with new L2 words made no reliable difference to recall at three or 15 weeks compared with ordinary exercises](generation-no-detriment-l2-recall.md) — a narrower finding that bears on this claim
 - [Struggling to encode, retrieve, and reorganize information produces deeper comprehension and retention, and AI-supplied ready-made solutions short-circuit these processes](ai-removing-struggle-short-circuits-desirable-difficulties.md) — a narrower finding that bears on this claim
 - [Problem isomorphs with identical structure differ greatly in difficulty; Monster Change took 16 times as long to solve as the standard problem](isomorph-difficulty-rule-learning-working-memory.md) — related
 - [Spacing study opportunities impairs short-term performance but enhances long-term retention of verbal material, including complex materials](spacing-effect-learning-performance-dissociation.md) — related

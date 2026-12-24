@@ -45,6 +45,7 @@ The review recommends that future Scandinavian ECEC research broaden its methodo
 - [Rebalance HPE employability research beyond individual skills toward structural factors, wider stakeholder views and longitudinal designs](hpe-employability-research-rebalance-strategy.md)
 - [Study empathy in clinical encounters using observational and qualitative methods rather than self-report alone](observational-qualitative-empathy-research-strategy.md)
 - [Broaden co-regulation methodology using trace data, server logs, episodic coding and multilevel modelling](trace-data-multilevel-methods-for-co-regulation.md)
+- [Broaden the methodology of future curriculum evaluation research](broaden-curriculum-evaluation-methodology-strategy.md)
 
 ## Examples
 -

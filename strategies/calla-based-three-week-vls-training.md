@@ -49,7 +49,7 @@ An implementable intervention in which EFL students are explicitly trained in th
 - [After three weeks of vocabulary learning strategy training, the Grade 11 experimental group significantly outperformed the control group on vocabulary knowledge achievement at posttest](../claims/vls-training-posttest-achievement-advantage-grade11.md) [+W]
 - [Teaching vocabulary through semantic mapping significantly improves EFL learners' overall vocabulary achievement compared with usual vocabulary instruction](../claims/semantic-mapping-improves-vocabulary-achievement.md) [+W]
 - [Turkish undergraduate EFL learners who practised semantic mapping for a semester had a larger vocabulary size at post-test than a comparison group](../claims/semantic-mapping-treatment-larger-vocabulary-size-posttest.md) [+W]
-- [Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise](../claims/retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) [-M]
+- [Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no reliable difference from concept mapping once concept mappers had equal time to memorise](../claims/retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) [-M]
 
 ## Related Strategies
 - 

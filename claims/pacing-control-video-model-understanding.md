@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learner-controlled pacing of a video model was heavily used and associated with better understanding of underlying processes and less practice time, especially as task difficulty increased
-description: Learner-controlled pacing of a video model was heavily used and associated with better understanding of underlying processes and less practice time, especially as task difficulty increased
+title: "Giving learners more control over instructional video went with better understanding or higher test scores in two studies, but with less practice time in one and more learning time in the other"
+description: "Giving learners more control over instructional video went with better understanding or higher test scores in two studies, but with less practice time in one and more learning time in the other"
 id: pacing-control-video-model-understanding
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: wouters-2007
     resource: "https://doi.org/10.1007/s10648-007-9045-4"
@@ -29,11 +30,11 @@ sources:
     rigour: 2
 ---
 
-# Learner-controlled pacing of a video model was heavily used and associated with better understanding of underlying processes and less practice time, especially as task difficulty increased
+# Giving learners more control over instructional video went with better understanding or higher test scores in two studies, but with less practice time in one and more learning time in the other
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r2`, 1 review `r2` · `q2`–`q3` · `i2` medium · n=86 university students
-> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a study of learning nautical knotting from video, learners used pacing control heavily as knot difficulty increased, which resulted in better understanding of the underlying processes and less practice time needed. [→ Wouters 2007](#wouters-2007)
@@ -57,7 +58,7 @@ Li, L., Wang, X., & Wallace, M. P. (2022). I determine my learning path, or not?
 
 `q3 · randomised experiment` · `i2 · medium on the difficult videos, partial η² = 0.08` · `n=86 university students` · `causal · r2`
 
-Eighty-six students with no statistics course behind them were randomly assigned to two versions of a four-video statistics course. One group chose the order and could skip; the other followed a set order. Both could pause, slow down and replay, so the study tests control over the path, not over pace alone. The group with full control scored higher on the two harder videos (15.43 against 13.53, p = 0.007) but not on the two easier ones (p = 0.361). It also spent more time, not less (5243.70 against 4175.58 seconds).
+Eighty-six students with no statistics course behind them were randomly assigned to two versions of a four-video statistics course. One group chose the order and could skip; the other followed a set order. Both could pause, slow down and replay, so the study tests control over the path, not over pace alone. The group with full control scored higher on the difficult section, the two harder videos taken together (15.43 against 13.53, p = 0.007), but not reliably higher on the easy section (p = 0.361). It also spent more time, not less (5243.70 against 4175.58 seconds).
 
 > "the participants in FLC obtained similar scores in the easy section to but significantly higher scores in the difficult section than those in HLC."
 

@@ -50,4 +50,5 @@ Risk-of-bias assessment of the 12 included RCTs (Fig. 2) using Cochrane guidelin
 - [Evidence for AI-powered PBL/CBL is limited: six RCTs, all with some concerns about risk of bias, and insufficient evidence of long-term effectiveness](ai-pbl-cbl-evidence-limitations.md) — related
 - [Findings from other postgraduate specialties suggest PBL and CBL improve performance, knowledge and confidence, but overall RCT quality in this field is deemed unsatisfactory](other-postgraduate-specialty-reviews-pbl-cbl-quality-unsatisfactory.md) — related
 - [Allocation concealment was a non-significant moderator of physical-activity effects on working memory performance](allocation-concealment-non-significant-moderator-wmp.md) — related
+- [The review issues a Grade B recommendation of moderate support that videoconference-based teaching is at least as effective as face-to-face teaching for knowledge gains](grade-b-recommendation-videoconference-teaching.md) — related
 

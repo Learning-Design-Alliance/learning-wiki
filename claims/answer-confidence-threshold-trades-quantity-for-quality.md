@@ -50,3 +50,4 @@ Ablation study across all 41 learning objectives, repeated ten times with differ
 - [Higher seed-problem filtering thresholds yield better downstream reasoning performance, indicating problem quality directly impacts results](higher-seed-filtering-thresholds-improve-reasoning.md) — related
 - [QBERT-RR finds high-confidence one-sentence Wikipedia answers for 463 WTC questions](wtc-463-questions-answered-wikipedia.md) — related
 - [The 2024 dispersion-based confidence filter retained 84.1% of exams, but repeatability was not sufficient evidence of scoring correctness](repeatability-not-evidence-of-correctness.md) — related
+- [Raising the answer-confidence threshold in validation reduces the number of retained MCQs but substantially improves their quality as measured by Phi-2-Gemini answer agreement](gtv-confidence-threshold-quality-tradeoff.md) — possibly the same claim (merge candidate)

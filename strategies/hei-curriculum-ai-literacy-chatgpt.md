@@ -48,6 +48,7 @@ The article concludes that "this study provides suggestions for HEIs to improve 
 - [Institutional governance should establish practical conditions supporting AI literacy, learner agency, and critical evaluation rather than relying on prohibition and detection](governance-beyond-prohibition-detection.md)
 - [Provide accessible guidelines, training materials, or workshops to help students understand responsible GenAI use](accessible-genai-guidelines-training-workshops.md)
 - [Institutions should implement AI literacy training, ethical guidelines, and curriculum redesign for generative AI adoption](institutional-ai-literacy-ethics-curriculum-strategies.md)
+- [Develop learner AI literacy focused on critical appraisal skills and navigating uncertainty](ai-literacy-critical-appraisal-strategy.md)
 
 ## Examples
 -

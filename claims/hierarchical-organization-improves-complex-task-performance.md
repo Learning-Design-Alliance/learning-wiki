@@ -10,6 +10,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: eylon-1979
     resource: "https://eric.ed.gov/?id=ED171804"
@@ -51,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 review `r2` · `q2`–`q3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 
@@ -106,7 +107,7 @@ The review reports Eylon and Reif's 1984 study in which students learned content
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does giving learners the content as an organised whole, general ideas above details, improve performance over the same details without that organisation, and on which tasks and for whom?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **16 distinct studies** (9 causal, 3 associational, 2 review, 2 quant-synthesis), `q2`–`q3`, 3 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does giving learners the content as an organised whole, general ideas above details, improve performance over the same details without that organisation, and on which tasks and for whom?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **16 distinct studies** (9 causal, 3 associational, 2 review, 2 quant-synthesis), `q2`–`q3`, 4 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -115,8 +116,8 @@ The review reports Eylon and Reif's 1984 study in which students learned content
 | Carson & Reigeluth 1983 | q3 · causal · r2 | i? | this claim |
 | [Alexandru Maries and Chandralekha Singh 2023](https://doi.org/10.3390/educsci13020156) | q2 · review · r2 | i? | this claim |
 | Mayer 1978 | q3 · causal · r2 | i? | [No hierarchical organization is best for every task: students given organization A did bet](organization-task-match-determines-benefit.md) (qualifies) |
-| Shanahan 1982 | q3 · causal · r2 | i? | [No hierarchical organization is best for every task: students given organization A did bet](organization-task-match-determines-benefit.md) (qualifies) |
-| [Amante et al. 2025](https://doi.org/10.1007/s11251-025-09764-1) | q3 · causal · r2 | i3 · large effect across the four tasks, η2 = 0.20 | [After the same reading and interspersed tasks, learners who then rebuilt the organization ](strong-acquisition-tasks-improve-internalization.md) (supports) |
+| Shanahan 1982 | q3 · causal · r2 | i2 · medium effect, canonical correlation .35 between question-type profile and study group | [No hierarchical organization is best for every task: students given organization A did bet](organization-task-match-determines-benefit.md) (qualifies) |
+| [Amante et al. 2025](https://doi.org/10.1007/s11251-025-09764-1) | q3 · causal · r2 | i3 · large main effect of task on recall, η2 = 0.20 | [After the same reading and interspersed tasks, learners who then rebuilt the organization ](strong-acquisition-tasks-improve-internalization.md) (supports) |
 | [Soleimani & Nabizadeh 2012](https://doi.org/10.5539/elt.v5n9p78) | q2 · causal · r1 | i? | [After the same reading and interspersed tasks, learners who then rebuilt the organization ](strong-acquisition-tasks-improve-internalization.md) (supports) |
 | Meyer & McConkie 1972 | q2 · associational · r2 | i? | [Information at higher levels of an acquired hierarchical organization is recalled better t](higher-hierarchy-levels-recalled-better.md) (qualifies) |
 | Bluestone & Kerst 1980 | q2 · associational · r1 | i? | [Information at higher levels of an acquired hierarchical organization is recalled better t](higher-hierarchy-levels-recalled-better.md) (qualifies) |

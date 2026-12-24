@@ -59,3 +59,4 @@ The comparative study found PARCC college-ready students "less likely to need re
 - [Both MCAS and PARCC assessment scores predict college readiness, with similar validity in predicting college grades](mcas-and-parcc-both-predict-college-grades-similar-validity.md) — related
 - [PARCC and MCAS scores show similar validity in predicting college grades for Massachusetts students](parcc-mcas-similar-validity-college-grades.md) — related
 - [School Redesign Grants in Massachusetts showed positive, statistically significant effects on math and English language arts achievement](school-redesign-grants-significant-achievement-effects.md) — related
+- [Once proficiency cut scores are accounted for, similarity of state standards to CCSS is statistically significantly and positively related to state 8th-grade mathematics achievement](standards-similarity-naep-achievement-relationship.md) — related

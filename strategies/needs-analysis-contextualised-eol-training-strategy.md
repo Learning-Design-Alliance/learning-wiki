@@ -54,6 +54,7 @@ The article recommends that nurse educators begin with a local needs assessment,
 - [Use needs assessment, flexible modalities, and protected time to implement palliative care education for clinical nurses](needs-assessment-flexible-modalities-pc-education-strategy.md)
 - [Deliver a multifaceted education package combining formal training sessions, knowledge assessment, and patient education pamphlets](psd-multifaceted-education-package-strategy.md)
 - [Deliver short specialist-led basic palliative care training to hospital ward staff, based on Kirkpatrick's and Moore's evaluation models](specialist-led-hospital-pc-training-strategy.md)
+- [Deliver ERT professional development online, grounded in social and practice-based learning, contextualised and flexible](ert-pd-design-considerations-strategy.md)
 
 ## Examples
 -

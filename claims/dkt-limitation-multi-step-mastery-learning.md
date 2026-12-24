@@ -9,6 +9,8 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-24
+recheck_by: 2024
 sources:
   - id: dkt-1
     resource: "https://eric.ed.gov/?id=ED615518"
@@ -24,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` When Deep Knowledge Tracing (DKT) predictions were read between problems, skills that cannot be applied on a problem's first step were predicted at near 0% correct, so the tutor treated them as unmastered and gave simulated students about 78 of 80 problems of one type. [→ dkt-1](#dkt-1)

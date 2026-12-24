@@ -48,7 +48,7 @@ In the randomized feasibility trial, all 41 clinicians received an identical 4-h
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Clinicians' self-efficacy rose and their negative beliefs about exposure fell after VR practice with a distressed virtual patient that followed didactic training, while their exposure knowledge did not change](setvr-experiential-improves-self-efficacy-beliefs-not-knowledge.md) — related
+- [Clinicians' self-efficacy rose after VR practice with a distressed virtual patient that followed didactic training, and their negative beliefs about exposure fell reliably only in the headset group, while no reliable change in exposure knowledge was detected](setvr-experiential-improves-self-efficacy-beliefs-not-knowledge.md) — related
 - [High-immersion HMD virtual reality shows no outcome advantage over low-immersion desktop delivery for exposure-therapy training targets](hmd-no-advantage-over-desktop-exposure-training.md) — related
 - [Both HMD VR and desktop VR significantly improve learning achievement about the Taipei tree frog](both-vr-interfaces-improve-achievement.md) — related
 - [Desktop delivery of SET-VR is rated significantly more usable than HMD delivery, though both formats rate highly on usability, authenticity, and acceptability](desktop-more-usable-than-hmd-setvr.md) — related

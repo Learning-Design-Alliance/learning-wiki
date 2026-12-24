@@ -47,3 +47,4 @@ Observational analysis of administrative attendance and test records from a larg
 ## Related Claims
 - [Subject-specific absences reduce math and ELA course grades by roughly 17–18% of a standard deviation per ten absences](absences-reduce-course-grades-almost-20-percent-sd.md) — related
 - [Value-added estimates that do not control for time-varying student-year shocks overstate the effect of absences by roughly 50–60%](naive-absence-estimates-biased-upward-student-year-shocks.md) — related
+- [Ten extra days of school instruction raise crystallized intelligence test scores by about one percent of a standard deviation, while extra nonschool days have virtually no effect](ten-school-days-raise-crystallized-scores-one-percent-sd.md) — related

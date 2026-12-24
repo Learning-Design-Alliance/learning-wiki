@@ -47,3 +47,4 @@ Meta-analytic moderator estimation of RCT effect sizes comparing webinar and asy
 ## Related Claims
 - [Satisfaction and learning are negatively associated in webinar, asynchronous online, and face-to-face instruction, contradicting Kirkpatrick's assumed positive link](satisfaction-learning-negative-association-kirkpatrick.md) — related
 - [Participant satisfaction is negligibly higher in webinars than in asynchronous online instruction (Hedges' g = 0.12, statistically insignificant)](webinar-satisfaction-versus-asynchronous-online.md) — related
+- [Students taught with audience response systems (ARS) score slightly higher on examinations than control groups (pooled g = 0.29)](ars-positive-moderate-small-pooled-effect-exam-scores.md) — related

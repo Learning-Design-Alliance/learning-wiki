@@ -9,12 +9,12 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2009
-source_checked: 2026-10-16
+source_checked: 2026-12-24
 sources:
   - id: james-burdumy-2009
     resource: "https://www.mathematica.org/publications/pr-effectiveness-of-selected-supplemental-reading-comprehension-interventions-impacts"
-    title: "James-Burdumy, S., Mansfield, W., Deke, J., Carey, N., Lugo-Gil, J., Hershey, A., Douglas, A., Gersten, R., Newman-Gonchar, R., Dimino, J., Faddis, B., Dole, J. (2009). Effectiveness of Selected Supplemental Reading Comprehension Interventions: Impacts on a First Cohort of Fifth-Grade Students. Princeton, NJ: Mathematica Policy Research. https://www.mathematica.org/publications/pr-effectiveness-of-selected-supplemental-reading-comprehension-interventions-impacts"
-    author: James-Burdumy, S., Mansfield, W., Deke, J., Carey, N., Lugo-Gil, J., Hershey, A., Douglas, A., Gersten, R., Newman-Gonchar, R., Dimino, J., Faddis, B., Dole, J.
+    title: "James-Burdumy, S., Mansfield, W., Deke, J., Carey, N., Lugo-Gil, J., Hershey, A., Douglas, A., Gersten, R., Newman-Gonchar, R., Dimino, J., Faddis, B. (2009). Effectiveness of Selected Supplemental Reading Comprehension Interventions: Impacts on a First Cohort of Fifth-Grade Students. Princeton, NJ: Mathematica Policy Research. https://www.mathematica.org/publications/pr-effectiveness-of-selected-supplemental-reading-comprehension-interventions-impacts"
+    author: James-Burdumy, S., Mansfield, W., Deke, J., Carey, N., Lugo-Gil, J., Hershey, A., Douglas, A., Gersten, R., Newman-Gonchar, R., Dimino, J., Faddis, B.
     q: 1
     i: "?"
     kind: causal
@@ -25,22 +25,22 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q1`
-> **Currency** · newest study 2009 · checked against its sources 2026-10-16 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Children from disadvantaged backgrounds may have difficulty comprehending text because they often lack general vocabulary and strategies for organizing information and gleaning knowledge from text. [→ James-Burdumy 2009](#james-burdumy-2009)
+`q1 i?` Children from disadvantaged backgrounds are described as often lacking the general and academic vocabulary needed to comprehend what they read, and often not knowing how to use strategies to organize and acquire knowledge from informational text. [→ James-Burdumy 2009](#james-burdumy-2009)
 
 ## Evidence
 
 ### James-Burdumy 2009
 
-James-Burdumy, S., Mansfield, W., Deke, J., Carey, N., Lugo-Gil, J., Hershey, A., Douglas, A., Gersten, R., Newman-Gonchar, R., Dimino, J., Faddis, B., Dole, J. (2009). Effectiveness of Selected Supplemental Reading Comprehension Interventions: Impacts on a First Cohort of Fifth-Grade Students. Princeton, NJ: Mathematica Policy Research. https://www.mathematica.org/publications/pr-effectiveness-of-selected-supplemental-reading-comprehension-interventions-impacts
+James-Burdumy, S., Mansfield, W., Deke, J., Carey, N., Lugo-Gil, J., Hershey, A., Douglas, A., Gersten, R., Newman-Gonchar, R., Dimino, J., Faddis, B. (2009). Effectiveness of Selected Supplemental Reading Comprehension Interventions: Impacts on a First Cohort of Fifth-Grade Students. Princeton, NJ: Mathematica Policy Research. https://www.mathematica.org/publications/pr-effectiveness-of-selected-supplemental-reading-comprehension-interventions-impacts
 
 `q1 · i?` · `causal · r?`
 
-The authors' motivating premise, stated without cited evidence on this page: disadvantaged children "may have difficulty comprehending text because they often lack general vocabulary and strategies" for organizing information from text. No data support it here.
+The authors' motivating premise in the introduction, resting on earlier work they cite (Hart and Risley 1995; Snow and Biancarosa 2003): disadvantaged children often lack general and academic vocabulary and often do not know how to use strategies to learn from informational text. The study did not test this premise.
 
-> "Children from disadvantaged backgrounds, in particular, may have difficulty comprehending text because they often lack general vocabulary and strategies for organizing information and gleaning knowledge from text."
+> "Children from disadvantaged backgrounds often lack general vocabulary, as well as vocabulary related to academic concepts that enable them to comprehend what they are reading and acquire content knowledge"
 
 ## Discussion
 

@@ -12,16 +12,16 @@ newest_evidence: 2025
 source_checked: 2026-10-20
 sources:
   - id: allensworth-2025
-    resource: "https://edworkingpapers.com/ai25-1241"
-    title: "Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J. (2025). Identifying Indicators to Support Educational Attainment for Different Groups of English Learners in High School. (Working Paper). Providence, RI: Annenberg EdExchange. https://edworkingpapers.com/ai25-1241"
+    resource: "https://doi.org/10.26300/yf35-e829"
+    title: "Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J. (2025). Identifying Indicators to Support Educational Attainment for Different Groups of English Learners in High School. (Working Paper). Providence, RI: Annenberg EdExchange. https://edworkingpapers.com/ai25-1241. [doi:10.26300/yf35-e829](https://doi.org/10.26300/yf35-e829)"
     author: "Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J."
     q: 2
     i: "?"
     kind: associational
     rigour: 2
   - id: allensworth-2025-2
-    resource: "https://edworkingpapers.com/ai25-1241"
-    title: "Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J. (2025). Identifying Indicators to Support Educational Attainment for Different Groups of English Learners in High School. (Working Paper). Providence, RI: Annenberg EdExchange. https://edworkingpapers.com/ai25-1241"
+    resource: "https://doi.org/10.26300/yf35-e829"
+    title: "Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J. (2025). Identifying Indicators to Support Educational Attainment for Different Groups of English Learners in High School. (Working Paper). Providence, RI: Annenberg EdExchange. https://edworkingpapers.com/ai25-1241. [doi:10.26300/yf35-e829](https://doi.org/10.26300/yf35-e829)"
     author: "Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J."
     q: 2
     i: "?"
@@ -44,7 +44,7 @@ sources:
 
 ### Allensworth 2025
 
-Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J. (2025). Identifying Indicators to Support Educational Attainment for Different Groups of English Learners in High School. (Working Paper). Providence, RI: Annenberg EdExchange. https://edworkingpapers.com/ai25-1241
+Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J. (2025). Identifying Indicators to Support Educational Attainment for Different Groups of English Learners in High School. (Working Paper). Providence, RI: Annenberg EdExchange. https://edworkingpapers.com/ai25-1241. [doi:10.26300/yf35-e829](https://doi.org/10.26300/yf35-e829)
 
 `q2 · i?` · `associational · r2`
 
@@ -54,7 +54,7 @@ Logistic regression models predicting degree completion for each English Learner
 
 ### Allensworth 2025 (2)
 
-Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J. (2025). Identifying Indicators to Support Educational Attainment for Different Groups of English Learners in High School. (Working Paper). Providence, RI: Annenberg EdExchange. https://edworkingpapers.com/ai25-1241
+Allensworth, E.M., de la Torre, M., Franklin, K., & Xu, J. (2025). Identifying Indicators to Support Educational Attainment for Different Groups of English Learners in High School. (Working Paper). Providence, RI: Annenberg EdExchange. https://edworkingpapers.com/ai25-1241. [doi:10.26300/yf35-e829](https://doi.org/10.26300/yf35-e829)
 
 `q2 · i?` · `associational · r2`
 

@@ -53,3 +53,4 @@ Random-effects meta-analysis of 16 RCTs (4304 participants) measuring depth comp
 - [Manikin audiovisual feedback reveals low overall compression accuracy (17%) despite adequate rate and recoil](cpr-manikin-feedback-quality-metrics.md) — related
 - [During CPR training, mean compression depth and chest recoil rose and compression rate fell from pre-test to post-test with real-time feedback devices, in one uncontrolled pre-post study](feedback-devices-improve-chest-compression-quality.md) — related
 - [CPR feedback devices during training improve overall CPR quality immediately after training, with a larger effect in healthcare professionals](feedback-devices-improve-overall-cpr-quality-acquisition.md) — a broader claim this one bears on
+- [Corrective feedback devices during CPR training improve immediate skills acquisition, with a pooled mean difference of 17.37% in chest compression score](cpr-feedback-devices-improve-skills-acquisition.md) — related

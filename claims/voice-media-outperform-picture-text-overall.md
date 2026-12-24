@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text
-description: Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text
+title: "Voice-based multimedia settings (animation+voice and picture+voice) beat picture+text in one small experiment, but in later studies voice with pictures helped only on some measures or paces, or showed no reliable advantage"
+description: "Voice-based multimedia settings (animation+voice and picture+voice) beat picture+text in one small experiment, but in later studies voice with pictures helped only on some measures or paces, or showed no reliable advantage"
 id: voice-media-outperform-picture-text-overall
 aliases: [visual-channel-overload-hurts-visual-knowledge]
 status: review
@@ -48,11 +48,11 @@ sources:
     rigour: 2
 ---
 
-# Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text
+# Voice-based multimedia settings (animation+voice and picture+voice) beat picture+text in one small experiment, but in later studies voice with pictures helped only on some measures or paces, or showed no reliable advantage
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 4 causal `r2` · `q2`–`q3` · `i1` small
-> **Currency** · newest study 2023 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
@@ -60,7 +60,7 @@ sources:
 
 `q2 i?` Settings combining visual and auditory information produced better visual knowledge than picture+text, which loaded two visual sources onto one channel, supporting the expected negative effect of information channel overload. [→ Guttormsen Schär 2007](#guttormsen-schar-2007)
 `q3 i1` Fifth graders retained more science from narrated pictures than from the same pictures with written text, immediately and a week later, with no reliable difference on transfer. [→ Haavisto et al. 2023](#haavisto-et-al-2023)
-`q3 i1` Voice with pictures beat written text with pictures only when the system set the pace; the advantage disappeared with learner pacing. [→ Stiller et al. 2009](#stiller-et-al-2009)
+`q3 i1` On labelling a picture and listing its structures, voice with pictures beat written text with pictures only when the system set the pace; retention and transfer showed no reliable difference. [→ Stiller et al. 2009](#stiller-et-al-2009)
 `q3 i?` Undergraduates who moved through the lesson at their own pace did not differ reliably between narration with images and text with images. [→ Pastore et al. 2019](#pastore-et-al-2019)
 
 ## Evidence

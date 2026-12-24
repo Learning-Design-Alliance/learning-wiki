@@ -45,5 +45,5 @@ Post-evaluation survey of participants in the final PDSA 7/8 phases of the in si
 
 
 ## Related Claims
-- [The PDSA ramp simulations identified knowledge gaps, performance deficiencies, and latent safety threats that were addressed in real time and through later cycles.](pdsa-simulations-identified-gaps-and-lsts.md) — related
+- [The PDSA ramp simulations identified knowledge gaps, performance deficiencies and training needs, and the latent safety threats they identified were escalated to leadership for mitigation](pdsa-simulations-identified-gaps-and-lsts.md) — related
 - [More than 90% of respondents agreed or strongly agreed that JIT simulation participation would impact their future clinical practice](jit-simulation-perceived-impact-future-practice.md) — related

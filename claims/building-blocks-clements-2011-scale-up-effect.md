@@ -10,7 +10,7 @@ generated:
   at: 2026-10-07
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-10-20
+source_checked: 2026-12-24
 sources:
   - id: study-2011
     title: study-2011
@@ -30,7 +30,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2`–`r3` · `q3`–`q4` · `i2` medium
-> **Currency** · newest study 2023 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 

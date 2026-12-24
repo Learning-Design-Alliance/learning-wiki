@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 1991
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: ellis-1991
     resource: "https://eric.ed.gov/?id=ED338037"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 1991 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1991 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 10 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -54,15 +54,15 @@ The review reports, citing Hammerly (1987), Swain (1985), and Spada and Lightbow
 | [Robert DeKeyser 2010](https://doi.org/10.6018/ijes/2010/1/114021) | q1 · theoretical · r3 | i? | [Low-frequency or low-salience L2 elements are hard or impossible to learn through mere exp](low-salience-elements-need-extensive-practice.md) (supports) |
 | [Yu Liming 1990](https://doi.org/10.18806/tesl.v8i1.575) | q1 · qualitative · r2 | i? | [Mere exposure to the target language does not automatically lead to native-like communicat](mere-exposure-insufficient-advanced-l2-communicative-competence.md) (supports) |
 | [Bill VanPatten and Teresa Cadierno 1993](https://doi.org/10.1017/s0272263100011979) | q3 · causal · r? | i? | [Processing instruction produces significant gains in both sentence-level comprehension and](processing-instruction-gains-comprehension-and-production.md) (supports) |
-| Sáez 2014 | q2 · theoretical · r2 | i? | [Advanced L2 learners taught the core senses of to, for and at with diagrams show pre- to post-test gains in understanding when to use them, in one study reported second-hand](cl-core-sense-preposition-instruction-improves-use.md) (supports) |
+| Sáez 2014 | q1 · theoretical · r2 | i? | [Advanced L2 learners taught the core senses of to, for and at with diagrams show pre- to p](cl-core-sense-preposition-instruction-improves-use.md) (supports) |
 | [Aydinbek C 2022](https://doi.org/10.5897/err2022.4230) | q2 · review · r2 | i? | [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction](explicit-l2-grammar-instruction-superior-to-implicit.md) (supports) |
 | [Norris & Ortega 2000](https://doi.org/10.1111/0023-8333.00136) | q3 · quant-synthesis · r2 | i? | [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction](explicit-l2-grammar-instruction-superior-to-implicit.md) (supports) |
 | [Goo et al. 2015](https://doi.org/10.1075/sibil.48.18goo) | q3 · quant-synthesis · r? | i? | [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction](explicit-l2-grammar-instruction-superior-to-implicit.md) (supports) |
 | [Spada & Tomita 2010](https://doi.org/10.1111/j.1467-9922.2010.00562.x) | q3 · quant-synthesis · r? | i? | [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction](explicit-l2-grammar-instruction-superior-to-implicit.md) (supports) |
 | [Ansari 2016](https://doi.org/10.7575/aiac.alls.v.7n.1p.185) | q1 · causal · r1 | i? | [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction](explicit-l2-grammar-instruction-superior-to-implicit.md) (supports) |
 | Calderon 1982 | q2 · theoretical · r1 | i? | [A 1982 bilingual-education teacher-training packet asserts, citing Krashen, that repetitiv](drill-and-grammar-focus-ineffective-for-l2-acquisition.md) (counts against) |
-| Young-Scholten 1999 | q2 · review · r1 | i? | [A 1999 conference paper argues that gains from form-focused manipulation of input in adult L2 learning change performance but not underlying linguistic competence](form-focused-input-manipulation-illusory-for-competence.md) (counts against) |
-| Adamson 1983 | q2 · causal · r1 | i? | [One Korean ESL student was significantly more accurate on subject-verb agreement and regular past tense when editing his writing, the most monitored style](monitoring-improves-learnable-rule-accuracy.md) (qualifies); [One Korean ESL student used prepositions significantly less accurately when editing his writing, the most monitored style](monitoring-lowers-preposition-accuracy.md) (qualifies) |
+| Young-Scholten 1999 | q2 · review · r1 | i? | [A 1999 conference paper argues that gains from form-focused manipulation of input in adult](form-focused-input-manipulation-illusory-for-competence.md) (counts against) |
+| Adamson 1983 | q1 · causal · r1 | i? | [One Korean ESL student was significantly more accurate on subject-verb agreement and regul](monitoring-improves-learnable-rule-accuracy.md) (qualifies); [One Korean ESL student used prepositions significantly less accurately when editing his wr](monitoring-lowers-preposition-accuracy.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

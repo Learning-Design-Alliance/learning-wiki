@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: chorianopoulos-2018
     resource: "https://doi.org/10.19173/irrodl.v19i1.2920"
@@ -42,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 1 causal `r1`, 1 review `r2`, 1 associational `r1` · `q2`–`q3`
-> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 > **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
@@ -85,7 +86,7 @@ Twenty-six people were randomly assigned to watch the same 14-minute psychology 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does an instructional video's production style (presenter on screen, drawing or slides, human-recorded or AI-generated, length) change learners' engagement and preferences?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **12 distinct studies** (6 associational, 4 causal, 2 review), `q2`–`q3`, 3 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does an instructional video's production style (presenter on screen, drawing or slides, human-recorded or AI-generated, length) change learners' engagement and preferences?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **12 distinct studies** (6 associational, 4 causal, 2 review), `q1`–`q3`, 3 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -100,7 +101,7 @@ Twenty-six people were randomly assigned to watch the same 14-minute psychology 
 | [Lagerstrom et al. 2015](https://doi.org/10.18260/p.24895) | q2 · associational · r2 | i? | [MOOC video engagement declines with video length, with median engagement under half the du](mooc-engagement-declines-with-video-length.md) (supports) |
 | [Xie et al. 2018](https://doi.org/10.48550/arxiv.1803.01698) | q2 · associational · r1 | i? | [MOOC video engagement declines with video length, with median engagement under half the du](mooc-engagement-declines-with-video-length.md) (supports) |
 | [Tomlinson 2026](https://doi.org/10.1038/s41598-026-52798-9) | q2 · associational · r1 | i? | [Students preferred human-recorded over AI-generated videos when personalization was held c](human-presence-preference-smaller-than-personalization.md) (qualifies); [Students preferred AI-generated personalized videos over human-recorded non-personalized v](ai-personalized-videos-preferred-over-human-non-personalized.md) (qualifies); [Mean rank ordering of the four video types was stable across both course offerings, with h](stable-mean-rank-ordering-four-video-types.md) (qualifies); [Nearly nine in ten students ranked a personalized video as their top choice](personalized-video-top-choice-88-percent.md) (qualifies) |
-| [Esse Ciego 2026](https://doi.org/10.48550/arxiv.2607.28203) | q2 · associational · r1 | i? | [Most surveyed computing students would not prefer AI-generated videos to instructor-recorded ones, or trust them as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) (supports); [Asked where AI-generated videos would and would not work, computing students most often named simple topics as suitable and complex topics as unsuitable](students-contextualize-ai-video-appropriateness.md) (qualifies) |
+| [Esse Ciego 2026](https://doi.org/10.48550/arxiv.2607.28203) | q1 · associational · r1 | i? | [Most surveyed computing students would not prefer AI-generated videos to instructor-record](students-oppose-ai-videos-replacing-instructors.md) (supports); [Asked where AI-generated videos would and would not work, computing students most often na](students-contextualize-ai-video-appropriateness.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

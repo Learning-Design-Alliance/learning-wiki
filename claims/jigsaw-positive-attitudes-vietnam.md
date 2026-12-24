@@ -46,3 +46,4 @@ Attitude questionnaire completed by all 40 treatment-group students after the tr
 
 ## Related Claims
 - [A few students in a six-week jigsaw course disliked staying in the same group, and the authors suggest rotating group membership](permanent-groups-reduce-motivation-rotation-recommended.md) — a narrower finding that bears on this claim
+- [Students in a jigsaw laboratory class said they learned a lot, yet most said they would not have learned as much without the teacher's help](students-report-little-learning-without-teacher.md) — related

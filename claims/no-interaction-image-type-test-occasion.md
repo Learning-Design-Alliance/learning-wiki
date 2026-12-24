@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: takeshi-sato-and-akio-suzuki-2012
     resource: "https://eric.ed.gov/?id=ED574946"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2012 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Both image groups scored higher on the post-test, and the ANOVA found no interaction between image type and test occasion. [→ Takeshi Sato and Akio Suzuki 2012](#takeshi-sato-and-akio-suzuki-2012)

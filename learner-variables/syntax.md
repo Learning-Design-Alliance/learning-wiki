@@ -13,7 +13,7 @@ generated:
 # Syntax
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 108 claims (73 show a difference, 15 mixed, 20 no difference) · 84 studies (54 causal, 9 review, 9 associational, 6 quant-synthesis, 3 design, 3 theoretical), `q1`–`q3` · 9 of 84 report an effect size · 105 claims rest on one study
+> **Evidence** · 109 claims (74 show a difference, 15 mixed, 20 no difference) · 85 studies (54 causal, 10 review, 9 associational, 6 quant-synthesis, 3 design, 3 theoretical), `q1`–`q3` · 9 of 85 report an effect size · 106 claims rest on one study
 
 ## Description
 Syntax is knowledge of how sentences work: how the order of words, the arrangement of clauses and the use of punctuation change what a sentence means. Readers draw on it to work out who did what to whom in a long sentence, and writers draw on it to turn an idea into a sentence that says what they intend. It is assessed through samples of a learner's speech or writing, coded for features such as words per clause and clauses per sentence, and through standardised language batteries with syntax subtests.
@@ -123,7 +123,7 @@ Syntactic knowledge starts to develop in early childhood and keeps growing throu
 - [Flipped classroom grammar students scored higher on the post-test than traditional-class students, but the difference was not statistically significant](../claims/flipped-classroom-grammar-posttest-not-significant-saudi-secondary.md) [-M] — measured as an outcome of the instruction studied
 - [STARI showed positive but statistically non-significant effects on sentence processing, vocabulary, and reading comprehension](../claims/stari-nonsignificant-vocabulary-comprehension-sentence.md) [-M] — measured as an outcome of the instruction studied
 - [APA and grammar knowledge improved significantly across all three time periods in full participants, and also improved during the time-control period](../claims/apa-grammar-knowledge-improved-all-periods.md) [+M] — measured as an outcome of the instruction studied
-- [Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult beginners in English](../claims/flipped-vs-nonflipped-grammar-posttest.md) [+M] — measured as an outcome of the instruction studied
+- [Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult basic users of English](../claims/flipped-vs-nonflipped-grammar-posttest.md) [+M] — measured as an outcome of the instruction studied
 - [Only low-grammar readers show an effect of morphological information when contextual information is present (exploratory)](../claims/low-grammar-only-morphological-use-with-context.md) [~W] — an instructional effect differs with it
 - [Instagram feed-based tasks improved EFL learners' grammar post-test performance relative to webinar-based online instruction](../claims/instagram-feed-based-tasks-improve-efl-grammar.md) [+M] — measured as an outcome of the instruction studied
 - [Learners perceived social media use as developing grammar skills, particularly through watching videos](../claims/social-media-videos-perceived-grammar-gains.md) [+M] — measured as an outcome of the instruction studied
@@ -145,6 +145,7 @@ Syntactic knowledge starts to develop in early childhood and keeps growing throu
 - [GenAI support showed no significant differences from search-engine support in lexical diversity, sentence complexity, or sentence length](../claims/genai-lexical-diversity-complexity-no-difference.md) [-M] — measured as an outcome of the instruction studied
 - [First graders with developmental language disorder spoke in slightly longer sentences when paired with a typically developing classmate](../claims/dld-children-longer-sentences-in-mixed-pairs.md) [+M] — measured as an outcome of the instruction studied
 - [Seventh-grade students in Iraq taught an Arabic grammar unit with a computerized program scored higher on a grammar test than non-randomised classmates taught the usual way](../claims/computerized-program-arabic-grammar-achievement-iraq.md) [+W] — measured as an outcome of the instruction studied
+- [Mere exposure to exemplars of a synthetic grammar makes learners sensitive to its constraints without being told the stimuli are rule-governed](../claims/implicit-grammar-structure-exploitation.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measures of syntactic complexity** (Beers & Nagy, 2007): Student writing samples are coded to identify how many words per clause and clauses per T-units (sentences) students use.

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 recheck_by: 2028
 sources:
   - id: mariann-lemke-2023
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2028: baselines and conditions change
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Across all time periods combined, 52 percent of screening scores fell below benchmark, 64 percent of students were below benchmark at least once in a school year and 39 percent were at significant risk at least once; 12–18 percent were classified as potentially at risk of dyslexia on assessments providing such measures. [→ Mariann Lemke 2023](#mariann-lemke-2023)

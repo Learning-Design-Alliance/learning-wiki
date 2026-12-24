@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: syed-furqan-abbas-hashmi-2025
     resource: "https://doi.org/10.48550/arxiv.2508.14778"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q1`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The proportion of students asking specific, content-focused questions rose from about 10–15% in the first turn to approximately 58% by the fourth turn; for the final turn the article gives 100% in its results and 75% in its conclusions. [→ Syed Furqan Abbas Hashmi 2025](#syed-furqan-abbas-hashmi-2025)

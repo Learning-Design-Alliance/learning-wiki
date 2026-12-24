@@ -42,7 +42,7 @@ After each problem-based geometry lesson, groups of in-service teachers turn wha
 
 ## Claims
 
-- [When a real-life quilt problem was turned into a contextualized mathematics task, its context dropped out during solving and both designers judged it too school-like](../claims/contextualized-real-life-task-reverted-to-pure-mathematics-and-felt-too-school.md) [-W]
+- [When a real-life quilt problem was turned into a contextualized mathematics task, its context dropped out during solving, and neither designer was very satisfied with it](../claims/contextualized-real-life-task-reverted-to-pure-mathematics-and-felt-too-school.md) [-W]
 
 ## Related Strategies
 

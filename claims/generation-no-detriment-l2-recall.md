@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Writing original sentences with new L2 words neither harmed nor significantly helped recall compared with ordinary exercises, three and 15 weeks later"
-description: "Writing original sentences with new L2 words neither harmed nor significantly helped recall compared with ordinary exercises, three and 15 weeks later"
+title: "Writing original sentences with new L2 words made no reliable difference to recall at three or 15 weeks compared with ordinary exercises"
+description: "Writing original sentences with new L2 words made no reliable difference to recall at three or 15 weeks compared with ordinary exercises"
 id: generation-no-detriment-l2-recall
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: john-duplice-2025
     resource: "https://doi.org/10.29140/vli.v14n1.102482"
@@ -20,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Writing original sentences with new L2 words neither harmed nor significantly helped recall compared with ordinary exercises, three and 15 weeks later
+# Writing original sentences with new L2 words made no reliable difference to recall at three or 15 weeks compared with ordinary exercises
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Words practised by writing original sentences scored no lower than words practised with ordinary exercises, on self-rated Confidence or on tested Knowledge, and no higher at any single test, unlike Barcroft (2009), who found lower short-term recall when generation was the sole study method. [→ John Duplice 2025](#john-duplice-2025)
+`q2 i?` Words practised by writing original sentences did not differ reliably from words practised with ordinary exercises at any single test, on self-rated Confidence or on tested Knowledge, unlike Barcroft (2009), who found lower short-term recall when generation was the sole study method. [→ John Duplice 2025](#john-duplice-2025)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ John Duplice. (2025). Generation and L2 Vocabulary Learning: A Classroom Action 
 
 `q2 · i?` · `causal · r1`
 
-Classroom study of 23 Japanese university students who met half the words in each condition, with a pre-test and tests at three and 15 weeks. Confidence was self-rated; Knowledge was a scored definition and example. No single test showed a significant difference, though Knowledge scores rose more from the pre-test for generated words (p = .009 and p = .012). The article states there was "no adverse effect from generation either."
+Classroom study of 23 Japanese university students who met half the words in each condition, with a pre-test and tests at three and 15 weeks. Confidence was self-rated; Knowledge was a scored definition and example. Mean Knowledge scores were higher for generated words at three weeks (0.59 against 0.52) and at 15 weeks (0.51 against 0.46), but no single test showed a significant difference. Knowledge scores rose more from the pre-test for generated words (p = .009 and p = .012). The article states there was "no adverse effect from generation either."
 
 > "The results indicated that neither perceived nor actual knowledge demonstrated a significant advantage from the generation activity compared to baseline activities; however, there was no adverse effect from generation either, indicating no detriment compared to the baseline."
 

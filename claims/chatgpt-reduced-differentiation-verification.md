@@ -70,10 +70,10 @@ Diary-entry analysis of the verifying stage: three ChatGPT instances via another
 |---|---|---|---|
 | [Shravika Mittal 2026](https://doi.org/10.48550/arxiv.2606.11669) | q2 · causal · r1 | i? | this claim |
 | [Zhao Qianhui and Li Shuhui 2026](https://doi.org/10.3390/bs16091626) | q2 · design · r2 | i? | [Students exhibited high trust in GenAI but limited critical evaluation of its outputs](high-trust-limited-critical-evaluation-genai.md) (supports) |
-| [Voicu 2026](https://doi.org/10.61071/jdp.2665) | q2 · qualitative · r2 | i? | [In one observed lower secondary class, students tended to treat AI outputs as reliable authority, though some used them as a tool for inquiry](distributed-epistemic-agency-machine-authority.md) (supports) |
-| [Wang H and Shan W 2026](https://doi.org/10.3389/feduc.2026.1757622) | q1 · theoretical · r2 | i? | [Automation bias toward fluent LLM output may lead learners to stop checking whether it is true, a proposed loss of epistemic agency](automation-bias-surrenders-epistemic-agency.md) (supports) |
+| [Voicu 2026](https://doi.org/10.61071/jdp.2665) | q1 · qualitative · r2 | i? | [In one observed lower secondary class, students tended to treat AI outputs as reliable aut](distributed-epistemic-agency-machine-authority.md) (supports) |
+| [Wang H and Shan W 2026](https://doi.org/10.3389/feduc.2026.1757622) | q1 · theoretical · r2 | i? | [Automation bias toward fluent LLM output may lead learners to stop checking whether it is ](automation-bias-surrenders-epistemic-agency.md) (supports) |
 | [Du Y 2026](https://doi.org/10.1007/s00146-026-03294-1) | q1 · review · r2 | i? | [Conversational synthesis can hide source plurality behind one voice, weakening verificatio](opaque-synthesis-hides-plurality.md) (supports) |
-| [Saniya Vahedian Movahed and Fred Martin 2025](https://doi.org/10.48550/arxiv.2502.14217) | q2 · qualitative · r2 | i? | [Some children in a K-8 school study used a 'trust test' strategy, asking a chatbot questio](children-trust-test-chatbot-with-known-answers.md) (qualifies) |
+| [Saniya Vahedian Movahed and Fred Martin 2025](https://doi.org/10.48550/arxiv.2502.14217) | q1 · qualitative · r2 | i? | [Some children in a K-8 school study used a 'trust test' strategy, asking a chatbot questio](children-trust-test-chatbot-with-known-answers.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

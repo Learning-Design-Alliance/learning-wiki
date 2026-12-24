@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 1982
+source_checked: 2026-12-24
 sources:
   - id: eylon-1979
     resource: "https://eric.ed.gov/?id=ED171804"
@@ -40,8 +41,8 @@ sources:
     title: "Shanahan, T. (1982). Specific learning outcomes attributable to study procedures. Paper presented at the annual meeting of the American Educational Research Association, New York, NY. ERIC ED220536. [https://eric.ed.gov/?id=ED220536](https://eric.ed.gov/?id=ED220536)"
     author: Shanahan, T.
     q: 3
-    i: "?"
-    n: 50 undergraduates in the two groups compared
+    i: 2
+    n: "51 undergraduates in the two groups compared (results table and degrees of freedom; the method section's group sizes add to 50)"
     kind: causal
     rigour: 2
 ---
@@ -49,15 +50,15 @@ sources:
 # No hierarchical organization is best for every task: students given organization A did better on deductive tasks and those given organization B on historical tasks
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 3 studies (4 entries) · 3 causal `r2` · `q2`–`q3`
-> **Currency** · newest study 1982 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 3 studies (4 entries) · 3 causal `r2` · `q2`–`q3` · `i2` medium
+> **Currency** · newest study 1982 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 6 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
 `q2 i?` High-school subjects with the A organization performed consistently better on deductive (type a) tasks, while subjects with the B organization performed consistently better on historical (type b) tasks. [→ Eylon 1979](#eylon-1979)
 `q2 i?` The difference score (Ca - Cb) depended significantly on input version A or B, but not on acquisition-task strength or ability. [→ Eylon 1979 (2)](#eylon-1979-2)
 `q3 i?` With the same facts grouped by country or by attribute, the attribute grouping gave better scores overall, so one organization can be better across tasks, although it also took longer to read. [→ Mayer 1978](#mayer-1978)
-`q3 i?` Arranging terms into a hierarchy and writing definitions gave equal overall scores but somewhat different profiles, with the hierarchy group slightly better on high-level questions and the definition group better on low-level ones. [→ Shanahan 1982](#shanahan-1982)
+`q3 i2` Arranging terms into a hierarchy and writing definitions gave equal overall scores but somewhat different profiles, with the hierarchy group slightly better on high-level questions and the definition group better on low-level ones. [→ Shanahan 1982](#shanahan-1982)
 
 ## Evidence
 
@@ -87,7 +88,7 @@ Mayer, R. E. (1978). Can advance organizers counter the effects of text organiza
 
 `q3 · randomised experiment, conference paper` · `i? · no effect size reported` · `n=96 college students` · `causal · r2`
 
-In Experiment 2, 96 college students were randomly assigned to read the same 16 sentences about four imaginary countries, grouped either by country or by attribute. They were then tested at once with recall and inference questions of both kinds. The text grouped by attribute gave better scores overall, F(1,88) = 6.84, p < .025, but it also took much longer to read (488 against 283 seconds). The organizations were not hierarchies like those in the physics experiment, and the paper reports no overall test of whether each organization favoured its matching questions.
+In Experiment 2, 96 college students were randomly assigned to read the same 16 sentences about four imaginary countries, grouped either by country or by attribute. They were then tested at once with recall and inference questions of both kinds. The text grouped by attribute gave better scores overall, F(1,88) = 6.84, p < .025, but it also took much longer to read (488 against 283 seconds). The organizations were not hierarchies like those in the physics experiment, and the paper reports no test of text organization against question organization on its own. A four-way interaction that also involved ability and an advance organizer was only marginal (p < .06). In the follow-up, low-ability students given the organizer after reading did better on questions organized like their text (by .11), while those given it before reading did better on the other questions (by .14), p < .05; high-ability students showed no reliable difference.
 
 > "Performance for the Attribute Organization Text was significantly better than for subjects who read the Name Organization Text, F(1,88) = 6.84, p < .025."
 
@@ -95,9 +96,9 @@ In Experiment 2, 96 college students were randomly assigned to read the same 16 
 
 Shanahan, T. (1982). Specific learning outcomes attributable to study procedures. Paper presented at the annual meeting of the American Educational Research Association, New York, NY. ERIC ED220536. [https://eric.ed.gov/?id=ED220536](https://eric.ed.gov/?id=ED220536)
 
-`q3 · randomised experiment, conference paper` · `i? · no effect size reported` · `n=50 undergraduates in the two groups compared` · `causal · r2`
+`q3 · randomised experiment, conference paper` · `i2 · medium effect, canonical correlation .35 between question-type profile and study group` · `n=51 undergraduates in the two groups compared (results table and degrees of freedom; the method section's group sizes add to 50)` · `causal · r2`
 
-After reading a 2000-word chapter on cell theory, undergraduates either wrote definitions of 24 terms (n=26) or arranged the same terms on cards into a hierarchy (n=24). On a multiple-choice test two days later the groups did not differ in overall score. A multivariate test separated them by type of question, F (3, 47) = 2.82, p < .05: the definition group did better on low-level information and the hierarchy group slightly better on high-level information. No single type of question differed significantly by itself. The study compared two ways of studying, not two hierarchical organizations.
+After reading a 2000-word chapter on cell theory, undergraduates either wrote definitions of 24 terms (n=26) or arranged the same terms on cards into a hierarchy (n=25 in the results table, 24 in the method section). On a multiple-choice test two days later the groups did not differ in overall score. A multivariate test separated them by type of question, F (3, 47) = 2.82, p < .05: the definition group did better on low-level information and the hierarchy group slightly better on high-level information. No single type of question differed significantly by itself. The study compared two ways of studying, not two hierarchical organizations.
 
 > "The results of this analysis indicate thatsthe two study groups differed in their performance on the dependent measures..The group centroids were different( F (3, 47) = 2.82,P <.05)."
 

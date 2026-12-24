@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 1997
+recheck_by: 2000
 sources:
   - id: flowers-1997
     resource: "https://eric.ed.gov/?id=ED410300"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 1997 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1997 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2000**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` NCDIF detected .73 to .98 of items with large bias (a .25 shift in difficulty) but only .20 to .44 of items with small bias (.10); for all three methods detection was usually higher with 1000 than with 500 examinees a group, and lower when more items were biased. [→ Flowers 1997](#flowers-1997)

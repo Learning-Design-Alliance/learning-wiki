@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 recheck_by: 2030
 sources:
   - id: patrick-sins-2024
@@ -52,7 +53,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r1`, 1 review `r2`, 1 associational `r1` · `q1`–`q3`
-> **Currency** · newest study 2025 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person · recheck by 2030: baselines and conditions change
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
 `q3 i?` In a quasi-experimental observation study of primary teachers, explicit SRL strategy instruction was rare in both the experimental and the control condition. [→ Patrick Sins 2024](#patrick-sins-2024)
@@ -96,9 +97,9 @@ Eight primary teachers in Flanders were each filmed for two lessons, 16 in all, 
 
 Vosniadou, S., Stephenson, H., Lawson, M. J., & Jeffries, D. (2025). A Professional Development Program That Combines Direct with Indirect Promotion of Self-Regulated Learning for Secondary School Teachers. *Behavioral Sciences, 15*(11), 1512. [https://doi.org/10.3390/bs15111512](https://doi.org/10.3390/bs15111512)
 
-`q1 · one-group study of a training programme, before and after` · `i? · no effect size reported` · `n=14 teachers at the start, 9 after the training` · `causal · r1`
+`q1 · one-group study of a training programme, before and after` · `i? · r=0.45 for first to last lesson, 95% CI -0.14 to 0.89, not reliable` · `n=14 teachers at the start, 9 after the training` · `causal · r1`
 
-Fourteen teachers in Australia, all but one in secondary schools, were filmed teaching one lesson before a training programme, one after its first part and, for nine of them, one after a second part on teaching self-regulation strategies directly. Explicit strategy teaching made up 2.8% of their moments of direct support before the programme and 3% at the end, and the change was not reliable after correction for multiple tests. The study had no untrained group, and the teachers taught older students, so it extends the finding to trained secondary teachers rather than repeating it in primary schools.
+Fourteen teachers in Australia, all but one in secondary schools, were filmed teaching one lesson before a training programme, one after its first part and, for nine of them, one after a second part on teaching self-regulation strategies directly. Explicit strategy teaching made up 2.8% of their moments of direct support before the programme and 3% at the end, and the change was not reliable after correction for multiple tests (r = 0.45, 95% CI -0.14 to 0.89, adjusted p = 0.72, nine teachers). The study had no untrained group, and the teachers taught older students, so it extends the finding to trained secondary teachers rather than repeating it in primary schools.
 
 > "Although the frequencies of types of promotion were all in the expected direction, there were statistically significant increases only in utterances promoting motivational capabilities"
 

@@ -51,3 +51,4 @@ Moderator analyses (meta-regression and subgroup Q-between tests) across the 11 
 - [Teacher working experience correlates positively with CMSE, while age, gender, and educational level show no significant relationship](cmse-working-experience-only-demographic-correlate.md) — related
 - [Among school-level factors, only principal leadership and school culture correlate positively with CMSE](cmse-school-level-correlates.md) — related
 - [Teachers' job satisfaction is positively associated with the quality of teacher-student interactions, with the largest pooled correlation for general interactions (r = 0.28)](job-satisfaction-positive-teacher-student-interactions.md) — related
+- [Instructional leadership is positively correlated with job satisfaction, emotional intelligence, decision making, organizational climate, commitment and citizenship in Turkish schools (average r = .52)](instructional-leadership-organizational-variable-correlations.md) — related

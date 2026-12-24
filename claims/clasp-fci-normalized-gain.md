@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-24
 sources:
   - id: potter-2012
     resource: "https://doi.org/10.48550/arxiv.1205.6970"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` FCI pre/post testing of 898 students in four groups (1999-2001) yielded an average pretest of 31% correct and an average normalized gain of 0.39 ± 0.01, which the authors place above Hake's traditional-course range (0.24 ± 0.03) and in the middle of the interactive-engagement range. [→ Potter 2012](#potter-2012)

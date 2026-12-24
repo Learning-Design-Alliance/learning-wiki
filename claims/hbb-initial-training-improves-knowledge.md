@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-17
+source_checked: 2026-12-24
 sources:
   - id: bang-akash-patel-archana-bellad-roopa-gisore-peter-goudar-shivaprasad-s-esamai-fabian-liechty-edward-a-meleth-sreelatha-goco-norman-niermeyer-susan-keenan-william-kamath-rayne-beena-d-little-george-a-clarke-susan-b-flanagan-victoria-a-bucher-sherri-jain-manish-mujawar-nilofer-jain-vinita-rukunga-janet-mahantshetti-niranjana-dhaded-sangappa-bhandankar-manisha-mcclure-elizabeth-m-carlo-waldemar-a-wright-linda-l-hibberd-patricia-l-2016
     resource: "https://doi.org/10.1186/s12884-016-1141-3"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` After initial HBB training, 99% of trainees passed the knowledge test compared to 74% before training (p < 0.0001). [→ Bang Akash; Patel Archana; Bellad Roopa; Gisore Peter; Goudar Shivaprasad S.; Esamai Fabian; Liechty Edward A.; Meleth Sreelatha; Goco Norman; Niermeyer Susan; Keenan William; Kamath-Rayne Beena D.; Little George A.; Clarke Susan B.; Flanagan Victoria A.; Bucher Sherri; Jain Manish; Mujawar Nilofer; Jain Vinita; Rukunga Janet; Mahantshetti Niranjana; Dhaded Sangappa; Bhandankar Manisha; McClure Elizabeth M.; Carlo Waldemar A.; Wright Linda L.; Hibberd Patricia L 2016](#bang-akash-patel-archana-bellad-roopa-gisore-peter-goudar-shivaprasad-s-esamai-fabian-liechty-edward-a-meleth-sreelatha-goco-norman-niermeyer-susan-keenan-william-kamath-rayne-beena-d-little-george-a-clarke-susan-b-flanagan-victoria-a-bucher-sherri-jain-manish-mujawar-nilofer-jain-vinita-rukunga-janet-mahantshetti-niranjana-dhaded-sangappa-bhandankar-manisha-mcclure-elizabeth-m-carlo-waldemar-a-wright-linda-l-hibberd-patricia-l-2016)

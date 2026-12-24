@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: leiva-hernández-carolina-2026
     resource: "https://doi.org/10.1186/s12909-026-10109-w"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Self-reported empathy subscale scores increased from pre-test to post-test with a large effect size (g = 1.58). [→ Leiva Hernández Carolina 2026](#leiva-hernandez-carolina-2026)

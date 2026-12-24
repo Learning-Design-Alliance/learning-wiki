@@ -64,3 +64,4 @@ Qualitative interviews with ten randomly selected students after post-testing, p
 - [Students reported increased motivation toward vocabulary learning and strategy training after the intervention](vls-training-motivation-interview-findings.md) — related
 - [Students were more enjoyable and performed better learning vocabulary with chatbots than with traditional learning methods](chatbots-vocabulary-learning-better-than-traditional-methods.md) — related
 - [Secondary students in sonification workshops said music made science content more interesting and easier to remember, while some doubted it would change interest in science](sonification-workshop-students-perceive-music-makes-science-interesting-memorable.md) — related
+- [Students reported MI-based worksheets made learning easier, mainly because they were interesting, visual, and collaborative](students-report-worksheets-ease-learning.md) — possibly the same claim (merge candidate)

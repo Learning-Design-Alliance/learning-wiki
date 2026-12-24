@@ -9,6 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2018
+recheck_by: 2021
 sources:
   - id: ritwick-chaudhry-2017
     resource: "https://eric.ed.gov/?id=ED593119"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` DKVMN-hints, a memory-augmented deep learning model, predicted whether a student would take a hint with an AUC 12 percentage points higher on ASSISTments and 15 points higher on Junyi than the Hint-History model, which counts what followed the same last few actions. [→ Ritwick Chaudhry 2017](#ritwick-chaudhry-2017)

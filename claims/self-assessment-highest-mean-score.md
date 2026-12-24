@@ -47,3 +47,4 @@ Descriptive statistics from the cross-sectional marking study show "self, 23.61 
 ## Related Claims
 - [Self and peer marks correlate moderately with faculty marks while self and near-peer marks correlate weakly on a clinical history-taking task](self-peer-marks-moderately-correlate-faculty-np-weak.md) — related
 - [Students perform weakest on auxiliary examination analysis and case analysis and strongest on history taking and basic operations in the OSCE](osce-module-strengths-weaknesses-profile.md) — related
+- [Across four in-term assessments, papers students wrote and marked themselves received the highest mean scores and teacher-assessment papers the lowest, with self- and peer-assessment scores close by the fourth](assessment-series-group-differences-four-series.md) — related

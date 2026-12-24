@@ -70,6 +70,7 @@ Mini lessons manage attention and cognitive load by limiting the amount of new i
 - [Use brief five-minute mini-simulation videos with small-group empathy mapping to reduce large-group simulation anxiety](mini-simulation-small-group-empathy-mapping-strategy.md)
 - [Deliver ultrasound-guided aspiration training as a 15-minute orientation video followed by a 20-minute one-on-one workshop and a 5-minute independent skills test](video-workshop-skills-test-sequence-strategy.md)
 - [Use nano-classes (20-minute teaching modules followed by 10-minute Q&A) as the guided instruction unit in teaching hackathons](nano-classes-20-minute.md)
+- [Replace or supplement a short live skills demonstration with an identical video sequence for procedural skills introduction](video-replaces-short-live-skills-demonstration.md)
 
 ## Examples
 - **Reading and writing workshops** (Teachers College Reading & Writing Project, [https://readingandwritingproject.org](https://readingandwritingproject.org)) — a 10-minute mini lesson opens each workshop block: connection, teaching point with demonstration, active engagement, link to independent work.

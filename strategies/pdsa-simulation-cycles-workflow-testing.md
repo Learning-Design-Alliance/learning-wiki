@@ -42,7 +42,7 @@ During the COVID-19 pandemic, teams used simulation embedded in plan-do-study-ac
 ## Claims
 
 - [In situ simulation for staff managing critically ill COVID-19 patients can identify safety issues and optimise workflow](../claims/in-situ-simulation-covid-icu-safety-workflow.md) [+W]
-- [The PDSA ramp simulations identified knowledge gaps, performance deficiencies, and latent safety threats that were addressed in real time and through later cycles.](../claims/pdsa-simulations-identified-gaps-and-lsts.md) [+W]
+- [The PDSA ramp simulations identified knowledge gaps, performance deficiencies and training needs, and the latent safety threats they identified were escalated to leadership for mitigation](../claims/pdsa-simulations-identified-gaps-and-lsts.md) [+W]
 - [After implementing collaboratively designed changes (emergency trolley, grab bags, orientation rules), the second in-situ simulation showed smoother, faster emergency care delivery](../claims/simlab-second-iss-improved-equipment-access.md) [+W]
 - [Compliance with new COVID-19 perioperative workflow protocols in practice was 95% (121 of 127 cases) between March and August 2020](../claims/covid-workflow-compliance-95-percent-after-jit-simulation.md) [+W]
 - [Simulation can support COVID-19 infection prevention and control practice and enable socially distanced and remote training](../claims/simulation-supports-covid-distanced-training.md) [+W]

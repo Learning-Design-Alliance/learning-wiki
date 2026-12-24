@@ -31,7 +31,7 @@ sources:
 # Multimodal Instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 80 claims (46 for, 30 mixed, 4 against) · 73 studies (44 causal, 13 review, 7 quant-synthesis, 3 associational, 3 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 18 of 73 report an effect size · 72 claims rest on one study
+> **Evidence** · 81 claims (47 for, 30 mixed, 4 against) · 74 studies (45 causal, 13 review, 7 quant-synthesis, 3 associational, 3 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 18 of 74 report an effect size · 73 claims rest on one study
 
 ## Conditional relationship
 
@@ -158,6 +158,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [The haptic-immersive group scored higher on the Embodied Thermodynamics Scale and reported lower cognitive load on the Paas scale than the visual-only group](../claims/hvis-higher-embodiment-lower-cognitive-load.md) [+W] — attached 2026-12-23 from Purigay (2025), which proposed "Integrate haptic feedback into immersive STEM simulations to deepen conceptual learning and reduce cognitive effort in abstract domains".
 - [Adding audio feedback to a haptic-visual MR pulse palpation environment significantly improves task performance on pulse-change sensitivity, pulse-rate error, and classification accuracy in novices](../claims/audio-feedback-improves-mr-pulse-palpation-performance.md) [+W] — attached 2026-12-23 from Nikitha Donekal Chandrashekar et al. (2026), which proposed "Design multimodal MR training feedback to be contextually relevant and cognitively manageable, layering modalities to align with task structure and user cognition"; tests this page's relationship.
 - [Adding audio feedback to a haptic-visual MR pulse palpation environment does not significantly increase task workload (p = 0.563)](../claims/audio-feedback-no-significant-workload-increase-mr-pulse-training.md) [~W] — attached 2026-12-23 from Nikitha Donekal Chandrashekar et al. (2026), which proposed "Design multimodal MR training feedback to be contextually relevant and cognitively manageable, layering modalities to align with task structure and user cognition".
+- [EFL students taught English idioms through multimodal activities scored higher on an idiom comprehension test than students told to study a list](../claims/multimodal-idiom-teaching-higher-comprehension.md) [+W] — attached 2026-12-24 from Ngoge Tabley Amos et al. (2021), which proposed "Teachers should implement more multimodal activities in the classroom to increase EFL/ESL students' proficiency in idiom comprehension"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

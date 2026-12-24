@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The Kauffman School had substantial positive, statistically significant impacts on student achievement in mathematics, reading, and science during its first three years of operation
-description: The Kauffman School had substantial positive, statistically significant impacts on student achievement in mathematics, reading, and science during its first three years of operation
+title: "In a matched comparison, the Kauffman School had positive, statistically significant impacts on student achievement in mathematics, reading, and science during its first three years of operation"
+description: "In a matched comparison, the Kauffman School had positive, statistically significant impacts on student achievement in mathematics, reading, and science during its first three years of operation"
 id: kauffman-school-positive-achievement-impacts-three-subjects
 aliases: [kauffman-school-significant-achievement-impacts-first-three-years, kauffman-school-positive-achievement-impacts-math-reading-science]
 status: review
@@ -26,15 +26,15 @@ sources:
     title: "Matthew Johnson, Cleo Jacobs Johnson, Scott B. Richman, Alicia Demers, Claudia Gentile, Eric Lundquist. (2017). The Educational and Behavioral Impacts of the Ewing Marion Kauffman Charter School. Journal of School Choice, vol. 11, issue 3. https://www.mathematica.org/publications/ja-the-educational-and-behavioral-impacts-of-the-ewing-marion-kauffman-charter-school"
     author: Matthew Johnson, Cleo Jacobs Johnson, Scott B. Richman, Alicia Demers, Claudia Gentile, Eric Lundquist
     q: 2
-    i: "?"
+    i: 2
     kind: causal
     rigour: "?"
 ---
 
-# The Kauffman School had substantial positive, statistically significant impacts on student achievement in mathematics, reading, and science during its first three years of operation
+# In a matched comparison, the Kauffman School had positive, statistically significant impacts on student achievement in mathematics, reading, and science during its first three years of operation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r?` · `q2`–`q3`
+> **Evidence** · 2 studies · 2 causal `r?` · `q2`–`q3` · `i2` medium
 > **Currency** · newest study 2017 · checked against its sources 2026-10-19 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2020**: local conditions change quickly
 
 ## Subclaims
@@ -43,7 +43,7 @@ sources:
 
 `q3 i?` In the 2011-2012 through 2013-2014 school years, the Kauffman School had positive, statistically significant, educationally meaningful impacts on student achievement growth in mathematics, reading, and science. [→ Matthew Johnson 2016](#matthew-johnson-2016)
 
-`q2 i?` The Kauffman School had large positive impacts on student achievement in mathematics, reading, and science during its first three years of operation. [→ Matthew Johnson 2017](#matthew-johnson-2017)
+`q2 i2` Against matched students in other city public schools, Kauffman School students scored 0.57 SD higher in mathematics and 0.41 SD higher in reading after three years, and 0.43 SD higher in science after one year. [→ Matthew Johnson 2017](#matthew-johnson-2017)
 
 ## Evidence
 
@@ -73,11 +73,11 @@ A matched comparison group design was used to estimate the Kauffman School's imp
 
 Matthew Johnson, Cleo Jacobs Johnson, Scott B. Richman, Alicia Demers, Claudia Gentile, Eric Lundquist. (2017). The Educational and Behavioral Impacts of the Ewing Marion Kauffman Charter School. Journal of School Choice, vol. 11, issue 3. https://www.mathematica.org/publications/ja-the-educational-and-behavioral-impacts-of-the-ewing-marion-kauffman-charter-school
 
-`q2 · i?` · `causal · r?`
+`q2 · i2` · `causal · r?`
 
-The evaluation's key findings state that "the Kauffman School had substantial positive and statistically significant impacts on student achievement in mathematics, reading, and science" in its first three years. No effect sizes are printed in the available text.
+This quasi-experimental study compared Kauffman School students with matched students in other Kansas City public schools. The figures here are from its March 2016 working paper version. After one year the estimated impacts were 0.12 SD in mathematics, 0.13 SD in reading and 0.43 SD in science. After three years they were 0.57 SD in mathematics and 0.41 SD in reading, for the one cohort that had been enrolled that long. Science was estimated after one year only, and the authors advise caution with it because no earlier science score was available for matching.
 
-> "During its first three years of operation, the Kauffman School had substantial positive and statistically significant impacts on student achievement in mathematics, reading, and science."
+> "during its first three years of operation, the Kauffman School had positive, statistically significant, and educationally meaningful impacts on student achievement in mathematics, reading, and science."
 
 ## Discussion
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: han-j-2023
     title: Han J 2023
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` The signaling × prior knowledge interaction on cognitive load in an IVR laboratory is significant and large (η² = 0.765), with signaling lowering cognitive load for low-prior-knowledge learners and raising it for high-prior-knowledge learners. [→ Han J 2023](#han-j-2023)

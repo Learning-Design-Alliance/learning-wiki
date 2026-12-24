@@ -17,12 +17,14 @@ sources:
     author: "Akpoghol, T.V., Ezeudu, F.O., Adzape, J.N., & Otor, E.E."
     q: 2
     i: "?"
+    kind: causal
+    rigour: 1
 ---
 
 # Nigerian secondary students whose electrochemistry lectures were supplemented with songs scored slightly higher on a test four weeks later than students whose lectures were supplemented with computer animation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · `q2` quasi-experiment
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
@@ -37,7 +39,7 @@ sources:
 
 Akpoghol, T.V., Ezeudu, F.O., Adzape, J.N., & Otor, E.E. (2016). Relative Effect of Lecture Method Supplemented with Music and Computer Animation on Senior Secondary School Students’ Retention in Electrochemistry. Journal of Education and Practice, 7(4). https://eric.ed.gov/?id=EJ1092390
 
-`q2 · i?`
+`q2 · i?` · `causal · r1`
 
 Quasi-experimental study of 165 SS2 chemistry students in intact classes of four purposively chosen schools in Makurdi, two schools assigned at random to each method; teaching lasted three weeks and the same test, reshuffled, was given before, straight after and four weeks later; LMM group (n=80) scored higher on delayed retention test than LMC group (n=85), with "higher retention score (41.55 ± 3.74) than their counterparts taught using LMC (40.00 ± 3.69)". There was no group taught by lecture alone, so the study does not show that either supplement helps. With two schools per method and no adjustment for schools or classes, the difference could reflect the schools. The music group was already ahead on the test given straight after teaching (40.35 against 39.44), pretest scores are not reported, and the analysis table shows no pretest term.
 

@@ -10,6 +10,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: kononowicz-aa-2019
     resource: "https://doi.org/10.2196/14676"
@@ -33,7 +34,7 @@ sources:
     title: "Seifert, L. B., Socolan, O., Sader, R., Rüsseler, M., & Sterz, J. (2019). Virtual patients versus small-group teaching in the training of oral and maxillofacial surgery: a randomized controlled trial. *BMC Medical Education, 19*(1), 454. [https://doi.org/10.1186/s12909-019-1887-1](https://doi.org/10.1186/s12909-019-1887-1)"
     author: "Seifert, L. B., Socolan, O., Sader, R., Rüsseler, M., & Sterz, J."
     q: 3
-    i: "?"
+    i: 3
     n: 57 dental students
     kind: causal
     rigour: 2
@@ -60,8 +61,8 @@ sources:
 # Virtual patients show larger advantages over passive traditional learning (lectures, reading) than over active learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 5 studies · 4 causal `r1`–`r2`, 1 quant-synthesis `r3` · `q2`–`q3`
-> **Currency** · newest study 2020 · 1 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 5 studies · 4 causal `r1`–`r2`, 1 quant-synthesis `r3` · `q2`–`q3` · `i3` large
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 5 of 5 entries) · not reviewed by a person
 
 ## Subclaims
 
@@ -71,7 +72,7 @@ sources:
 
 `q2 i?` Albatross plot analysis suggests comparisons against passive forms of learning display large positive effect sizes, whereas comparisons against active learning show small or even negative effects. [→ Kononowicz AA 2019](#kononowicz-aa-2019)
 `q3 i?` Against paper cases and a slide lecture, a game with simulated patients did not reliably improve the clinical reasoning of nursing students, so an advantage over mostly passive teaching is not guaranteed. [→ Blanié et al. 2020](#blanie-et-al-2020)
-`q3 i?` Virtual patients gave dental students a large advantage over lecturer-led small-group teaching on an immediate theory test, but none six weeks later. [→ Seifert et al. 2019](#seifert-et-al-2019)
+`q3 i3` Virtual patients gave dental students a large advantage over lecturer-led small-group teaching on an immediate theory test, but no reliable difference was found six weeks later. [→ Seifert et al. 2019](#seifert-et-al-2019)
 `q2 i?` Against problem-based learning, an active method, a game with virtual patients gave higher overall reasoning scores through exposure to more cases, with no difference on the cases both groups had studied. [→ Middeke et al. 2018](#middeke-et-al-2018)
 `q3 i?` A virtual patient case and a recorded lecture on the same spinal injury led to no detected difference in knowledge, straight after or later. [→ Courteille et al. 2018](#courteille-et-al-2018)
 
@@ -124,9 +125,9 @@ Randomised trial with 146 second-year nursing students at four French institutes
 
 Seifert, L. B., Socolan, O., Sader, R., Rüsseler, M., & Sterz, J. (2019). Virtual patients versus small-group teaching in the training of oral and maxillofacial surgery: a randomized controlled trial. *BMC Medical Education, 19*(1), 454. [https://doi.org/10.1186/s12909-019-1887-1](https://doi.org/10.1186/s12909-019-1887-1)
 
-`q3 · controlled trial, weekly groups alternated` · `i? · no effect size reported` · `n=57 dental students` · `causal · r2`
+`q3 · controlled trial, weekly groups alternated` · `i3 · large effect straight after teaching, d = 2.41; d = 0.1 at six weeks` · `n=57 dental students` · `causal · r2`
 
-Trial with 57 fourth-year dental students in Frankfurt, whose weekly groups were alternated between four virtual patient cases and small-group teaching for the same 240 min. The small-group teaching was a slide presentation built around cases, with questions and discussion encouraged. Straight after teaching the virtual patient group scored far higher on a theory test (60.8 against 40.3 of 76 points, p < 0.0001; d = 2.41). At six weeks the groups did not differ (65.2 against 64.4; d = 0.1). The comparison was partly passive and partly active, so it does not fall cleanly on either side of this claim.
+Trial with 57 fourth-year dental students in Frankfurt, whose weekly groups were alternated between four virtual patient cases and small-group teaching for the same 240 min. The small-group teaching was a slide presentation built around cases, with questions and discussion encouraged. Straight after teaching the virtual patient group scored far higher on a theory test (60.8 against 40.3 of 76 points, p < 0.0001; d = 2.41). At six weeks the groups did not differ reliably (65.2 against 64.4; d = 0.1). The comparison was partly passive and partly active, so it does not fall cleanly on either side of this claim.
 
 > "there was a highly significant (p < 0.0001; d = 2.41) performance difference in favor of the VP group"
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: vella-rachael-2025
     resource: "https://doi.org/10.1186/s13049-025-01456-6"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Across 160 studies of cardiac arrest simulation, feedback from a person or a device improved performance, including skill acquisition and retention, compared with a control. [→ Vella Rachael 2025](#vella-rachael-2025)
+`q3 i?` A review of 160 studies of cardiac arrest simulation concludes that feedback from a person or a device improves performance, including skill acquisition and retention; not all of the studies had a control group. [→ Vella Rachael 2025](#vella-rachael-2025)
 
 ## Evidence
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: weak
 newest_evidence: 2026
+recheck_by: 2029
 sources:
   - id: croteau-2026
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/1088"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` On 68 items that at least one reasoning model solved and no non-reasoning model did, 58 of 68 failed non-reasoning answers (85.3%) misread the figure and 9 (13.2%) were refusals. Of the 68 correct reasoning answers, 15 (22.1%) also misread the figure and 52 (76.5%) had no error. [→ Croteau 2026](#croteau-2026)

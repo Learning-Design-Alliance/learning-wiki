@@ -42,7 +42,8 @@ The article suggests that teachers plan to include unknown collocations composed
 - [Collocations can be learned incidentally through reading while listening to a graded reader, with significant pretest-to-posttest gains in receptive knowledge of form](../claims/collocations-learned-incidentally-reading-while-listening.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Train language instructors in online vocabulary tools and raise learner awareness of collocations](instructor-training-and-collocation-awareness-strategy.md)
 
 ## Examples
 -

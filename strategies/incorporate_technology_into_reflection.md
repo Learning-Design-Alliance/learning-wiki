@@ -68,6 +68,7 @@ Technology-mediated reflection works because it lowers the transaction cost of w
 - [Use priming tools, examples of practice, and artifacts of practice to support video-based reflection](priming-tools-examples-artifacts-video-reflection.md)
 - [Incorporate structured reflection activities (group reflection and individual reflective journals) into service-learning subjects](structured-reflection-service-learning.md)
 - [Embed a brief purpose-reflection prompt and worked example into an existing course-search platform](embed-purpose-reflection-in-course-search.md)
+- [Use smart learning devices, social media collaboration, and e-portfolios to exercise learning strategies that support core competencies](smart-devices-social-media-eportfolio-strategies.md)
 
 ## Examples
 - A mathematics teacher uses Padlet for exit reflections: students post one sentence on where their problem-solving process broke down, and the teacher opens the next lesson by addressing the two most common posts.

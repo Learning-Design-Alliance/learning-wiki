@@ -9,6 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2021
+recheck_by: 2024
 sources:
   - id: sim-eval-1
     resource: "https://eric.ed.gov/?id=ED615518"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Simulated students exposed an error in a widely used Bayesian Knowledge Tracing (BKT) implementation and a weakness of Deep Knowledge Tracing; for the hardest problem type, BKT assigned about 11 to 14 problems and a three-correct-in-a-row rule about 17, out of 80. [→ sim-eval-1](#sim-eval-1)

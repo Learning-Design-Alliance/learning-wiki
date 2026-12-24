@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2010
+source_checked: 2026-12-24
 sources:
   - id: slava-kalyuga-2010
     resource: "https://doi.org/10.1007/s10648-010-9132-9"
@@ -42,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r1`–`r2`, 1 theoretical `r3` · `q2`–`q3`
-> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a study by Kalyuga and Hanham (in press at the time) that this theoretical article reports, hierarchically organized schema-based instruction proceeding from general to detailed descriptions produced better transfer posttest performance than single-level schema-based and conventional nonschema-based instruction in novices; no statistics are given. [→ Slava Kalyuga 2010](#slava-kalyuga-2010)
@@ -57,7 +58,7 @@ Slava Kalyuga, Alexander Renkl, Fred Paas. (2010). Facilitating Flexible Problem
 
 `q2 · i?` · `theoretical · r3`
 
-This theoretical article does not run an experiment of its own; it reports a study by Kalyuga and Hanham (cited as in press) of schema-based instruction in operation of the air-conditioning system with 45 novice undergraduate students assigned to hierarchical schema-based, single-level schema-based, or control conditions; retention and transfer posttests plus verbal protocols were collected. As the article reports it, the hierarchical group "outperformed the single-level and control groups on transfer posttest problems."
+This theoretical article does not run an experiment of its own; it reports a study by Kalyuga and Hanham (cited as in press) of schema-based instruction in operation of the air-conditioning system with 45 novice undergraduate students in three conditions (hierarchical schema-based, single-level schema-based, and control), without saying how students were allocated to them; retention and transfer posttests plus verbal protocols were collected. As the article reports it, the hierarchical group "outperformed the single-level and control groups on transfer posttest problems."
 
 > "Results indicated that the hierarchical schema-based instruction group outperformed the single-level and control groups on transfer posttest problems. The gradual introduction of the supporting schematic framework in a top-down way enhanced transfer performance in this study."
 

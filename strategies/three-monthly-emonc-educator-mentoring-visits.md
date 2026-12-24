@@ -50,6 +50,7 @@ A structured mentoring recipe in which trained local mentors visit educators eve
 
 - [On-site nurse mentoring programme with regular facility visits integrating case sheets as teaching aids](on-site-nurse-mentoring-visits-strategy.md)
 - [Combine in-class demonstrations, weekly grade-level meetings, and monthly individual coaching visits for all teachers](cfc-coaching-delivery-structure.md)
+- [Longitudinal low-frequency, high-intensity direct observation and coaching of outpatient encounters](longitudinal-ambulatory-coaching-strategy.md)
 
 ## Examples
 -

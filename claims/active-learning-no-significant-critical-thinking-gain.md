@@ -52,3 +52,4 @@ Quasi-experimental comparison of 190 pre-service teachers: a lecture-style contr
 - [Physical education students gained significantly more than athletic training students](pe-students-gain-more-than-athletic-training-students.md) — related
 - [Experiment and control groups did not differ significantly on pre-test scores before the critical thinking treatment](pretest-equivalence-nursing-critical-thinking-groups.md) — related
 - [POGIL and traditional-lecture groups showed no significant pretest differences in critical thinking or problem solving skills](pogil-study-pretest-equivalence-cts-pss.md) — related
+- [No statistically significant difference between practice-based and mixed conditions on written vignettes](no-vignette-difference-practice-based-mixed.md) — related

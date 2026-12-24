@@ -13,7 +13,7 @@ generated:
 # Language Focus Instruction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 24 claims (16 for, 6 mixed, 2 against) · 23 studies (13 causal, 4 quant-synthesis, 4 review, 1 qualitative, 1 theoretical), `q1`–`q3` · 5 of 23 report an effect size · 23 claims rest on one study
+> **Evidence** · 25 claims (17 for, 6 mixed, 2 against) · 24 studies (14 causal, 4 quant-synthesis, 4 review, 1 qualitative, 1 theoretical), `q1`–`q3` · 5 of 24 report an effect size · 24 claims rest on one study
 
 ## Description
 
@@ -80,10 +80,11 @@ Typical moves are noticing and analysing model texts, short explicit explanation
 - [Learners in a task-based writing course reported progress](../claims/tbl-writing-learner-reported-progress.md) [+W] on content, organization, vocabulary, fluency and logic. The data are self-reported.
 - [Year 6 pupils given extra small-group Grammar for Writing teaching wrote better than classmates taught only in the whole class (effect size 0.21)](../claims/small-group-outperforms-whole-class-grammar-writing.md) [+W]
 - [Four grammar lessons on past unreal conditionals raised advanced English learners' written test scores above an untaught control group's for ten weeks, whether the last lesson used communication tasks or controlled practice](../claims/form-focused-instruction-explicit-knowledge-conditionals.md) [+W]
-- [A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, but not on comprehension of texts](../claims/alias-greater-response-for-low-initial-vocabulary.md) [~W]
+- [A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, with no reliable difference by initial vocabulary in its small effect on comprehension of texts](../claims/alias-greater-response-for-low-initial-vocabulary.md) [~W]
 - [Ninth graders taught English vocabulary through prefixes, roots and suffixes scored higher on a post-test than matched classmates taught definitions](../claims/smtv-outperforms-dmtv-posttest.md) [+W]
 - [A 20-week academic vocabulary program that included writing gave sixth graders small gains in standardised writing and larger gains in taught words, but no reliable gain in standardised reading comprehension](../claims/alias-vocabulary-improves-written-expression.md) [~W]
 - [Nine skilled EFL writers in Taiwan all reported having learned English conventions such as the thesis statement and topic sentence, and using them when they write](../claims/skilled-writers-rhetoric-conventions-knowledge.md) [+W]
+- [Corpus-based collocation instruction produced significantly higher collocation post-test scores than traditional single-item vocabulary instruction in Iranian EFL learners](../claims/corpus-collocation-instruction-posttest-advantage.md) [+W] — attached 2026-12-24 from Ashouri et al. (2014), which proposed "Corpus-based collocation instruction treatment for EFL learners"; tests this page's relationship.
 
 ## Related Elements
 - [Explicit Teaching](../elements/explicit-teaching.md): the general stance this element applies to language.

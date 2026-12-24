@@ -49,6 +49,6 @@ Review-reported experiment: in the Bransford and Johnson washing-clothes passage
 
 ## Related Claims
 - [Advance organizers aided learning in a 1980 meta-analysis, but activating prior topic knowledge did not improve primary pupils' text comprehension in one experiment](activation-improves-learning.md) — related
-- [Prior-knowledge activation instructions before study had little effect on retention in Experiment 2](prior-knowledge-activation-little-effect-on-retention.md) — reports the opposite
+- [Activating prior knowledge before study does not reliably improve learning: it helped in some conditions and not in others](prior-knowledge-activation-little-effect-on-retention.md) — reports the opposite
 - [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — related
 - [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](advance-organizers-improve-learning.md) — related

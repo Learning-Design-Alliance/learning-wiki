@@ -9,6 +9,7 @@ id: peer-feedback-improves-writing
 aliases: [peer-feedback-improves-writing-outcomes]
 evidence_strength:
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: huisman-et-al-2019
     resource: "https://doi.org/10.1080/02602938.2018.1545896"
@@ -52,7 +53,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r1`–`r2`, 1 quant-synthesis `r?` · `q2`–`q4` · `i3` large
-> **Currency** · newest study 2022 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 Formative peer feedback improves higher-education students' academic writing performance: in one meta-analysis, students who gave and/or received peer feedback improved more than no-feedback controls (g = 0.91, from two studies) and than students who only self-assessed (g = 0.33, from three studies), and did not differ significantly from students given teacher feedback (three studies, an interval crossing zero). The recorded evidence pools giving and receiving, so it does not show that giving feedback by itself strengthens the giver's own writing; that route is a proposed mechanism (see Discussion). The pooled studies were formative peer-feedback interventions with varying levels of guidance and structure, rather than informal comment exchange.
 
@@ -76,7 +77,7 @@ This meta-analysis synthesized 24 quantitative studies of higher-education stude
 
 Erman Aslanoğlu, A. (2022). Examining the effect of peer and self assessment practices on writing skills. *International Journal of Assessment Tools in Education, 9*(Special Issue), 179–196. [https://doi.org/10.21449/ijate.1127815](https://doi.org/10.21449/ijate.1127815)
 
-`q2 · quasi-experiment with three classes` · `i? · no effect size reported` · `n=102 ninth graders in three classes of 34` · `causal · r2`
+`q2 · quasi-experiment with three classes` · `i? · Cohen's f = .30 printed, not coded because it does not fit the article's F value` · `n=102 ninth graders in three classes of 34` · `causal · r2`
 
 A quasi-experiment compared three ninth-grade classes in one state high school in Ankara (102 students, 34 per class) over 7 weeks: peer assessment, self-assessment, or ordinary teaching in which the teacher rated essays with a rubric and gave feedback. Two raters scored writing tasks before and after. The classes were equal at pretest. After the programme the peer-assessment class (mean 19.53) scored higher than the self-assessment class (16.09) and the control class (13.18), F = 20.857, with both comparisons significant (p < .05). There was only one class per condition, and the effect size the article prints for this comparison (Cohen's f = .30) does not fit its own F value, so no effect size is coded.
 
@@ -109,7 +110,7 @@ A quasi-experiment at an Indonesian university compared two classes writing argu
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Huisman et al. 2019](https://doi.org/10.1080/02602938.2018.1545896) | q4 · quant-synthesis · r? | i3 · large effect vs. no-feedback control, g=0.91 | this claim |
+| [Huisman et al. 2019](https://doi.org/10.1080/02602938.2018.1545896) | q4 · quant-synthesis · r? | i3 · large effect vs. no-feedback control, g=0.91 (2 studies) | this claim |
 | [Erman Aslanoğlu 2022](https://doi.org/10.21449/ijate.1127815) | q2 · causal · r2 | i? | this claim |
 | [Legese et al. 2019](https://doi.org/10.18415/ijmmu.v6i3.929) | q2 · causal · r1 | i? | this claim |
 | [Wihastyanang et al. 2020](https://doi.org/10.17718/tojde.728157) | q2 · causal · r1 | i? | this claim |
@@ -118,8 +119,8 @@ A quasi-experiment at an Indonesian university compared two classes writing argu
 | What Works Clearinghouse 2007 | q3 · quant-synthesis · r1 | i2; i? | [Peer response groups increase the number of idea units in English learners' writing but sh](peer-response-groups-writing-idea-units.md) (qualifies) |
 | [Graham and Perin 2007](https://doi.org/10.1037/0022-0663.99.3.445) | q3 · quant-synthesis · r? | i2 · medium effect, weighted mean ES = 0.75 (95% CI 0.54–0.97) | [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) (supports) |
 | [Yarrow and Topping 2001](https://doi.org/10.1348/000709901158514) | q3 · causal · r2 | i? | [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) (supports) |
-| [Wu & Schunn 2023](https://doi.org/10.1037/edu0000768) | q2 · associational · r? | i? | [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
-| [Schunn et al. 2016](https://doi.org/10.1002/jaal.525) | q2 · associational · r2 | i? | [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
+| [Wu & Schunn 2023](https://doi.org/10.1037/edu0000768) | q2 · associational · r? | i? | [In one secondary-school study, peer reviewers' own writing performance predicted how helpf](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
+| [Schunn et al. 2016](https://doi.org/10.1002/jaal.525) | q2 · associational · r2 | i? | [In one secondary-school study, peer reviewers' own writing performance predicted how helpf](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
 | [Li et al. 2022](https://doi.org/10.1145/3543321.3543344) | q2 · causal · r1 | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (qualifies) |
 | [Ashton And Davies 2015](https://doi.org/10.1080/01587919.2015.1081733) | q2 · causal · r? | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (qualifies) |
 <!-- synthesis:end -->

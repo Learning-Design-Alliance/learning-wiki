@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 197 claims (125 show a difference, 33 mixed, 39 no difference) · 122 studies (72 causal, 18 associational, 14 quant-synthesis, 14 review, 2 design, 2 theoretical), `q1`–`q4` · 40 of 122 report an effect size · 191 claims rest on one study
+> **Evidence** · 200 claims (126 show a difference, 35 mixed, 39 no difference) · 124 studies (74 causal, 18 associational, 14 quant-synthesis, 14 review, 2 design, 2 theoretical), `q1`–`q4` · 40 of 124 report an effect size · 194 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -237,6 +237,9 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Second graders in a class given visual-search training had higher adjusted post-test Arabic reading accuracy than children in business-as-usual classes](../claims/visual-search-training-improved-arabic-reading-accuracy.md) [+M] — measured as an outcome of the instruction studied
 - [Visual-search training did not produce a between-group difference in Arabic reading speed, consistent with no speed–accuracy trade-off being observed](../claims/visual-search-training-reading-speed-no-difference.md) [-M] — measured as an outcome of the instruction studied
 - [An eight-week summer program of matched books and parent-guided reading raised oral reading fluency in lower-achieving Grade 3 and 5 children compared with no program](../claims/summer-parent-book-reading-improves-reading-fluency.md) [+W] — measured as an outcome of the instruction studied
+- [Error rates during secondary paired reading were lower than the rate linked to optimal gains in primary school, possibly limiting tutee benefit](../claims/secondary-error-rate-below-optimal-primary-rate.md) [~W] — an instructional effect differs with it
+- [One struggling second grader's oral reading rate rose while Read Like Me tutoring ran alongside school and dipped when tutoring continued alone over summer break](../claims/read-like-me-best-with-schooling.md) [~W] — measured as an outcome of the instruction studied
+- [One struggling second grader's reading prosody rating rose from four to nine over 12 weeks of Read Like Me tutoring](../claims/read-like-me-increased-prosody.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

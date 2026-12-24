@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2026
+recheck_by: 2029
 sources:
   - id: croteau-2026
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/1088"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` On 376 figure-dependent items shown with their figures, o4-mini (57.7%, 95% CI 52.7 to 62.8) and o3 (52.4%, 47.3 to 57.5) solved the most, the third reasoning model, grok-4, solved 40.2%, and the three non-reasoning models solved 34.0% to 42.6%. The gap between the two families (+12.77 percentage points) was not statistically reliable (p=0.197). [→ Croteau 2026](#croteau-2026)

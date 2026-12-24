@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Giving Algebra I teachers supplemental worked-example pairs to compare produced no reliable difference in students' algebra scores after a year, when most used them less than once a week"
-description: "Giving Algebra I teachers supplemental worked-example pairs to compare produced no reliable difference in students' algebra scores after a year, when most used them less than once a week"
+title: "Giving Algebra I teachers supplemental worked-example pairs to compare produced no reliable difference in students' algebra scores after a year in which teachers used them less than once a week on average"
+description: "Giving Algebra I teachers supplemental worked-example pairs to compare produced no reliable difference in students' algebra scores after a year in which teachers used them less than once a week on average"
 id: comparison-curriculum-negligible-impact-algebra-i
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-24
 sources:
   - id: star-2013
     resource: "https://eric.ed.gov/?id=ED564086"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Giving Algebra I teachers supplemental worked-example pairs to compare produced no reliable difference in students' algebra scores after a year, when most used them less than once a week
+# Giving Algebra I teachers supplemental worked-example pairs to compare produced no reliable difference in students' algebra scores after a year in which teachers used them less than once a week on average
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` No reliable difference was detected between students of teachers given the comparison materials and students of business-as-usual teachers, on the researcher-designed Contrasting Cases (CC) test (adjusted difference 1.67 points, SE 2.14, t = 0.78) or the standardized Acuity test (5.19 points, SE 7.36, t = 0.71). [→ Star 2013](#star-2013)

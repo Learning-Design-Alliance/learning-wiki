@@ -29,7 +29,7 @@ grain_size: unit
 # Problem-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 205 claims (100 for, 90 mixed, 15 against) · 150 studies (69 causal, 40 quant-synthesis, 12 review, 8 qualitative, 8 theoretical, 7 associational, 6 design), `q1`–`q4` · 42 of 150 report an effect size · 184 claims rest on one study
+> **Evidence** · 206 claims (100 for, 91 mixed, 15 against) · 151 studies (70 causal, 40 quant-synthesis, 12 review, 8 qualitative, 8 theoretical, 7 associational, 6 design), `q1`–`q4` · 43 of 151 report an effect size · 185 claims rest on one study
 
 ## Description and scope
 
@@ -195,6 +195,7 @@ The twelve claims listed here before that wave were read against the model on 20
 - [Vocational students rate their positive psychological qualities higher after a term phase of well-being-oriented problem-based learning than after traditional teaching](../claims/perma-pbl-vs-traditional-self-rated-positive-psychological-qualities.md) [+W] — attached 2026-12-23 from Yiming Lu et al. (2025), which proposed "Problem-based learning built around the PERMA well-being elements".
 - [Vocational students report higher interest, motivation and learning attitude in Mechanical Drawing after well-being-oriented problem-based learning than after traditional teaching](../claims/perma-pbl-vs-traditional-self-rated-learning-interest-motivation.md) [+W] — attached 2026-12-23 from Yiming Lu et al. (2025), which proposed "Problem-based learning built around the PERMA well-being elements"; tests this page's relationship.
 - [Self-rated course comprehension and professional literacy do not differ significantly between well-being-oriented problem-based learning and traditional teaching at mid-course](../claims/perma-pbl-vs-traditional-course-comprehension-no-difference.md) [~W] — attached 2026-12-23 from Yiming Lu et al. (2025), which proposed "Problem-based learning built around the PERMA well-being elements"; tests this page's relationship.
+- [Novice engineering students rated their mental effort significantly higher with problem-based learning than with example-based learning](../claims/pbl-higher-cognitive-load-than-ebl.md) [~W] — attached 2026-12-24 from Lai Chee Sern et al. (2015), which proposed "Problem-based learning operationalised as five processes from problem identification to solution evaluation".
 
 ## Illustrative design instance and observation record
 
@@ -231,11 +232,11 @@ This pattern is scoped to problem-centred units in which an explicit consolidati
 - [3D-PBL showed the greatest improvement in self-directed learning ability versus lecture-based learning, rated high-quality evidence](../claims/3d-pbl-greatest-self-directed-learning-gains.md) [+W]
 - [AI-powered PBL/CBL shows favourable but heterogeneous effects on clinical reasoning capability that could not be statistically pooled](../claims/ai-pbl-cbl-clinical-reasoning.md) [~W]
 - [AI-powered PBL/CBL significantly improves students' knowledge acquisition compared with PBL/CBL without AI or traditional lectures](../claims/ai-pbl-cbl-improves-knowledge-acquisition.md) [~W]
-- [3D-PBL showed the greatest improvement in communication skills versus lecture-based learning, rated high-quality evidence](../claims/3d-pbl-greatest-communication-skills-gains.md) [+W]
+- [3D-supported problem-based learning improved communication skills more than lectures in two meta-analyses of orthopaedic teaching, with the evidence rated high quality in one and very low in the other](../claims/3d-pbl-greatest-communication-skills-gains.md) [+W]
 - [Evidence for AI-powered PBL/CBL is limited: six RCTs, all with some concerns about risk of bias, and insufficient evidence of long-term effectiveness](../claims/ai-pbl-cbl-evidence-limitations.md) [~W]
 - [Pooled PBL-CBL versus LBL estimates for theoretical and practical scores show high heterogeneity and publication bias but remain robust in sensitivity and trim-and-fill analyses](../claims/pbl-cbl-meta-heterogeneity-publication-bias.md) [~W]
 - [Subgroup results: CBL ranks best for clinical curricula and across educational backgrounds, while PBL ranks best for basic courses, developing countries, and operational skills](../claims/nma-subgroup-cbl-clinical-pbl-basic.md) [~W]
-- [In the RCT, PBL students obtained significantly better final exam grades than LBL students, but the meta-analysis found no significant final-exam difference](../claims/pbl-final-exam-rct-vs-meta-analysis-discrepancy.md) [~W]
+- [In one 2024 article on pharmacy students, the problem-based learning group scored higher on the final exam than the lecture group in its trial, but its meta-analysis found no significant final-exam difference](../claims/pbl-final-exam-rct-vs-meta-analysis-discrepancy.md) [~W]
 - [PBL students reported significantly higher satisfaction and interest in the course than LBL students](../claims/pbl-higher-satisfaction-interest.md) [+W]
 - [PBL-CBL produces significantly higher practical skills scores than LBL in orthopedic education](../claims/pbl-cbl-higher-practical-skills-orthopedics.md) [+W]
 - [More PBL than LBL students report satisfaction with improved thinking ability (RR = 1.42)](../claims/pbl-satisfaction-thinking-ability.md) [+W]

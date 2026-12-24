@@ -46,4 +46,4 @@ Qualitative synthesis of intervention development across the six studies. Two st
 
 ## Related Claims
 - [Simulation interventions showed positive usability and feasibility, with technical preparation needs sometimes causing non-completion](usability-feasibility-technical-issues.md) — related
-- [In two small uncontrolled studies, learners repeated a deaf-patient simulation after feedback, and better performance was noted on later attempts](second-go-feedback-iteration-simulation.md) — related
+- [In two small uncontrolled studies, learners repeated a deaf-patient simulation after feedback, and one of the two noted better communication on later attempts](second-go-feedback-iteration-simulation.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: gómez-argüelles-2019
     resource: "https://doi.org/10.15446/profile.v21n1.69508"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q1`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Most participants reported not interrupting students and correcting later, mostly at the end of class, driven by discomfort and beliefs about intimidation; only one of six used immediate OCF. [→ Gómez Argüelles 2019](#gomez-arguelles-2019)
@@ -45,7 +46,7 @@ In the timing analysis of the six-teacher interview study, "The overall triodes 
 
 ## Related Claims
 
-- [Learners who could decide after a trial whether to receive knowledge of results (Self-After, Self-Both) were more accurate on a 24-h motor retention test than learners who decided before the trial (Self-Before) and than their yoked counterparts.](self-controlled-kr-decided-after-trial-improves-motor-retention.md) — the general claim this finding bears on, with the studies behind it
+- [In one small experiment, learners who could decide after a trial whether to receive knowledge of results were more accurate a day later than learners who decided before it and than yoked partners; later comparisons with yoked partners gave mixed results](self-controlled-kr-decided-after-trial-improves-motor-retention.md) — the general claim this finding bears on, with the studies behind it
 - [A 2010 teacher guide reports, citing Postovsky (1974, 1975), that delaying oral production and emphasising aural comprehension early in EFL instruction gives better results than intensive oral practice](listening-first-outperforms-intensive-oral-practice.md) — related
 - [Teachers' attitudes towards oral corrective feedback are guided mainly by considerations of students' feelings, which override cognitive and other components](student-feelings-guide-ocf-attitudes.md) — related
 - [The teacher was the principal provider of oral corrective feedback, with peer and self-correction rarely proactively promoted](teacher-is-principal-ocf-provider.md) — related

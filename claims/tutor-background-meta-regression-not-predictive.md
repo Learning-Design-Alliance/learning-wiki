@@ -10,6 +10,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: walker-2023
     resource: "https://doi.org/10.14434/ijpbl.v17i2.35844"
@@ -52,7 +53,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`, 1 quant-synthesis `r2`, 1 associational `r2` · `q1`–`q3`
-> **Currency** · newest study 2023 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 <!-- deprecated title (2026-10-05, covered only one of the two findings after the fold): In a dummy-coded meta-regression of PBL tutor background, no tutor expertise category significantly predicts student learning -->
 
 ## Subclaims
@@ -84,9 +85,9 @@ The same article also compares tutor-background subgroups with a z test (carried
 
 Peets, A. D., Cooke, L., Wright, B., Coderre, S., & McLaughlin, K. (2010). A prospective randomized trial of content expertise versus process expertise in small group teaching. *BMC Medical Education, 10*(1), 70. [https://doi.org/10.1186/1472-6920-10-70](https://doi.org/10.1186/1472-6920-10-70)
 
-`q3 · randomised trial of 11 groups` · `i? · no effect size reported` · `n=151 first-year medical students` · `causal · r2`
+`q3 · randomised trial of 11 groups` · `i? · no effect size reported for subject expertise` · `n=151 first-year medical students` · `causal · r2`
 
-Eleven small groups of first-year medical students in Calgary were randomly assigned for one course to tutors who were specialists in the subject, tutors who were trained teachers but not specialists, or a mix. All tutors were physicians and used the same case material, in structured case-based groups that were not a full PBL curriculum. Average end-of-course exam scores were 76.1%, 79.5% and 78.2% (p = .11), and content expertise did not predict scores (regression coefficient -2.6, 95% CI -5.6 to 0.4, p = .09). Teaching expertise did (2.7 points, p < .05). This study may be among those pooled by a synthesis already on this page; that could not be checked, so it is not counted as separate confirmation.
+Eleven small groups of first-year medical students in Calgary were randomly assigned for one course to tutors who were specialists in the subject, tutors who were trained teachers but not specialists, or a mix. All tutors were physicians and used the same case material, in structured case-based groups that were not a full PBL curriculum. Average end-of-course exam scores were 76.1%, 79.5% and 78.2% (p = .11), and content expertise did not predict scores (regression coefficient -2.6, 95% CI -5.6 to 0.4, p = .09). Teaching expertise did (2.7 points, p < .05; Cohen's d = .40). This study may be among those pooled by a synthesis already on this page; that could not be checked, so it is not counted as separate confirmation.
 
 > "By linear regression we found no effect of content expertise on performance (regression coefficient -2.6 [-5.6, 0.4], p = .09)."
 
@@ -94,7 +95,7 @@ Eleven small groups of first-year medical students in Calgary were randomly assi
 
 De Rijdt, C., van der Rijt, J., Dochy, F., & van der Vleuten, C. (2011). Rigorously selected and well trained senior student tutors in problem based learning: student perceptions and study achievements. *Instructional Science, 40*(2), 397-411. [https://doi.org/10.1007/s11251-011-9173-6](https://doi.org/10.1007/s11251-011-9173-6)
 
-`q1 · comparison with random assignment to tutor type` · `i? · no effect size reported` · `n=first-year students in four courses over two years (56 to 124 per course)` · `causal · r2`
+`q1 · comparison with random assignment to tutor type` · `i? · no overall effect size; d = 0.00 to 0.49 across eight comparisons` · `n=first-year students in four courses over two years (56 to 124 per course)` · `causal · r2`
 
 First-year students in a problem-based curriculum were randomly assigned to groups led by staff or by selected and trained senior student tutors, in four courses over two years. Exam grades did not differ significantly in any of the eight comparisons (p from 0.09 to 0.85; Cohen's d from 0.00 to 0.49). This is the contrast the re-analysis uses, since it counts peers as novices and more advanced tutors as experts. The student tutors had been chosen for high grades and trained for 36 hours, so the result may not hold for untrained peers. This study may be among those pooled by a synthesis already on this page; that could not be checked, so it is not counted as separate confirmation.
 
@@ -121,8 +122,8 @@ At a polytechnic in Singapore, 223 second-year students rated how far their immu
 | [Peets et al. 2010](https://doi.org/10.1186/1472-6920-10-70) | q3 · causal · r2 | i? | this claim |
 | [De Rijdt et al. 2011](https://doi.org/10.1007/s11251-011-9173-6) | q1 · causal · r2 | i? | this claim |
 | [Chng et al. 2011](https://doi.org/10.1007/s10459-011-9282-7) | q2 · associational · r2 | i? | this claim |
-| [Wu & Schunn 2023](https://doi.org/10.1037/edu0000768) | q2 · associational · r? | i? | [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
-| [Schunn et al. 2016](https://doi.org/10.1002/jaal.525) | q2 · associational · r2 | i? | [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
+| [Wu & Schunn 2023](https://doi.org/10.1037/edu0000768) | q2 · associational · r? | i? | [In one secondary-school study, peer reviewers' own writing performance predicted how helpf](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
+| [Schunn et al. 2016](https://doi.org/10.1002/jaal.525) | q2 · associational · r2 | i? | [In one secondary-school study, peer reviewers' own writing performance predicted how helpf](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
 | Gordon 2018 | q2 · associational · r2 | i? | [CPS mentor teachers were more qualified than other teachers, but their qualifications were](cps-mentor-teachers-more-qualified-qualifications-unrelated-to-outcomes.md) (supports) |
 <!-- synthesis:end -->
 

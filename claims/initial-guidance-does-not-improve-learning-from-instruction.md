@@ -50,7 +50,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (4 entries) · 2 causal `r2`, 1 theoretical `r3` · `q3` · `i1`–`i3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In Kapur (2011), guided problem-solving students achieved problem-solving success, yet productive failure students outperformed both guided-generation and direct instruction conditions on posttest measures. [→ Manu Kapur 2016](#manu-kapur-2016)

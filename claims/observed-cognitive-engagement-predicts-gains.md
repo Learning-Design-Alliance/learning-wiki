@@ -71,3 +71,4 @@ Problems in the article itself, found on checking this page against it: The corr
 - [Zambian first graders outscored controls in spelling when they played GraphoGame and their teachers were also trained intensively with it](graphogame-teacher-plus-student-exposure-greatest.md) — related
 - [Teacher ratings of academic competence moderate spelling growth in the intervention group only](teacher-academic-competence-moderates-spelling-response.md) — related
 - [In the GraphoLearn group, in-game progress showed medium-to-large positive correlations with reading subskills](grapholearn-progress-correlates-reading-subskills.md) — related
+- [GraphoLearn studies with high adult interaction showed an average positive effect (g = 0.48), according to a 2019 meta-analysis cited by Patel et al.](adult-interaction-supports-gl-transfer.md) — related

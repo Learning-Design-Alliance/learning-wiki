@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performance Calibration Activity (APCA) had the lowest self-assessment error and overconfidence, but the group given APCA plus a feedback-literacy script did no better than ordinary AI use"
-description: "In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performance Calibration Activity (APCA) had the lowest self-assessment error and overconfidence, but the group given APCA plus a feedback-literacy script did no better than ordinary AI use"
+title: "In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performance Calibration Activity (APCA) had the lowest average self-assessment error and overconfidence rate, while the raw figures for the group given APCA plus a feedback-literacy script were slightly higher than those for ordinary AI use, with no test of these differences printed"
+description: "In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performance Calibration Activity (APCA) had the lowest average self-assessment error and overconfidence rate, while the raw figures for the group given APCA plus a feedback-literacy script were slightly higher than those for ordinary AI use, with no test of these differences printed"
 id: apca-improves-self-assessment-accuracy-overconfidence
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: dai-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1829268"
@@ -28,11 +29,11 @@ sources:
     rigour: 2
 ---
 
-# In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performance Calibration Activity (APCA) had the lowest self-assessment error and overconfidence, but the group given APCA plus a feedback-literacy script did no better than ordinary AI use
+# In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performance Calibration Activity (APCA) had the lowest average self-assessment error and overconfidence rate, while the raw figures for the group given APCA plus a feedback-literacy script were slightly higher than those for ordinary AI use, with no test of these differences printed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 <!-- title before 2026-10-15: APCA improved self-assessment accuracy and reduced overconfidence, and the combined intervention did not outperform APCA alone on calibration -->
 
@@ -48,7 +49,7 @@ Dai (2026). Rethinking AI-assisted writing instruction: feedback literacy script
 
 `q3 · i?` · `causal · r2`
 
-Descriptive trends in self-assessment error in the 2×2 experiment. The APCA group started with lower raw error, so the author planned baseline-adjusted models, but the article prints no adjusted estimate, test or effect size for this contrast.
+Descriptive trends in self-assessment error in the 2×2 experiment. The APCA group started with lower raw error, so the author reports analysing accuracy with models adjusted for that baseline, but the article prints no adjusted estimate, test or effect size for this contrast.
 
 > "In particular, the APCA group showed the lowest error at both T1 and T3, whereas the combined group did not consistently outperform the APCA-only group."
 

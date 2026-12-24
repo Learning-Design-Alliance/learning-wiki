@@ -69,3 +69,4 @@ The review attributes to Kizilcec et al. (2015) a comparison of constant versus 
 - [A conceptual framework paper reports, citing a meta-analysis (Roesler et al., 2021), that anthropomorphism benefits human-robot interaction with effects varying across task contexts and design implementations](anthropomorphism-benefits-vary-by-context.md) — related
 - [Lack of instructor embodiment in tutorials may limit effectiveness for DHH students](dhh-embodiment-limits-effectiveness.md) — related
 - [The majority of students prefer instructor-only videos over instructor–tutee videos](students-prefer-instructor-only-videos.md) — related
+- [Whether to include a presenter's face in instructional video shows no reliable pattern of effect](presenters-face-no-reliable-pattern.md) — related

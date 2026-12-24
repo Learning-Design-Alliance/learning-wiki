@@ -42,7 +42,7 @@ Because students showed partial self-awareness of their overreliance (r = 0.355)
 - [Students' post-task self-assessment partially reflects their measured overreliance behavior](../claims/overreliance-self-assessment-partial-awareness.md) [+M]
 - [Better awareness calibration co-occurs with lower incorrect-advice acceptance and lower attribution bias, interpreted associationally only](../claims/calibration-negatively-associated-overreliance.md) [+M]
 - [Reflection improves correspondence between perceived and behavioral reliance on ChatGPT](../claims/reflection-improves-awareness-calibration.md) [+M]
-- [A brief metacognitive reflection prompt reduces acceptance of incorrect AI advice compared with open ChatGPT support alone](../claims/reflection-reduces-incorrect-ai-advice-acceptance.md) [+M]
+- [In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect AI advice compared with open ChatGPT support alone](../claims/reflection-reduces-incorrect-ai-advice-acceptance.md) [+M]
 - [Reflection produced selective rather than blanket rejection of AI: alignment with correct advice stayed high while alignment with incorrect advice dropped](../claims/reflection-selective-not-blanket-ai-rejection.md) [+M]
 - [Open ChatGPT support increases college students' final decision confidence relative to independent decision-making, and reflection attenuates the boost](../claims/chatgpt-support-increases-final-confidence.md) [+M]
 

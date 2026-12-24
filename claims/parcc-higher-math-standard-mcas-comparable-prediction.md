@@ -60,3 +60,4 @@ The brief's headline summary of the study states that MCAS scores "predict colle
 - [The study is the first to examine whether PARCC assessments identify students who are ready for college](first-study-parcc-college-readiness-goal.md) — related
 - [PARCC and MCAS scores show similar validity for predicting college grades](parcc-mcas-similar-college-grade-validity.md) — related
 - [School Redesign Grants in Massachusetts showed positive, statistically significant effects on math and English language arts achievement](school-redesign-grants-significant-achievement-effects.md) — related
+- [Once proficiency cut scores are accounted for, similarity of state standards to CCSS is statistically significantly and positively related to state 8th-grade mathematics achievement](standards-similarity-naep-achievement-relationship.md) — related

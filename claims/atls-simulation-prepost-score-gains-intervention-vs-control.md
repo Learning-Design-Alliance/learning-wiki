@@ -66,3 +66,4 @@ Descriptive results from the quasi-experimental study (intervention n = 31, cont
 - [In Phase 3 of the FireGuard program, contextual VR training achieved larger post-test learning gains than non-contextual VR training on the same hardware and facts](contextual-vr-larger-gains-noncontextual-fireguard.md) — a narrower finding that bears on this claim
 - [Descriptive knowledge gains of 42% in the Merrill group versus 25% in the control group at post-test](merrill-group-42-percent-versus-control-25-percent-gain.md) — related
 - [Self-rated careful decision-making rose over time overall, with no significant difference in gain between table tennis and control students](table-tennis-decision-making-time-effect-no-interaction.md) — related
+- [Both groups improved significantly from pre-test to post-test, with larger gains in the experimental group](both-groups-prepost-gains-fractions.md) — related

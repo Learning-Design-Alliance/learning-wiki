@@ -56,6 +56,7 @@ Based on the tension between system efficiency and regulatory engagement, the ar
 - [Calibrate AI writing support by providing contextual feedback, dialogic scaffolding, and initiative matched to learner needs and task complexity](calibrate-agent-initiative-to-learner-needs.md)
 - [Seven-question scaffold with AI problem solving, game-based learning, and systems thinking to support proactive decision making](seven-question-scaffold-proactive-decision-pedagogies.md)
 - [Design educational GenAI to scaffold rather than replace shared regulation during collaboration](genai-scaffold-not-replace-shared-regulation.md)
+- [Study human-AI interaction, including attitudes and contextual factors, alongside any AI-based educational innovation](human-ai-interaction-research-strategy.md)
 
 ## Examples
 -

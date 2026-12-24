@@ -73,3 +73,4 @@ Same sentence-memory study: the linguistic-knowledge measure, completion rate, w
 - [Working-memory capacity correlates positively with accuracy on all four sentence-production conditions](wm-positively-correlated-all-production-conditions.md) — related
 - [After controlling for age, WM correlates significantly only with the most demanding condition (priming task, noncanonical word order)](wm-partial-correlation-only-priming-noncanonical.md) — related
 - [WM capacity is significantly and negatively correlated with age in Korean adults](wm-negatively-correlated-with-age.md) — reports the opposite
+- [Refreshing rate appears to be a major basis of age differences in working memory, but children aged 6 and below lose information as a function of time rather than cognitive load](refreshing-rate-age-differences.md) — related

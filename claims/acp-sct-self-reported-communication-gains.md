@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: chen-jui-o-chang-shu-chen-lin-chiu-chu-2021
     resource: "https://doi.org/10.1371/journal.pone.0254982"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In open-ended responses, the twelve participating nurses described better communication skills, moving from avoidance toward welcoming end-of-life topics. [→ Chen Jui-O; Chang Shu-Chen; Lin Chiu-Chu 2021](#chen-jui-o-chang-shu-chen-lin-chiu-chu-2021)

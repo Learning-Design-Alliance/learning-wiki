@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2015
+recheck_by: 2018
 sources:
   - id: wise-2015
     resource: "https://www.nwea.org/research/publication/modeling-student-test-taking-motivation-in-the-context-of-an-adaptive-achievement-test-paper/"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` The more a student rapid-guessed, the more scores that excluded rapid guesses differed from traditional maximum-likelihood (MLE) scores, by as much as six logits when only about 20% of responses were effortful. Median person fit fell sharply under traditional scoring as guessing rose, but only gradually when rapid guesses were excluded; the two were equivalent for students who hardly guessed. [→ Wise 2015](#wise-2015)

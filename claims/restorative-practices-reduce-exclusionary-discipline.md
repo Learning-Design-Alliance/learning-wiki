@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: hernández-2022
     resource: "https://doi.org/10.54300/165.102"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r1` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Accumulating evidence indicates restorative practices, with robust supports for adults, reduce exclusionary discipline, yielding fewer and less racially disparate suspensions and expulsions and improving school climate, relationships, and achievement. [→ Hernández 2022](#hernandez-2022)
@@ -63,15 +64,14 @@ A district-level example described in the report's restorative practices section
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do restorative practices narrow racial and ethnic gaps in discipline and achievement?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **5 distinct studies** (4 review, 1 associational), `q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do restorative practices narrow racial and ethnic gaps in discipline and achievement?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (3 review, 1 associational), `q1`–`q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Hernández 2022](https://doi.org/10.54300/165.102) | q2 · review · r1 | i? | this claim |
 | [Darling-Hammond 2023](https://doi.org/10.54300/169.703) | q2 · associational · r2 | i? | [Academic benefits of restorative practice exposure are stronger for Black and Latino/a stu](restorative-practice-benefits-stronger-black-latino-students.md) (supports); [Access to restorative practices is inequitable: schools with more Black and economically d](inequitable-access-restorative-practices.md) (qualifies) |
-| Cardichon 2019 | q2 · review · r1 | i? | Denver Public Schools' restorative justice reforms coincided with falling suspension rates (supports) |
 | Fronius 2016 | q2 · review · r3 | i? | [Frequent RJ use by teachers shows preliminary indications of reducing the racial disciplin](rj-reduces-racial-discipline-gap-preliminary.md) (qualifies) |
-| Fronius 2019 | q2 · review · r3 | i? | [Teachers who implemented restorative justice frequently had better student relationships a](frequent-rj-use-relationships-referrals-racial-gap.md) (qualifies); [After school-wide positive and restorative discipline training, Black-White and LGBTQ-stra](swprd-converged-bullying-perceptions.md) (supports) |
+| Fronius 2019 | q1 / q2 · review · r3 | i? | [Teachers who implemented restorative justice frequently had better student relationships a](frequent-rj-use-relationships-referrals-racial-gap.md) (qualifies); [After school-wide positive and restorative discipline training, Black-White and LGBTQ-stra](swprd-converged-bullying-perceptions.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

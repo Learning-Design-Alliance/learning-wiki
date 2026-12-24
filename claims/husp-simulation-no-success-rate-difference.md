@@ -45,7 +45,7 @@ Randomized controlled trial of 34 fourth- to sixth-year medical students randomi
 
 
 ## Related Claims
-- [Medical students trained on the HUSP ultrasound simulator did not differ significantly from traditionally taught students in success at locating nerves](husp-kirkpatrick-level-2.md) — related
+- [Medical students trained on the HUSP ultrasound simulator did not differ significantly from traditionally taught students in success at locating nerves on most approaches](husp-kirkpatrick-level-2.md) — related
 - [Procedure times were similar between simulation and traditional groups across most nerve block approaches](procedure-times-similar-most-approaches.md) — related
 - [Simulation-based online ultrasound training produces theoretical and practical outcomes comparable to traditional on-site instruction in physiotherapy students](simulation-online-ultrasound-training-comparable-outcomes.md) — related
 - [Pork belly simulation training yields higher independent TAP block success rate than traditional training](pork-belly-sim-higher-independent-tap-success.md) — reports the opposite

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: wu-lingyi-2026
     resource: "https://doi.org/10.3389/fpubh.2026.1922688"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The VR and instructor-led groups differed in instructional structure and feedback source in addition to modality, so the comparison cannot isolate the effect of VR technology itself. [→ Wu Lingyi 2026](#wu-lingyi-2026)

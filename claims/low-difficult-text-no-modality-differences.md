@@ -9,6 +9,7 @@ generated:
   at: 2026-10-22
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: jacob-2019
     resource: "https://doi.org/10.1016/j.learninstruc.2020.101344"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On text-based questions there was no significant main effect of learning activity (p = .459, η²p = .007) and no interaction with text difficulty, F(2, 111) = 0.58, p = .563, η²p = .003; on inference-based questions, oral explaining beat written explaining only for the difficult text. [→ Jacob 2019](#jacob-2019)

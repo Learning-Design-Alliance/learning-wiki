@@ -9,6 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-24
 sources:
   - id: rapanta-2013
     resource: "https://doi.org/10.1007/s11423-013-9306-5"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The two most frequent design object patterns were the cyclic Solution-Problem-Solution and Method-Problem-Method, while the linear Problem-Solution-Method pattern was the least frequent of the five most common. [→ Rapanta 2013](#rapanta-2013)

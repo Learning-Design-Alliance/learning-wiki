@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 review `r2` · `q2`–`q3` · `i0` negligible
-> **Currency** · newest study 2025 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Meta-analyses found medium to large learning benefits for ITS providing feedback and targeted hints compared to self-reliant learning without support, and small to medium gains compared to non-adaptive or less adaptive computer-assisted learning. [→ Bauer 2025](#bauer-2025)

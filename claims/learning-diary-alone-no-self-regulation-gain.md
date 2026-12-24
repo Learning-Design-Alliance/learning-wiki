@@ -44,7 +44,7 @@ Quasi-experimental comparison across four university courses with pre–post mea
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does keeping a learning diary by itself improve learners' self-regulation, or only when it comes with self-regulation training or prompts?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **7 distinct studies** (6 causal, 1 review), `q2`–`q3`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does keeping a learning diary by itself improve learners' self-regulation, or only when it comes with self-regulation training or prompts?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **7 distinct studies** (6 causal, 1 review), `q1`–`q3`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -54,7 +54,7 @@ Quasi-experimental comparison across four university courses with pre–post mea
 | [Nückles 2020](https://doi.org/10.1007/s10648-020-09541-1) | q2 / q3 · review · r2 | i?; i2 | [Without instructional support, learners show low cognitive strategy use and almost absent ](unsupported-journal-writing-low-strategy-use.md) (supports); [Instructionally supported (prompted) journal writing outperforms unsupported journal writi](prompted-journal-writing-medium-large-effect.md) (qualifies) |
 | [Athavale et al. 2026](https://doi.org/10.1007/s11409-026-09500-1) | q2 · causal · r2 | i2 · medium effect on self-reported metacognitive awareness, d = 0.50; learning outcomes not significant | [Web-based SRL training combined with a learning diary (Group TD) produced statistically si](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) (qualifies) |
 | [Broadbent 2020](https://doi.org/10.1007/s11423-020-09781-6) | q3 · causal · r2 | i? | [In a randomised control study, university students in the combined condition (online SRL t](combined-srl-training-with-app-diaries-improved-more.md) (qualifies) |
-| [Sven Scheu 2026](https://doi.org/10.1186/s41239-026-00589-7) | q3 · causal · r2 | i? | [Students who used a chatbot-based journaling app for three weeks reported more use of cognitive and metacognitive learning strategies 12 weeks later than before, with no comparison group that did not journal](journaling-system-improves-srl-all-groups.md) (counts against) |
+| [Sven Scheu 2026](https://doi.org/10.1186/s41239-026-00589-7) | q1 · causal · r2 | i? | [Students who used a chatbot-based journaling app for three weeks reported more use of cogn](journaling-system-improves-srl-all-groups.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -47,3 +47,5 @@ The review reports evidence on attentional refreshing in development: "Children 
 ## Related Claims
 - [Cognitive load in concurrent storage-processing tasks has a negative linear effect on memory span](cognitive-load-negative-linear-span-effect.md) — related
 - [A shared attentional resource for storage and processing is the best supported resource theory of WM capacity but faces empirical challenges](shared-resource-storage-processing-wm.md) — a broader claim this one bears on
+- [Across multiple studies, adults' working memory storage estimates exceed children's while processing-efficiency measures do not differ](capacity-exceeds-children-efficiency-equal.md) — related
+- [Refreshing rate appears to be a major basis of age differences in working memory, but children aged 6 and below lose information as a function of time rather than cognitive load](refreshing-rate-age-differences.md) — possibly the same claim (merge candidate)

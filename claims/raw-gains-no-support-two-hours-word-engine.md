@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2013
 sources:
   - id: mclean-2013
-    resource: "https://eric.ed.gov/?id=EJ1108008"
-    title: "McLean, S., Hogg, N., & Rush, T. W. (2013). Vocabulary learning through an online computerized flashcard site. The JALT CALL Journal, 9(1), 79-98. https://eric.ed.gov/?id=EJ1108008"
+    resource: "https://doi.org/10.29140/jaltcall.v9n1.j149"
+    title: "McLean, S., Hogg, N., & Rush, T. W. (2013). Vocabulary learning through an online computerized flashcard site. The JALT CALL Journal, 9(1), 79-98. https://eric.ed.gov/?id=EJ1108008. [doi:10.29140/jaltcall.v9n1.j149](https://doi.org/10.29140/jaltcall.v9n1.j149)"
     author: "McLean, S., Hogg, N., & Rush, T. W."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### McLean 2013
 
-McLean, S., Hogg, N., & Rush, T. W. (2013). Vocabulary learning through an online computerized flashcard site. The JALT CALL Journal, 9(1), 79-98. https://eric.ed.gov/?id=EJ1108008
+McLean, S., Hogg, N., & Rush, T. W. (2013). Vocabulary learning through an online computerized flashcard site. The JALT CALL Journal, 9(1), 79-98. https://eric.ed.gov/?id=EJ1108008. [doi:10.29140/jaltcall.v9n1.j149](https://doi.org/10.29140/jaltcall.v9n1.j149)
 
 `q2 · i?` · `causal · r1`
 

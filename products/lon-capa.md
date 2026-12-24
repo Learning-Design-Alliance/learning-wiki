@@ -23,7 +23,7 @@ LON-CAPA is an open-source course management and online assessment platform deve
 - **LON-CAPA open-source course management system used to deliver and track flip-JiTT warm-ups**: LON-CAPA (http://www.lon-capa.org) is an open-source course management platform with substantial physics content that the authors used to deliver warm-up questions and monitor what students did before class. It hosted the 4-6 question warm-ups, logged attempts, and allowed instructors to track participation, which yielded the reported 83.1% participation rate. The authors note the structure can be used on any course management system. (Nathaniel Lasry et al. (2012))
 
 ### Claims
-- [Students in a college electricity and magnetism course completed 83% of graded online warm-up assignments set before class](../claims/flip-jitt-83-percent-participation.md) [+W]
+- [Students in a college electricity and magnetism course took part in 83% of the graded online warm-up assignments set before class](../claims/flip-jitt-83-percent-participation.md) [+W]
 
 ## Related Products and Programmes
 -

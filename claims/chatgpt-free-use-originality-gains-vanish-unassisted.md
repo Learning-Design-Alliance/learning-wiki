@@ -71,10 +71,10 @@ The paper reports this secondhand, citing Wong and Qiu (2026): university studen
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Wong 2026](https://doi.org/10.1007/s10648-026-10118-7) | q3 · causal · r3 | i0 · negligible difference on the unassisted task, d = 0.04 (the assisted-task d = 0.79 is not what this code reads); i2 · medium effect, d = 0.52 and 0.48 | this claim; [The regulated 'think first, ChatGPT later' group outperformed both other groups in indepen](regulated-ai-outperforms-independent-originality.md) (qualifies) |
+| [Wong 2026](https://doi.org/10.1007/s10648-026-10118-7) | q3 · causal · r3 | i0 · negligible difference on the unassisted task, d = 0.04 (the assisted-task d = 0.79 is not what this code reads); i2 · medium effect, d = 0.52 and 0.48 | this claim; [In one experiment, a regulated 'think first, ChatGPT later' group outperformed both a huma](regulated-ai-outperforms-independent-originality.md) (qualifies) |
 | [Halani 2026](https://doi.org/10.35542/osf.io/t4cd2_v1) | q2 · theoretical · r2 | i? | this claim |
-| [Kumar et al. 2025](https://doi.org/10.1145/3706598.3714198) | q4 · causal · r3 | i? | [The regulated 'think first, ChatGPT later' group outperformed both other groups in indepen](regulated-ai-outperforms-independent-originality.md) (qualifies) |
-| [Qin et al. 2025](https://doi.org/10.1145/3706598.3713146) | q3 · causal · r2 | i2 · medium effect, d = 0.747, for overlap with AI ideas | [The regulated 'think first, ChatGPT later' group outperformed both other groups in indepen](regulated-ai-outperforms-independent-originality.md) (qualifies) |
+| [Kumar et al. 2025](https://doi.org/10.1145/3706598.3714198) | q4 · causal · r3 | i? | [In one experiment, a regulated 'think first, ChatGPT later' group outperformed both a huma](regulated-ai-outperforms-independent-originality.md) (qualifies) |
+| [Qin et al. 2025](https://doi.org/10.1145/3706598.3713146) | q3 · causal · r2 | i2 · medium effect, d = 0.747, for overlap with AI ideas | [In one experiment, a regulated 'think first, ChatGPT later' group outperformed both a huma](regulated-ai-outperforms-independent-originality.md) (qualifies) |
 | [Gres 2026](https://doi.org/10.31943/wej.v10i2.572) | q3 · review · r2 | i? | [Overreliance on AWE may lower learners' critical thinking and creativity](awe-overreliance-lowers-critical-thinking-creativity.md) (supports) |
 | [Mahbub Ul Alam 2026](https://doi.org/10.48550/arxiv.2609.13155) | q2 · design · r1 | i? | [LLM access boosts individual story creativity while significantly homogenising output acro](llm-access-homogenises-creative-output.md) (qualifies) |
 | [Niu T 2026](https://doi.org/10.3389/fpsyg.2026.1880052) | q2 · review · r3 | i? | [Primary studies report possible benefits of GenAI for children's divergent thinking, narra](genai-possible-benefits-children-creative-thinking.md) (qualifies) |
@@ -92,7 +92,7 @@ The paper reports this secondhand, citing Wong and Qiu (2026): university studen
 
 - [AI severs the correlation between artefact quality and cognitive engagement, breaking the artefact-as-proxy for learning](ai-breaks-artefact-as-proxy.md) — the general claim this finding bears on, with the studies behind it
 
-- [The regulated 'think first, ChatGPT later' group outperformed both other groups in independent originality on the unassisted task despite no assisted-task advantage](regulated-ai-outperforms-independent-originality.md) — related
+- [In one experiment, a regulated 'think first, ChatGPT later' group outperformed both a human-only and a general-AI group in independent originality on the unassisted task, despite no assisted-task advantage over the human-only group](regulated-ai-outperforms-independent-originality.md) — related
 - [Asking ChatGPT to improve one's own initial ideas mediated the regulated-AI group's advantage over the general-AI group in independent originality](collaborative-prompts-mediate-independent-originality.md) — related
 - [The regulated-AI group sustained originality across tasks while both other groups declined from the easier to the more complex task](regulated-ai-sustains-originality-across-tasks.md) — related
 - [Unguarded answer-giving AI harmed unaided exam performance while a guarded version of the same model erased the harm (Bastani et al., 2025, as reported)](gpt4-access-harms-learning-after-withdrawal.md) — related

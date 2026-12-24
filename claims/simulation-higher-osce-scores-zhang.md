@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: mcinerney-niall-2022
     resource: "https://www.egms.de/en/journals/zma/2022-39/zma001572.shtml"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across two year groups, the mean score for 16 OSCE stations was significantly better for students who had undergone simulation training than for the didactic lecture group. [→ McInerney Niall 2022](#mcinerney-niall-2022)
@@ -47,7 +47,7 @@ Narrative review attributing this to Zhang et al.'s study in which students were
 
 ## Related Claims
 - [Scenario simulation combined with case teaching improved doctor-patient communication skills more than traditional lecture-based training](scenario-simulation-improves-doctor-patient-communication.md) — related
-- [Multi-agent AI standardized patient training improved final OSCE-aligned examination scores compared with a structured non-LLM control condition](ma-scaffolding-improves-osce-exam-score.md) — related
+- [In one randomised trial, multi-agent AI standardized patient training gave higher final OSCE-aligned examination scores than a structured non-LLM control condition](ma-scaffolding-improves-osce-exam-score.md) — related
 - [Candidates receiving additional musculoskeletal training (lectures, workshops, video, spaced education, or SCIM) scored higher or similar on OSCEs compared with controls](additional-msk-training-osce-higher-or-similar.md) — related
 - [Students achieved high and consistent OSCE handover performance across antenatal and postpartum stations after the intervention](isbar-osce-high-consistent-performance.md) — related
 - [Simulation-trained students had higher mean scores on all four OSCE stations than clinically trained students at another university, significantly so on three of the four](sbt-higher-mean-scores-all-osce-stations.md) — a narrower finding that bears on this claim

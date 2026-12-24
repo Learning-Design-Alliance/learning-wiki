@@ -64,7 +64,7 @@ A systematic review of 47 studies on the self-talk–performance relationship, i
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does teaching learners short self-talk cues improve their performance on a task, and does it carry from motor tasks to academic work?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **6 distinct studies** (4 quant-synthesis, 1 review, 1 causal), `q3`, 4 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does teaching learners short self-talk cues improve their performance on a task, and does it carry from motor tasks to academic work?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **6 distinct studies** (4 quant-synthesis, 1 review, 1 causal), `q3`, 5 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -73,7 +73,7 @@ A systematic review of 47 studies on the self-talk–performance relationship, i
 | [Graham & Perin 2007](https://doi.org/10.1037/0022-0663.99.3.445) | q3 · quant-synthesis · r? | i3 · large effect, weighted mean d=0.82 (95% CI 0.69–0.95) | [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (qualifies) |
 | [MacArthur et al. 2022](https://doi.org/10.1037/edu0000705) | q3 · causal · r3 | i3 · large effect on the course essay, Glass's Δ = 1.18; medium on a standardised writing test, 0.67 | [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (qualifies) |
 | [Kim et al. 2021](https://doi.org/10.1016/j.edurev.2021.100408) | q3 · quant-synthesis · r3 | i3 · large effect on writing quality, ES = 1.04 | [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (qualifies) |
-| Slavin et al. 2019 | q3 · quant-synthesis · r1 | i? | [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (qualifies) |
+| Slavin et al. 2019 | q3 · quant-synthesis · r1 | i1 · small weighted mean effect across the trials, +0.22 (p = .06) | [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

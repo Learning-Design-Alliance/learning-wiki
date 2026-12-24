@@ -80,3 +80,4 @@ Subgroup analysis by subject area (Table 4): mathematics (4 effect quantities, E
 - [Most reviewed immersive learning experiences used VR (57.1%), with AR next (33.3%) and MR rare (4.8%), concentrated in STEM fields](ile-review-vr-dominant-stem.md) — related
 - [A 2024 meta-analysis reported by this article found a significant moderate positive effect of VR on practical skills in science and engineering education (g = 0.477)](ivr-practical-skills-g0477-high-heterogeneity.md) — related
 - [Internship effectiveness varies across disciplines and internship durations](internship-effectiveness-varies-disciplines-durations.md) — a broader claim this one bears on
+- [Course subject matter significantly moderates the effect of active instruction in humanities and social sciences](subject-matter-moderates-active-learning-hss.md) — related

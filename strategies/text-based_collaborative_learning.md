@@ -67,6 +67,7 @@ Collaboration around text works because it forces learners to articulate, defend
 - [Reciprocal Teaching](../elements/reciprocal-teaching.md) — a highly structured role-rotation protocol for text discussion
 - [Use dialogue and shared interpretation discussion to develop reading and writing competences and metalinguistic consciousness](dialogue-discussion-metalinguistic-consciousness.md)
 - [Integrate the discourse analysis method into language and literature lessons as the primary textual analysis instruction](integrate-discourse-analysis-in-literature-lessons.md)
+- [Use a wiki as the asynchronous tool for collaborative writing and editing group activities](wiki-for-collaborative-writing-editing-group-activities.md)
 
 ## Examples
 - **[Perusall](https://www.perusall.com)** — social annotation platform where students comment on shared readings; the annotation thread becomes the collaborative discussion, with analytics flagging confusing passages for instructors.

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Closed-book self-explanation prompts show no added value on delayed posttest performance, even with prior active processing of instructional explanations
-description: Closed-book self-explanation prompts show no added value on delayed posttest performance, even with prior active processing of instructional explanations
+title: "Closed-book self-explanation prompts showed no reliable advantage over open-book prompts on a delayed posttest, even after active processing of instructional explanations, whereas closed-book practice questions in university seminars did improve later test scores"
+description: "Closed-book self-explanation prompts showed no reliable advantage over open-book prompts on a delayed posttest, even after active processing of instructional explanations, whereas closed-book practice questions in university seminars did improve later test scores"
 id: closed-book-no-delayed-posttest-added-value
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: sara-hiller-stefan-rumann-kirsten-berthold-julian-roelle-2020
     resource: "https://doi.org/10.1007/s11251-020-09523-4"
@@ -37,11 +38,11 @@ sources:
     rigour: 2
 ---
 
-# Closed-book self-explanation prompts show no added value on delayed posttest performance, even with prior active processing of instructional explanations
+# Closed-book self-explanation prompts showed no reliable advantage over open-book prompts on a delayed posttest, even after active processing of instructional explanations, whereas closed-book practice questions in university seminars did improve later test scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 2 causal `r2` · `q3` · `i3` large · n=59 university students in two seminar groups
-> **Currency** · newest study 2020 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Contrary to hypothesis 3b, Experiment 2 did not find closed-book prompts superior on a delayed posttest when learners had received active processing prompts beforehand. [→ Sara Hiller · Stefan Rumann · Kirsten Berthold · Julian Roelle 2020](#sara-hiller-stefan-rumann-kirsten-berthold-julian-roelle-2020)

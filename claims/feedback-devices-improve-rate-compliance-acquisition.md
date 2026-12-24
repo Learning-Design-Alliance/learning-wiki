@@ -53,3 +53,4 @@ Random-effects meta-analysis of 9 RCTs (905 participants) measuring rate complia
 - [CPR feedback devices during training improve mean compression depth immediately after training (SMD 0.76)](feedback-devices-improve-mean-compression-depth-acquisition.md) — related
 - [CPR feedback devices improve skill retention at 3 months for compliance and overall metrics, but not for mean depth or mean rate](feedback-devices-skill-retention-three-months.md) — related
 - [Real-time feedback device use increases chest compression depth by trainee doctors in simulated CPR](truecpr-feedback-increases-compression-depth.md) — related
+- [Corrective feedback devices during CPR training improve immediate skills acquisition, with a pooled mean difference of 17.37% in chest compression score](cpr-feedback-devices-improve-skills-acquisition.md) — related

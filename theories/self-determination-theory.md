@@ -19,7 +19,7 @@ moved_from: [principle/self-determination-theory]
 # Self-Determination Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 203 claims (150 for, 48 mixed, 5 against) · 136 studies (53 associational, 36 causal, 15 review, 11 quant-synthesis, 11 qualitative, 6 theoretical, 4 design), `q1`–`q4` · 36 of 136 report an effect size · 195 claims rest on one study
+> **Evidence** · 206 claims (152 for, 49 mixed, 5 against) · 137 studies (53 associational, 37 causal, 15 review, 11 quant-synthesis, 11 qualitative, 6 theoretical, 4 design), `q1`–`q4` · 37 of 137 report an effect size · 198 claims rest on one study
 
 ## Description
 Self-Determination Theory (SDT) explains motivation in terms of the degree to which behavior is experienced as autonomous, competent, and socially connected. Developed by Edward Deci and Richard Ryan, the theory argues that learners are more likely to engage deeply and persist when three basic psychological needs are supported: autonomy, competence, and relatedness.
@@ -259,6 +259,9 @@ These tactics are not unconditionally beneficial, however. Offering choice can h
 - [Competence and challenge were the only independent predictors of final positive affect; display mode and objective performance were not](../claims/competence-challenge-predict-positive-affect.md) [+W] — attached 2026-12-23 from XiaCheng Song et al. (2026), which proposed "The immersion paradox: maximizing immersion alone is insufficient for sustaining older adults' positive affect in repeated exergame sessions"; tests this page's relationship.
 - [Secondary students at risk of educational exclusion reported higher intrinsic motivation after a twelve-week accessible playful-experiences program (η² = .31)](../claims/accessible-play-experiences-intrinsic-motivation-gains.md) [+W] — attached 2026-12-23 from Marcos Cantos (2026), which proposed "Self-determination theory framing of motivation change through accessible playful learning experiences".
 - [Students at risk of educational exclusion reported higher identified regulation after an accessible gamified program (η² = .27)](../claims/identified-regulation-gains-accessible-gamification.md) [+W] — attached 2026-12-23 from Marcos Cantos (2026), which proposed "Self-determination theory framing of motivation change through accessible playful learning experiences".
+- [Badges, leaderboards, and performance graphs significantly increase competence need satisfaction compared with a points-only control condition](../claims/badges-leaderboards-performance-graphs-competence-need.md) [+W] — attached 2026-12-24 from Michael Sailer et al. (2017), which proposed "Self-determination theory matching of specific game design elements to specific psychological needs".
+- [Avatars, meaningful stories, and teammates significantly increase social relatedness need satisfaction compared with control and with the badges/leaderboards condition](../claims/avatars-stories-teammates-social-relatedness.md) [+W] — attached 2026-12-24 from Michael Sailer et al. (2017), which proposed "Self-determination theory matching of specific game design elements to specific psychological needs".
+- [No game design element group affected perceived decision freedom; the avatar-based manipulation failed to increase autonomy in regard to decision freedom](../claims/decision-freedom-not-affected-gamification.md) [~W] — attached 2026-12-24 from Michael Sailer et al. (2017), which proposed "Self-determination theory matching of specific game design elements to specific psychological needs".
 
 ## The evidence by question
 

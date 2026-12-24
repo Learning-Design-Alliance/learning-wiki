@@ -43,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 quant-synthesis `r2`, 1 causal `r2` · `q2`–`q4` · `i1` small
-> **Currency** · newest study 2016 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2016 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 Physical or visual objects that learners manipulate (counters, base-ten blocks, fraction tiles) can support mathematics learning by making abstract relationships concrete and actionable.
 
@@ -98,7 +98,7 @@ Two seventh-grade classes in Turkey, 48 students in all, studied circles for fou
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a concrete stage help at all over abstract symbols alone?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **13 distinct studies** (6 causal, 3 review, 2 quant-synthesis, 1 qualitative, 1 design), `q2`–`q4`, 2 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a concrete stage help at all over abstract symbols alone?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **12 distinct studies** (6 causal, 3 review, 2 quant-synthesis, 1 qualitative), `q2`–`q4`, 2 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -107,13 +107,12 @@ Two seventh-grade classes in Turkey, 48 students in all, studied circles for fou
 | [Kontas 2016](https://doi.org/10.5539/jel.v5n3p10) | q2 · causal · r2 | i? | this claim |
 | [Kontra et al. 2015](https://doi.org/10.1177/0956797615569355) | q3 · causal · r? | i? | [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) (supports) |
 | [Zacharia & Olympiou 2011](https://doi.org/10.1016/j.learninstruc.2010.03.001) | q2 · causal · r? | i? | [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) (supports) |
-| Kutbay 2020 | q2 · causal · r2 | i? | [Abstract and concrete animation representations do not differ significantly in middle scho](abstract-concrete-representation-no-difference.md) (qualifies) |
-| [Malikova Z 2026](https://doi.org/10.3389/feduc.2026.1964629) | q2 · review · r3 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptual questions than students in a physical lab, but the difference did not persist in later examinations](simulation-advantage-immediate-not-sustained.md) (qualifies) |
-| [Yossi Ben-Zion 2026](https://doi.org/10.1103/s8dy-kqy5) | q2 · causal · r1 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptual questions than students in a physical lab, but the difference did not persist in later examinations](simulation-advantage-immediate-not-sustained.md) (qualifies) |
+| [Kutbay 2020](https://doi.org/10.46328/ijemst.v8i2.710) | q2 · causal · r2 | i? | [Abstract and concrete animation representations do not differ significantly in middle scho](abstract-concrete-representation-no-difference.md) (qualifies) |
+| [Malikova Z 2026](https://doi.org/10.3389/feduc.2026.1964629) | q2 · review · r3 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptua](simulation-advantage-immediate-not-sustained.md) (qualifies) |
+| [Yossi Ben-Zion 2026](https://doi.org/10.1103/s8dy-kqy5) | q2 · causal · r1 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptua](simulation-advantage-immediate-not-sustained.md) (qualifies) |
 | [Yu J 2026](https://doi.org/10.3389/fpsyg.2026.1897168) | q2 · review · r2 | i? | [Embodied and cognitive hands-on rely on different feedback sources and are not educational](hands-on-forms-different-feedback-sources.md) (qualifies) |
 | [Ahlquist 2020](https://doi.org/10.17161/jomr.v6i1.12051) | q2 · qualitative · r2 | i? | [In the owl game, being shown the solids and working with pictures and labels did not help ](owl-game-body-based-experience-needed-for-solids.md) (supports) |
 | [Kelly McNeil 2026](https://doi.org/10.51388/20.500.12265/284) | q2 · review · r2 | i? | [The review reports that real-world experiential simulations offer affordances beyond virtu](real-world-simulations-embodiment-affordances.md) (supports) |
-| Equal Access to Content Instruction for English Learners: An Example from Science 2012 | q2 · design · r1 | i? | Hands-on, inquiry-based science and math instruction with higher-order thinking was associ (supports) |
 | [Yannier et al. 2022](https://doi.org/10.1080/10508406.2022.2032071) | q3 · causal · r2 | i3 · large, statistically reliable quantified effects on both concept learning (d=1.45) and engineering transfer (d=0.96), plus a 4x engagement-time difference | [AI-mediated feedback in hands-on exhibits improves learning and engagement](ai-mediated-feedback-in-hands-on-exhibits-improves-learning-and-engagement.md) (qualifies) |
 <!-- synthesis:end -->
 

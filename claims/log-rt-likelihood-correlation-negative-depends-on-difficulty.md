@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2009
+recheck_by: 2012
 sources:
   - id: srdjan-verbić-boris-tomić-2008
     resource: "https://doi.org/10.48550/arXiv.0901.4356"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2012**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` For 27 of the 32 items, students who answered faster gave responses that better fitted their estimated ability (a higher response likelihood under a two-parameter item response model); the item correlations are small to moderate, from +0.07 to -0.38. [→ Srdjan Verbić & Boris Tomić 2008](#srdjan-verbic-boris-tomic-2008)

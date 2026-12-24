@@ -47,7 +47,7 @@ Experiment 2 assigned 88 Dutch secondary students (46 ninth-grade novices, 42 te
 
 ## Related Claims
 - [Problem-based tutorial discussion of a relevant problem before studying an expository text increases the number of accurate propositions recalled from that text](pbl-discussion-prior-to-text-increases-free-recall.md) — related
-- [Prior-knowledge activation instructions before study had little effect on retention in Experiment 2](prior-knowledge-activation-little-effect-on-retention.md) — related
+- [Activating prior knowledge before study does not reliably improve learning: it helped in some conditions and not in others](prior-knowledge-activation-little-effect-on-retention.md) — related
 - [The recall benefit of prior problem-based discussion applies to both explanatory and descriptive propositions, with no interaction between treatment and proposition type](pbl-recall-benefit-general-not-explanation-specific.md) — related
 - [Problem-based discussion prior to studying a text did not significantly increase the number of inferences during immediate free recall](pbl-discussion-no-increase-in-immediate-inferences.md) — related
 - [The text-recall benefit of problem analysis is confined to explanatory propositions; descriptive facts are not better remembered](recall-benefit-limited-to-explanatory-propositions.md) — related

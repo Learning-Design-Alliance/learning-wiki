@@ -9,6 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: inusah-salifu-usman-kojo-abonyi-2023
     resource: "https://doi.org/10.1007/s11423-022-10151-7"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q1`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Teachers managed instructional delivery in large virtual classes by creating interactive virtual environments and utilising the learner-centred approach, including Zoom breakout rooms, flipped classroom and case study techniques. [→ Inusah Salifu · Usman Kojo Abonyi 2023](#inusah-salifu-usman-kojo-abonyi-2023)
@@ -67,3 +68,4 @@ Interview theme on managing instructional delivery, illustrated by individual pa
 - [Online lectures with integrated assessment can produce results superior to the classroom for large courses, per some experimental evidence](online-integrated-assessment-superior-large-courses.md) — related
 - [Video-conferencing platforms make it difficult to observe and interact with other groups, isolating in-group from out-group online](online-inter-group-isolation-boundary.md) — related
 - [Some students in flipped English classes struggled with the online component because they lacked self-discipline and time management skills](self-discipline-and-delivery-moderate-flipped-efficacy.md) — related
+- [In one small study, videoconference teaching with interaction deliberately planned through an engagement model improved learning outcomes, while distant participants rate their ability to participate in discussions lower than those at presenting sites](planned-interaction-improves-videoconference-outcomes.md) — related

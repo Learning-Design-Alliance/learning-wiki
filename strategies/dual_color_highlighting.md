@@ -57,9 +57,11 @@ Dual color highlighting reduces the working memory demand of visual tracking by 
 5. Re-read the passage without audio, then discuss comprehension to check that understanding, not just tracking, improved.
 
 ## Related Strategies
+
 - [Chunking](../principles/chunking.md) — sentence-level highlighting groups text into meaningful units, the same principle applied to reading units
 - [Annotating](../principles/annotating.md) — highlighting is a system-driven form of text marking; learner-driven marking complements it
 - [Audiobooks](../elements/audiobooks.md) — dual color highlighting adds synchronized visual tracking to audio-only reading
+- [Investigate mobile reading applications with highlighted text, model readings and voice recognition](future-mobile-reading-apps-highlighted-text-voice-recognition.md)
 
 ## Examples
 - **[Read&Write (Texthelp)](https://www.texthelp.com/products/readwrite/)** — toolbar for docs and web with configurable dual-color highlighting; widely used in K-12 special education and UDL implementations.

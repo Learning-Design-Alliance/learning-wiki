@@ -45,7 +45,7 @@ Observation from the SBML sessions: two subjects, pre-clinical students early in
 
 
 ## Related Claims
-- [In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing performance scores rose from pre-test to post-test after simulation-based mastery learning, reaching mastery in a simulated clinical environment.](sbml-improves-medical-student-ppe-donning-doffing.md) — related
+- [In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing scores rose from pre-test to post-test after simulation-based mastery learning, with 151 of 153 reaching mastery in a simulated clinical environment](sbml-improves-medical-student-ppe-donning-doffing.md) — related
 - [Seven of 11 critical care fellows met a mastery standard for bedside echocardiographic measurement, after an average of 4.5 individual training sessions (about 90 minutes)](mastery-learning-sessions-to-mps-echocardiography.md) — a broader claim this one bears on
 - [In eSpark quests requiring three post-quiz attempts, students reached the 80 percent mastery criterion only 14 percent of the time](espark-post-quiz-mastery-failure-rate.md) — related
 - [Novices reach the minimum passing LISA-AT score of 39/40 in a median of 6 attempts (range 4–9) within one 90-minute simulation session with per-attempt feedback](lisa-at-mastery-six-attempts.md) — reports the opposite

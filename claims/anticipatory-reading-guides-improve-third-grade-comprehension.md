@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: ortlieb-2013
     resource: "https://eric.ed.gov/?id=EJ1085407"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2013 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` The treatment group using anticipatory reading guides scored significantly higher than the control group on the reading comprehension posttest (63.71 vs. 48.8, d = .43), having also started higher at pretest (50 vs. 42, not a significant difference). [→ Ortlieb 2013](#ortlieb-2013)

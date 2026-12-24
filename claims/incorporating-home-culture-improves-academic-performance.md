@@ -9,7 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: weak
 newest_evidence: 1993
-source_checked: 2026-11-06
+source_checked: 2026-12-24
 sources:
   - id: hulsebosch-1993
     resource: "https://eric.ed.gov/?id=ED403553"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r1` · `q1`
-> **Currency** · newest study 1993 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1993 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Developing instructional programs that incorporate students' life experiences, language, and skills improves students' academic performance -->
 
 ## Subclaims
@@ -54,9 +54,9 @@ The paper's conclusion asserts, citing Delpit and Cazden & Mehan, that "incorpor
 | Hulsebosch 1993 | q1 · qualitative · r1 | i? | this claim |
 | Jahneille Cunningham 2024 | q1 · review · r1 | i? | [Research suggests that using culturally responsive and sustaining education practices in m](crse-math-enhances-learning-and-success.md) (supports) |
 | Preparing Problems for Classroom Instruction 2012 | q1 · theoretical · r1 | i? | [An IES practice-guide presentation recommends personalized problem contexts, asserting wit](personalized-problem-contexts-boost-engagement-grades-4-8.md) (supports) |
-| [Walkington 2013](https://doi.org/10.1037/a0031882) | q3 · causal · r2 | i? | [Personalization to student interests improved accuracy on hard knowledge components involv](personalization-improves-hard-kc-accuracy-algebra-its.md) (supports) |
-| Lopez 1990 | q3 · causal · r2 | i? | [Personalization to student interests improved accuracy on hard knowledge components involv](personalization-improves-hard-kc-accuracy-algebra-its.md) (supports) |
-| [Bates & Wiest 2004](https://doi.org/10.63301/tme.v14i2.1876) | q3 · causal · r2 | i? | [Personalization to student interests improved accuracy on hard knowledge components involv](personalization-improves-hard-kc-accuracy-algebra-its.md) (supports) |
+| [Walkington 2013](https://doi.org/10.1037/a0031882) | q3 · causal · r2 | i? | [In one randomised experiment in an algebra tutoring program, personalizing problems to stu](personalization-improves-hard-kc-accuracy-algebra-its.md) (supports) |
+| Lopez 1990 | q3 · causal · r2 | i? | [In one randomised experiment in an algebra tutoring program, personalizing problems to stu](personalization-improves-hard-kc-accuracy-algebra-its.md) (supports) |
+| [Bates & Wiest 2004](https://doi.org/10.63301/tme.v14i2.1876) | q3 · causal · r2 | i? | [In one randomised experiment in an algebra tutoring program, personalizing problems to stu](personalization-improves-hard-kc-accuracy-algebra-its.md) (supports) |
 | [Murphy 2026](https://doi.org/10.51388/20.500.12265/306) | q2 · causal · r2 | i? | [Localizing word-problem character names improved MATHia performance only for specific subg](localized-names-personalization-subgroup-performance.md) (qualifies) |
 <!-- synthesis:end -->
 

@@ -26,7 +26,7 @@ CARES is a multi-agent conversational AI system developed by Yang et al. that su
 - [CARES achieved an overall majority-vote faithfulness score of 0.74, with most factual claims supported by retrieved regulatory context](../claims/cares-faithfulness-074.md) [+M]
 - [CARES achieved an overall answer relevance score of 1.00, consistently addressing the user's immediately preceding message](../claims/cares-answer-relevance-100.md) [+M]
 - [Initial retrieval ranking in CARES was weak, with a pooled Retrieval Precision Proxy@4 of 0.17](../claims/cares-retrieval-precision-proxy-017.md) [~M]
-- [Multi-agent AI standardized patient training improved final OSCE-aligned examination scores compared with a structured non-LLM control condition](../claims/ma-scaffolding-improves-osce-exam-score.md) [+W]
+- [In one randomised trial, multi-agent AI standardized patient training gave higher final OSCE-aligned examination scores than a structured non-LLM control condition](../claims/ma-scaffolding-improves-osce-exam-score.md) [+W]
 - [Mentor training broadened dyad discussions of teaching and work–life balance](../claims/mentor-training-sdt-topic-breadth.md) [+M]
 
 ## Related Products and Programmes

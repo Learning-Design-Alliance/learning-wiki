@@ -52,6 +52,7 @@ The article recommends combining rather than choosing between the two formats: "
 - [Hybrid gamification design combining traditional instruction with gamified elements that emphasize individual progress and feedback over intense competition](hybrid-gamification-individual-progress-strategy.md)
 - [Balance gamified interactive activities with metacognitive reflection and blend traditional explanations with interactive tasks](balanced-blended-interactive-instructional-design.md)
 - [Use team-based gamified quizzes at the start and end of teaching sessions to complement traditional histology teaching](team-based-gamified-quiz-strategy.md)
+- [Design worksheet activities around different intelligences, include group work, and use them in class rather than as homework](mi-worksheet-design-recommendations.md)
 
 ## Examples
 -

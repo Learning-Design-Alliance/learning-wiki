@@ -85,7 +85,7 @@ A narrative review of the classroom formative assessment literature, the source 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does adjusting instruction to evidence of learners' thinking gathered during teaching raise achievement over teaching the plan unchanged?* This table gathers the studies behind this claim and the 20 narrower claims that bear on it: **22 distinct studies** (5 causal, 4 design, 4 qualitative, 3 quant-synthesis, 3 review, 2 associational, 1 theoretical), `q1`–`q3`, 5 of 22 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does adjusting instruction to evidence of learners' thinking gathered during teaching raise achievement over teaching the plan unchanged?* This table gathers the studies behind this claim and the 19 narrower claims that bear on it: **21 distinct studies** (5 causal, 4 qualitative, 3 quant-synthesis, 3 review, 3 design, 2 associational, 1 theoretical), `q1`–`q3`, 5 of 21 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -93,7 +93,6 @@ A narrative review of the classroom formative assessment literature, the source 
 | [Kingston and Nash 2011](https://doi.org/10.1111/j.1745-3992.2011.00220.x) | q3 · quant-synthesis · r2 | i1 · small effect, weighted mean ES=.20 | this claim |
 | [Black and Wiliam 1998](https://doi.org/10.1080/0969595980050102) | q2 · review · r? | i? | this claim |
 | Jones 2024 | q2 · theoretical · r2 | i? | [Teacher feedback as part of formative assessment has been shown by multiple studies to mov](teacher-feedback-moves-learning-forward.md) (supports) |
-| Center on School Turnaround at WestEd 2018 | q2 · design · r1 | i? | Hattie's synthesis identifies lesson study, formative evaluation of teaching, discussion o (supports) |
 | Darling-Hammond 2020 | q2 · review · r2 | i? | [Grade retention and tracking students into remedial instruction undermine achievement, whi](retention-and-downtracking-undermine-achievement.md) (supports) |
 | [Mustafa Metin 2022](https://doi.org/10.17509/jsl.v5i1.33190) | q2 · causal · r1 | i? | [In one nonequivalent-groups study of pre-school prospective teachers, the group taught wit](formative-assessment-embedded-explicit-reflective-higher-posttest-nos-sks.md) (supports); [In one nonequivalent-groups study, the formative-assessment-embedded group still scored hi](formative-assessment-embedded-explicit-reflective-higher-retention-nos-sks.md) (supports) |
 | [Rebecka Rundquist 2024](https://doi.org/10.18608/jla.2024.8299) | q2 · quant-synthesis · r2 | i? | [Formative-assessment-based LA shows positive effects on achievement, motivation, and under](formative-assessment-la-positive-effects.md) (supports) |

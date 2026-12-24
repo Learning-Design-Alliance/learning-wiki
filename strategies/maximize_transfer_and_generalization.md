@@ -97,6 +97,7 @@ Transfer depends on learners encoding knowledge in a form that is decontextualiz
 - [Use workplace learning with ill-structured, complex, authentic tasks and 'space to discover' to foster adaptive expertise](workplace-learning-space-to-discover-adaptive-expertise.md)
 - [Use context-rich problems that place the student in a realistic scenario with missing or excess data to promote transfer](context-rich-problems-promote-transfer.md)
 - [Include more explicit E&M-context examples of separation of variables and boundary conditions to improve transfer](explicit-em-examples-separation-variables-strategy.md)
+- [Hugging and bridging: two instructional strategies for fostering transfer](hugging-and-bridging-strategies.md)
 
 ## Examples
 - **Gick & Holyoak's radiation problem** — learners who first compared two analogous stories (the fortress and the general) were far more likely to solve Duncker's radiation problem than those given the stories without comparison prompts ()

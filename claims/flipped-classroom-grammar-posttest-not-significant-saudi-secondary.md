@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: sarah-s-al-harbi-yousif-a-alshumaimeri-2016
     resource: "https://doi.org/10.5539/elt.v9n10p60"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Saudi secondary EFL students taught grammar with the flipped classroom strategy scored higher on the post-test (M = 33.30) than control students (M = 30.78), but the difference was not statistically significant. [→ Sarah S. Al-Harbi & Yousif A. Alshumaimeri 2016](#sarah-s-al-harbi-yousif-a-alshumaimeri-2016)
@@ -37,7 +38,7 @@ Sarah S. Al-Harbi & Yousif A. Alshumaimeri. (2016). The Flipped Classroom Impact
 
 `q2 · i?` · `causal · r1`
 
-A nonequivalent, post-test only quasi-experiment with two intact classes of female secondary students (experimental n = 20, control n = 23) taught the same nine grammar topics over six weeks. The independent samples t-test on post-test scores showed the experimental mean higher, but "no a statistically significant difference" (t(41) = -1.08, p = 0.285); equivalence was not tested.
+A nonequivalent, post-test only quasi-experiment with two intact classes of female secondary students (experimental n = 20, control n = 23) taught the same nine grammar topics over six weeks. The independent samples t-test on post-test scores showed the experimental mean higher, but "no a statistically significant difference" (t(41) = -1.08, p = 0.285), which does not show that the two methods work equally well. A placement test before the experiment found no significant difference in grammar level between the groups (M = 34.20 and 34.17, p = .986).
 
 > "The independent sample t-test revealed there was no a statistically significant difference in the post-test scores for the experimental group ( M =33.30, SD=6.85) and control group ( M = 30.78, SD = 8.19), t (41) = -1.08, p = 0.285."
 

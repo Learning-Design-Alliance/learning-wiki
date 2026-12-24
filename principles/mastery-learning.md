@@ -18,7 +18,7 @@ sources:
 # Mastery Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 51 claims (25 for, 23 mixed, 3 against) · 53 studies (23 causal, 8 quant-synthesis, 7 review, 7 theoretical, 4 design, 2 associational, 2 qualitative), `q1`–`q4` · 10 of 53 report an effect size · 39 claims rest on one study
+> **Evidence** · 51 claims (25 for, 23 mixed, 3 against) · 53 studies (23 causal, 8 quant-synthesis, 7 review, 7 theoretical, 4 design, 2 associational, 2 qualitative), `q1`–`q4` · 11 of 53 report an effect size · 39 claims rest on one study
 
 ## Conditional relationship
 
@@ -69,7 +69,7 @@ Keep population band, comparator (conventionally paced, group or self-paced), th
 Each question below links a general claim that gathers the studies behind it into one table, one row per distinct study, with each study's design and effect as recorded and no averaged verdict (`eval/synthesis/mastery-learning.json`, `scripts/synthesize_claim.py`). The count is of distinct studies across the claim and the narrower claims that bear on it.
 
 - Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing? [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]: 7 distinct studies.
-- Do the gains last after the course ends? [Mastery learning gains persist at follow-up examinations about eight weeks after instruction](../claims/mastery-learning-gains-persist-at-follow-up.md) [~M]: 2 distinct studies.
+- Do the gains last after the course ends? [In one meta-analysis, mastery learning gains persisted about eight weeks after instruction, while a review of group-based mastery teaching in schools found a median retention effect of essentially zero](../claims/mastery-learning-gains-persist-at-follow-up.md) [~M]: 2 distinct studies.
 - For whom: does it help weaker and stronger students, and at which ages and in which subjects? [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](../claims/mastery-learning-effects-larger-for-lower-aptitude-students.md) [~M]: 3 distinct studies.
 - Which variant: how high a criterion, group-paced or self-paced, and measured how? [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M]: 6 distinct studies.
 - How do students and teachers respond to it? [Mastery learning improves students' attitudes toward the instruction and toward the subject](../claims/mastery-learning-improves-attitudes-toward-instruction.md) [+M]: 2 distinct studies.
@@ -119,7 +119,7 @@ Unit-check success, course-examination performance, delayed retention, transfer 
 - [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M]
 - [Mastery learning improves students' attitudes toward the instruction and toward the subject](../claims/mastery-learning-improves-attitudes-toward-instruction.md) [+M]
 - [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](../claims/mastery-learning-effects-larger-for-lower-aptitude-students.md) [~M]
-- [Self-paced mastery programs (PSI) reduce college course completion, though not by enough to explain their examination advantage](../claims/self-paced-mastery-programs-reduce-college-course-completion.md) [~M]
+- [Self-paced mastery programs (PSI) tend to have lower college course completion than conventional classes, a gap that did not explain their examination advantage in a meta-analysis](../claims/self-paced-mastery-programs-reduce-college-course-completion.md) [~M]
 - [A feedback loop between rapid guessing and the mastery-criteria algorithm drove rapid guessing to nearly half of all attempts on some knowledge components, blocking mastery](../claims/rapid-guessing-mastery-feedback-loop.md) [-W]
 - [Surgical societies outlined RAS curricula featuring proficiency-based progression, modular intraoperative training, and objective assessment.](../claims/surgical-societies-ras-curricula-proficiency-modular-objective.md) [+W]
 - [Completion of a dVSS proficiency-based curriculum was associated with significant improvement in RO-SCORE across all domains and significant reduction in NASA-TLX workload](../claims/gerull-curriculum-improved-roscore-reduced-workload.md) [+W]

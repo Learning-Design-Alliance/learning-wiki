@@ -70,3 +70,4 @@ Holm-Bonferroni-adjusted follow-up independent t tests on the average of the thr
 - [Treatment effects did not differ by CBM-W scoring procedure or WJ III subtest, with students appearing to improve both basic and more complex writing skills](dbi-writing-no-scoring-type-differential.md) — related
 - [No statistically significant treatment difference on the WJ III was found for students at risk](dbi-writing-wj3-at-risk-null.md) — related
 - [Treatment effects were not moderated by special education or English learner status, but the condition by initial skill level interaction approached significance](nsl1-moderation-sped-ell-initial-skill.md) — related
+- [In the parent RCT, students of DBI-TLC treatment teachers showed stronger writing performance than control students, with effect sizes of 0.23–0.40](dbi-tlc-rct-writing-effect-sizes-023-040.md) — related

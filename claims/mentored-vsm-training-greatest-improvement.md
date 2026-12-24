@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: slim-topdjian-and-pinto-zipp-2016
     resource: "https://eric.ed.gov/?id=EJ1120743"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Average accuracy in delivering learn units rose from 62% after a workshop to 76% during training and 93% at follow-up for three mentored teachers, against 67%, 66% and 76% for three teachers who used the same video self-scoring and reflection without a mentor; no significance test is reported. [→ Slim-Topdjian and Pinto Zipp 2016](#slim-topdjian-and-pinto-zipp-2016)

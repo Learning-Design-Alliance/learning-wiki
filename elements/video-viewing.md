@@ -13,7 +13,7 @@ generated:
 # Guided Video Viewing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 23 claims (15 for, 7 mixed, 1 against) · 18 studies (12 causal, 3 associational, 2 review, 1 qualitative), `q1`–`q3` · 3 of 18 report an effect size · 23 claims rest on one study
+> **Evidence** · 25 claims (17 for, 7 mixed, 1 against) · 19 studies (13 causal, 3 associational, 2 review, 1 qualitative), `q1`–`q3` · 4 of 19 report an effect size · 25 claims rest on one study
 
 ## Description
 
@@ -89,6 +89,8 @@ In practice, learners watch together in class or individually on their own devic
 - [Intermediate EFL learners who watched short BBC World clips scored higher on a test of the clips' vocabulary than a group shown no clips, and higher still when the clips had English subtitles](../claims/bimodal-subtitles-outperform-vocabulary-posttest.md) [+W]
 - [School-aged foreign language learners who watched videos with captions in the target language learned more vocabulary and understood more than learners who watched without captions, in studies gathered by a 2020 review](../claims/judicious-technology-use-fl-learning.md) [+W]
 - [Teacher students shown humorous fish videos just before a fish dissection reported less disgust than those shown a life-history film](../claims/humor-video-reduces-pre-dissection-disgust.md) [~W]
+- [Video-based instruction produces significantly better practical performance than conventional instruction in learning surgical hand disinfection (d=0.943)](../claims/video-instruction-better-practical-performance-hand-disinfection.md) [+M] — attached 2026-12-24 from Weber Uwe et al. (2016), which proposed "Two-minute video-based instruction sequence for surgical hand disinfection"; tests this page's relationship.
+- [After seeing both, 60% of medical students preferred a video to a live lesson for learning surgical hand disinfection](../claims/students-prefer-video-instruction-hand-disinfection.md) [+W] — attached 2026-12-24 from Weber Uwe et al. (2016), which proposed "Two-minute video-based instruction sequence for surgical hand disinfection".
 
 ## Related Elements
 

@@ -56,6 +56,7 @@ The authors recommend resource-efficient interventions tailored to conflict sett
 - [Conduct a training needs analysis and deliver contextualised, structured end-of-life training combining didactic lectures with small-group case-based discussions](needs-analysis-contextualised-eol-training-strategy.md)
 - [Use short online BLS courses for continuing education of health professionals](short-online-bls-continuing-education-strategy.md)
 - [Use web-based learning as a flexible supplemental tool before practical training, pending further research on its optimal use](web-course-supplemental-before-practical-training.md)
+- [Deliver ERT professional development online, grounded in social and practice-based learning, contextualised and flexible](ert-pd-design-considerations-strategy.md)
 
 ## Examples
 -

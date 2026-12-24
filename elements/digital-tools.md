@@ -13,7 +13,7 @@ generated:
 # Digital Tools
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 242 claims (149 for, 73 mixed, 20 against) · 197 studies (108 causal, 25 review, 20 design, 17 associational, 15 quant-synthesis, 7 theoretical, 5 qualitative), `q1`–`q4` · 32 of 197 report an effect size · 241 claims rest on one study
+> **Evidence** · 244 claims (151 for, 73 mixed, 20 against) · 198 studies (109 causal, 25 review, 20 design, 17 associational, 15 quant-synthesis, 7 theoretical, 5 qualitative), `q1`–`q4` · 32 of 198 report an effect size · 243 claims rest on one study
 
 ## Description
 Digital tools are the element in which learners use software, platforms, or digital applications to create, collaborate, practice, or receive feedback. They are useful when a tool meaningfully extends what learners can do.
@@ -277,6 +277,8 @@ Digital tools are the element in which learners use software, platforms, or digi
 - [Kenyan secondary students taught atomic structure and the periodic table for four weeks with computer-based programmed instruction reported more positive attitudes than classes taught conventionally](../claims/pi-higher-posttest-attitude-sapt.md) [+W]
 - [Fewer students could explain fog, a transfer question, a few weeks after a tablet learning path on clouds than after a teacher-led lesson with or without live experiments](../claims/transfer-fog-traditional-experiment-outperform-tablet.md) [-W]
 - [No reliable difference was detected on a standardized early mathematics test between preschool classrooms given a PBS KIDS media-based mathematics supplement and classrooms given only the technology or neither](../claims/transmedia-math-supplement-rema-marginal-effects.md) [-W]
+- [A class of prospective science teachers whose weekly astronomy lesson ended with 15 minutes of technology-based (TPCK) activities scored higher on the posttest than a class following the curriculum alone](../claims/tpck-training-raises-astronomy-success-teacher-candidates.md) [+W] — attached 2026-12-24 from Onder Sensoy (2018), which proposed "TPCK-based Training Program for astronomy classes"; tests this page's relationship.
+- [Prospective science teachers' astronomy scores rose from pretest to posttest in a course with technology-based (TPCK) activities, as they also did, to a lower level, in the course without them](../claims/experimental-group-tpck-significant-gains.md) [+W] — attached 2026-12-24 from Onder Sensoy (2018), which proposed "TPCK-based Training Program for astronomy classes"; tests this page's relationship.
 
 ## The evidence by question
 - *Does putting instruction on a digital medium change learning by itself, or only through the method, time and teaching it carries?* [Media comparison studies produce uninterpretable "no significant difference" findings.](../claims/media-comparison-studies-produce-uninterpretable-results.md) [+M]

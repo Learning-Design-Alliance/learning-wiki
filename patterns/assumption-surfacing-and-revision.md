@@ -113,6 +113,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 
 ## Examples
 - [Four activity categories scaffold CRA learning from reflection to redesign](../designs/cra-four-activity-categories.md)
+- [NYU information-experiment survey generating a panel of subjective beliefs about major-specific outcomes](../designs/nyu-beliefs-panel-information-experiment.md)
 
 ## Key Sources
 - Dishon, G., Barzilai, S., & Yanai, J. V. (2024). Grasping Psychological Evidence: Integrating Evidentiary Practices in Psychology Instruction. *Cognition and Instruction, 42*(1), 56-91. [https://doi.org/10.1080/07370008.2023.2248641](https://doi.org/10.1080/07370008.2023.2248641)

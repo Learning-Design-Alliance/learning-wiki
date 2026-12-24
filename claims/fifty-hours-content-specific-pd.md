@@ -23,7 +23,7 @@ sources:
     title: "Yoon, K. S., Duncan, T., Lee, S. W.-Y., Scarloss, B., & Shapley, K. L. (2007). Reviewing the evidence on how teacher professional development affects student achievement (Issues & Answers Report, REL 2007-No. 033). U.S. Department of Education, Institute of Education Sciences. [https://eric.ed.gov/?id=ED498548](https://eric.ed.gov/?id=ED498548)"
     author: "Yoon, K. S., Duncan, T., Lee, S. W.-Y., Scarloss, B., & Shapley, K. L."
     q: 3
-    i: "?"
+    i: 2
     n: 9 studies in elementary schools
     kind: quant-synthesis
     rigour: 2
@@ -41,7 +41,7 @@ sources:
     title: "Park, S., Lee, Y. R., Nelson, G., Cook, M. A., & Doabler, C. T. (2025). Teacher Professional Development and Student Mathematics Achievement: A Meta-Analysis of the Effects and Moderators. *Education Sciences, 15*(9), 1177. [https://doi.org/10.3390/educsci15091177](https://doi.org/10.3390/educsci15091177)"
     author: "Park, S., Lee, Y. R., Nelson, G., Cook, M. A., & Doabler, C. T."
     q: 3
-    i: "?"
+    i: 1
     n: 20 studies, 87 effect sizes
     kind: quant-synthesis
     rigour: 2
@@ -50,8 +50,8 @@ sources:
 # Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 4 studies · 2 quant-synthesis `r2`, 1 causal `r2`, 1 review `r3` · `q2`–`q3` · `i0` negligible
-> **Currency** · newest study 2025 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 4 studies · 2 quant-synthesis `r2`, 1 causal `r2`, 1 review `r3` · `q2`–`q3` · `i0`–`i2`
+> **Currency** · newest study 2025 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 > **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
@@ -74,9 +74,9 @@ The paper cites Darling-Hammond et al. (2009) for the 50-hour figure, mentions a
 
 Yoon, K. S., Duncan, T., Lee, S. W.-Y., Scarloss, B., & Shapley, K. L. (2007). Reviewing the evidence on how teacher professional development affects student achievement (Issues & Answers Report, REL 2007-No. 033). U.S. Department of Education, Institute of Education Sciences. [https://eric.ed.gov/?id=ED498548](https://eric.ed.gov/?id=ED498548)
 
-`q3 · systematic review of nine studies` · `i? · no effect size reported` · `n=9 studies in elementary schools` · `quant-synthesis · r2`
+`q3 · systematic review of nine studies` · `i2 · medium effect, average effect size 0.54` · `n=9 studies in elementary schools` · `quant-synthesis · r2`
 
-This review found nine rigorous studies of professional development and student achievement, all in elementary schools. Contact time ranged from 5 to 100 hours and averaged 49 hours. Studies with more than 14 hours showed a positive effect on achievement, and the three with 5 to 14 hours did not. The 49 hours is an average and not a minimum that was tested, and the authors say so few studies make any pattern by length hard to discern. The page's existing source is a review that repeats another author's suggestion, so no primary study is known to be shared.
+This review found nine studies of professional development and student achievement that met What Works Clearinghouse evidence standards, four of them with reservations, all in elementary schools. The average effect on achievement was 0.54, ranging from −0.53 to 2.39. Contact time ranged from 5 to 100 hours and averaged 49 hours. Studies with more than 14 hours showed a positive and significant effect on achievement, and the three with 5 to 14 hours showed no statistically significant effect. The 49 hours is an average and not a minimum that was tested, and the authors say so few studies make any pattern by length hard to discern. The page's existing source is a review that repeats another author's suggestion, so no primary study is known to be shared.
 
 > "Studies that had greater than 14 hours of professional development showed a positive and significant effect on student achievement from professional development."
 
@@ -94,23 +94,23 @@ This trial randomly assigned schools to give seventh-grade mathematics teachers 
 
 Park, S., Lee, Y. R., Nelson, G., Cook, M. A., & Doabler, C. T. (2025). Teacher Professional Development and Student Mathematics Achievement: A Meta-Analysis of the Effects and Moderators. *Education Sciences, 15*(9), 1177. [https://doi.org/10.3390/educsci15091177](https://doi.org/10.3390/educsci15091177)
 
-`q3 · meta-analysis of 20 studies` · `i? · no effect size reported` · `n=20 studies, 87 effect sizes` · `quant-synthesis · r2`
+`q3 · meta-analysis of 20 studies` · `i1 · small average effect, g = 0.34` · `n=20 studies, 87 effect sizes` · `quant-synthesis · r2`
 
-This meta-analysis pooled 87 effect sizes from 20 studies of professional development for mathematics teachers from preschool to grade 12. Programmes with more days did not have larger effects on student mathematics achievement (b = −0.01, SE = 0.01, p = 0.54). Whether programmes focused on mathematics content, on general teaching or on both was not a reliable moderator overall. It counted days and did not test a cut-off at 50 hours.
+This meta-analysis pooled 87 effect sizes from 20 studies of professional development for mathematics teachers from preschool to grade 12. The average effect on student mathematics achievement was positive (g = 0.34) but varied widely between studies (95% prediction interval −0.47 to 1.15). Programmes with more days did not have larger effects on student mathematics achievement (b = −0.01, SE = 0.01, p = 0.54). Whether programmes focused on mathematics content, on general teaching or on both was not a reliable moderator overall. It counted days and did not test a cut-off at 50 hours.
 
 > "PD days ( b = −0.01, SE = 0.01, 95% CI = [−0.03, 0.02], p = 0.54) did not significantly moderate the effect size"
 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How much professional development, over how long, before teaching and student results change?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (3 associational, 2 quant-synthesis, 2 causal, 1 review), `q2`–`q3`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How much professional development, over how long, before teaching and student results change?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (3 associational, 2 quant-synthesis, 2 causal, 1 review), `q2`–`q3`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Tina Ehsanipour & Florencia Gomez Zaccarelli 2017 | q2 · review · r3 | i? | this claim |
-| Yoon et al. 2007 | q3 · quant-synthesis · r2 | i? | this claim |
+| Yoon et al. 2007 | q3 · quant-synthesis · r2 | i2 · medium effect, average effect size 0.54 | this claim |
 | Garet et al. 2011 | q3 · causal · r2 | i0 · no effect, ES = -0.01 | this claim |
-| [Park et al. 2025](https://doi.org/10.3390/educsci15091177) | q3 · quant-synthesis · r2 | i? | this claim |
+| [Park et al. 2025](https://doi.org/10.3390/educsci15091177) | q3 · quant-synthesis · r2 | i1 · small average effect, g = 0.34 | this claim |
 | Julia A. Gwynne and Sarah Cashdollar 2018 | q2 · causal · r2 | i? | [In elementary grades, students in schools with extensive standards-related professional de](extensive-pd-larger-instructional-improvements-elementary.md) (supports); [Math course passing rates improved significantly more in elementary schools with extensive](pass-rates-improved-extensive-pd-elementary.md) (supports) |
 | [Peters 2018](https://doi.org/10.51388/20.500.12265/53) | q2 · associational · r2 | i? | [Students whose teachers attended one or two PLI professional learning courses gained more ](pli-pd-dose-associated-with-student-gains.md) (supports) |
 | Mark A. Smylie 2001 | q2 · associational · r3 | i? | [Professional development frequency shows no significant relationship to didactic teaching,](pd-frequency-null-didactic-quality-content-positive.md) (qualifies) |

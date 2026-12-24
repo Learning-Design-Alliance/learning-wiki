@@ -12,7 +12,7 @@ generated:
 # Direct Instruction: Genre-specific Writing Strategies
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 17 studies (8 quant-synthesis, 7 causal, 1 review, 1 associational), `q2`–`q4` · 9 of 17 report an effect size
+> **Evidence** · 5 claims (5 for) · 17 studies (8 quant-synthesis, 7 causal, 1 review, 1 associational), `q2`–`q4` · 10 of 17 report an effect size
 
 ## Description
 This strategy makes the features of a target genre — its purpose, audience, structure, and language conventions — explicit, then teaches the planning, drafting, and revising strategies expert writers use within that genre. Instruction typically proceeds through explanation, [modeling](../elements/modeling.md) of a mentor text, guided practice, and independent application. It is a core component of [explicit writing instruction](../patterns/direct-instruction.md) and is among the most consistently supported approaches in the writing intervention literature [Graham & Perin's meta-analysis found strategy instruction among the largest effects on writing quality.](../claims/strategy-instruction-improves-writing-quality.md) [+M]

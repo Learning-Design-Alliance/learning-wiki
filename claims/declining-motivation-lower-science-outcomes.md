@@ -74,3 +74,4 @@ School-record grade comparison across trajectory groups reported in the results;
 - [Adolescents' ability self-concept and task values in physics and chemistry changed in tandem over time, regardless of trajectory group](self-concept-task-values-interlinked-science.md) — related
 - [Online engagement at any single time-point is not a consistent indicator of high achievement across a full program, whereas longitudinal patterns of engagement and grades forecast stable academic trajectories](single-timepoint-engagement-not-consistent-achievement-indicator.md) — related
 - [Youth STEM interest, self-efficacy, and career aspirations explain a large portion of students' pathways to STEM careers](stem-interest-explains-career-pathways.md) — related
+- [VT had no significant effect on any of the four SEI-E student engagement subscales at any time point](vt-no-student-engagement-effect.md) — related

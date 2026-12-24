@@ -105,10 +105,6 @@
           "-"
         ],
         [
-          "mindsets-vary-across-classrooms-with-teacher-practices",
-          "+"
-        ],
-        [
           "teacher-effectiveness-noncognitive-uncorrelated-test-scores",
           "~"
         ]
@@ -144,14 +140,6 @@
         ],
         [
           "predicted-on-track-probability-varies-with-mindset-behavior-scores",
-          "+"
-        ],
-        [
-          "positive-mindsets-better-behaviors-grades",
-          "+"
-        ],
-        [
-          "mindsets-increase-perseverance-behaviors-grades",
           "+"
         ],
         [

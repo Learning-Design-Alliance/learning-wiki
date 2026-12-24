@@ -54,3 +54,5 @@ Simulation study calibrated to the Boston data, reported by the article as showi
 - [Lagged-score value-added models outperform gain-score models across a broad range of estimation conditions](lagged-score-outperforms-gain-score-vam.md) — related
 - [Detecting that students are tracked to teachers does not necessarily imply bias in teacher effectiveness estimates](tracking-detection-does-not-imply-vam-bias.md) — related
 - [Theoretically and in simulations, the Rothstein test often falsifies unbiased VAMs and fails to falsify biased VAMs](falsification-test-falsifies-unbiased-vams.md) — related
+- [Under selection on unobservables, even well-controlled VAMs may be substantially biased, with bias increasing in the principal's information](unobservable-selection-bias-increases-with-information.md) — related
+- [Under selection on observables, VAMs with full test score history controls are nearly unbiased while simpler models are substantially biased](vam-bias-selection-on-observables.md) — related

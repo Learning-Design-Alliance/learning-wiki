@@ -10,7 +10,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2006
-source_checked: 2026-10-15
+source_checked: 2026-12-24
 sources:
   - id: fred-m-newmann-2001
     resource: "https://consortium.uchicago.edu/publications/authentic-intellectual-work-and-standardized-tests-conflict-or-coexistence"
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 associational `r2`, 1 theoretical `r2` · `q2`–`q3`
-> **Currency** · newest study 2006 · checked against its sources 2026-10-15 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2006 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 
@@ -67,20 +67,18 @@ Newmann, Bryk, and Nagaoka analyzed about 2,000 assignments and standardized tes
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does instruction built around authentic tasks and contexts produce better learning and transfer than abstract, decontextualized instruction?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **13 distinct studies** (5 theoretical, 3 causal, 2 associational, 1 qualitative, 1 quant-synthesis, 1 review), `q1`–`q3`, 2 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does instruction built around authentic tasks and contexts produce better learning and transfer than abstract, decontextualized instruction?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **11 distinct studies** (4 theoretical, 3 causal, 1 associational, 1 qualitative, 1 quant-synthesis, 1 review), `q1`–`q3`, 2 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Fred M. Newmann 2001 | q2 · associational · r2 | i?; i2 | this claim; [Exposure to high-quality assignments predicted substantially higher IGAP reading, mathemat](authentic-assignments-igap-value-added.md) (supports); [Both high- and low-prior-achieving students benefited from high-quality assignments, with ](high-and-low-achievers-benefit-authentic-assignments.md) (supports) |
 | Smylie 2006 | q3 · theoretical · r2 | i? | this claim |
-| Sebring 2021 | q2 · theoretical · r2 | i? | Instruction organized to promote authentic intellectual work was associated with more comp (supports) |
-| Newmann 1998 | q1 · associational · r1 | i? | The report cites research evidence that students exposed to authentic intellectual challen (supports) |
 | Emmanuel Imiere 2019 | q2 · theoretical · r2 | i? | [The review reports that students receiving situated instruction outperformed a lecture-bas](situated-instruction-outperformed-abstract-control-causality.md) (supports) |
 | [Liang 2026](https://doi.org/10.3389/fneur.2026.1915268) | q2 · qualitative · r3 | i? | [Specialty nurses and their trainers reported that the closer training content is to authen](contextualized-teaching-facilitates-transfer.md) (supports) |
-| [van Merriënboer et al. 2006](https://doi.org/10.1002/acp.1250) | q2 · theoretical · r? | i? | [Courses built around whole tasks with the 4C/ID model raised performance on average in one](whole-task-performance-improves-transfer.md) (supports) |
-| [Costa et al. 2022](https://doi.org/10.1007/s10984-021-09373-y) | q3 · quant-synthesis · r2 | i2 · medium effect, d = 0.79 | [Courses built around whole tasks with the 4C/ID model raised performance on average in one](whole-task-performance-improves-transfer.md) (supports) |
+| [van Merriënboer et al. 2006](https://doi.org/10.1002/acp.1250) | q2 · theoretical · r? | i? | [Courses built around whole tasks with the 4C/ID model went with higher performance on aver](whole-task-performance-improves-transfer.md) (supports) |
+| [Costa et al. 2022](https://doi.org/10.1007/s10984-021-09373-y) | q3 · quant-synthesis · r2 | i2 · medium effect, d = 0.79 | [Courses built around whole tasks with the 4C/ID model went with higher performance on aver](whole-task-performance-improves-transfer.md) (supports) |
 | Shavelson 1986 | q2 · review · r2 | i? | [Encoding variability across varied example contexts produces decontextualization supportin](encoding-variability-decontextualization-transfer.md) (qualifies) |
-| Collins 1988 | q1 · theoretical · r2 | i? | [Collins argues that teaching in multiple contexts and generalizing across them makes knowledge both specific and general, and so easier to transfer](multiple-contexts-generalization-transfer.md) (qualifies) |
+| Collins 1988 | q1 · theoretical · r2 | i? | [Collins argues that teaching in multiple contexts and generalizing across them makes knowl](multiple-contexts-generalization-transfer.md) (qualifies) |
 | [Pollock et al. 2002](<https://doi.org/10.1016/s0959-4752(01)00016-0>) | q3 · causal · r? | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (qualifies) |
 | [Sass 2016](https://doi.org/10.17077/etd.bilmdkma) | q2 · causal · r2 | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (qualifies) |
 | [Huang 2018](https://doi.org/10.29333/ejmste/90264) | q3 · causal · r2 | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (qualifies) |

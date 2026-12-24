@@ -49,4 +49,4 @@ EMM moderator analysis by instruction in the 59-study meta-analysis. The article
 - [High-fidelity mannequin or physical-environment simulation showed larger effects than VR sensory-environment simulation, with VP case-based T-ES showing the largest EMM of any modality](mannequin-physical-simulation-larger-effect-than-vr.md) — related
 - [T-ES effects are greatest in nurses, nursing students and resident physicians and smallest in medical students and practicing physicians](tes-effects-greatest-nurses-residents.md) — related
 - [T-ES effects are greatest for expert-rated product and process outcomes and smallest for knowledge and procedure-time outcomes](tes-effects-greatest-product-process-outcomes.md) — related
-- [Mastery learning gains persist at follow-up examinations about eight weeks after instruction](mastery-learning-gains-persist-at-follow-up.md) — related
+- [In one meta-analysis, mastery learning gains persisted about eight weeks after instruction, while a review of group-based mastery teaching in schools found a median retention effect of essentially zero](mastery-learning-gains-persist-at-follow-up.md) — related

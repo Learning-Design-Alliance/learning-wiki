@@ -9,6 +9,7 @@ generated:
   at: 2026-10-30
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: angélique-remacle-2023
     resource: "https://doi.org/10.1016/j.compedu.2023.104808"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Among the 21 trainee teachers who used the virtual classroom, self-rated sickness scores (total, nausea and oculo-motor) did not differ significantly before and after the first session; the total averaged 7.3 before and 5.5 after. [→ Angélique Remacle 2023](#angelique-remacle-2023)

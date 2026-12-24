@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: mixed
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: steven-c-pan-2023
     resource: "https://doi.org/10.1007/s10648-023-09814-5"
@@ -50,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (4 entries) · 2 causal `r2`, 1 review `r3` · `q2`–`q3` · `i1`–`i2`
-> **Currency** · newest study 2025 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 <!-- title before 2026-10-14: Immediate correct answer feedback is necessary for pretesting benefits with paired associates, but delayed feedback suffices for more semantically detailed materials -->
 
@@ -113,9 +114,9 @@ Students read weakly related word pairs or guessed the second word first; all pa
 | [Mera et al. 2025](https://doi.org/10.5334/joc.455) | q3 · causal · r2 | i2 · with delayed feedback, d = 0.82 at 24 hours and 0.63 at 48 hours | this claim |
 | [Zawadzka et al. 2023](https://doi.org/10.3758/s13421-022-01385-0) | q3 · causal · r2 | i1 · small effects, d = 0.31 and 0.41 with delayed feedback in the same picture context | this claim |
 | [Kenneth R. Koedinger 2007](https://doi.org/10.1007/s10648-007-9049-0) | q1 · review · r? | i? | [Immediate-feedback tutors allow learning from errors but deny learning from their downstre](immediate-feedback-limits-downstream-error-learning.md) (qualifies) |
-| [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
-| [Marsh et al. 2012](https://doi.org/10.1080/09658211.2012.708757) | q3 · causal · r2 | i3 · large effect, partial eta squared = .37 for the feedback by testing interaction | [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
-| [James & Storm 2025](https://doi.org/10.3390/bs15081060) | q3 · causal · r2 | i? | [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
+| [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | [A review reports that feedback after initial multiple-choice tests cut lure intrusions on ](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
+| [Marsh et al. 2012](https://doi.org/10.1080/09658211.2012.708757) | q3 · causal · r2 | i3 · large effect, partial eta squared = .37 for the feedback by testing interaction | [A review reports that feedback after initial multiple-choice tests cut lure intrusions on ](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
+| [James & Storm 2025](https://doi.org/10.3390/bs15081060) | q3 · causal · r2 | i? | [A review reports that feedback after initial multiple-choice tests cut lure intrusions on ](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
 | [Zou 2019](https://doi.org/10.5539/elt.v12n12p39) | q2 · review · r? | i? | [Findings on how well incidental vocabulary gains last are mixed, with delayed feedback and](incidental-vocabulary-retention-problems.md) (qualifies) |
 | Weiss 1980 | q2 · causal · r? | i? | [Immediate knowledge of results during computerized achievement testing produces essentiall](knowledge-of-results-no-effect-achievement-test-dimensionality.md) (qualifies) |
 | Roschelle 2020 | q2 / q3 · review · r2 | i? | [Timely feedback on homework increases learning, and computer platforms providing immediate](timely-feedback-improves-homework-learning.md) (supports) |
@@ -128,7 +129,7 @@ Students read weakly related word pairs or guessed the second word first; all pa
 The later studies weaken the word-pair half of this claim. Mera et al. 2025 found a benefit of guessing with answers delayed by one or two days, and Zawadzka et al. 2023 found one within a session when the answer came back in the same context as the guess, but none when the context changed. In Mera et al. the read group also saw the pairs again after the delay, and the samples were small. Neither study used trivia facts, so that half still rests on the review.
 
 ## Related Claims
-- [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) — related
+- [A review reports that feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) — related
 - [Pretesting enhances learning](pretesting-enhances-learning.md) — a broader claim this one bears on
 - [Pretesting benefits for paired associates depend on semantic association between pair members, with cued-recall benefits typically not observed for unrelated pairs](semantic-association-moderates-pretesting.md) — related
 - [Learners fail to recognize the benefits of pre-instruction testing, ranking it as least effective despite benefiting from it](metacognitive-illusion-pretesting-underrated.md) — related
@@ -139,7 +140,7 @@ The later studies weaken the word-pair half of this claim. Mera et al. 2025 foun
 - [Immediate Elaborated Feedback in a formative assessment game significantly improved students' programming knowledge, interest, and problem-solving versus systems without immediate feedback](immediate-elaborated-feedback-improves-programming-learning.md) — related
 - [Timely feedback on homework increases learning, and computer platforms providing immediate feedback help teachers adapt](timely-feedback-improves-homework-learning.md) — related
 - [Immediate-feedback tutors allow learning from errors but deny learning from their downstream consequences](immediate-feedback-limits-downstream-error-learning.md) — related
-- [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course](classroom-pretesting-exam-gains.md) — related
+- [In classroom studies, questions asked before teaching raised later scores on the same content: by 8–9% on the final exam of one course, and from 68.8% to 73.7% on graded tests across 30 classes](classroom-pretesting-exam-gains.md) — related
 - [Partial resolution of curiosity through immediate feedback increases subsequent curiosity](immediate-feedback-partial-resolution-increases-curiosity.md) — related
 - [Stepwise MCQs, which delay answer options by 4 s, enhance vocabulary retention significantly compared to standard MCQs in three of four experiments, measured days after practice.](stepwise-mcqs-enhance-vocabulary-retention.md) — related
 - [Delayed feedback lowers response rates in an instrumental task compared with immediate feedback](delayed-feedback-lowers-instrumental-response-rates.md) — related
@@ -151,3 +152,6 @@ The later studies weaken the word-pair half of this claim. Mera et al. 2025 foun
 - [Students reported low confidence and knowledge when answering prequestions, and rated prequestioning less comfortable than retrieval practice (p = .00042)](prequestioning-metacognitive-ratings.md) — related
 - [Pretesting before study enhances posttest recall of tested content compared to extended study time, even when pretest answers are unsuccessful](pretesting-enhances-retention-over-extended-study.md) — related
 - [Correct-answer feedback enhances the benefits of testing, and delayed feedback produces better retention than immediate feedback](feedback-enhances-testing-effect-delayed-better.md) — reports the opposite
+- [Errorful learning shows no memory advantage over long reading when total study time is equated for trivia questions](errorful-learning-no-benefit-equated-time-trivia.md) — related
+- [Errorful learning benefits neither familiar nor unfamiliar trivia answers when study time is equated with reading](errorful-learning-null-familiar-and-unfamiliar-answers.md) — related
+- [Familiar answers are learned far better than unfamiliar answers to trivia questions](target-familiarity-strong-effect-trivia-learning.md) — related

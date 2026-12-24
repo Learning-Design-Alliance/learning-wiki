@@ -42,7 +42,7 @@ sources:
     author: "Kutbay, E., & Akpınar, Y."
     q: 2
     i: "?"
-    n: 855 pupils aged 11-12 across ten conditions
+    n: 855 pupils aged 11-12 across ten conditions, 826 analysed
     kind: causal
     rigour: 2
 ---
@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 review `r2` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In 5 of 5 experiments, people who received animation and narration performed better on transfer tests than people who received animation, narration, and on-screen text, median d = 0.72. [→ Richard E. Mayer 2008](#richard-e-mayer-2008)
@@ -95,9 +95,9 @@ Undergraduate education majors, all native English speakers, were randomly assig
 
 Kutbay, E., & Akpınar, Y. (2020). Investigating Modality, Redundancy and Signaling Principles with Abstract and Concrete Representation. *International Journal of Education in Mathematics, Science and Technology, 8*(2), 131-145. [https://doi.org/10.46328/ijemst.v8i2.710](https://doi.org/10.46328/ijemst.v8i2.710)
 
-`q2 · quasi-experiment` · `i? · no effect size reported` · `n=855 pupils aged 11-12 across ten conditions` · `causal · r2`
+`q2 · quasi-experiment` · `i? · no effect size reported` · `n=855 pupils aged 11-12 across ten conditions, 826 analysed` · `causal · r2`
 
-Turkish middle school pupils studied an animated electricity lesson of about 6 minutes in one of ten versions; 855 pupils took part. Adding written text to the narration made no reliable difference to pretest-to-posttest gains with abstract animation (t(184) = .35, p = .720) or with concrete animation (t(168) = .89, p = .372). The test measured achievement in the unit, not transfer as such, and some other statistics printed in the article do not agree with each other.
+Turkish middle school pupils studied an animated electricity lesson of about 6 minutes in one of ten versions; 855 pupils took part and 826 had both test scores. Adding written text to the narration made no reliable difference to pretest-to-posttest gains with abstract animation (t(184) = .35, p = .720) or with concrete animation (t(168) = .89, p = .372). The test measured achievement in the unit, not transfer as such, and some other statistics printed in the article do not agree with each other.
 
 > "there was not a significant difference between the mean achievement scores for the Sp-A group and of the W+Sp-A group; t (184) = .35, p = .720"
 

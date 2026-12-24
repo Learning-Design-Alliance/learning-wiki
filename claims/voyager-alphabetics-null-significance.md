@@ -9,7 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: weak
 newest_evidence: 2007
-source_checked: 2026-10-15
+source_checked: 2026-12-24
 sources:
   - id: voyager-universal-literacy-system-wwc-intervention-report-2007
     resource: "https://ies.ed.gov/ncee/wwc/InterventionReport/538"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q2` · `i1` small
-> **Currency** · newest study 2007 · checked against its sources 2026-10-15 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2007 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i1` Individual phonological awareness, letter knowledge, print awareness and phonics findings were not statistically significant after WWC corrections for clustering and multiple comparisons. [→ Voyager Universal Literacy System® — WWC Intervention Report 2007](#voyager-universal-literacy-system-wwc-intervention-report-2007)
@@ -56,7 +56,7 @@ WWC re-analysis of findings from both studies; corrections for clustering and mu
 - [In the Nelson, Benner, & Gonzalez (2005) RCT, SSL produced statistically significant positive effects on all five alphabetics outcomes](ssl-nelson-benner-gonzalez-2005-significant-outcomes.md) — related
 - [In Torgesen et al. (2010), LiPS produced statistically significant positive effects on word accuracy/fluency, phonemic decoding, phonological awareness, and spelling versus a basal reading program](torgesen-2010-positive-alphabetics-effects.md) — related
 - [Read, Write & Type!™ shows no statistically significant alphabetics advantages over the Auditory Discrimination in Depth® comparison](rwt-no-advantage-over-auditory-discrimination-in-depth.md) — related
-- [DaisyQuest outperformed math-oriented software on two of five phonological awareness measures, with no statistically significant difference on phonics measures](daisyquest-beats-math-software-alphabetics.md) — related
+- [DaisyQuest outperformed math-oriented software on two of five phonological awareness measures, while no phonics difference was statistically significant by WWC calculations](daisyquest-beats-math-software-alphabetics.md) — related
 - [Read, Write & Type!™ shows statistically significant positive effects on phoneme segmenting and word attack relative to regular classroom instruction for low-achieving first graders](rwt-significant-alphabetics-gains-versus-regular-instruction.md) — related
 - [Phonological awareness training plus letter knowledge training has potentially positive effects on preschoolers' early reading/writing](pat-lk-potentially-positive-early-reading-writing.md) — related
 - [The WWC found Voyager Universal Literacy System® had potentially positive effects on alphabetics for kindergarten students](voyager-potentially-positive-alphabetics.md) — related

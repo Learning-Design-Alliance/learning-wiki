@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Having control over the knowledge-of-results decision only before a motor trial (Self-Before) produced no statistically significant retention or transfer benefit over a yoked group receiving the same KR schedule.
-description: Having control over the knowledge-of-results decision only before a motor trial (Self-Before) produced no statistically significant retention or transfer benefit over a yoked group receiving the same KR schedule.
+title: "In one slider-positioning experiment, deciding only before each trial whether to receive knowledge of results (Self-Before) gave no reliable retention or transfer benefit over a yoked group, while in a later grip-force experiment choosing the timing of feedback before each trial improved retention"
+description: "In one slider-positioning experiment, deciding only before each trial whether to receive knowledge of results (Self-Before) gave no reliable retention or transfer benefit over a yoked group, while in a later grip-force experiment choosing the timing of feedback before each trial improved retention"
 id: self-controlled-kr-decided-before-trial-shows-no-benefit-over-yoked
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: carter-2014
     resource: "https://doi.org/10.3389/fpsyg.2014.01325"
@@ -37,11 +38,11 @@ sources:
     rigour: 2
 ---
 
-# Having control over the knowledge-of-results decision only before a motor trial (Self-Before) produced no statistically significant retention or transfer benefit over a yoked group receiving the same KR schedule.
+# In one slider-positioning experiment, deciding only before each trial whether to receive knowledge of results (Self-Before) gave no reliable retention or transfer benefit over a yoked group, while in a later grip-force experiment choosing the timing of feedback before each trial improved retention
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 2 causal `r1`–`r2` · `q3` · n=34 participants in Experiment 2
-> **Currency** · newest study 2025 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On retention AE, the Self-Before and Yoked-Before (M = 27.35) groups did not differ significantly; equivalence was not tested. [→ Carter 2014](#carter-2014)
@@ -74,7 +75,7 @@ Post hoc comparison on transfer absolute error in the same experiment: "the Self
 
 Akizuki, K., Takeuchi, K., Yabuki, J., Yamaguchi, K., Yamamoto, R., & Kaneno, T. (2025). Effects of self-control of feedback timing on motor learning. *Frontiers in Psychology, 16*, 1638827. [https://doi.org/10.3389/fpsyg.2025.1638827](https://doi.org/10.3389/fpsyg.2025.1638827)
 
-`q3 · randomised experiment` · `i? · no effect size reported` · `n=34 participants in Experiment 2` · `causal · r2`
+`q3 · randomised experiment` · `i? · partial eta squared only, .146 for group and .137 for the group by test interaction; none printed for the retention comparison itself` · `n=34 participants in Experiment 2` · `causal · r2`
 
 In Experiment 2, 34 young adults learned to match a target grip force. Before each practice trial one group chose whether to see the feedback during the trial or after it; yoked partners followed the same schedule without choosing. On a retention test 1 week later without feedback, the group that chose made smaller errors (M = 4.9 against 8.6, p < 0.001). So a choice made before the trial can help. The choice was about the timing of feedback, which came on every trial, not about whether to receive a result.
 

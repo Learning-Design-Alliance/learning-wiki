@@ -46,5 +46,5 @@ Experiment repeating training with a set of 40 words per test vocabulary exclude
 
 ## Related Claims
 - [TnD interactive learning with corrective feedback speeds word acquisition, especially in earlier training stages](tnd-accelerates-neural-word-acquisition.md) — related
-- [Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading](intentional-beats-incidental-vocabulary-gains.md) — related
+- [Intentional vocabulary learning can give higher early scores than incidental learning through reading, but findings on whether the words are better retained are mixed](intentional-beats-incidental-vocabulary-gains.md) — related
 - [The more often learners meet a word while reading, the more likely they are to learn it incidentally; a meta-analysis of correlational studies finds a moderate correlation](exposure-frequency-predicts-incidental-gains.md) — a broader claim this one bears on

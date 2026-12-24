@@ -49,3 +49,5 @@ Web experiment with 96 students randomised to three groups of 32: TG1 (high lear
 - [TG1 rated learning enjoyment higher than CG (d = 0.49), not significant after Bonferroni correction.](cts-high-learner-control-enjoyment-tg1-cg.md) — related
 - [High vs low learner control (TG1 vs TG2) showed no significant differences after pair-wise comparison.](cts-learner-control-tg1-tg2-no-significant-differences.md) — related
 - [No significant difference in essay-assessment learning gains between TG1 and CG.](cts-learner-control-no-learning-outcome-gain.md) — related
+- [Automated argumentation feedback alone does not significantly improve argumentation quality compared to general syntactic feedback](automated-feedback-alone-no-effect-argumentation.md) — related
+- [No significant group differences in perceived ease of use, self-efficacy, or reported argumentative revision behavior](no-differences-ease-of-use-self-efficacy-revisions.md) — reports the opposite

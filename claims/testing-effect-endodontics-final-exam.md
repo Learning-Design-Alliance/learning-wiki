@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: kalyva-2026
     resource: "https://doi.org/10.1111/iej.70022"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Kalyva 2026: the intervention came bundled with another change (read from the study by two models, 2026-11-05)
 
 ## Subclaims
@@ -68,5 +69,5 @@ Repeated measures ANOVA on the two final exam subscores of the same 81 students 
 - [Cognitive engagement, emotional engagement, and testing perceptions did not correlate with exam scores, and cognitive engagement and testing perceptions did not moderate the testing effect](engagement-scales-no-correlation-exam-scores.md) — related
 - [Most students scored higher on tested material, and the tested and non-tested exam subscores were strongly correlated](tested-nontested-subscore-correlation-86-percent.md) — possibly the same claim (merge candidate)
 - [The endodontic testing effect remains significant after adjusting for prior course grade and sex, with a homogeneous effect across students](testing-effect-robust-to-prior-grade-sex.md) — related
-- [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course](classroom-pretesting-exam-gains.md) — related
+- [In classroom studies, questions asked before teaching raised later scores on the same content: by 8–9% on the final exam of one course, and from 68.8% to 73.7% on graded tests across 30 classes](classroom-pretesting-exam-gains.md) — related
 - [Scores on final exam questions covering topics learned in both lab and lecture showed no significant difference from lecture-only questions, suggesting the SLP gains were not due to repeated exposure alone](repeated-exposure-control-null-result.md) — related

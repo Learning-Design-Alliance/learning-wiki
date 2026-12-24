@@ -53,3 +53,4 @@ Review synthesis of nine classroom physical activity intervention studies involv
 - [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [Active breaks do not negatively affect students' attention: no negative effect was found in any included study](active-breaks-do-not-compromise-attention.md) — a narrower finding that bears on this claim
 - [Physical activity and physical education have a neutral effect on children's academic achievement, with Evidence Category rating C](pa-pe-neutral-academic-achievement-category-c.md) — related
+- [Physical education or school-based physical activity is generally positively associated with academic performance in children](pe-school-activity-positive-academic-association.md) — related

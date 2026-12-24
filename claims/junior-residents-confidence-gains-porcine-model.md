@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: huang-yue-2024
     resource: "https://doi.org/10.1186/s12909-024-05936-8"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Junior OB/GYN residents' self-rated understanding of and confidence in performing uterus suturing in cesarean section and cervical laceration suturing were significantly higher after the course than before (P < 0.01). [→ Huang Yue 2024](#huang-yue-2024)
@@ -37,7 +38,7 @@ Huang Yue, Jia Jin, Zhan Jun, Li Bo, Gu Qiong, Li Zhengyu. (2024). Porcine stoma
 
 `q1 · i?` · `design · r2`
 
-Questionnaire study in which "Twenty-three junior OB/GYN residents (first- to third-year)" completed anonymous pre/post self-ratings analyzed with paired-samples t test. Ratings on a 1-10 scale rose, e.g. understanding of cervical laceration suturing from a median 1.17 to 7.13, with P < 0.01. No effect size printed. There was no comparison group, the course also used a towel uterus model, and suturing skill was not tested.
+Questionnaire study in which "Twenty-three junior OB/GYN residents (first- to third-year)" completed anonymous pre/post self-ratings analyzed with paired-samples t test. Ratings on a 1-10 scale rose, e.g. understanding of cervical laceration suturing from a median 1.17 to 7.13, with P < 0.01. No effect size printed. The course also used a towel uterus model as a control, but no results are reported for a separate comparison group, and suturing skill was not tested.
 
 > "There was statistically improvement in understanding and confidence of performing uterus suturing in cesarean section and cervical laceration suturing for junior OB/GYN residents (P < 0.01)."
 

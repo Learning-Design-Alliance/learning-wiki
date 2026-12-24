@@ -49,4 +49,4 @@ Narrative synthesis in the review's background section: the review attributes th
 - [TFA teachers show no discernible effects on English language arts achievement for students in grades pre-K-12](tfa-no-discernible-ela-effects.md) — possibly the same claim (merge candidate)
 - [A randomized controlled trial found TFA secondary math teachers outperformed non-TFA comparison teachers in mathematics achievement](clark-2013-tfa-secondary-math-rct-positive.md) — a narrower finding that bears on this claim
 - [TFA teachers in their first two years of teaching are more effective than more experienced non-TFA teachers in the same schools](tfa-first-two-years-beat-experienced-non-tfa.md) — a narrower finding that bears on this claim
-- [Students with alternatively certified teachers did no worse on achievement tests than students with traditionally certified teachers](alt-cert-teachers-no-worse-student-achievement.md) — related
+- [A random assignment study detected no reliable difference in achievement between students of alternatively certified and traditionally certified teachers](alt-cert-teachers-no-worse-student-achievement.md) — related

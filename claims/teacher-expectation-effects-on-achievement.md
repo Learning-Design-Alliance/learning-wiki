@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "Teacher expectation bias predicted Dutch secondary students' performance up to five years later, after controls for prior achievement, IQ and motivation, in one large correlational cohort study"
+title: "Teacher expectation bias predicted students' later performance in three correlational studies, for up to five years in a Dutch secondary cohort, though not in reading in a United States cohort"
 status: review
 generated:
   by: claude/unspecified
@@ -39,14 +39,14 @@ sources:
     rigour: 3
 ---
 
-# Teacher expectation bias predicted Dutch secondary students' performance up to five years later, after controls for prior achievement, IQ and motivation, in one large correlational cohort study
+# Teacher expectation bias predicted students' later performance in three correlational studies, for up to five years in a Dutch secondary cohort, though not in reading in a United States cohort
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 associational `r2`–`r3` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Teacher expectation effects on achievement -->
 
-The proposition behind this page is that teacher expectations about individual students' ability can influence those students' subsequent achievement, in part through differences in instructional treatment and interaction quality (the self-fulfilling-prophecy pathway: expectation → differential treatment → achievement change), not the accuracy of teacher judgments per se. The one study recorded here is associational: it shows that the part of teachers' expectations not explained by measured student characteristics predicts later performance, but it did not manipulate expectations, so it cannot show that they cause the difference.
+The proposition behind this page is that teacher expectations about individual students' ability can influence those students' subsequent achievement, in part through differences in instructional treatment and interaction quality (the self-fulfilling-prophecy pathway: expectation → differential treatment → achievement change), not the accuracy of teacher judgments per se. The three studies recorded here are associational: they show that the part of teachers' expectations not explained by measured student characteristics predicts later performance, but they did not manipulate expectations, so they cannot show that they cause the difference.
 
 <!-- deprecated 2026-10-05 (stated the causal pathway as the claim, from one associational study): Teacher expectations about individual students' ability can influence those students' subsequent achievement, in part through differences in instructional treatment and interaction quality. The claim concerns the self-fulfilling-prophecy pathway (expectation → differential treatment → achievement change), not the accuracy of teacher judgments per se. -->
 
@@ -70,7 +70,7 @@ A Dutch cohort of roughly 11,000 students entering secondary school in 1999 was 
 
 Hinnant, J. B., O'Brien, M., & Ghazarian, S. R. (2009). The longitudinal relations of teacher expectations to achievement in the early school years. *Journal of Educational Psychology, 101*(3), 662-670. [https://doi.org/10.1037/a0014306](https://doi.org/10.1037/a0014306)
 
-`q2 · longitudinal study with statistical controls` · `i? · no effect size reported` · `n=nearly 1,000 children` · `associational · r2`
+`q2 · longitudinal study with statistical controls` · `i? · standardised regression coefficients only, β = .091 for mathematics four years later` · `n=nearly 1,000 children` · `associational · r2`
 
 This United States study followed nearly 1,000 children from first to fifth grade. Expectation bias was the part of a teacher's rating not explained by the child's test score. After controls for test scores before school entry, family background and social skills, first-grade bias in mathematics still predicted mathematics scores four years later, with a small effect (β = .091, p < .01). In third grade the link held for children from low-income (β = .20) and average-income families (β = .12) but not high-income ones (β = .04). In reading, earlier teachers' expectations did not predict later scores in the sample as a whole.
 
@@ -80,7 +80,7 @@ This United States study followed nearly 1,000 children from first to fifth grad
 
 Gentrup, S., Lorenz, G., Kristen, C., & Kogan, I. (2020). Self-fulfilling prophecies in the classroom: Teacher expectations, teacher feedback and student achievement. *Learning and Instruction, 66*, 101296. [https://doi.org/10.1016/j.learninstruc.2019.101296](https://doi.org/10.1016/j.learninstruc.2019.101296)
 
-`q2 · longitudinal study with statistical controls` · `i? · no effect size reported` · `n=1,026 first-grade students in 64 classrooms` · `associational · r3`
+`q2 · longitudinal study with statistical controls` · `i? · standardised regression coefficients only, β = 0.21 for reading and 0.09 for mathematics` · `n=1,026 first-grade students in 64 classrooms` · `associational · r3`
 
 This German study followed 1,026 first-grade students in 64 classrooms over one school year. Expectation inaccuracy was the part of a teacher's expectation not explained by achievement, general cognitive ability and motivation. With those and family background controlled, it predicted end-of-year achievement in reading (β = 0.21, p < .001) and, more weakly, in mathematics (β = 0.09, p = .001). Expectations that were too low went with lower reading but not reliably lower mathematics. The follow-up was within one year, so it says nothing about lasting effects.
 
@@ -97,7 +97,7 @@ This German study followed 1,026 first-grade students in 64 classrooms over one 
 | [Hinnant et al. 2009](https://doi.org/10.1037/a0014306) | q2 · associational · r2 | i? | this claim |
 | [Gentrup et al. 2020](https://doi.org/10.1016/j.learninstruc.2019.101296) | q2 · associational · r3 | i? | this claim |
 | Funds of Knowledge: Learning from Language Minority Households. ERIC Digest 1994 | q1 · qualitative · r2 | i? | [Teachers who took part in funds of knowledge household research are reported to have come ](funds-of-knowledge-research-raises-teacher-expectations.md) (supports) |
-| Helping English Learners Rise to the Challenge of Complex Texts 2014 | q1 · design · r2 | i? | [The developer of the Persuasion across Time and Space unit reports that teachers who field-tested it came to see English language learners as more capable](complex-texts-unit-changed-teacher-beliefs.md) (supports) |
+| Helping English Learners Rise to the Challenge of Complex Texts 2014 | q1 · design · r2 | i? | [The developer of the Persuasion across Time and Space unit reports that teachers who field](complex-texts-unit-changed-teacher-beliefs.md) (supports) |
 | Gifted and talented students at risk for underachievement 2008 | q2 · review · r1 | i? | [Teachers underrefer culturally and linguistically diverse students for gifted identificati](teacher-underreferral-diverse-gifted.md) (supports) |
 | [Littenberg-Tobias 2021](https://doi.org/10.1177/23328584211045685) | q2 · associational · r1 | i? | [In Coach Wright, Asset-mindset participants noticed Jeremy's positive behaviors while Defi](coach-wright-topics-track-asset-deficit-mindsets.md) (qualifies) |
 | [Tan et al. 2026](https://doi.org/10.1145/3785022.3785113) | q2 · causal · r2 | i? | [Race prompts elicit culturally stereotyped feedback: Black, Hispanic, and Asian students a](race-prompts-cultural-stereotype-feedback.md) (qualifies); [Prompting a learning disability shifts feedback toward word- and sentence-level remediatio](learning-disability-feedback-lowered-expectations.md) (qualifies) |

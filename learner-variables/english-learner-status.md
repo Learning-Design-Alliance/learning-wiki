@@ -13,7 +13,7 @@ generated:
 # English-Learner Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 133 claims (71 show a difference, 34 mixed, 28 no difference) · 99 studies (35 causal, 35 associational, 11 review, 9 quant-synthesis, 4 qualitative, 3 theoretical, 2 design), `q1`–`q4` · 21 of 99 report an effect size · 130 claims rest on one study
+> **Evidence** · 135 claims (71 show a difference, 35 mixed, 29 no difference) · 100 studies (36 causal, 35 associational, 11 review, 9 quant-synthesis, 4 qualitative, 3 theoretical, 2 design), `q1`–`q4` · 22 of 100 report an effect size · 132 claims rest on one study
 
 ## Description
 English-learner (EL) status marks a learner who is acquiring the language of instruction while learning content in it. Schools classify learners on a proficiency test and reclassify them once they reach a threshold, so the EL group changes composition over time: the learners who succeed leave it. In the research the status appears as a predictor of outcomes, as a moderator of instructional effects (language supports that help ELs more), and as the target of programmes such as bilingual and dual-language models. It is narrower than [reading and language](reading-and-language.md), which covers reading and language skill in every learner.
@@ -163,6 +163,8 @@ English-learner (EL) status marks a learner who is acquiring the language of ins
 - [Ninth-grade attendance combined with GPA or course failures predicted high school graduation best for most English learner groups in Chicago, while for long-term English learners with IEPs the best pairs included an English proficiency score and predicted less well](../claims/gpa-attendance-combination-best-graduation-prediction-el.md) [~W] — an instructional effect differs with it
 - [No reliable difference was detected in any tested subject between non-ELL students of teachers randomly assigned to Instructional Conversation and non-ELL control students](../claims/ic-no-effect-non-ell-students.md) [-W] — an instructional effect differs with it
 - [The offer of Head Start raised receptive vocabulary and early numeracy more for dual language learners than for English-only children](../claims/head-start-larger-impacts-dual-language-learners.md) [+W] — an instructional effect differs with it
+- [ELs and EPs in LMR classrooms show similar rates of learning, with no detectable difference as a function of language status](../claims/lmr-similar-gains-els-eps.md) [-M] — learners who differ on it differ in outcomes
+- [English learners in LMR classrooms began behind English proficient students in comparison classrooms on integers and fractions, scored higher at posttest, and did not differ from them at the final test](../claims/lmr-gap-reversed-integers-fractions.md) [~M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do learners classified as English learners reach lower achievement and attainment than their peers, and does the gap hold for those who reach proficiency?* [ELs lag behind peers in achievement and attainment partly due to limited exposure to academic content](../claims/el-lag-limited-academic-content-exposure.md) [+M]

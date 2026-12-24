@@ -45,13 +45,13 @@ Observational comparison in the 2007-08 class: only ~10% of the class attended t
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do learners who use optional one-to-one help do better, and do the learners who need help use it?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **3 distinct studies** (2 associational, 1 design), `q2`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do learners who use optional one-to-one help do better, and do the learners who need help use it?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **3 distinct studies** (2 associational, 1 design), `q1`–`q2`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [MM Casey and S McVitie 2009](https://doi.org/10.48550/arxiv.0911.2733) | q2 · design · r2 | i? | this claim |
 | [Cooper 2010](https://doi.org/10.1080/10790195.2010.10850328) | q2 · associational · r2 | i?; i1 | [Freshmen who visited the tutoring center more than 10 times per quarter had statistically ](high-use-tutoring-center-visits-higher-persistence.md) (supports); [High-use tutoring center visitors had significantly higher cumulative GPA than non-visitor](tutoring-center-visits-higher-cumulative-gpa.md) (supports); [Tutoring center visits showed a delayed significant correlation with cumulative GPA in sub](delayed-correlation-visits-cumulative-gpa.md) (supports); [In one university's records, minority students visit a drop-in tutoring center more often ](minority-students-more-tutoring-visits-lower-gpas.md) (qualifies) |
-| [Andy Gray 2026](https://doi.org/10.48550/arxiv.2609.21600) | q2 · associational · r1 | i? | [In a survey of 15 undergraduate computing students, most said they sometimes avoid asking for help even when they need it, and most reported anxiety when they do not understand a topic](students-avoid-help-seeking-despite-need.md) (qualifies) |
+| [Andy Gray 2026](https://doi.org/10.48550/arxiv.2609.21600) | q1 · associational · r1 | i? | [In a survey of 15 undergraduate computing students, most said they sometimes avoid asking ](students-avoid-help-seeking-despite-need.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

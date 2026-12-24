@@ -31,7 +31,7 @@ sources:
 # Community-Based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 35 claims (23 for, 12 mixed) · 40 studies (15 causal, 6 associational, 6 qualitative, 5 review, 4 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 8 of 40 report an effect size · 29 claims rest on one study
+> **Evidence** · 35 claims (23 for, 12 mixed) · 40 studies (15 causal, 6 associational, 6 qualitative, 5 review, 4 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 9 of 40 report an effect size · 29 claims rest on one study
 
 ## Conditional relationship
 
@@ -105,7 +105,7 @@ Each question below links a general claim that gathers the studies behind it int
 <!-- Restored 2026-10-02: claims this page cited before the 2026-10-02 rewrite. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about neighbouring relationships (whole tasks, scaffolding, self-monitoring), but none has yet been re-read against the model above; each says how far its own sources have been checked.
 
-- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M] — checked by the judge: all 1 entries pass (abstract)
+- [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M] — checked by the judge: all 1 entries pass (abstract)
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M] — not settled: the text available could not confirm the entries (abstract)
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — not settled: the text available could not confirm the entries (abstract)
 - [Exploration of diversity is associated with all self-reported civic competence outcomes](../claims/diversity-enhances-all-civic-competence-outcomes.md) [+W]

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: guo-yan-2024
     resource: "https://doi.org/10.1186/s12909-024-05373-7"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q1`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` After the respiratory system session, the team adjusted the female reproductive system design to reduce difficulty and add explanations; informal discussion afterward showed more positive student responses. [→ Guo Yan 2024](#guo-yan-2024)

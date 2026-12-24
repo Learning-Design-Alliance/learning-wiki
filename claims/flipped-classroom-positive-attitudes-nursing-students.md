@@ -47,3 +47,4 @@ Authors' interpretive synthesis of attitudinal findings across the 27 included s
 ## Related Claims
 - [K-12 student attitudes toward flipped classrooms are mixed: generally satisfied, but some studies report significantly lower satisfaction than traditional classrooms](k12-flipped-classroom-attitude-mixed.md) — related
 - [Students perceived FC+CBL as more beneficial than LBC for motivation, comprehension, critical thinking, patient management and teamwork](fc-cbl-perceived-benefits-questionnaire.md) — related
+- [Flipped classroom shows slight improvements in test scores and satisfaction compared to traditional lecture-based teaching](flipped-classroom-slight-score-satisfaction-gains.md) — related

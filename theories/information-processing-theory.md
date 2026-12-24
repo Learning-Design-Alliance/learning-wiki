@@ -18,7 +18,7 @@ sources:
 # Information Processing Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 188 claims (118 for, 68 mixed, 2 against) · 128 studies (68 causal, 30 associational, 18 review, 6 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 29 of 128 report an effect size · 180 claims rest on one study
+> **Evidence** · 190 claims (119 for, 69 mixed, 2 against) · 129 studies (68 causal, 30 associational, 19 review, 6 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 29 of 129 report an effect size · 182 claims rest on one study
 
 ## Description
 Information Processing Theory treats learning as the movement and transformation of information through attention, working memory, encoding, storage, and retrieval. In broad terms, the theory asks what learners notice, how much they can actively process at once, how they organize new information, and how it becomes retrievable later.
@@ -251,6 +251,8 @@ Information processing models are often criticized as overly linear and serial, 
 - [Primary school children with four months of abacus training gained slightly more on a combined working memory score than children at schools without the training](../claims/abacus-training-children-slightly-larger-working-memory-gains.md) [+W] — attached 2026-12-23 from Ansah EE et al. (2025), which proposed "Abacus-based mental calculation as a visuospatial strategy".
 - [University students recalled more words from a 20-word list when each word was shown for 9 seconds rather than 3, whether or not the words were emotionally arousing](../claims/longer-exposure-improves-free-recall-no-interaction.md) [+W]
 - [University students recalled more words from a list of emotionally arousing words than from a list of less arousing words right after one study trial](../claims/high-arousal-words-recalled-better-free-recall.md) [+W]
+- [Across multiple studies, adults' working memory storage estimates exceed children's while processing-efficiency measures do not differ](../claims/capacity-exceeds-children-efficiency-equal.md) [+W] — attached 2026-12-24 from Cowan (2016), which proposed "Embedded-processes model of working memory: a focus of attention within activated long-term memory".
+- [Infant working memory procedures may overestimate capacity because they provide supports that adult-like tasks do not](../claims/infant-procedures-overestimate-capacity.md) [~W] — attached 2026-12-24 from Cowan (2016), which proposed "Embedded-processes model of working memory: a focus of attention within activated long-term memory".
 
 ## The evidence by question
 - *How large should a unit be, and does grouping static material help?* [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [+S]

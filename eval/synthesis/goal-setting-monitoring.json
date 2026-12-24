@@ -45,11 +45,6 @@
           "~"
         ]
       ]
-    },
-    {
-      "hub": "implementation-intentions-improve-goal-attainment",
-      "question": "Does an if-then plan for the expected obstacle add to the goal alone?",
-      "members": []
     }
   ]
 }

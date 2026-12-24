@@ -48,3 +48,4 @@ Regression analysis of administrative records from three urban districts predict
 ## Related Claims
 - [Black, Hispanic, poor, and low-achieving students are more likely to be assigned novice teachers within their schools](novice-teacher-assignment-inequity.md) — related
 - [Students are sorted by prior achievement across classrooms within schools, even in self-contained elementary classrooms](within-school-achievement-sorting.md) — related
+- [Low-income, Black, and Hispanic students move far more frequently, particularly within district and multiple times per year](mobility-rates-higher-disadvantaged-students.md) — related

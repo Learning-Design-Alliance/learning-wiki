@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: ruslin-muhammad-2026
     resource: "https://doi.org/10.1186/s12909-026-09739-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Virtual drilling time decreased from 216 ± 107 to 150 ± 60 s while conventional method time reduced from 547 ± 73 to 424 ± 105 s, with virtual training achieving similar outcomes in less time. [→ Ruslin Muhammad 2026](#ruslin-muhammad-2026)
@@ -37,7 +38,7 @@ Ruslin Muhammad, Sjamsudin Endang, Hanafiah Olivia Avriyanti, Stevanie Carolina,
 
 `q3 · i?` · `review · r2`
 
-Within the review's training-duration synthesis, Vincent et al.'s restorative dentistry study is reported with the printed times: virtual drilling "decreased from 216 ± 107 to 150 ± 60 s" while conventional time "reduced from 547 ± 73 to 424 ± 105 s". Only descriptive means are printed; no effect size.
+Within the review's training-duration synthesis, Vincent et al.'s restorative dentistry study is reported with the printed times: virtual drilling "decreased from 216 ± 107 to 150 ± 60 s" while conventional time "reduced from 547 ± 73 to 424 ± 105 s". Only descriptive means are printed, with no effect size and no test of the time difference between the two methods. Elsewhere the review says this trial found no significant differences between the simulator and practice on plastic teeth.
 
 > "Vincent et al. found virtual drilling time decreased from 216 ± 107 to 150 ± 60 s, while conventional method time reduced from 547 ± 73 to 424 ± 105 s [37]. Virtual training achieved similar outcomes in less time, demonstrating IR simulator’s effectiveness in training."
 

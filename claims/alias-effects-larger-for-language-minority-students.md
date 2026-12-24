@@ -8,6 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-03
 evidence_strength: moderate
+source_checked: 2026-12-24
 sources:
   - id: lesaux-2012
     title: Lesaux 2012
@@ -21,7 +22,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3` · `i2` medium
-> **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` On mastery of the academic words taught, the effect was larger for language minority students (d = 0.49) than for English-only students (d = 0.21; interaction p < .0001), and significant for both; on the other seven outcomes no reliable difference in effect between the groups was detected. [→ Lesaux 2012](#lesaux-2012)
@@ -51,4 +52,5 @@ Cluster-randomised trial in 14 urban California middle schools: 50 English langu
 - [School nutrition policies most often show larger academic improvements among low-income and racial/ethnic minority subpopulations, supporting equity goals](nutrition-policy-equity-gains.md) — a narrower finding that bears on this claim
 - [Academic vocabulary instruction improves linguistically diverse sixth graders' knowledge of the academic words taught](alias-academic-vocabulary-improves-word-level-vocabulary.md) — a broader claim this one bears on
 - [A 20-week academic vocabulary program that included writing gave sixth graders small gains in standardised writing and larger gains in taught words, but no reliable gain in standardised reading comprehension](alias-vocabulary-improves-written-expression.md) — a broader claim this one bears on
-- [A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, but not on comprehension of texts](alias-greater-response-for-low-initial-vocabulary.md) — related
+- [A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, with no reliable difference by initial vocabulary in its small effect on comprehension of texts](alias-greater-response-for-low-initial-vocabulary.md) — related
+- [In Word Generation schools, but not comparison schools, language-minority status predicted vocabulary gains, though the treatment-by-language interaction was only marginal (p = .055)](word-generation-language-minority-moderation.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: scheiter-2007
     resource: "https://doi.org/10.1007/s10648-007-9046-3"
@@ -51,11 +52,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r1`–`r2`, 1 review `r?` · `q2`–`q3` · `i1`–`i2`
-> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Moderating learner characteristics, including prior knowledge, self-regulatory skills, cognitive styles, and attitudes towards learning, make the potential effectiveness of self-controlled hypermedia learning difficult to demonstrate. [→ Scheiter 2007](#scheiter-2007)
-`q3 i2` Trainee teachers' prior knowledge changed which document structure led to better recall, but not their gains in factual or conceptual knowledge. [→ Amadieu et al. 2009](#amadieu-et-al-2009)
+`q3 i2` Document structure affected recall only for trainee teachers with low prior knowledge, who remembered more with a hierarchy; no reliable interaction of this kind was detected for gains in factual or conceptual knowledge. [→ Amadieu et al. 2009](#amadieu-et-al-2009)
 `q3 i1` Metacognitive support in hypermedia helped comprehension more for undergraduates with low prior knowledge, though not on every measure. [→ Wang et al. 2026](#wang-et-al-2026)
 `q2 i?` Field dependence did not change how much Nigerian junior secondary students' scores differed between types of hypermedia instruction. [→ Egbedokun & Adeyanju 2017](#egbedokun-adeyanju-2017)
 
@@ -77,7 +78,7 @@ Amadieu, F., Tricot, A., & Mariné, C. (2009). Prior knowledge in learning from 
 
 `q3 · randomised experiment within prior-knowledge groups` · `i2 · medium effect for low prior knowledge learners, d = 0.67` · `n=54 trainee biology teachers` · `causal · r2`
 
-54 trainee biology teachers in France studied a linked electronic document about a virus for up to 17 minutes. Its map was either a hierarchy or a network, assigned at random within groups of low and high prior knowledge. In an immediate free recall test, low prior knowledge learners remembered more with the hierarchy (d = 0.67), while the map made no reliable difference for high prior knowledge learners. The interaction was reliable for recall (p < .05). It was not reliable for factual or conceptual knowledge gains.
+54 trainee biology teachers in France studied a linked electronic document about a virus for up to 17 minutes. Its map was either a hierarchy or a network, assigned at random within groups of low and high prior knowledge. In an immediate free recall test, low prior knowledge learners remembered more with the hierarchy (d = 0.67), while the map made no reliable difference for high prior knowledge learners. The interaction was reliable for recall (p < .05). It was not reliable for factual or conceptual knowledge gains, though learners with high prior knowledge gained more conceptual knowledge whichever map they used (7.88 against 5.79 points, p < .05).
 
 > "Pairwise comparisons were computed and revealed that whereas there was no significant effect of the structure for the HPK group, F(1, 50) < 1, ns, the LPK group had higher recall scores in the hierarchical structure than in the network structure"
 
@@ -119,3 +120,4 @@ The experiments separate the characteristics that the review lists together. Pri
 - [Design principle effects are larger in system-paced and in complex media, and learner prior knowledge was not a significant moderator (p = 0.14)](design-principle-effects-moderated-by-pacing-and-complexity.md) — a synthesis where prior knowledge was not a reliable moderator
 - [No interaction between collaborative TPS/m-Learning instruction and cognitive style on trigonometry concept understanding](no-interaction-tps-mlearning-cognitive-style.md) — another null interaction with cognitive style, in mobile learning
 - [Framing and team assisted individualisation went with more positive mathematics attitudes than traditional teaching among field-independent students, but not among field-dependent students, in six Nigerian classes](treatment-sct-interaction-attitudes.md) — a narrower finding that bears on this claim
+- [Art history students scored higher than psychology and education students on a knowledge test after a self-regulated art-history video](prior-knowledge-video-learning-outcomes-eye-tracking.md) — a narrower finding that bears on this claim

@@ -9,6 +9,7 @@ generated:
   at: 2026-09-24
 evidence_strength: weak
 newest_evidence: 1994
+source_checked: 2026-12-24
 sources:
   - id: funds-of-knowledge-learning-from-language-minority-households-eric-digest-1994
     resource: "https://eric.ed.gov/?id=ED367146"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 1994 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1994 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 5 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -71,7 +72,7 @@ Citing Gonzalez and Amanti (1992) and Moll et al. (1992), the digest reports tha
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Funds of Knowledge: Learning from Language Minority Households. ERIC Digest 1994 | q1 · qualitative · r2 | i? | this claim; [Teachers who made home visits in funds of knowledge research are reported to have begun to see culture as a dynamic process rather than only dances, food and folklore.](home-visits-shift-teacher-views-of-culture-to-dynamic-process.md) (supports); [Teacher-researchers in funds of knowledge work face difficulties, including helpless pessi](teacher-researcher-difficulties-eased-by-reflective-labs.md) (qualifies) |
+| Funds of Knowledge: Learning from Language Minority Households. ERIC Digest 1994 | q1 · qualitative · r2 | i? | this claim; [Teachers who made home visits in funds of knowledge research are reported to have begun to](home-visits-shift-teacher-views-of-culture-to-dynamic-process.md) (supports); [Teacher-researchers in funds of knowledge work face difficulties, including helpless pessi](teacher-researcher-difficulties-eased-by-reflective-labs.md) (qualifies) |
 | Academic Performance — Parent Teacher Home Visits 2021 | q2 · causal · r2 | i0 | [A home visit before the school year reduced the likelihood of a disciplinary incident (eff](pthv-home-visit-reduces-disciplinary-incidents.md) (supports); [Home visits improved standardized math scores (ES = +0.11) but showed no difference in ELA](pthv-home-visit-math-gain-no-ela-difference.md) (qualifies) |
 | Parent Teacher Home Visits 2021 | q2 · causal · r2 | i0; i? | [Teacher home visits slightly improved student attendance in the following school year (95.](pthv-home-visits-improve-attendance-slightly.md) (qualifies); [Home visits improved standardized math scores (ES = +0.11) but showed no difference in ELA](pthv-home-visit-math-gain-no-ela-difference.md) (qualifies) |
 | Allison McKie 2021 | q2 · causal · r? | i? | [Teacher home visits slightly improved student attendance in the following school year (95.](pthv-home-visits-improve-attendance-slightly.md) (qualifies) |

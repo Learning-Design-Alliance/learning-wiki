@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: okyay-2017
     resource: "https://eric.ed.gov/?id=EJ1149725"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After eight weeks of interactive story reading, two days a week, 26 children in one school's preschool classes had higher expressive vocabulary standard scores than 26 children on the regular programme at another school (means 130.1 and 124.5; z=-2.016, p=0.044); the pretest means were close (120.9 and 120). [→ Okyay 2017](#okyay-2017)

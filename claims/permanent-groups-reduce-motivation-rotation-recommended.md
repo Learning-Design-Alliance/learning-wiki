@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2012
+source_checked: 2026-12-24
 sources:
   - id: tran-2012
     resource: "https://doi.org/10.5430/ijhe.v1n2p9"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Of 40 students, 7.5% disliked pre-assigned permanent groups, one of them saying it cost motivation; rotating group members was the most common suggested change, made by three students. [→ Tran 2012](#tran-2012)

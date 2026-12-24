@@ -46,7 +46,7 @@ The article concludes that "AIVP appears most effective as an exam-aligned tool 
 - [Technical limitations including delayed responses and transcription errors constrained AIVP realism and rapport-building](../claims/aivp-technical-limitations-constrained-realism.md) [-W]
 - [Thematic analysis identified exam-aligned structured practice as the core perceived value of AIVP](../claims/aivp-thematic-exam-aligned-practice.md) [+W]
 - [AI virtual patient use produced no statistically significant OSCE improvement in the volunteer cohort](../claims/aivp-volunteer-cohort-no-significant-osce-change.md) [+W]
-- [Multi-agent AI standardized patient training improved final OSCE-aligned examination scores compared with a structured non-LLM control condition](../claims/ma-scaffolding-improves-osce-exam-score.md) [+M]
+- [In one randomised trial, multi-agent AI standardized patient training gave higher final OSCE-aligned examination scores than a structured non-LLM control condition](../claims/ma-scaffolding-improves-osce-exam-score.md) [+M]
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](../claims/genai-virtual-patient-short-term-gains-mixed.md) [~W]
 - [Learner self-reported improvement after AI-generated virtual patient training is sometimes discordant with observed or cohort-comparison performance](../claims/ai-virtual-patient-self-report-performance-discordance.md) [~W]
 

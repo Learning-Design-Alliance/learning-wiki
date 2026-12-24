@@ -62,3 +62,4 @@ In the reduced final structural equation model (fit: Chi²[4] = 0.75, p = .95), 
 - [Baseline visuospatial ability independently predicted final camera navigation and hand–eye coordination performance](baseline-visuospatial-ability-predicts-laparoscopic-performance.md) — related
 - [Visuospatial WM independently predicts all five specific mathematical components, while verbal WM independently predicts only algebra](vswm-predicts-all-components-verbal-wm-algebra-only.md) — related
 - [Verbal and visuospatial working memory are indirectly associated with mathematics achievement via number fact knowledge, calculation skills, algebra and geometry](wm-indirect-effects-via-four-math-components.md) — related
+- [Mental rotation best predicts kindergarten mathematics while visual-spatial working memory best predicts sixth-grade mathematics](mental-rotation-vs-vswm-best-predictors-by-grade.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: baumann-birkbeck-l-2021
     resource: "https://doi.org/10.1186/s12909-021-03000-3"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Overall self-rated Gram stain skills were significantly above baseline (3.5) after VUMIE™ but not after the wetlab; the mean was 3.9 in both, and fewer students answered after the wetlab (20 against 39). [→ Baumann-Birkbeck L 2021](#baumann-birkbeck-l-2021)

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: jonan-rohi-s-plueger-2026
     resource: "https://doi.org/10.1103/6tn7-klxh"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Twelve of 29 students invoked the resource that CNOT does not change the control qubit unprompted in Question 2, arriving at least initially at an incorrect conclusion. [→ Jonan-Rohi S. Plueger 2026](#jonan-rohi-s-plueger-2026)

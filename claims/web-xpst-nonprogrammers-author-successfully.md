@@ -9,6 +9,7 @@ generated:
   at: 2026-10-27
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-24
 recheck_by: 2018
 sources:
   - id: stephen-b-gilbert-2015
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q1 i?` The 10 participants produced 26 tutors, of which 18 (69%) scored 4 or 5 on a 5-point quality rubric and only 1 was deficient. [→ Stephen B. Gilbert 2015](#stephen-b-gilbert-2015)

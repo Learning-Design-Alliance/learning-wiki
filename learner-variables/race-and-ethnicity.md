@@ -13,7 +13,7 @@ generated:
 # Race and Ethnicity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 300 claims (226 show a difference, 50 mixed, 24 no difference) · 230 studies (123 associational, 51 causal, 30 review, 10 theoretical, 7 qualitative, 6 design, 3 quant-synthesis), `q1`–`q4` · 17 of 230 report an effect size · 298 claims rest on one study
+> **Evidence** · 301 claims (226 show a difference, 51 mixed, 24 no difference) · 231 studies (123 associational, 52 causal, 30 review, 10 theoretical, 7 qualitative, 6 design, 3 quant-synthesis), `q1`–`q4` · 18 of 231 report an effect size · 299 claims rest on one study
 
 ## How to read this page
 
@@ -337,6 +337,7 @@ Race and ethnicity are social categories, recorded in most education research fr
 - [Among high-achieving US students in public schools offering advanced math, smaller shares of Black, Latino and low-SES students than of Asian, White and high-SES students took AP or IB calculus](../claims/high-achievers-ap-ib-calculus-access-gap.md) [+W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [High-achieving Black and Latino students who took advanced high school math had higher high school GPAs and four-year graduation rates than high-achieving peers who did not, with no adjustment for other differences](../claims/advanced-math-higher-hs-gpa-graduation.md) [+W] — an instructional effect differs by group
 - [High-achieving Black, Latino and low-SES students who took advanced high school math earned more college STEM credits than high-achieving peers who did not, and the Latino and low-SES students also had higher first-year college GPAs](../claims/advanced-math-stem-credits-college-gpa.md) [+W] — an instructional effect differs by group
+- [Food for Thought (FFT) raised Latino kindergarteners' total vocabulary on the IDELA at end-of-treatment by 0.26-0.32 SD (0.46-0.54 SD where a parent attended), though only at p < .10 with full covariates](../claims/fft-improved-latino-kindergartener-vocabulary-end-of-treatment.md) [~M] — an instructional effect differs by group
 
 ## The evidence by question
 - *For whom: does it narrow gaps for underrepresented and low-income students?* [Active learning narrows achievement gaps for disadvantaged and underrepresented students](../claims/active-learning-narrows-achievement-gaps.md) [+S]

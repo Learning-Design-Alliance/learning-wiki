@@ -9,7 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: weak
 newest_evidence: 2000
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: the-power-of-digital-learning-integrating-digital-content-the-ceo-forum-school-technology-and-readiness-report-2000
     resource: "https://eric.ed.gov/?id=ED447781"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2000 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2000 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 <!-- title before 2026-10-15: Teachers receiving 11 or more hours of training on integrating digital content report roughly double the reliance on software and the Internet compared with untrained teachers -->
 
@@ -47,19 +47,19 @@ The report cites survey statistics on teacher training and technology reliance i
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does professional development that shows teachers how to use digital tools in their own teaching go with more classroom use of those tools?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **9 distinct studies** (4 associational, 3 qualitative, 1 theoretical, 1 review), `q2`, 0 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does professional development that shows teachers how to use digital tools in their own teaching go with more classroom use of those tools?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **9 distinct studies** (4 associational, 3 qualitative, 1 theoretical, 1 review), `q1`–`q2`, 0 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | The Power of Digital Learning: Integrating Digital Content. The CEO Forum School Technology and Readiness Report 2000 | q2 · theoretical · r2 | i? | this claim |
 | CEO Forum on Education and Technology 1999 | q2 · associational · r? | i? | [Integrated instructional hours correlate more positively with technology integration abili](integrated-hours-beat-standalone-tech-courses.md) (supports) |
 | [Bakhshaei 2019](https://doi.org/10.51388/20.500.12265/82) | q2 · associational · r1 | i? | [DLP-coached teachers reported greater increases in frequency of technology use than non-DL](dlp-coaching-increases-teacher-technology-use-frequency.md) (supports) |
-| John Q. Easton 2004 | q2 · associational · r2 | i? | [Teachers who report more technology professional development, more technology use of their own, and stronger principal support also report greater use of and belief in the Grow data reports](tech-pd-own-use-influence-grow.md) (supports) |
+| John Q. Easton 2004 | q2 · associational · r2 | i? | [Teachers who report more technology professional development, more technology use of their](tech-pd-own-use-influence-grow.md) (supports) |
 | Connor Rooney 2023 | q2 · review · r? | i? | [Regular and tailored support helped teachers integrate Ecree and MI Write into their teach](regular-tailored-support-helped-teachers-integrate-tools.md) (supports) |
 | Isabel Callaway 2023 | q2 · qualitative · r? | i? | [Teachers need tailored technical support and time to understand how to use Ecree and integ](teachers-need-tailored-support-time-ecree-integration.md) (supports) |
 | Tareena Musaddiq 2023 | q2 · associational · r? | i? | [Teachers used Ecree less than intended, and some reported they did not have enough time to](teachers-used-ecree-less-than-intended-lacking-time.md) (qualifies) |
-| [Digital Promise 2018](https://doi.org/10.51388/20.500.12265/52) | q2 · qualitative · r2 | i? | [Interviewed teachers tended to use the tools their district provided, and one technology coach found training on a single tool, step by step, more effective than showing many tools](district-provided-tools-single-tool-training.md) (qualifies) |
-| Niess 2018 | q2 · qualitative · r1 | i? | [Case studies of three mathematics teachers in an online TPACK program describe a shift from teacher-centered instruction to valuing student-centered strategies for teaching with technologies](online-tpack-program-shift-student-centered-strategies.md) (supports) |
+| [Digital Promise 2018](https://doi.org/10.51388/20.500.12265/52) | q2 · qualitative · r2 | i? | [Interviewed teachers tended to use the tools their district provided, and one technology c](district-provided-tools-single-tool-training.md) (qualifies) |
+| Niess 2018 | q1 · qualitative · r1 | i? | [Case studies of three mathematics teachers in an online TPACK program describe a shift fro](online-tpack-program-shift-student-centered-strategies.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

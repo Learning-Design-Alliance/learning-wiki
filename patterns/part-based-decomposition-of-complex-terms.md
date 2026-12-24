@@ -108,7 +108,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [High, average and low achievers taught English vocabulary through word parts each scored higher on the post-test than matched classmates taught definitions](../claims/smtv-achiever-levels-posttest.md) [+W]
 - [Ninth graders taught English vocabulary through prefixes, roots and suffixes scored higher on a post-test than matched classmates taught definitions](../claims/smtv-outperforms-dmtv-posttest.md) [+W]
 - [Ninth graders taught English vocabulary through prefixes, roots and suffixes still scored higher on a delayed test than matched classmates taught definitions](../claims/smtv-outperforms-dmtv-retention.md) [+W]
-- [A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, but not on comprehension of texts](../claims/alias-greater-response-for-low-initial-vocabulary.md) [+W]
+- [A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, with no reliable difference by initial vocabulary in its small effect on comprehension of texts](../claims/alias-greater-response-for-low-initial-vocabulary.md) [+W]
 - [Average and low achievers taught English vocabulary through word parts scored higher on a delayed test than classmates taught definitions, with no reliable difference for high achievers](../claims/smtv-achiever-levels-retention.md) [+W]
 
 ## Related Patterns

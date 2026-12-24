@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2012
+source_checked: 2026-12-24
 sources:
   - id: zeinab-moradi-khazaei-2012
     resource: "https://doi.org/10.5539/elt.v5n11p181"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Willingness to communicate, measured as talk time and turns of talk, was highest in the class of 5 (means 15.37 and 146), lower in the class of 10 (8.06 and 81) and lowest in the class of 15 (5.37 and 51); the difference between the two larger classes was not significant. [→ Zeinab Moradi Khazaei 2012](#zeinab-moradi-khazaei-2012)
@@ -37,7 +38,7 @@ Zeinab Moradi Khazaei, Ahmad Moin Zadeh & Saeed Ketabi. (2012). Willingness to C
 
 `q2 · i?` · `associational · r1`
 
-Six weeks of observation of three classes (5, 10, and 15 students), each lasting one and a half hours, recorded each student's talk time and turns of talk; both indicators were lower in the larger classes. In post-hoc tests the class of 5 differed significantly from the other two, which did not differ from each other. There was one existing class of each size (30 adult intermediate learners in all), so class size cannot be separated from other differences between the classes. No effect size is printed.
+Observations of three classes (5, 10, and 15 students), collected over six weeks and each lasting one and a half hours, recorded each student's talk time and turns of talk; both indicators were lower in the larger classes. In post-hoc tests the class of 5 differed significantly from the other two, which did not differ from each other. There was one existing class of each size (30 adult intermediate learners in all), so class size cannot be separated from other differences between the classes. No effect size is printed.
 
 > "Class observation revealed that as class size increased, WTC decreased; this held true with regard to both indicators, namely turn of talk and talk time."
 

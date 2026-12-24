@@ -67,3 +67,4 @@ Binary checklist items were compared between groups with Fisher's exact test. It
 - [Step-level OSCE checklist performance is similar between video and simulation groups after Bonferroni correction](bls-osce-step-level-no-group-differences.md) — related
 - [Two further confidence items favored the simulator group only at the P<.10 level, while 19 survey questions showed no significant differences](hss-marginal-items-and-null-items.md) — related
 - [After short exposure, video-based CPR self-training yields higher theoretical post-test scores than a serious game among first-year medical students](video-beats-serious-game-cpr-theoretical-posttest.md) — related
+- [No individual checklist behavior was performed significantly more often by either group](no-individual-checklist-item-significant.md) — related

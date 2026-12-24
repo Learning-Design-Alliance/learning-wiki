@@ -51,6 +51,7 @@ The authors' forward-looking recommendation names four areas of continuing work 
 
 - [Extend AI-driven interface design to in-session analytics pages and iterate on further AI-expressive designs](future-in-session-ai-analytics-page-strategy.md)
 - [Enhance virtual laboratory platforms with live experiment videos, mobile-friendly versions, and adaptive learning pathways](openphys-future-development-strategies.md)
+- [Seven evidence-based design recommendations for MALL platforms addressing navigation, feedback, disclosure, onboarding, AI reliability, monetization, and social participation](seven-mall-design-recommendations.md)
 
 ## Examples
 -

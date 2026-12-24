@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
+recheck_by: 2029
 sources:
   - id: josep-ll-suñer-2026
     resource: "https://doi.org/10.48550/arXiv.2607.28352"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q1 i?` For uniformly accelerated circular motion, the app's orientation-angle quadratic fit gives α = 7.58(2) rad/s², the gyroscope linear fit gives α = 7.614(8) rad/s² (R² = 0.9999), and Tracker gives α = 7.56(2) rad/s² (R² = 0.9998), with maximum discrepancy below 1%. For uniform circular motion the app gives ω = 6.110(5) rad/s from the orientation angles and 6.10(8) rad/s from the gyroscope, against 6.13(2) rad/s from Tracker, agreement better than 0.5%. [→ Josep Ll. Suñer 2026](#josep-ll-suner-2026)

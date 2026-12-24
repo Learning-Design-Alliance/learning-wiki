@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Self-paced mastery programs (PSI) reduce college course completion, though not by enough to explain their examination advantage"
-description: "In 32 PSI studies, 23 found higher completion in the conventional class; the average effect on attrition was h = -0.14, a small effect favouring conventional instruction. Examination effects were similar whether completion was lower in the PSI class (0.46 SD, 23 studies) or the conventional one (0.55 SD, 6 studies)."
+title: "Self-paced mastery programs (PSI) tend to have lower college course completion than conventional classes, a gap that did not explain their examination advantage in a meta-analysis"
+description: "Self-paced mastery programs (PSI) tend to have lower college course completion than conventional classes, a gap that did not explain their examination advantage in a meta-analysis"
 id: self-paced-mastery-programs-reduce-college-course-completion
 status: review
 generated:
@@ -48,11 +48,11 @@ sources:
     rigour: 3
 ---
 
-# Self-paced mastery programs (PSI) reduce college course completion, though not by enough to explain their examination advantage
+# Self-paced mastery programs (PSI) tend to have lower college course completion than conventional classes, a gap that did not explain their examination advantage in a meta-analysis
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r1`–`r3`, 1 quant-synthesis `r?` · `q2`–`q4`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 A cost of self-paced mastery learning (Keller's Personalized System of Instruction) in college courses.
 

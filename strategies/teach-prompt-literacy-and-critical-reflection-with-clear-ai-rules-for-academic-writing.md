@@ -53,6 +53,7 @@ The authors recommend that instructors "integrate prompt literacy and critical r
 - [Instructors integrating generative AI into writing-intensive courses should have students critically understand, access, prompt, vet and integrate AI-produced content](critical-ai-use-writing-intensive-stem-strategy.md)
 - [Embed AI tools into reflective metacognitive tasks and cyclical process-writing activities in EAP curricula](embed-ai-in-reflective-metacognitive-tasks.md)
 - [Integrate AI literacy and critical appraisal skills into dental curricula alongside discipline-specific AI validation](ai-literacy-critical-appraisal-dental-curricula-strategy.md)
+- [Integrate chatbots into coursework with structured use followed by joint discussion comparing, verifying, and critically analyzing chatbot answers](chatbot-use-with-joint-critical-discussion.md)
 
 ## Examples
 -

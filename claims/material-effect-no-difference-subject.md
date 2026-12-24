@@ -50,3 +50,5 @@ Homogeneity test across subject matters (Science and Technology, Sciences, Socia
 - [The effect of computer-based teaching on academic success does not differ significantly by subject area](cbt-effect-no-difference-by-course-type.md) — related
 - [The effect of the 7E learning cycle on achievement differs significantly by subject matter, with the largest average for chemistry and the smallest for science](7e-effect-varies-by-subject-matter.md) — reports the opposite
 - [Teacher fixed effects are significant predictors of student test scores in all subject areas](teacher-fixed-effects-significant-all-subjects.md) — related
+- [The effect of simulation on academic achievement does not differ significantly by application time (QB = 1.423, p = 0.922) or course/subject area (QB = 4.293, p = 0.508)](simulation-effect-no-time-or-subject-difference.md) — related
+- [Course subject matter significantly moderates the effect of active instruction in humanities and social sciences](subject-matter-moderates-active-learning-hss.md) — related

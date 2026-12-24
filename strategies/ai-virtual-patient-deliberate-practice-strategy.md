@@ -51,7 +51,7 @@ Deploy generative AI virtual patients as an adjunct or alternative to standardiz
 - [SOPHIE participants report higher confidence in communication skills than controls](../claims/sophie-higher-confidence-vs-reading.md) [+W]
 - [AI-powered simulations show short-term gains in communication confidence and structured knowledge in RCTs, with limited or inferior effects for tactile psychomotor skills](../claims/ai-simulation-short-term-gains-nursing.md) [+W]
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](../claims/genai-virtual-patient-short-term-gains-mixed.md) [~W]
-- [Multi-agent AI standardized patient training improved final OSCE-aligned examination scores compared with a structured non-LLM control condition](../claims/ma-scaffolding-improves-osce-exam-score.md) [+W]
+- [In one randomised trial, multi-agent AI standardized patient training gave higher final OSCE-aligned examination scores than a structured non-LLM control condition](../claims/ma-scaffolding-improves-osce-exam-score.md) [+W]
 
 ## Related Strategies
 

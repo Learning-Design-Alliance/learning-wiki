@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Without feedback, more practice-test participation predicts lower specificity (worse detection of incorrect answers); with corrective feedback this negative relation disappears
-description: Without feedback, more practice-test participation predicts lower specificity (worse detection of incorrect answers); with corrective feedback this negative relation disappears
+title: "Without feedback, more practice-test participation predicts lower specificity (worse detection of incorrect answers); in a second study with corrective feedback, no reliable relation was detected"
+description: "Without feedback, more practice-test participation predicts lower specificity (worse detection of incorrect answers); in a second study with corrective feedback, no reliable relation was detected"
 id: practice-test-specificity-negative-without-feedback
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-19
 evidence_strength: mixed
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: nick-naujoks-2022
     resource: "https://doi.org/10.1007/s11409-022-09295-x"
@@ -28,15 +29,15 @@ sources:
     rigour: 2
 ---
 
-# Without feedback, more practice-test participation predicts lower specificity (worse detection of incorrect answers); with corrective feedback this negative relation disappears
+# Without feedback, more practice-test participation predicts lower specificity (worse detection of incorrect answers); in a second study with corrective feedback, no reliable relation was detected
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In Study 1 (no feedback), students using more practice-testing opportunities showed lower specificity in the posttest (β = –.16*). [→ Nick Naujoks 2022](#nick-naujoks-2022)
-`q2 i?` In Study 2 (with corrective feedback), the negative specificity effect did not occur, though participation did not positively predict specificity either (β = –.05, n.s.). [→ Nick Naujoks 2022 (2)](#nick-naujoks-2022-2)
+`q2 i?` In Study 2 (with corrective feedback), no reliable relation between participation and specificity was detected, negative or positive (β = –.05, n.s.). [→ Nick Naujoks 2022 (2)](#nick-naujoks-2022-2)
 
 ## Evidence
 

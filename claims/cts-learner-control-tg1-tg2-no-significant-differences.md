@@ -49,3 +49,5 @@ H2 comparison of TG1 vs TG2: "our results do not reveal any significant differen
 - [TG1 rated learning enjoyment higher than CG (d = 0.49), not significant after Bonferroni correction.](cts-high-learner-control-enjoyment-tg1-cg.md) — related
 - [No significant difference in essay-assessment learning gains between TG1 and CG.](cts-learner-control-no-learning-outcome-gain.md) — related
 - [The UDL-only training group did not differ significantly from the control group in adjusted posttest lesson-plan scores](tg1-udl-only-no-adjusted-gain-over-control.md) — related
+- [Automated argumentation feedback alone does not significantly improve argumentation quality compared to general syntactic feedback](automated-feedback-alone-no-effect-argumentation.md) — related
+- [No significant group differences in perceived ease of use, self-efficacy, or reported argumentative revision behavior](no-differences-ease-of-use-self-efficacy-revisions.md) — a broader claim this one bears on

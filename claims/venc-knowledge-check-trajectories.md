@@ -80,3 +80,4 @@ Six-month ENC 2 knowledge-check results for the cohort, showing stable median sc
 - [Knowledge gains from the IVR mLearning course persisted 10 months after training without further reinforcement](knowledge-gains-persisted-10-months-ivr-mlearning.md) — related
 - [Medical students' disaster medicine knowledge rose after both e-learning and face-to-face training and stayed higher at 1 month, with no significant difference between modalities](elearning-f2f-comparable-disaster-medicine-knowledge.md) — related
 - [Knowledge scores were higher at one-month follow-up than pretest after microlearning, with no significant difference from immediate posttest in one single-group pre-post study](microlearning-knowledge-retained-one-month.md) — related
+- [Fluency gains partially maintained at seven- and 14-day follow-up, with performance decreasing from intervention levels](fluency-gains-partially-maintained-follow-up.md) — related

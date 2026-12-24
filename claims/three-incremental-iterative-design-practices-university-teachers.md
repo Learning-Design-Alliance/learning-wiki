@@ -9,6 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: dabae-lee-2021
     resource: "https://doi.org/10.1007/s11423-020-09915-w"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Bennett et al.'s extensive qualitative study with 30 interviewees identified three design practices of university faculty: the starting point varies with the situation, design moves from broad to specific, and revision continues before, during and after teaching. [→ Dabae Lee 2021](#dabae-lee-2021)

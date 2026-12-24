@@ -80,6 +80,7 @@ The article's concluding recommendation is that one-time training is insufficien
 - [Formally integrate and sustain digital-age teaching modules in pre-service teacher education with monitoring, capacity building, and tool provision](formal-integration-digital-age-teacher-education-strategy.md)
 - [Build a sustained peer learning community and mentorship network to support professional development beyond the formal program](peer-learning-community-sustains-cpd.md)
 - [Extend professional development with structural follow-up: coaching, peer-learning groups, experiential learning, longer duration, and institutional embedding](structural-follow-up-for-lasting-pdp-impact.md)
+- [Institutional support for ERT professional development: policies, technical support, resources, collaboration and rewards](ert-pd-support-considerations-strategy.md)
 
 ## Examples
 -

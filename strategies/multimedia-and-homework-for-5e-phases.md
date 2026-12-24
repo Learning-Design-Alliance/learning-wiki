@@ -41,7 +41,7 @@ In the Suggestions section the author recommends that teachers use "multimedia c
 
 ## Claims
 
-- [Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text](../claims/voice-media-outperform-picture-text-overall.md) [+W]
+- [Voice-based multimedia settings (animation+voice and picture+voice) beat picture+text in one small experiment, but in later studies voice with pictures helped only on some measures or paces, or showed no reliable advantage](../claims/voice-media-outperform-picture-text-overall.md) [+W]
 
 ## Related Patterns
 - [5E Instructional Model](../patterns/5e-instructional-model.md): carries out the whole pattern

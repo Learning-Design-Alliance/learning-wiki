@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2007
+recheck_by: 2010
 sources:
   - id: shu-jing-yen-2007
     resource: "https://eric.ed.gov/?id=ED504361"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2010**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Exploratory factor analysis of polychoric correlations suggested that Speaking and Listening are each one-dimensional and that the combined Oral scale is possibly two-dimensional, in grades 2-3 and in grades 4-5. Both fit statistics favored a two-dimensional model in grades 4-5; in grades 2-3 the Akaike information criterion favored one dimension and the chi-square difference test two. [→ Shu Jing Yen 2007](#shu-jing-yen-2007)

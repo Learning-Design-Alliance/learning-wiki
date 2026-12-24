@@ -13,7 +13,7 @@ generated:
 # Optional Quizzes or Discussion Sections
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 11 claims (7 for, 3 mixed, 1 against) · 24 studies (6 quant-synthesis, 4 causal, 4 review, 4 associational, 3 design, 2 qualitative, 1 theoretical), `q1`–`q4` · 4 of 24 report an effect size · 6 claims rest on one study
+> **Evidence** · 11 claims (7 for, 3 mixed, 1 against) · 24 studies (6 quant-synthesis, 4 causal, 4 review, 4 associational, 3 design, 2 qualitative, 1 theoretical), `q1`–`q4` · 5 of 24 report an effect size · 6 claims rest on one study
 
 ## Description
 Optional quizzes and discussion sections are supplementary, typically ungraded or low-stakes activities that let learners rehearse and consolidate course content outside required assessments. Quizzes enact [retrieval practice](../principles/retrieval-practice.md); discussion sections add social elaboration and instructor feedback. Because they are optional, their effectiveness depends heavily on whether learners actually choose to use them.

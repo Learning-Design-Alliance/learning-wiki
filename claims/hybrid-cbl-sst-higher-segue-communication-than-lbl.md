@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: rao-lijia-2026
     resource: "https://doi.org/10.1186/s12909-026-08937-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The hybrid group significantly outperformed the LBL group on total SEGUE communication score (17.80 ± 1.89 vs. 14.20 ± 2.18, P < 0.05), specifically in Eliciting information and Understanding the patient's perspective. [→ Rao Lijia 2026](#rao-lijia-2026)

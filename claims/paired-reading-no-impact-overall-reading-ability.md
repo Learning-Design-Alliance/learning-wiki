@@ -60,3 +60,5 @@ Trial that randomised 120 classes (2,736 pupils) in ten secondary schools in Nor
 - [No reliable difference in Year 7 reading comprehension was detected between Quest schools and schools teaching English as usual (g = -0.04)](quest-no-significant-reading-comprehension-effect.md) — related
 - [No reliable difference in reading comprehension was detected between Year 6 pupils given Tutoring with Alphie and pupils in normal classes, in a trial that lost over 70% of its pupils](tutoring-with-alphie-small-nonsignificant-reading-effect.md) — related
 - [Advanced university English learners who tutored weaker peers for 15 weeks scored no reliably differently on an English test from advanced learners who did not tutor](assistant-role-no-achievement-effect.md) — related
+- [Year 7 tutees showed no significant reading comprehension benefit and a small negative effect size (−0.07) relative to controls](tutees-no-significant-gain-negative-es.md) — related
+- [Year 9 peer tutors significantly outperformed control students in reading comprehension, with a printed effect size of +0.24](year9-tutors-significant-gains-vs-control.md) — reports the opposite

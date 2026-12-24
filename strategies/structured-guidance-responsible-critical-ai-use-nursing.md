@@ -58,6 +58,7 @@ The article recommends that nursing programs combine learner-autonomy pedagogies
 - [Institutional governance should establish practical conditions supporting AI literacy, learner agency, and critical evaluation rather than relying on prohibition and detection](governance-beyond-prohibition-detection.md)
 - [Integrate AI literacy and critical appraisal skills into dental curricula alongside discipline-specific AI validation](ai-literacy-critical-appraisal-dental-curricula-strategy.md)
 - [Embed teacher-guided, verification-focused AI routines into blended PBL nursing courses](teacher-guided-verification-ai-pbl-nursing.md)
+- [Develop learner AI literacy focused on critical appraisal skills and navigating uncertainty](ai-literacy-critical-appraisal-strategy.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ Meta-regression test of a hypothesis derived from the skill decay mechanism, usi
 - [Acquired ultrasound skills decay without repeated practice, supporting longitudinal curricula and periodic re-assessment](ultrasound-skill-decay-longitudinal-curriculum.md) — related
 - [Early math intervention effects fadeout substantially, with 45% to 79% of original impacts decaying in the first year after end of treatment](early-math-intervention-fadeout-45-79-percent.md) — related
 - [A review of 67 early childhood education studies reports average end-of-treatment effects of .23 SD fading to about .10 SD within a year](review-67-ece-studies-fadeout.md) — related
+- [Reviews of early childhood and educational interventions report substantial fadeout of effects, alongside evidence of long-run emergence of impacts on attainment outcomes despite null achievement effects](ece-fadeout-and-emergence-patterns.md) — related

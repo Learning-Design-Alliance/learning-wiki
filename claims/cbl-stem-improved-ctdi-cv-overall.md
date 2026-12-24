@@ -9,6 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: zhu-xinhong-2020
     resource: "https://doi.org/10.1002/nop2.642"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Self-reported critical thinking disposition (CTDI-CV) was higher in the STEM class than in the control class at post-test (275.2 against 264.3). [→ Zhu Xinhong 2020](#zhu-xinhong-2020)

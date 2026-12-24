@@ -9,7 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: moderate
 newest_evidence: 2010
-source_checked: 2026-10-19
+source_checked: 2026-12-24
 sources:
   - id: literacy-express-2010
     resource: "https://ies.ed.gov/ncee/wwc/InterventionReport/288"
@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i1`–`i2`
-> **Currency** · newest study 2010 · checked against its sources 2026-10-19 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 > **Design limits** · Literacy Express 2010: the intervention came bundled with another change · Literacy Express 2010 (2): the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims

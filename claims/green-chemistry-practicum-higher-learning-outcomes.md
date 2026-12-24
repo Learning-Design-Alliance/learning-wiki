@@ -50,3 +50,4 @@ Quasi-experiment with non-equivalent pretest–posttest control groups; two inta
 - [Students using green chemistry materials reported feeling safe, while control-group students reported discomfort with traditional chemicals](student-perceived-safety-green-chemistry-materials.md) — related
 - [Students in the green chemistry group reported increased motivation and curiosity, while control-group students found the practicums ordinary](student-motivation-green-chemistry-practicums.md) — related
 - [Guided inquiry can be applied in chemistry learning in both theoretical and practical (practicum) aspects](guided-inquiry-theoretical-practical-application.md) — related
+- [Grade 10 students taught chemical equilibrium through cognitive apprenticeship understood it better and solved more challenging problems than a control group](cognitive-apprenticeship-transfer-evidence.md) — related

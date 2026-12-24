@@ -39,7 +39,7 @@ The article presents a ten-step procedure for producing a detailed training blue
 ## Claims
 
 - [Four interrelated components are essential in blueprints for complex learning](../claims/four-components-essential-complex-learning-blueprints.md) [+W]
-- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]
+- [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]
 - [9th-grade students taught electrical circuits with a 4C/ID-based digital learning environment performed better on a learning transfer test than students taught by conventional teacher-centred instruction](../claims/4cid-digital-environment-better-transfer-than-conventional.md) [+M]
 - [The advantage of the 4C/ID-based environment over conventional instruction was much larger on learning transfer than on knowledge reproduction](../claims/4cid-transfer-advantage-exceeds-reproduction-advantage.md) [+M]
 - [A companion quasi-experimental study attributed greater performance and lower perceived mental effort to the 4C/ID digital environment, especially on transfer](../claims/melo-miranda-2015-efficiency-findings-attributed.md) [+M]

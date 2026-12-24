@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 1996
+recheck_by: 1999
 sources:
   - id: flowers-1996
     resource: "https://eric.ed.gov/?id=ED401319"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 1996 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1996 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1999**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` With estimated item parameters, C-DIF detected as few as .50 of the biased items in one condition and wrongly flagged .18 of unbiased items in another, while NC-DIF stayed within .05 of the detection rates obtained with true parameters. [→ Flowers 1996](#flowers-1996)

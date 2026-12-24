@@ -50,6 +50,7 @@ The article recommends sequencing mindset work so that a direct-to-student progr
 ## Related Strategies
 
 - [Design peer mindset interventions that leverage adolescents' need for belonging and status, including high-status peer models](leverage-belonging-status-peer-mindset-interventions.md)
+- [Address motivation beliefs and approaches to instruction separately, sequencing beliefs first in teacher education](sequence-beliefs-before-approaches-separately.md)
 
 ## Examples
 -

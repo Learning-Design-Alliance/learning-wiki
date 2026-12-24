@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: pei-et-al-2026
     resource: "https://doi.org/10.2196/77728"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group achieved a significantly higher overall course score than the control group (mean 86.93, SD 5.08 vs mean 81.60, SD 6.90; t50=−3.186, P=.002). [→ Pei et al. 2026](#pei-et-al-2026)

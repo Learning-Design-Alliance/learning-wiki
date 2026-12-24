@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 quant-synthesis `r2`–`r3` · `q3`–`q4` · `i2` medium
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Small Group Learning Improves STEM Achievement -->
 
 Undergraduates working in small groups in science, mathematics, engineering and technology courses show higher achievement than those taught without cooperative or collaborative grouping. The one recorded meta-analysis covers North American postsecondary studies only, and compares small-group instruction with non-group instruction (or, in six studies, with the same students' pretest scores) without separating structured from unstructured groups; that structure (positive interdependence, individual accountability, explicit roles) is what matters is argued in the Discussion, not shown by that entry.
@@ -52,7 +52,7 @@ Undergraduates working in small groups in science, mathematics, engineering and 
 
 `q4 i2` A meta-analysis of 39 undergraduate SMET studies found students in small groups achieved significantly higher than students taught without cooperative or collaborative grouping (d=0.51). [→ Springer et al. 1999](#springer-et-al-1999)
 `q3 i2` Across 18 later studies of undergraduate engineering and technology courses, small-group learning raised achievement by about d = 0.45, with almost no effect in unpublished dissertations. [→ Kalaian et al. 2018](#kalaian-et-al-2018)
-`q4 i2` In 67 cases from 2010 to 2017, undergraduate STEM students taught with collaborative groups scored about half a standard deviation higher on equivalent exams than students who were lectured. [→ Xu et al. 2025](#xu-et-al-2025)
+`q4 i2` In 67 cases from 2010 to mid-2016, undergraduate STEM students taught with collaborative groups scored about half a standard deviation higher on equivalent exams than students who were lectured. [→ Xu et al. 2025](#xu-et-al-2025)
 
 ## Evidence
 
@@ -80,7 +80,7 @@ Xu, S., Velasco, V., Hill, M. J., Tran, E., Agrawal, S., Arroyo, E. N., … Theo
 
 `q4 · meta-analysis of 134 studies with exam scores` · `i2 · medium effect, g = 0.5216` · `n=67 case studies of collaborative groups` · `quant-synthesis · r3`
 
-This meta-analysis pooled studies from 2010 to 2017 that compared active learning with lecturing in the same undergraduate STEM course, using identical or equivalent exams. In the 67 cases that used collaborative groups, exam scores were higher than with lecturing (g = 0.5216, 95% CI 0.3349 to 0.7082). Effects differed between types of active learning and between studies, and the authors urge caution about comparing types. The text read is the preprint; a peer-reviewed version has since appeared.
+This meta-analysis pooled studies conducted or published from January 2010 to June 2016 (the abstract says 2010 to 2017) that compared active learning with lecturing in the same undergraduate STEM course, using identical or equivalent exams. In the 67 cases that used collaborative groups, exam scores were higher than with lecturing (g = 0.5216, 95% CI 0.3349 to 0.7082). Effects differed between types of active learning and between studies, and the authors urge caution about comparing types. The text read is a preprint that had not been peer reviewed.
 
 > "Collab groups 67 0.5216 0.0952 <.0001 [0.3349, 0.7082]"
 
@@ -116,7 +116,7 @@ Two later meta-analyses, one of engineering and technology courses and one of un
 - [Research in language classes suggested cooperative learning was better than whole-class instruction for language skills and produced more student turns than teacher-centered classes](cooperative-learning-language-class-outcomes.md) — a narrower finding that bears on this claim
 - [A meta-analysis of 352 studies found achievement was higher for students engaged in cooperative learning than in competitive or individualistic learning](cooperative-learning-higher-achievement-than-competitive-individualistic.md) — related
 - [The effect of cooperative learning did not differ statistically by teaching style, outcome type, publication quality, bias status, or report type](cooperative-learning-nonsignificant-moderators.md) — related
-- [Structuring positive interdependence (role, reward, or both) did not affect posttest achievement for undergraduate business majors in asynchronous online small group work](interdependence-type-no-achievement-effect-asynchronous.md) — a narrower finding that bears on this claim
+- [No reliable difference in posttest achievement was detected between role, reward, combined or no structured interdependence for undergraduate business majors in asynchronous online small group work](interdependence-type-no-achievement-effect-asynchronous.md) — a narrower finding that bears on this claim
 - [Research at primary and secondary levels indicates students learn more through non-competitive collaborative group work than in individualized competitive classrooms](collaborative-group-work-beats-competitive-classrooms-k12.md) — related
 - [Educators who implemented FH2T through partner or group work perceived it promoted peer collaboration and mathematical discussion](fh2t-promoted-peer-collaboration-discussion.md) — related
 - [Groups of high-performing students often fail problem-solving tasks when they do not collaborate, showing why collaborative skills need assessment and feedback](high-performing-groups-fail-without-collaboration.md) — a narrower finding that bears on this claim

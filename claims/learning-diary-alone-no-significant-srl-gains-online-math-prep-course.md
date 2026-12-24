@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: bellhäuser-2022
     resource: "https://doi.org/10.3389/fpsyg.2022.813381"
@@ -33,11 +34,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i3` large · n=74 university students
-> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Groups C and D showed no statistically significant increases in any dependent variable in the planned gain contrasts. [→ Bellhäuser 2022](#bellhauser-2022)
-`q3 i3` In a weekly journal with strategy prompts but no other training, self-reported strategy use rose over four weeks and then fell, and self-efficacy did not improve. [→ Gentner et al. 2024](#gentner-et-al-2024)
+`q3 i3` In a university lecture course with a weekly prompted journal but no separate self-regulation training, self-reported strategy use rose over four weeks and then fell, and no reliable change in self-efficacy was detected in the first four weeks. [→ Gentner et al. 2024](#gentner-et-al-2024)
 
 ## Evidence
 
@@ -57,7 +58,7 @@ Gentner, N. M., Respondek, L., & Seufert, T. (2024). Effects of short- and long-
 
 `q3 · randomised comparison of two journal conditions; the changes over time have no control group without a journal` · `i3 · rise in self-reported metacognitive strategy use over four weeks, ηp² = 0.30 (within one group)` · `n=74 university students` · `causal · r2`
 
-Seventy-four university students training as teachers kept a compulsory weekly online learning journal for eight weeks, with no separate self-regulation course. All journals had strategy prompts in the first four weeks, and a randomly chosen group of 40 kept them afterwards. In the first four weeks self-reported metacognitive strategy use rose (ηp² = 0.30), while self-efficacy did not change (p = .09). In the second four weeks self-reported strategy use and self-efficacy fell in both groups, and exam grades did not differ (p = .60). No group went without a journal, and the journals asked students to write about lecture content with prompts, so this is not a plain daily diary.
+Seventy-four university students training as teachers kept a compulsory weekly online learning journal for eight weeks, with no separate self-regulation course. The first journal was a baseline. All students then had strategy prompts in the journals for weeks two to four, and a randomly chosen group of 40 kept having them in the second four weeks. In the first four weeks self-reported metacognitive strategy use rose (ηp² = 0.30), while no reliable change in self-efficacy was detected (p = .09). In the second four weeks self-reported strategy use and self-efficacy fell in both groups, and exam grades did not differ (p = .60). No group went without a journal, and the journals asked students to write about lecture content with prompts, so this is not a plain daily diary.
 
 > "Analysis indicated no main effect of time, F(2.72,198.68) = 2.27, p = .09, ηp² = 0.03. The results indicate no change in learners’ self-reported self-efficacy during unit 1, see Fig. 6."
 

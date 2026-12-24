@@ -70,6 +70,8 @@ The review recommends a research agenda for strengthening the evidence base on A
 - [Use the review's practical implications and future research agenda to guide VR-based instruction design and research](vr-art-appreciation-practical-implications-agenda.md)
 - [Improve classroom digital-learning evaluations with longer interventions, delayed post-tests, blinded raters, language-specific outcomes, and cluster-adjusted analysis](cluster-adjusted-blinded-digital-study-design.md)
 - [Deploy virtual simulation with equal objectives, blinded scoring, and classroom-aware sensitivity analyses when comparing against conventional instruction](quasi-experimental-platform-deployment-strategy.md)
+- [Standardisation and validation protocols for remote WebXR learning experiments](remote-webxr-data-quality-protocols.md)
+- [Evaluate educational technology with methodologically rigorous experimental studies of adequate sample size, including cost data, focused on resource-constrained contexts](rigorous-experimental-evaluation-tele-education-strategy.md)
 
 ## Examples
 -

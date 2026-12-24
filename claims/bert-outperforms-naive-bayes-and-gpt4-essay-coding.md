@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: mixed
 newest_evidence: 2026
+recheck_by: 2029
 sources:
   - id: ye-2026
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/974"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` BERT reached accuracy of 0.93 and F1 of 0.95, GPT-4 with instructions only 0.90 and 0.93, and Naive Bayes 0.86 and 0.88; no significance test of BERT against GPT-4 is reported. [→ Ye 2026](#ye-2026)

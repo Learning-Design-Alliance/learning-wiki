@@ -9,6 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: weak
 newest_evidence: 2021
+recheck_by: 2024
 sources:
   - id: corr-1
     resource: "https://eric.ed.gov/?id=ED615518"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` The BKT "Learn" parameter estimated from simulated data shows a positive correlation of around 0.65 with the human-estimated parameter, while Guess and Slip parameters showed no notable correlation. [→ corr-1](#corr-1)

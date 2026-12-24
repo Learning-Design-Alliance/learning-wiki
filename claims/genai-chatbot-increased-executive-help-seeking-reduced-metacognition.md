@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i0` negligible · n=273 undergraduates in the two feedback arms (540 in the trial)
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Learners who engaged more with GenAI-based chatbots often bypassed Diagnosing Question or Evaluating Help stages related to metacognition. [→ Li 2025](#li-2025)

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: nguyen-tp-2017
     title: Nguyen TP 2017
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` For Trained material, post-test accuracy in the experimental groups was significantly higher than pre-test accuracy (η2 = 0.88), while the control group's change was not significant (p = .08). [→ Nguyen TP 2017](#nguyen-tp-2017)

@@ -57,3 +57,4 @@ Narrative review of background studies in the Introduction. The review attribute
 - [K-12 student attitudes toward flipped classrooms are mixed: generally satisfied, but some studies report significantly lower satisfaction than traditional classrooms](k12-flipped-classroom-attitude-mixed.md) — possibly the same claim (merge candidate)
 - [Process-oriented feedback shows inconsistent effects on student achievement across intervention studies](process-feedback-achievement-inconsistent.md) — related
 - [Prior studies are mixed: some found active learning improved attitudes while at least one found no significant difference versus traditional teaching](mixed-literature-active-learning-attitudes.md) — related
+- [Flipped classroom shows slight improvements in test scores and satisfaction compared to traditional lecture-based teaching](flipped-classroom-slight-score-satisfaction-gains.md) — a narrower finding that bears on this claim

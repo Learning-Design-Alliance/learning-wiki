@@ -17,7 +17,7 @@ sources:
 # Four supplemental reading comprehension curricula evaluated under real-world conditions
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 5 claims (5 for) · 4 studies (4 causal), `q3` · 1 of 4 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 4 studies (4 causal), `q3` · 2 of 4 report an effect size · 5 claims rest on one study
 
 ## Description
 The study evaluated four supplemental fifth-grade reading comprehension curricula: Project CRISS (developed by CRISS), ReadAbout (developed by Scholastic), Read for Real (developed by Chapman University and Zaner-Bloser), and Reading for Knowledge (developed by the Success for All Foundation). The curricula were "designed to supplement—not replace—the core curriculum being used by each teacher." Schools were randomly assigned to use one of the four treatment curricula or to a control group, and teachers in treatment schools developed their own strategies for incorporating the assigned curriculum into daily schedules. Developers provided teacher training and follow-up support, and teachers and schools could discontinue use if they believed the curricula were ineffective or too challenging to use.
@@ -38,7 +38,7 @@ The study evaluated four supplemental fifth-grade reading comprehension curricul
 
 ## Claims
 
-- [Four supplemental reading comprehension curricula had no positive impact on fifth-grade students' test scores, with negative impacts in some cases](../claims/reading-comprehension-curricula-no-positive-impact-fifth-grade.md) [+M]
+- [Four supplemental reading comprehension curricula produced no reliable gain in fifth-grade students' test scores, with negative impacts in some cases](../claims/reading-comprehension-curricula-no-positive-impact-fifth-grade.md) [+M]
 - [After one school year of implementation (first cohort), the curricula produced no statistically significant positive impacts, and four statistically significant negative impacts were observed.](../claims/year-one-curricula-no-positive-impacts-four-negative.md) [+M]
 - [Reading for Knowledge had a statistically significant negative impact on students' reading comprehension scores in the study's first year](../claims/reading-for-knowledge-negative-impact-year-one.md) [+M]
 - [ReadAbout had a positive and significant impact in the study's second year among teachers with one year of experience using the intervention](../claims/readabout-positive-impact-second-year-experienced-teachers.md) [+M]

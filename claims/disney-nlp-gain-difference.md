@@ -53,3 +53,4 @@ Paired-sample t-tests on pre/post HOTS scores in the quasi-experiment: treatment
 - [The experimental group's post-test mean (6.41) exceeded its pre-test mean (2.28), while the control group moved only from 2.22 to 3.47](dst-flipped-posttest-mean-gain-descriptive.md) — related
 - [Group effect sizes for learning gains are higher with debriefing, and the moderating effect on behavior is far greater than on knowledge](debriefing-moderating-effect-greater-on-behavior-than-knowledge.md) — related
 - [VR users showed a significantly greater pre-to-post improvement in understanding Python collections than booklet readers, with a Cohen's d of 3.4806 versus 1.6552](vr-greater-python-collection-gains-than-booklet.md) — related
+- [Both groups improved significantly from pre-test to post-test, with larger gains in the experimental group](both-groups-prepost-gains-fractions.md) — related

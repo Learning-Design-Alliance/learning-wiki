@@ -52,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 review `r?` · `q3` · `i0`–`i1`
-> **Currency** · newest study 2024 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 <!-- title before 2026-10-14: Manipulatives Require Connection To Concept -->
 

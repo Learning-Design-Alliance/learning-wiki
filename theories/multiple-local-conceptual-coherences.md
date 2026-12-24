@@ -51,4 +51,4 @@ The framework holds that student understanding and behavior are variable yet exh
 -
 
 ## Key Sources
-- Frank, B. W. (2009). Multiple Conceptual Coherences in the Speed Tutorial: Micro-processes of Local Stability. https://eric.ed.gov
+- Frank, B. W. (2009). Multiple Conceptual Coherences in the Speed Tutorial: Micro-processes of Local Stability. https://eric.ed.gov. [doi:10.48550/arxiv.1008.3258](https://doi.org/10.48550/arxiv.1008.3258)

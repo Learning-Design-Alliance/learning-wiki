@@ -9,7 +9,7 @@ id: spaced-retrieval-improves-retention
 aliases: [spaced-retrieval-practice-improves-retention, spaced-retrieval-beats-massed-g-0-74, spaced-retrieval-outperforms-restudy]
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-23
+source_checked: 2026-12-24
 sources:
   - id: latimier-et-al-2021
     resource: "https://doi.org/10.1007/s10648-020-09572-8"
@@ -44,7 +44,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i1`–`i2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 Combining spaced repetition (distributing practice over time) with retrieval practice (actively recalling material rather than rereading it) produces stronger long-term retention than massed study or passive review. The two mechanisms are complementary: retrieval makes recall effortful, and spacing ensures that recall occurs after partial forgetting, when reconstruction is most beneficial.
 
@@ -106,7 +106,7 @@ Lyle, K. B., Bego, C. R., Ralston, P. A. S., & Immekus, J. C. (2022). Spaced Ret
 
 Bego, C. R., Lyle, K. B., Ralston, P. A. S., Immekus, J. C., Chastain, R. J., Haynes, L. D., Hoyt, L. K., Pigg, R. M., Rabin, S. D., Scobee, M. W., & Starr, T. L. (2024). Single-paper meta-analyses of the effects of spaced retrieval practice in nine introductory STEM courses: is the glass half full or half empty? *International Journal of STEM Education, 11*(1), 9. [https://doi.org/10.1186/s40594-024-00468-5](https://doi.org/10.1186/s40594-024-00468-5)
 
-`q3 · within-subject field experiments in eight courses` · `i? · no effect size reported` · `n=578 undergraduates in eight courses` · `causal · r2`
+`q3 · within-subject field experiments in eight courses` · `i? · pooled gain reported only in percentage points; Hedges' g by course ran from -0.17 to 0.25` · `n=578 undergraduates in eight courses` · `causal · r2`
 
 The same quiz design was run in eight other introductory science, engineering and psychology courses with 578 undergraduates. Three practice questions per objective came on one quiz or were spread over three quizzes two weeks apart, with a test on the last day of class. In no course was the difference reliable, and scores favoured spacing in only five of the eight. Pooled over the eight courses, spacing raised scores by 1.50 percentage points (95% interval -0.18 to 3.26), which is not reliable. Adding the calculus course made the pooled gain 2.06 points (0.16 to 3.97). Results varied widely between courses.
 
@@ -115,22 +115,22 @@ The same quiz design was run in eight other introductory science, engineering an
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How many practice tests, and how should they be scheduled?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **12 distinct studies** (7 causal, 4 quant-synthesis, 1 review), `q2`–`q4`, 8 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How many practice tests, and how should they be scheduled?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **12 distinct studies** (7 causal, 4 quant-synthesis, 1 review), `q2`–`q4`, 9 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Latimier et al. 2021](https://doi.org/10.1007/s10648-020-09572-8) | q4 · quant-synthesis · r? | i2 · medium effect, g=0.74; i0 | this claim; [Expanding and uniform spacing schedules of retrieval practice do not differ significantly ](expanding-versus-uniform-retrieval-no-difference.md) (qualifies) |
-| [Lyle et al. 2022](https://doi.org/10.1007/s10648-022-09677-2) | q3 · causal · r2 | i1 · small effect, g = 0.32; i1 · small effect, Hedges’ g = 0.32 | this claim; [Spaced retrieval practice produces better final retention than massed retrieval even thoug](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) (supports) |
-| [Bego et al. 2024](https://doi.org/10.1186/s40594-024-00468-5) | q3 · causal · r2 | i? | this claim; [Spaced retrieval practice produces better final retention than massed retrieval even thoug](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) (supports) |
-| [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | [Spaced retrieval practice produces better final retention than massed retrieval even thoug](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) (supports); [Expanding retrieval schedules have not shown consistent advantages over equally spaced or ](expanding-retrieval-schedules-are-not-superior-to-equal-or-contracting-schedules.md) (qualifies) |
+| [Latimier et al. 2021](https://doi.org/10.1007/s10648-020-09572-8) | q4 · quant-synthesis · r? | i2 · medium effect, g=0.74; i0 | this claim; [In a meta-analysis, expanding and uniform spacing schedules of retrieval practice did not ](expanding-versus-uniform-retrieval-no-difference.md) (qualifies) |
+| [Lyle et al. 2022](https://doi.org/10.1007/s10648-022-09677-2) | q3 · causal · r2 | i1 · small effect, g = 0.32; i1 · small effect, Hedges’ g = 0.32 | this claim; [Spaced retrieval practice produced better final retention than massed retrieval in laborat](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) (supports) |
+| [Bego et al. 2024](https://doi.org/10.1186/s40594-024-00468-5) | q3 · causal · r2 | i?; i0 · Hedges’ g from −0.17 to 0.25 by course, below 0.2 in size in six of eight | this claim; [Spaced retrieval practice produced better final retention than massed retrieval in laborat](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) (supports) |
+| [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | [Spaced retrieval practice produced better final retention than massed retrieval in laborat](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) (supports); [Expanding retrieval schedules have not shown consistent advantages over equally spaced or ](expanding-retrieval-schedules-are-not-superior-to-equal-or-contracting-schedules.md) (qualifies) |
 | [Kang 2023](https://doi.org/10.1891/jfcp-2021-0032) | q3 · causal · r2 | i2 | [Spaced retrieval practice outperformed both massed retrieval practice and no-practice cont](spaced-beats-massed-and-control-financial-knowledge.md) (supports) |
-| [Sonbul et al. 2024](https://doi.org/10.1002/tesq.3364) | q2 · causal · r2 | i1 · recall d = −0.21, not significant; recognition d = −0.62, favouring equal spacing | [Expanding and uniform spacing schedules of retrieval practice do not differ significantly ](expanding-versus-uniform-retrieval-no-difference.md) (qualifies) |
-| [Kanayama 2020](https://doi.org/10.20581/arele.31.0_1) | q2 · causal · r1 | i2 · partial eta squared = .068, not significant (p = .06) | [Expanding and uniform spacing schedules of retrieval practice do not differ significantly ](expanding-versus-uniform-retrieval-no-difference.md) (qualifies) |
+| [Sonbul et al. 2024](https://doi.org/10.1002/tesq.3364) | q2 · causal · r2 | i1 · recall d = −0.21, not significant; recognition d = −0.62, favouring equal spacing | [In a meta-analysis, expanding and uniform spacing schedules of retrieval practice did not ](expanding-versus-uniform-retrieval-no-difference.md) (qualifies) |
+| [Kanayama 2020](https://doi.org/10.20581/arele.31.0_1) | q2 · causal · r1 | i2 · partial eta squared = .068, not significant (p = .06) | [In a meta-analysis, expanding and uniform spacing schedules of retrieval practice did not ](expanding-versus-uniform-retrieval-no-difference.md) (qualifies) |
 | [Kim and Webb 2022](https://doi.org/10.1111/lang.12479) | q3 · quant-synthesis · r? | i? | [Expanding retrieval schedules have not shown consistent advantages over equally spaced or ](expanding-retrieval-schedules-are-not-superior-to-equal-or-contracting-schedules.md) (qualifies) |
 | [Nakata 2015](https://doi.org/10.1017/s0272263114000825) | q3 · causal · r? | i? | [Expanding retrieval schedules have not shown consistent advantages over equally spaced or ](expanding-retrieval-schedules-are-not-superior-to-equal-or-contracting-schedules.md) (qualifies) |
 | [Adesope 2017](https://doi.org/10.3102/0034654316689306) | q4 · quant-synthesis · r3 | i2 | [A single practice test produced a larger effect (g = 0.70) than two or more practice tests](single-practice-test-larger-effect.md) (qualifies) |
 | [Yang 2020](https://doi.org/10.1037/bul0000309) | q4 · quant-synthesis · r3 | i?; i0; i1 | [The classroom testing effect increases with the number of test repetitions on the same con](test-repetitions-positive-relationship-classroom.md) (supports); [Both preclass (g = 0.186) and postclass (g = 0.536) quizzes enhance learning, with postcla](postclass-quizzes-and-longer-duration-larger-gains.md) (qualifies) |
-| [Mahir Akgun and Sacip Toker 2026](https://doi.org/10.48550/arxiv.2606.22328) | q3 · causal · r2 | i2 | [Adaptive spaced retrieval practice produced higher end-of-semester posttest performance th](adaptive-retrieval-posttest-retention-advantage.md) (supports) |
+| [Mahir Akgun and Sacip Toker 2026](https://doi.org/10.48550/arxiv.2606.22328) | q3 · causal · r2 | i3 | [Adaptive spaced retrieval practice produced higher end-of-semester posttest performance th](adaptive-retrieval-posttest-retention-advantage.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -193,10 +193,10 @@ The meta-analysis found a clear advantage for spaced over massed retrieval pract
 - [After a learning-sciences training, several d.tech teachers began using low-stakes practice tests and one biology teacher set up spaced, interleaved flashcard practice, according to the school's director of learning](dtech-teachers-adopt-retrieval-interleaving.md) — a narrower finding that bears on this claim
 - [Spacing content over time and interweaving different content strengthens learning and retention](spacing-interleaving-improve-retention.md) — related
 - [Expanding interstudy intervals led to better recall than fixed intervals, but conclusions are tentative](expanding-isis-better-than-fixed-tentative.md) — related
-- [Expanding and uniform spacing schedules of retrieval practice do not differ significantly in final retention (g = 0.034)](expanding-versus-uniform-retrieval-no-difference.md) — related
+- [In a meta-analysis, expanding and uniform spacing schedules of retrieval practice did not differ significantly in final retention (g = 0.034)](expanding-versus-uniform-retrieval-no-difference.md) — related
 - [Number of retrieval exposures moderates the expanding-versus-uniform schedule benefit: more tests favour the expanding schedule](exposures-moderate-expanding-schedule-benefit.md) — related
 - [The meta-analysis supports retrieval effort as a contributor to the testing effect](retrieval-effort-support-testing-effect.md) — related
-- [Spaced retrieval practice produces better final retention than massed retrieval even though spacing lowers initial retrieval success, and more absolute spacing enhances long-term retention](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) — related
+- [Spaced retrieval practice produced better final retention than massed retrieval in laboratory experiments and one calculus course, despite lower success during practice, but not reliably across eight other STEM courses](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) — related
 - [Students' academic outcomes tentatively benefit from teacher-focused classroom management programs](teacher-focused-programs-academic-outcomes-tentative.md) — related
 - [Performance on final tests of learning is improved when multiple study sessions are spaced apart in time rather than massed in immediate succession](spacing-improves-final-test-performance.md) — related
 - [An expanding retrieval schedule (1-5-9) gave no better final recall of word pairs than a fixed schedule (5-5-5) with the same number of trials](expanding-not-better-than-fixed-interval.md) — related

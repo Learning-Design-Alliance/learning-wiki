@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2009
-source_checked: 2026-10-08
+source_checked: 2026-12-24
 recheck_by: 2012
 sources:
   - id: duncan-chaplin-2009
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2009 · checked against its sources 2026-10-08 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2012**: local conditions change quickly
+> **Currency** · newest study 2009 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2012**: local conditions change quickly
 
 ## Subclaims
 `q2 i?` Most principals surveyed in the three EPIC sites report positive attitudes toward EPIC and toward merit pay in general. [→ Duncan Chaplin 2009](#duncan-chaplin-2009)

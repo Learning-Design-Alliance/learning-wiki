@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2018
+recheck_by: 2021
 sources:
   - id: benjamin-paaßen-2018
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/158"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` In a programming task and a UML diagram task, the Continuous Hint Factory's (CHF) prediction model had lower next-step error than all three baselines (p < .01); on the UML task the closest correct solution predicted students' final state better, and the CHF's hints were not reliably better than two existing hint policies. [→ Benjamin Paaßen 2018](#benjamin-paaen-2018)

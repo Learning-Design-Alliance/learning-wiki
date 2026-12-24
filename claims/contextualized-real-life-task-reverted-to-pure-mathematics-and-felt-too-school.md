@@ -1,7 +1,7 @@
 ---
 type: claim
-title: When a real-life quilt problem was turned into a contextualized mathematics task, its context dropped out during solving and both designers judged it too school-like
-description: When a real-life quilt problem was turned into a contextualized mathematics task, its context dropped out during solving and both designers judged it too school-like
+title: "When a real-life quilt problem was turned into a contextualized mathematics task, its context dropped out during solving, and neither designer was very satisfied with it"
+description: "When a real-life quilt problem was turned into a contextualized mathematics task, its context dropped out during solving, and neither designer was very satisfied with it"
 id: contextualized-real-life-task-reverted-to-pure-mathematics-and-felt-too-school
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-09-24
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: lili-zhou-2023
     resource: "https://eric.ed.gov/?id=ED658339"
@@ -28,11 +29,11 @@ sources:
     rigour: 2
 ---
 
-# When a real-life quilt problem was turned into a contextualized mathematics task, its context dropped out during solving and both designers judged it too school-like
+# When a real-life quilt problem was turned into a contextualized mathematics task, its context dropped out during solving, and neither designer was very satisfied with it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The researcher reflected that once mathematical relationships were recognized, the context of the quilt task was removed in the solution process and it changed back to a pure math problem. [→ Lili Zhou 2023](#lili-zhou-2023)

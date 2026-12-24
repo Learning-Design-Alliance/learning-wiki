@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 533 claims (286 for, 218 mixed, 29 against) · 393 studies (128 associational, 92 design, 57 causal, 54 review, 37 theoretical, 18 quant-synthesis, 7 qualitative), `q1`–`q4` · 36 of 393 report an effect size · 520 claims rest on one study
+> **Evidence** · 532 claims (285 for, 218 mixed, 29 against) · 392 studies (128 associational, 92 design, 57 causal, 54 review, 37 theoretical, 18 quant-synthesis, 6 qualitative), `q1`–`q4` · 36 of 392 report an effect size · 519 claims rest on one study
 
 ## Conditional relationship
 
@@ -602,7 +602,6 @@ Content validity, construct validity, criterion validity, consistency across occ
 - [The text features that best predicted human essay scores differed between two exams for learners of English, so one exam's scoring features may not suit another](../claims/aes-predictive-features-not-generalizable-across-corpora.md) [~W]
 - [No reliable difference in scores was detected between student teachers randomly assigned to take the same course test on computer or on paper](../claims/no-score-difference-cbt-pbt-achievement.md) [+W]
 - [In 22 recorded sessions per task, fifth graders' fraction posttest scores correlated with transfer to fraction division (r = .69), while no reliable correlation was detected with transfer to generalizing with variables (r = .36)](../claims/posttest-correlates-transfer-division-not-generalization.md) [~W]
-- [Two researchers scoring 95 interview quotations from eight teacher educators with the Reflective Judgment Model rubric reached high consistency (Cronbach's alpha .93), counting only quotations both had picked out](../claims/rjm-high-interrater-reliability-teacher-educators.md) [+W]
 - [Two methods of checking test items for gender differences agreed on only three of the seven items each picked out on a 30-item state science performance assessment](../claims/ldf-identifies-seven-absolute-dif-items.md) [~W]
 - [On an untimed low-stakes physics test, girls took 10-15% longer per item than boys with no detected score difference, and faster work went with better-fitting answers only among boys](../claims/rt-likelihood-trend-boys-not-girls.md) [~W]
 

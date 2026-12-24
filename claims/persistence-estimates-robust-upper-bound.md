@@ -47,3 +47,4 @@ Robustness checks (Table 5) varying controls, adding contemporary classroom fixe
 ## Related Claims
 - [Chetty, Friedman and Rockoff (2014a) estimate small, statistically insignificant forecasting bias in teacher value-added using tax-data controls and a quasi-experimental teacher-switching design](cfr-quasiexperimental-bias-small.md) — related
 - [Studies using the strongest research designs find that standard teacher value-added estimates are not meaningfully biased by student-teacher sorting](vam-strong-designs-little-bias.md) — related
+- [Estimates of forecast bias (λ) are essentially unchanged when teachers who follow students across grades are excluded](excluding-followers-lambda-unchanged.md) — related

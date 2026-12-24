@@ -82,15 +82,15 @@ Four experiments on how chunks help working memory. Chunking improved recall not
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How large should a unit be, and does grouping static material help?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **5 distinct studies** (3 causal, 2 review), `q1`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How large should a unit be, and does grouping static material help?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **5 distinct studies** (3 causal, 2 review), `q1`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Miller 1956](https://doi.org/10.1037/h0043158) | q2 · review · r? | i? | this claim |
 | [Cowan 2001](https://doi.org/10.1017/s0140525x01003922) | q2 · review · r? | i? | this claim |
 | [Thalmann et al. 2019](https://doi.org/10.1037/xlm0000578) | q3 · causal · r? | i? | this claim |
-| Furukawa 1978 | q2 · causal · r1 | i1; i? | [Psychology students scored higher on chapter tests after studying with short chunking outlines than with long ones](short-cso-improves-test-performance.md) (supports); [After learning with the chunking method, students with high cognitive processing capacity scored slightly higher than those with low capacity on a three-month delayed test only](cpc-difference-delayed-posttest-only.md) (qualifies) |
-| Do 2024 | q1 · causal · r1 | i? | [A dissertation retells Ericsson's digit-recall experiment, in which deliberate practice let a subject recall far more than seven digits](deliberate-practice-expands-memory-capacity.md) (qualifies) |
+| Furukawa 1978 | q2 · causal · r1 | i? | [Psychology students scored higher on chapter tests after studying with short chunking outl](short-cso-improves-test-performance.md) (supports); [After learning with the chunking method, students with high cognitive processing capacity ](cpc-difference-delayed-posttest-only.md) (qualifies) |
+| Do 2024 | q1 · causal · r1 | i? | [A dissertation retells Ericsson's digit-recall experiment, in which deliberate practice le](deliberate-practice-expands-memory-capacity.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

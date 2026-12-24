@@ -71,3 +71,4 @@ Social validity data collected at posttest from intervention teachers using a si
 - [A significant majority of interns expressed willingness to share their research experience with prospective interns during future informational webinars](interns-willing-share-experience-webinars.md) — related
 - [Providers rated PRONTO training very positively: 100 % rated it very important for their clinic and 97 % would use the concepts in future work](pronto-provider-acceptance-ratings.md) — related
 - 95% of surveyed TCM postgraduates were willing to recommend the OBE experimental science course, and 95% liked or very much liked the team competition format — related
+- [Experimental-group pre-service teachers report stronger intentions to use digital game based learning in their future careers](magdaire-future-dgbl-intentions.md) — related

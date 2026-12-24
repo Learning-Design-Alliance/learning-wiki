@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2009
+source_checked: 2026-12-24
 sources:
   - id: eylon-1979
     resource: "https://eric.ed.gov/?id=ED171804"
@@ -50,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (4 entries) · 3 causal `r1`–`r2` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2009 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 > **Evidence quality** · The claim was first written from an ERIC document (a report, conference paper or thesis). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 <!-- title before 2026-11-05 (the report gives separate within-ability Scheffe contrasts, states no interaction result from its two-way treatment-by-ability ANOVA, and calls its reading "possible"): Ability moderates the hierarchical-organization advantage: low-ability subjects showed no significant benefit, while medium-ability subjects did -->
 

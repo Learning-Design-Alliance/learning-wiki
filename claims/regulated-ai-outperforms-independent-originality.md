@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The regulated 'think first, ChatGPT later' group outperformed both other groups in independent originality on the unassisted task despite no assisted-task advantage"
-description: "The regulated 'think first, ChatGPT later' group outperformed both other groups in independent originality on the unassisted task despite no assisted-task advantage"
+title: "In one experiment, a regulated 'think first, ChatGPT later' group outperformed both a human-only and a general-AI group in independent originality on the unassisted task, despite no assisted-task advantage over the human-only group"
+description: "In one experiment, a regulated 'think first, ChatGPT later' group outperformed both a human-only and a general-AI group in independent originality on the unassisted task, despite no assisted-task advantage over the human-only group"
 id: regulated-ai-outperforms-independent-originality
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: wong-2026
     resource: "https://doi.org/10.1007/s10648-026-10118-7"
@@ -38,11 +39,11 @@ sources:
     rigour: 2
 ---
 
-# The regulated 'think first, ChatGPT later' group outperformed both other groups in independent originality on the unassisted task despite no assisted-task advantage
+# In one experiment, a regulated 'think first, ChatGPT later' group outperformed both a human-only and a general-AI group in independent originality on the unassisted task, despite no assisted-task advantage over the human-only group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2`–`r3` · `q3`–`q4` · `i2` medium
-> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` On the unassisted product invention task, the regulated-AI group produced more original solutions than both the human-only group (d = 0.52) and the general-AI group (d = 0.48), despite not differing from the human-only group on the assisted task (d = 0.18). [→ Wong 2026](#wong-2026)

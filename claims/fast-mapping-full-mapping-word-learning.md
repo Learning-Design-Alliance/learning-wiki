@@ -9,6 +9,7 @@ generated:
   at: 2026-09-28
 evidence_strength: weak
 newest_evidence: 2011
+source_checked: 2026-12-24
 sources:
   - id: ponniah-2011
     resource: "https://doi.org/10.26634/jelt.1.2.1452"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q2`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` School-age children glean partial word knowledge from a single exposure during natural reading; repeated encounters with the same word in different contexts lead to acquisition of the word's complete meaning. [→ Ponniah 2011](#ponniah-2011)
+`q2 i?` A review cites earlier work holding that school-age children glean partial word knowledge from a single exposure during natural reading, and that repeated encounters with the same word in different contexts lead to its complete meaning. [→ Ponniah 2011](#ponniah-2011)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Ponniah, R. J. (2011). The Effectiveness of the Comprehension Hypothesis: A Revi
 
 `q2 · i?` · `review · r1`
 
-The review attributes this to Carey (1978), cited as background on the fast mapping / full mapping course of word learning from reading exposure. No effect size is printed; the review reports the claim as the original author's assertion.
+The review attributes the first part, partial word knowledge from a single exposure in natural reading, to Wagovich and Newhoff (2004), and the fast mapping / full mapping account to Carey (1978). It cites both as background and reports them as those authors' assertions. No effect size is printed.
 
 > "Carey(1978) asserts that one or a few exposure to a word will help the child to acquire some of the syntactic and semantic aspects of the word (fast mapping) and, when the child encounters the same word repeatedly in different contexts will lead to the acquisition of the complete meaning of the word (full mapping)."
 

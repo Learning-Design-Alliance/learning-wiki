@@ -45,6 +45,7 @@ Based on the null trial, the authors recommend targeting the online intervention
 
 - [Tailor institutional GenAI training to teachers' prior GenAI use experience](experience-tailored-genai-teacher-training.md)
 - [Adapt VR controller modality to trainee expertise: standard controllers for novices, real tools for experienced trainees](controller-modality-by-expertise.md)
+- [Researcher-offered adaptive strategies for increasing student engagement with app and trifold materials](adaptive-engagement-strategies-app-trifolds.md)
 
 ## Examples
 -

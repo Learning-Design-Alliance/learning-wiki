@@ -56,3 +56,5 @@ Experiment 1: 63 undergraduates randomly assigned to a test-and-study condition 
 - [The pretesting effect persists after a one-week delay between study and final test](pretesting-effect-persists-one-week-delay.md) — related
 - [Pretesting does not impair retention of untested items, though effects on untested items vary across experiments](pretesting-no-cost-to-untested-items.md) — related
 - [Bolding keywords directs attention and modestly benefits retention in extended study, but testing provides a larger benefit](bolding-directs-attention-modest-benefit.md) — related
+- [Errorful learning shows no memory advantage over long reading when total study time is equated for trivia questions](errorful-learning-no-benefit-equated-time-trivia.md) — related
+- [Familiar answers are learned far better than unfamiliar answers to trivia questions](target-familiarity-strong-effect-trivia-learning.md) — related

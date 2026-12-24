@@ -61,40 +61,6 @@
       ]
     },
     {
-      "hub": "reclassification-timing-influences-later-outcomes",
-      "question": "Does when a learner exits English-learner status (reclassification) change their later achievement and attainment?",
-      "members": [
-        [
-          "el-reclassification-null-ela-effects-high-school",
-          "~"
-        ],
-        [
-          "el-reclassification-negative-sat-reading",
-          "~"
-        ],
-        [
-          "el-reclassification-on-track-positive-imprecise",
-          "~"
-        ],
-        [
-          "retained-versus-exited-equivalent-achievement",
-          "~"
-        ],
-        [
-          "no-achievement-benefit-remaining-el-status-pl4",
-          "~"
-        ],
-        [
-          "pl4-el-students-comparable-to-peers",
-          "~"
-        ],
-        [
-          "proficient-by-eighth-grade-els-strong-outcomes",
-          "+"
-        ]
-      ]
-    },
-    {
       "hub": "cl-teaching-in-language-students-understand-improves-learning",
       "question": "Does teaching through the learner's home language (dual language or mother-tongue instruction), rather than early transfer to the school language, improve school-language and subject learning?",
       "members": [

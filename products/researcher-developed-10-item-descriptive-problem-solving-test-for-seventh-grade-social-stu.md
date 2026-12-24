@@ -22,7 +22,7 @@ A researcher-developed, expert-validated 10-item descriptive pretest/posttest me
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Seventh graders taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest](../claims/pbl-higher-problem-solving-than-direct-instruction-social-studies.md) [+M]
+- [Junior high school students taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest](../claims/pbl-higher-problem-solving-than-direct-instruction-social-studies.md) [+M]
 
 ## Related Products and Programmes
 

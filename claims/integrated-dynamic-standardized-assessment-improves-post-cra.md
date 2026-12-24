@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: hill-2015
     resource: "https://eric.ed.gov/?id=EJ1074705"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The study group averaged 73.6% on the criterion-referenced post-test and the previous year's control group 57.5%, a significant difference (F = 22.61, p < .0001); their pre-test averages were similar (45.4% and 46.5%). [→ Hill 2015](#hill-2015)

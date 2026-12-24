@@ -54,3 +54,5 @@ Same experiment, enjoyment measure: "mean value of 4.875 (SD = 1.606)" vs "mean 
 - [WritingTutor with high learner control was rated easier to use than static tutoring (TG1 vs CG), but not after Bonferroni correction.](cts-high-learner-control-ease-of-use-tg1-cg.md) — related
 - [High vs low learner control (TG1 vs TG2) showed no significant differences after pair-wise comparison.](cts-learner-control-tg1-tg2-no-significant-differences.md) — related
 - [Learning biologically primary words is rated as more enjoyable and more interesting than learning biologically secondary words](primary-words-more-enjoyable-interesting.md) — related
+- [Automated argumentation feedback alone does not significantly improve argumentation quality compared to general syntactic feedback](automated-feedback-alone-no-effect-argumentation.md) — related
+- [No significant group differences in perceived ease of use, self-efficacy, or reported argumentative revision behavior](no-differences-ease-of-use-self-efficacy-revisions.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: mixed
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: ng-holmes-2015
     resource: "https://doi.org/10.1073/pnas.1505329112"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` By week 16, the control group shifted to lower levels of comment sophistication while the experimental group maintained higher levels despite removal of behavioural support. [→ N.G. Holmes 2015](#ng-holmes-2015)

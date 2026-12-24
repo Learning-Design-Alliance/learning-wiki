@@ -56,6 +56,7 @@ The article recommends scheduling regular chatbot interaction sessions for EFL l
 - [Recommendations for integrating chatbots into Ukrainian language teaching](chatbot-integration-recommendations-ukrainian.md)
 - [Integrate pedagogically designed speech chatbots as supplementary, curriculum-aligned oral practice for less commonly taught languages](speech-chatbot-supplementary-l2-speaking-strategy.md)
 - [Use chatbots as a supplementary medium for independent and classroom-integrated pronunciation practice](chatbot-supplementary-pronunciation-practice.md)
+- [Integrate voice chatbots into English language teacher training programs, particularly in under-resourced and remote settings](integrate-voice-chatbots-efl-teacher-training.md)
 
 ## Examples
 -

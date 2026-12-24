@@ -9,6 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
+recheck_by: 2029
 sources:
   - id: xiomara-gonzalez-2026
     resource: "https://doi.org/10.48550/arXiv.2605.27403"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Agreement between Llama3 (8 billion parameters) and one human coder on positive, negative or neutral labels was moderate for Reflection 1 (κ = 0.52) and substantial for Reflection 3 (κ = 0.64) and Reflection 4 (κ = 0.67); the model could not reliably pick out the relevant quotes itself, and it tended to label as positive or negative statements the human read as neutral. [→ Xiomara Gonzalez 2026](#xiomara-gonzalez-2026)

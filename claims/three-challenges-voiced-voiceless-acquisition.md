@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 recheck_by: 2031
 sources:
   - id: aswar-rahman-r-2026
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
 `q2 i?` The review identifies L1 phonological interference, articulatory/perceptual difficulty, and limited phonological awareness as the three principal challenge categories. [→ Aswar & Rahman R. 2026](#aswar-rahman-r-2026)

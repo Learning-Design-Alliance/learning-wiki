@@ -56,3 +56,4 @@ Exploratory correlational analysis linking English receptive vocabulary (PPVT II
 - [TRI treatment did not significantly improve spring Passage Comprehension for struggling English learners](tri-no-passage-comprehension-effect.md) — related
 - [For Non-Center Compliers, the Head Start effect on PPVT appears to persist moderately, while WJ-III effects show little persistence](ppvt-persists-wj3-does-not-noncenter-compliers.md) — related
 - [All three schedule groups improved significantly in word identification and oral reading fluency over the course of first grade](all-groups-improved-word-reading-orf.md) — related
+- [Vocabulary improvement interacted with treatment in predicting state ELA (MCAS) scores, with posttest scores stronger predictors of MCAS in treatment schools (β = .21, p = 0.01)](word-generation-vocabulary-mcas-interaction.md) — related

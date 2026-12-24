@@ -42,7 +42,7 @@ newest_evidence: 2019
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2019 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2019 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 > **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 <!-- title before 2026-10-15: Different media combinations significantly affect the recall and retention of information -->
 <!-- title before 2026-11-05 (the 37-student experiment measured learning scores, not retention): In one 37-student classroom experiment, recall and retention differ across media combinations in the direction Dual Coding Theory predicts -->
@@ -81,9 +81,9 @@ In a computer lab, 145 undergraduates were randomly given one of six versions of
 
 Fenesi, B., Vandermorris, S., Kim, J. A., Shore, D. I., & Heisz, J. J. (2015). One size does not fit all: Older adults benefit from redundant text in multimedia instruction. *Frontiers in Psychology, 6*, 1076. [https://doi.org/10.3389/fpsyg.2015.01076](https://doi.org/10.3389/fpsyg.2015.01076)
 
-`q3 · randomised experiment within two age groups` · `i? · no effect size reported` · `n=101 undergraduates and 75 older adults` · `causal · r2`
+`q3 · randomised experiment within two age groups` · `i? · d = 0.35 is printed for images over narration only in younger adults, but it does not fit its own t value, so no size is coded` · `n=101 undergraduates and 75 older adults` · `causal · r2`
 
-In Canada, 101 undergraduates and 75 adults over 65 were randomly assigned to a 9-minute system-paced lesson on hunger as narration only, narration with matching text, or narration with images and a little text. On an immediate 20-question test the younger adults did best with images, ahead of narration only, t(66) = –2.87, p = 0.01. The older adults did best with matching text, and images gave them no reliable advantage over narration only, t(64) = –0.15, p = 0.89. There was no text-only condition, unlike the original study.
+In Canada, 101 undergraduates and 75 adults over 65 were randomly assigned to a 9-minute system-paced lesson on hunger as narration only, narration with matching text, or narration with images and a little text. On an immediate 20-question test the younger adults did best with images, ahead of narration only, t(66) = –2.87, p = 0.01. The article prints d = 0.35 for this difference, while the t value and group sizes imply about 0.70. The older adults did best with matching text, and images gave them no reliable advantage over narration only, t(64) = –0.15, p = 0.89. There was no text-only condition, unlike the original study.
 
 > "There was no difference between the Complementary and Audio conditions [t(64) = –0.15, p = 0.89]"
 

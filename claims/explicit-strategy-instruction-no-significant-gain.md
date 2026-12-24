@@ -9,7 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 1998
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: stein-1998
     resource: "https://eric.ed.gov/?id=ED416501"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 1998 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1998 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Stein 1998: the intervention came bundled with another change (read from the study by two models, 2026-11-04)
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
@@ -53,7 +53,7 @@ A pre-test/post-test comparison in a single classroom of 24 students, with no co
 |---|---|---|---|
 | Stein 1998 | q1 · causal · r1 | i? | this claim |
 | Bassler 1972 | q1 / q2 · causal · r2 | i? | [Polya Method students outscore Dahmus Method students on the equation criterion for verbal](polya-method-beats-dahmus-on-equation-criterion.md) (qualifies); [Polya and Dahmus methods do not differ on the problem solution criterion](no-treatment-difference-problem-solution-criterion.md) (qualifies); [Dahmus Method students translated phrases successfully but failed to combine them into a s](dahmus-students-translate-but-no-single-equation.md) (qualifies) |
-| Zambo 1994 | q2 · causal · r1 | i? | [Sixth-grade classes whose word-problem posttest had a seven-step plan printed on each page scored higher than classes given the posttest without it, though a testing effect could not be ruled out](formatted-problem-solving-plan-posttest-advantage.md) (supports) |
+| Zambo 1994 | q2 · causal · r1 | i? | [Sixth-grade classes whose word-problem posttest had a seven-step plan printed on each page](formatted-problem-solving-plan-posttest-advantage.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
