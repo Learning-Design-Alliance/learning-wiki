@@ -10,3 +10,6 @@ Ingested from hub-4 (Teaching Math to Young Children) via eval_harness.py + inge
 
 ### 2026-12-24 · claim · process:article-ingest
 Related-claims link to trajectory-order-beats-reverse-order-length-kindergarten; finding unchanged
+
+### 2026-12-24 · claim · process:article-ingest
+Related-claims link to teaching-each-trajectory-level-beats-skipping-to-target; finding unchanged

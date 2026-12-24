@@ -415,8 +415,8 @@ diagnoses:
     anchor: Observation, state and explanation
     quote: Ask the learner to name the type of each mixed item before solving it; compare naming accuracy with solving accuracy.
 gaps:
-- No claim in the wiki tests "order by dependency and readiness" as a general rule; one trial tests it against a single
-  alternative in one topic.
+- No claim in the wiki tests "order by dependency and readiness" as a general rule; two experiments test it against
+  its reverse, each with one set of material.
 - The page gives no general attempt or time limit for corrective rounds.
 - No claim establishes that a whole unit or course ordered by dependency beats another order.
 - None measures retention of an order effect over weeks.
