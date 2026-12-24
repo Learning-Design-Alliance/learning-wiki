@@ -1,0 +1,473 @@
+# van Harsel et al. (2019), Experiment 2: four orders of video examples and problems, first-year trainee primary teachers.
+#
+# Every pairwise contrast on the main outcome (isomorphic posttest problems) is recorded, with the four
+# group means from the table. The effect size is the paper's own r = Z/√N, printed without a sign; the
+# direction is in `interpretation` and can be checked against the means. The authors' corrected level for
+# the pairwise tests is .008, so p = .019 and p = .033 in Experiment 2 are not significant in the paper.
+# There was no delayed posttest.
+# The other experiment is van-harsel-2019-exp1.
+
+schema_version: 2
+
+study:
+  key: van-harsel-2019-exp2
+  citation: "van Harsel, M., Hoogerheide, V., Verkoeijen, P., & van Gog, T. (2019). Effects of different sequences\
+    \ of examples and problems on motivation and learning. Contemporary Educational Psychology, 58, 260–275."
+  doi: 10.1016/j.cedpsych.2019.03.005
+  design:
+    family: randomized-controlled-trial
+    design_detail: "Students randomly assigned by the learning environment to one of four conditions; pretest, four\
+      \ training tasks, immediate posttest. Nonparametric tests."
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: example-videos-beat-problems-only-higher-education-maths
+  bearing: supports
+  anchor: van-harsel-et-al-2019-experiment-2
+- claim: "example-first-or-problem-first-no-detected-difference-video-examples"
+  bearing: supports
+  anchor: van-harsel-et-al-2019-experiment-2
+
+evidence_base:
+  unit: participants
+  size:
+    value: 81
+    unit: participants
+  population:
+    description: "First-year students from two primary teacher training programmes at two Dutch universities of\
+      \ applied sciences (printed as 17 male, 65 female, which sums to 82, not 81); new to the trapezoidal rule."
+    age:
+      unit: years
+      mean: 18.98
+      sd: 1.64
+  context:
+    setting: "Computer classroom, web-based learning environment, own pace, one session"
+    task: "Approximating the area under a graph with the trapezoidal rule; four tasks in two pairs of rising complexity"
+  arms:
+  - id: eeee
+    description: "Examples only: four video modelling examples (screen recordings with voice-over) and no problem\
+      \ to solve."
+    size:
+      value: 24
+      unit: participants
+  - id: epep
+    description: "Example-problem pairs: video example, problem, video example, problem."
+    size:
+      value: 19
+      unit: participants
+  - id: pepe
+    description: "Problem-example pairs: problem, video example, problem, video example."
+    size:
+      value: 22
+      unit: participants
+  - id: pppp
+    description: "Problems only: the same four tasks as problems to solve, with no example."
+    size:
+      value: 16
+      unit: participants
+
+comparisons:
+- id: eeee-vs-pppp
+  kind: between-groups
+  index_arm: eeee
+  reference_arm: pppp
+  description: Examples only against problems only.
+- id: eeee-vs-epep
+  kind: between-groups
+  index_arm: eeee
+  reference_arm: epep
+  description: Examples only against example-problem pairs.
+- id: epep-vs-pppp
+  kind: between-groups
+  index_arm: epep
+  reference_arm: pppp
+  description: Example-problem pairs against problems only.
+- id: epep-vs-pepe
+  kind: between-groups
+  index_arm: epep
+  reference_arm: pepe
+  description: Example-problem pairs against problem-example pairs.
+- id: pepe-vs-pppp
+  kind: between-groups
+  index_arm: pepe
+  reference_arm: pppp
+  description: Problem-example pairs against problems only.
+- id: eeee-vs-pepe
+  kind: between-groups
+  index_arm: eeee
+  reference_arm: pepe
+  description: Examples only against problem-example pairs.
+
+observations:
+- id: isomorphic-eeee-vs-pppp
+  sample:
+    value: 40
+    unit: participants
+  comparison_ref: eeee-vs-pppp
+  outcome:
+    construct: Solving new problems of the practised type
+    source_language: isomorphic posttest performance
+    measure: "two problems isomorphic to the training tasks (trapezoidal rule); Cronbach's alpha 0.33"
+    scale: 0 to 16 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session as the training phase
+  result:
+    measure_type: other
+    estimate: 0.414
+    unit: r (Z/√N)
+    p_value: < .001
+    model: "Mann-Whitney U after a Kruskal-Wallis test; Bonferroni-corrected alpha .008"
+    interpretation: Examples only scored higher than problems only.
+    statistic: U = 71
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: "Posttest scores were low in every group and the two-item posttest had low reliability (alpha\
+    \ 0.33). The r = 0.414 printed for examples only against problems only does not fit its own U = 71 and p < .001:\
+    \ with groups of 24 and 16 that U gives r of about .53. It is recorded as printed."
+  source_quote: "participants scored significantly higher in the EEEE (U = 71, p < .001, r = 0.414) and EPEP Condition\
+    \ (U = 55.50, p = .001, r = 0.576) than in the PPPP Condition."
+  source_location: Section 6.2 (p. 268)
+- id: isomorphic-eeee-vs-epep
+  sample:
+    value: 43
+    unit: participants
+  comparison_ref: eeee-vs-epep
+  outcome:
+    construct: Solving new problems of the practised type
+    source_language: isomorphic posttest performance
+    measure: "two problems isomorphic to the training tasks (trapezoidal rule); Cronbach's alpha 0.33"
+    scale: 0 to 16 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session as the training phase
+  result:
+    measure_type: other
+    estimate: 0.211
+    unit: r (Z/√N)
+    p_value: = .166
+    model: "Mann-Whitney U after a Kruskal-Wallis test; Bonferroni-corrected alpha .008"
+    interpretation: "No significant difference; the example-problem mean was the higher one."
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: "Posttest scores were low in every group and the two-item posttest had low reliability (alpha\
+    \ 0.33). The r = 0.414 printed for examples only against problems only does not fit its own U = 71 and p < .001:\
+    \ with groups of 24 and 16 that U gives r of about .53. It is recorded as printed."
+  source_quote: "no differences were found between the EEEE and EPEP Condition (p = .166, r = 0.211) and PEPE and\
+    \ PPPP Condition (p = .033 r = 0.377)."
+  source_location: Section 6.2 (p. 268)
+- id: isomorphic-epep-vs-pppp
+  sample:
+    value: 35
+    unit: participants
+  comparison_ref: epep-vs-pppp
+  outcome:
+    construct: Solving new problems of the practised type
+    source_language: isomorphic posttest performance
+    measure: "two problems isomorphic to the training tasks (trapezoidal rule); Cronbach's alpha 0.33"
+    scale: 0 to 16 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session as the training phase
+  result:
+    measure_type: other
+    estimate: 0.576
+    unit: r (Z/√N)
+    p_value: = .001
+    model: "Mann-Whitney U after a Kruskal-Wallis test; Bonferroni-corrected alpha .008"
+    interpretation: Example-problem pairs scored higher than problems only.
+    statistic: U = 55.50
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: "Posttest scores were low in every group and the two-item posttest had low reliability (alpha\
+    \ 0.33). The r = 0.414 printed for examples only against problems only does not fit its own U = 71 and p < .001:\
+    \ with groups of 24 and 16 that U gives r of about .53. It is recorded as printed."
+  source_quote: "participants scored significantly higher in the EEEE (U = 71, p < .001, r = 0.414) and EPEP Condition\
+    \ (U = 55.50, p = .001, r = 0.576) than in the PPPP Condition."
+  source_location: Section 6.2 (p. 268)
+- id: isomorphic-epep-vs-pepe
+  sample:
+    value: 41
+    unit: participants
+  comparison_ref: epep-vs-pepe
+  outcome:
+    construct: Solving new problems of the practised type
+    source_language: isomorphic posttest performance
+    measure: "two problems isomorphic to the training tasks (trapezoidal rule); Cronbach's alpha 0.33"
+    scale: 0 to 16 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session as the training phase
+  result:
+    measure_type: other
+    estimate: 0.366
+    unit: r (Z/√N)
+    p_value: = .019
+    model: "Mann-Whitney U after a Kruskal-Wallis test; Bonferroni-corrected alpha .008"
+    interpretation: "Not significant at the corrected level of .008; the example-first mean was the higher one."
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: "Posttest scores were low in every group and the two-item posttest had low reliability (alpha\
+    \ 0.33). The r = 0.414 printed for examples only against problems only does not fit its own U = 71 and p < .001:\
+    \ with groups of 24 and 16 that U gives r of about .53. It is recorded as printed."
+  source_quote: "However, we did not find any differences between the EEEE and PEPE Condition (p = .144, r = 0.215)\
+    \ and EPEP and PEPE Condition (p = .019, r = 0.366)."
+  source_location: Section 6.2 (p. 268)
+- id: isomorphic-pepe-vs-pppp
+  sample:
+    value: 38
+    unit: participants
+  comparison_ref: pepe-vs-pppp
+  outcome:
+    construct: Solving new problems of the practised type
+    source_language: isomorphic posttest performance
+    measure: "two problems isomorphic to the training tasks (trapezoidal rule); Cronbach's alpha 0.33"
+    scale: 0 to 16 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session as the training phase
+  result:
+    measure_type: other
+    estimate: 0.377
+    unit: r (Z/√N)
+    p_value: = .033
+    model: "Mann-Whitney U after a Kruskal-Wallis test; Bonferroni-corrected alpha .008"
+    interpretation: Not significant at the corrected level of .008.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: "Posttest scores were low in every group and the two-item posttest had low reliability (alpha\
+    \ 0.33). The r = 0.414 printed for examples only against problems only does not fit its own U = 71 and p < .001:\
+    \ with groups of 24 and 16 that U gives r of about .53. It is recorded as printed."
+  source_quote: "no differences were found between the EEEE and EPEP Condition (p = .166, r = 0.211) and PEPE and\
+    \ PPPP Condition (p = .033 r = 0.377)."
+  source_location: Section 6.2 (p. 268)
+- id: isomorphic-eeee-vs-pepe
+  sample:
+    value: 46
+    unit: participants
+  comparison_ref: eeee-vs-pepe
+  outcome:
+    construct: Solving new problems of the practised type
+    source_language: isomorphic posttest performance
+    measure: "two problems isomorphic to the training tasks (trapezoidal rule); Cronbach's alpha 0.33"
+    scale: 0 to 16 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session as the training phase
+  result:
+    measure_type: other
+    estimate: 0.215
+    unit: r (Z/√N)
+    p_value: = .144
+    model: "Mann-Whitney U after a Kruskal-Wallis test; Bonferroni-corrected alpha .008"
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: "Posttest scores were low in every group and the two-item posttest had low reliability (alpha\
+    \ 0.33). The r = 0.414 printed for examples only against problems only does not fit its own U = 71 and p < .001:\
+    \ with groups of 24 and 16 that U gives r of about .53. It is recorded as printed."
+  source_quote: "However, we did not find any differences between the EEEE and PEPE Condition (p = .144, r = 0.215)\
+    \ and EPEP and PEPE Condition (p = .019, r = 0.366)."
+  source_location: Section 6.2 (p. 268)
+- id: mean-isomorphic-eeee
+  sample:
+    value: 24
+    unit: participants
+  arm_ref: eeee
+  outcome:
+    construct: Solving new problems of the practised type
+    source_language: isomorphic posttest performance
+    measure: "two problems isomorphic to the training tasks (trapezoidal rule); Cronbach's alpha 0.33"
+    scale: 0 to 16 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session as the training phase
+  result:
+    measure_type: mean
+    estimate: 3.0
+    sd: 2.64
+    unit: points out of 16
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "One group's mean from the table; the quote is the table's caption and the cell was read\
+    \ from the laid-out page."
+  source_quote: "Mean (M), Standard Deviation (SD), and Median (Med) of Pretest (range 0-16), Training Performance\
+    \ (range 0-24), Isomorphic Tasks Performance (range 0-16)"
+  source_location: Table 4 (p. 268), row Isomorphic Tasks, column EEEE
+- id: mean-isomorphic-epep
+  sample:
+    value: 19
+    unit: participants
+  arm_ref: epep
+  outcome:
+    construct: Solving new problems of the practised type
+    source_language: isomorphic posttest performance
+    measure: "two problems isomorphic to the training tasks (trapezoidal rule); Cronbach's alpha 0.33"
+    scale: 0 to 16 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session as the training phase
+  result:
+    measure_type: mean
+    estimate: 4.26
+    sd: 3.28
+    unit: points out of 16
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "One group's mean from the table; the quote is the table's caption and the cell was read\
+    \ from the laid-out page."
+  source_quote: "Mean (M), Standard Deviation (SD), and Median (Med) of Pretest (range 0-16), Training Performance\
+    \ (range 0-24), Isomorphic Tasks Performance (range 0-16)"
+  source_location: Table 4 (p. 268), row Isomorphic Tasks, column EPEP
+- id: mean-isomorphic-pepe
+  sample:
+    value: 22
+    unit: participants
+  arm_ref: pepe
+  outcome:
+    construct: Solving new problems of the practised type
+    source_language: isomorphic posttest performance
+    measure: "two problems isomorphic to the training tasks (trapezoidal rule); Cronbach's alpha 0.33"
+    scale: 0 to 16 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session as the training phase
+  result:
+    measure_type: mean
+    estimate: 1.91
+    sd: 1.97
+    unit: points out of 16
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "One group's mean from the table; the quote is the table's caption and the cell was read\
+    \ from the laid-out page."
+  source_quote: "Mean (M), Standard Deviation (SD), and Median (Med) of Pretest (range 0-16), Training Performance\
+    \ (range 0-24), Isomorphic Tasks Performance (range 0-16)"
+  source_location: Table 4 (p. 268), row Isomorphic Tasks, column PEPE
+- id: mean-isomorphic-pppp
+  sample:
+    value: 16
+    unit: participants
+  arm_ref: pppp
+  outcome:
+    construct: Solving new problems of the practised type
+    source_language: isomorphic posttest performance
+    measure: "two problems isomorphic to the training tasks (trapezoidal rule); Cronbach's alpha 0.33"
+    scale: 0 to 16 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session as the training phase
+  result:
+    measure_type: mean
+    estimate: 0.56
+    sd: 1.03
+    unit: points out of 16
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "One group's mean from the table; the quote is the table's caption and the cell was read\
+    \ from the laid-out page."
+  source_quote: "Mean (M), Standard Deviation (SD), and Median (Med) of Pretest (range 0-16), Training Performance\
+    \ (range 0-24), Isomorphic Tasks Performance (range 0-16)"
+  source_location: Table 4 (p. 268), row Isomorphic Tasks, column PPPP
+
+not_yet_extracted:
+- "Procedural and conceptual transfer: no significant differences among conditions (p = .257 and p = .841)."
+- "Mental effort, time on task, self-efficacy, perceived competence and topic interest (Sections 6.1, 6.3 and 6.4)."

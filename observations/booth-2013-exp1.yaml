@@ -1,0 +1,250 @@
+# Booth, Lange, Koedinger & Newton (2013), Experiment 1: examples to explain inside an Algebra 1 tutor.
+#
+# Read from the authors' accepted manuscript on ERIC (ED543090); page numbers are the manuscript's.
+# The paper tests the three example conditions pooled against tutor problems only, then the three against
+# one another. Experiment 2 compared the three kinds of example with no problems-only group and is not
+# recorded here (see not_yet_extracted).
+
+schema_version: 2
+
+study:
+  key: booth-2013-exp1
+  citation: "Booth, J. L., Lange, K. E., Koedinger, K. R., & Newton, K. J. (2013). Using example problems to improve\
+    \ student learning in algebra: Differentiating between correct and incorrect examples. Learning and Instruction,\
+    \ 25, 24–34."
+  doi: 10.1016/j.learninstruc.2012.11.002
+  design:
+    family: randomized-controlled-trial
+    design_detail: "Students in nine Algebra 1 classrooms in three high schools randomly assigned to one of four\
+      \ conditions within the tutor; pretest and posttest."
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+
+appears_in:
+- claim: "examples-to-explain-in-algebra-tutor-raise-conceptual-knowledge"
+  bearing: supports
+  anchor: booth-et-al-2013
+
+evidence_base:
+  unit: participants
+  size:
+    value: 116
+    unit: participants
+  additional_sizes:
+  - value: 134
+    unit: participants
+    note: "took part; 18 were left out because they did not complete the posttest"
+  - value: 9
+    unit: classes
+    note: Algebra 1 classrooms, in three high schools
+  population:
+    description: "High school students in regular Algebra 1 classes at three US high schools; 16% to 30% of each\
+      \ school economically disadvantaged."
+    age: unreported
+  context:
+    setting: "Classes' scheduled computer-lab sessions with the Algebra 1 Cognitive Tutor, solving two-step equations,\
+      \ working to mastery"
+  arms:
+  - id: correct-only
+    description: "Tutor unit with eight guided problems replaced by correct examples; students built an explanation\
+      \ of what was done and why it was right from menus."
+    size:
+      value: 30
+      unit: participants
+  - id: incorrect-only
+    description: "The same with eight incorrect examples, explaining what was done and why it was wrong."
+    size:
+      value: 31
+      unit: participants
+  - id: correct-and-incorrect
+    description: "The same with eight examples, some correct and some incorrect."
+    size:
+      value: 25
+      unit: participants
+  - id: tutor-problems-only
+    description: "The original tutor unit: guided practice problems with feedback and hints, no examples."
+    size:
+      value: 30
+      unit: participants
+
+comparisons:
+- id: examples-vs-problems-only
+  kind: between-groups
+  index_arm:
+  - correct-only
+  - incorrect-only
+  - correct-and-incorrect
+  reference_arm: tutor-problems-only
+  description: "The three example conditions pooled against tutor problems only."
+- id: among-example-types
+  kind: between-groups
+  index_arm:
+  - correct-only
+  reference_arm:
+  - incorrect-only
+  - correct-and-incorrect
+  description: "Omnibus test among the three example conditions; the source names no reference group."
+
+observations:
+- id: conceptual-examples-vs-problems
+  sample:
+    value: 116
+    unit: participants
+  comparison_ref: examples-vs-problems-only
+  outcome:
+    construct: Conceptual knowledge of algebra equations
+    source_language: conceptual knowledge
+    measure: "54 paper-and-pencil items on concepts needed for equation solving (alpha .72)"
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "posttest given as soon as possible after each student finished the tutor unit (most within 4 weeks)"
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.05
+    statistic: F(1,113) = 5.28
+    p_value: < .05
+    model: "MANCOVA, examples against no examples, composite pretest as covariate; students as the unit, classrooms\
+      \ not modelled"
+    descriptives: 63% vs. 58% correct
+    interpretation: Example conditions scored higher.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: "The percentages are the paper's covariate-adjusted ones; Table 2's raw posttest means are\
+    \ .60 for control against .62, .65 and .60 for the three example groups on conceptual knowledge."
+  source_quote: "students who received example-based assignments outscored control students on a posttest measure\
+    \ of conceptual knowledge (63% vs. 58% correct, F(1,113) = 5.28, p < .05, ηp2=.05)."
+  source_location: Section 3.2 (manuscript p. 15)
+- id: isomorphic-examples-vs-problems
+  sample:
+    value: 116
+    unit: participants
+  comparison_ref: examples-vs-problems-only
+  outcome:
+    construct: Solving equations of the practised type
+    source_language: isomorphic procedural knowledge
+    measure: four equations isomorphic to those in the tutor unit
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "posttest given as soon as possible after each student finished the tutor unit (most within 4 weeks)"
+  result:
+    measure_type: other
+    statistic: F(1,113) = 0.03
+    p_value: = .86
+    model: "MANCOVA, examples against no examples, composite pretest as covariate; students as the unit, classrooms\
+      \ not modelled"
+    descriptives: 42% vs. 41% correct
+    interpretation: No significant difference; no effect size printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "The percentages are the paper's covariate-adjusted ones; Table 2's raw posttest means are\
+    \ .60 for control against .62, .65 and .60 for the three example groups on conceptual knowledge."
+  source_quote: "they performed just as well on isomorphic post-test problems (42% correct vs. 41% in control group,\
+    \ F(1,113) = 0.03, p = .86, and trended toward better performance on a measure of procedural transfer skill\
+    \ (24% vs. 16% correct, F(1,113) = 3.43, p = .07, ηp2=.03)."
+  source_location: Section 3.2 (manuscript p. 15)
+- id: transfer-examples-vs-problems
+  sample:
+    value: 116
+    unit: participants
+  comparison_ref: examples-vs-problems-only
+  outcome:
+    construct: Solving equations with new features
+    source_language: transfer procedural knowledge
+    measure: four equations with features not yet met
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "posttest given as soon as possible after each student finished the tutor unit (most within 4 weeks)"
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.03
+    statistic: F(1,113) = 3.43
+    p_value: = .07
+    model: "MANCOVA, examples against no examples, composite pretest as covariate; students as the unit, classrooms\
+      \ not modelled"
+    descriptives: 24% vs. 16% correct
+    interpretation: Not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: "The percentages are the paper's covariate-adjusted ones; Table 2's raw posttest means are\
+    \ .60 for control against .62, .65 and .60 for the three example groups on conceptual knowledge."
+  source_quote: "they performed just as well on isomorphic post-test problems (42% correct vs. 41% in control group,\
+    \ F(1,113) = 0.03, p = .86, and trended toward better performance on a measure of procedural transfer skill\
+    \ (24% vs. 16% correct, F(1,113) = 3.43, p = .07, ηp2=.03)."
+  source_location: Section 3.2 (manuscript p. 15)
+- id: among-example-types-all-outcomes
+  sample:
+    value: 86
+    unit: participants
+  comparison_ref: among-example-types
+  outcome:
+    construct: Algebra knowledge, three measures together
+    source_language: "conceptual, isomorphic procedural and transfer procedural knowledge"
+    measure: the three posttest measures in one multivariate test
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "posttest given as soon as possible after each student finished the tutor unit (most within 4 weeks)"
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.03
+    statistic: F(6,162) = 0.96
+    p_value: = .46
+    model: "MANCOVA for condition (correct only, incorrect only, both), composite pretest as covariate"
+    interpretation: No difference detected among the three kinds of example.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "The multivariate effect did not reach significance, F(6,162) = 0.96, p = .46, ηp2=.03, indicating\
+    \ that there were no differences detected among the three example-based conditions."
+  source_location: Section 3.2 (manuscript p. 15)
+
+not_yet_extracted:
+- "Table 2 (manuscript p. 38): raw pretest and posttest means by condition."
+- "Experiment 2 (64 eighth-graders, three example conditions, no problems-only group): a trend on overall scores\
+  \ (F(2,64) = 3.063, p < .10), with the correct-and-incorrect group above the correct-only group (63% against 51%,\
+  \ p = .05)."

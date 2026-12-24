@@ -1,0 +1,364 @@
+# Baars, van Gog, de Bruin & Paas (2017): a practice problem after each worked example, against the example alone.
+#
+# Read from the publisher's PDF (open access copy in the Erasmus repository). Conditions 1-2 (examples
+# only) are pooled against 3-5 (example, then problem), as the paper's planned and explorative contrasts do.
+# The practice problem was additional, so the example-only groups had fewer learning tasks.
+# The third planned contrast on the final test is printed as t(138) = 1.38, p = .239; a t of 1.38 on 138
+# degrees of freedom would give p of about .17, so one of the two is misprinted. Neither is significant.
+
+schema_version: 2
+
+study:
+  key: baars-2017
+  citation: "Baars, M., van Gog, T., de Bruin, A., & Paas, F. (2017). Effects of problem solving after worked example\
+    \ study on secondary school children's monitoring accuracy. Educational Psychology, 37(7), 810–834."
+  doi: 10.1080/01443410.2016.1150419
+  design:
+    family: randomized-controlled-trial
+    design_detail: "Students randomly assigned within six classrooms to one of five conditions; one session of about\
+      \ 70 minutes."
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: problem-after-each-example-no-detected-test-gain-secondary
+  bearing: supports
+  anchor: baars-et-al-2017
+- claim: practice-problems-improve-regulation-accuracy-secondary
+  bearing: supports
+  anchor: baars-et-al-2017
+
+evidence_base:
+  unit: participants
+  size:
+    value: 143
+    unit: participants
+  additional_sizes:
+  - value: 6
+    unit: classes
+    note: classrooms, in two Dutch secondary schools
+  population:
+    description: "Dutch secondary students in six classrooms of two schools (79 boys, 64 girls), described by the\
+      \ authors as equivalent to US 9th grade."
+    age:
+      unit: years
+      mean: 14.63
+      sd: 0.58
+  context:
+    setting: "Students' own classrooms, paper booklets, whole-group sessions; three examples of rising complexity,\
+      \ 3 minutes each, and 3 minutes for each practice problem"
+  arms:
+  - id: ex-judge
+    description: "Worked example, then a judgement of learning; no problem to solve."
+    size:
+      value: 29
+      unit: participants
+  - id: ex-delay-judge
+    description: "Worked example, then a judgement after 3 minutes; no problem to solve."
+    size:
+      value: 29
+      unit: participants
+  - id: ex-problem-judge
+    description: Worked example, practice problem, judgement.
+    size:
+      value: 29
+      unit: participants
+  - id: ex-problem-delay-judge
+    description: Worked example, practice problem, judgement after 3 minutes.
+    size:
+      value: 28
+      unit: participants
+  - id: ex-delay-problem-judge
+    description: Worked example, practice problem after 3 minutes, judgement.
+    size:
+      value: 28
+      unit: participants
+
+comparisons:
+- id: example-problem-vs-example-only
+  kind: between-groups
+  index_arm:
+  - ex-problem-judge
+  - ex-problem-delay-judge
+  - ex-delay-problem-judge
+  reference_arm:
+  - ex-judge
+  - ex-delay-judge
+  description: "Three conditions with a practice problem after each example against two with the example only."
+
+observations:
+- id: criterion-test-problem-vs-none
+  sample:
+    value: 143
+    unit: participants
+  comparison_ref: example-problem-vs-example-only
+  outcome:
+    construct: Solving heredity problems
+    source_language: test performance
+    measure: "three heredity problems (laws of Mendel) of rising complexity, one point a step"
+    scale: 0 to 6 points a problem
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "criterion test, same session, right after the study phase and before restudy"
+  result:
+    measure_type: other
+    statistic: t(138) = 1.44
+    p_value: = .153
+    model: Contrast of conditions 1-2 with 3-5
+    interpretation: No significant difference; no effect size printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "The explorative analysis of whether practice had a positive effect on criterion test performance\
+    \ (Conditions 1 and 2 vs. conditions 3-5) showed that this was not the case, t(138) = 1.44, p = .153."
+  source_location: Results, Test performance (p. 821)
+- id: final-test-problem-vs-none
+  sample:
+    value: 143
+    unit: participants
+  comparison_ref: example-problem-vs-example-only
+  outcome:
+    construct: Solving heredity problems
+    source_language: test performance
+    measure: "three heredity problems (laws of Mendel) of rising complexity, one point a step"
+    scale: 0 to 6 points a problem
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: final test, same session, after restudy of chosen examples
+  result:
+    measure_type: other
+    statistic: t(138) = 1.38
+    p_value: = .239
+    model: Planned contrast of conditions 1-2 with 3-5
+    interpretation: "No significant difference; no effect size printed. The printed t and p do not agree with each\
+      \ other."
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "The sentence runs over the page break and ends \"provided, t(138) = 1.38, p = .239.\""
+  source_quote: "showed no significant difference between the conditions in which practice problems were provided\
+    \ and the conditions in which no practice problems were"
+  source_location: Results, Test performance (pp. 820-821)
+- id: regulation-accuracy-problem-vs-none
+  sample:
+    value: 136
+    unit: participants
+  comparison_ref: example-problem-vs-example-only
+  outcome:
+    construct: Accuracy of choosing what to restudy
+    source_language: regulation accuracy
+    measure: match between judgements of learning and restudy choices
+    scale: 0 to 1
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: restudy choices made at the end of the study phase
+  result:
+    measure_type: cohens_d
+    estimate: 0.48
+    statistic: t(131) = 2.77
+    p_value: = .007
+    model: Planned contrast of conditions 1-2 with 3-5
+    interpretation: Restudy choices were more accurate with practice problems.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: "136 is the sum of the group sizes the paper lists for regulation accuracy; seven students\
+    \ did not fill out every judgement."
+  source_quote: "showed a significant difference between conditions in which practice problems were provided and\
+    \ conditions in which no practice problems were provided, t(131) = 2.77, p = .007, Cohen’s d = .48."
+  source_location: Results, Regulation accuracy (p. 820)
+- id: mean-criterion-ex-judge
+  sample:
+    value: 29
+    unit: participants
+  arm_ref: ex-judge
+  outcome:
+    construct: Solving heredity problems
+    source_language: test performance
+    measure: "three heredity problems (laws of Mendel) of rising complexity, one point a step"
+    scale: 0 to 6 points a problem
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "criterion test, same session, right after the study phase and before restudy"
+  result:
+    measure_type: mean
+    estimate: 3.6
+    sd: 1.58
+    unit: points out of 6 a problem
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: "criterion test performance (range: 0-6)"
+  source_location: Table 3 (p. 818)
+- id: mean-criterion-ex-delay-judge
+  sample:
+    value: 29
+    unit: participants
+  arm_ref: ex-delay-judge
+  outcome:
+    construct: Solving heredity problems
+    source_language: test performance
+    measure: "three heredity problems (laws of Mendel) of rising complexity, one point a step"
+    scale: 0 to 6 points a problem
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "criterion test, same session, right after the study phase and before restudy"
+  result:
+    measure_type: mean
+    estimate: 3.75
+    sd: 1.55
+    unit: points out of 6 a problem
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: "criterion test performance (range: 0-6)"
+  source_location: Table 3 (p. 818)
+- id: mean-criterion-ex-problem-judge
+  sample:
+    value: 29
+    unit: participants
+  arm_ref: ex-problem-judge
+  outcome:
+    construct: Solving heredity problems
+    source_language: test performance
+    measure: "three heredity problems (laws of Mendel) of rising complexity, one point a step"
+    scale: 0 to 6 points a problem
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "criterion test, same session, right after the study phase and before restudy"
+  result:
+    measure_type: mean
+    estimate: 4.2
+    sd: 1.56
+    unit: points out of 6 a problem
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: "criterion test performance (range: 0-6)"
+  source_location: Table 3 (p. 818)
+- id: mean-criterion-ex-problem-delay-judge
+  sample:
+    value: 28
+    unit: participants
+  arm_ref: ex-problem-delay-judge
+  outcome:
+    construct: Solving heredity problems
+    source_language: test performance
+    measure: "three heredity problems (laws of Mendel) of rising complexity, one point a step"
+    scale: 0 to 6 points a problem
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "criterion test, same session, right after the study phase and before restudy"
+  result:
+    measure_type: mean
+    estimate: 4.08
+    sd: 1.37
+    unit: points out of 6 a problem
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: "criterion test performance (range: 0-6)"
+  source_location: Table 3 (p. 818)
+- id: mean-criterion-ex-delay-problem-judge
+  sample:
+    value: 28
+    unit: participants
+  arm_ref: ex-delay-problem-judge
+  outcome:
+    construct: Solving heredity problems
+    source_language: test performance
+    measure: "three heredity problems (laws of Mendel) of rising complexity, one point a step"
+    scale: 0 to 6 points a problem
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "criterion test, same session, right after the study phase and before restudy"
+  result:
+    measure_type: mean
+    estimate: 3.83
+    sd: 1.37
+    unit: points out of 6 a problem
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's mean; the quote is from the table's caption.
+  source_quote: "criterion test performance (range: 0-6)"
+  source_location: Table 3 (p. 818)
+
+not_yet_extracted:
+- "Absolute and relative accuracy of the judgements of learning (pp. 818-820)."
+- "Final test means (Table 3): 4.15, 4.03, 4.49, 4.21, 4.50."

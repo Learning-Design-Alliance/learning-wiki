@@ -1,0 +1,294 @@
+# Carroll (1992), Study 2: algebra worksheets with worked examples against the same practice without them.
+#
+# A conference paper (AERA), ERIC ED353130; no DOI is registered for it that we know of, so `doi` is left out.
+# The figures in the tables were read from the page images, because the scan's text layer garbles some of
+# them. The outcome is a count of errors, so a lower number is better. The author taught the
+# classes. Studies 1 and 2 used the same students.
+
+schema_version: 2
+
+study:
+  key: carroll-1992-study2
+  citation: "Carroll, W. M. (1992, April). The use of worked examples in teaching algebra. Paper presented at the\
+    \ Annual Meeting of the American Educational Research Association, San Francisco, CA. (ERIC ED353130)"
+  design:
+    family: randomized-controlled-trial
+    design_detail: "Students paired within each of three classes and randomly assigned to worked examples or conventional\
+      \ practice, all in the same lessons taught by the author."
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-conference-paper-fulltext
+  verification: unverified
+
+appears_in:
+- claim: worked-example-worksheets-high-school-algebra-carroll-1992
+  bearing: supports
+  anchor: carroll-1992-study-2
+
+evidence_base:
+  unit: participants
+  size:
+    value: 48
+    unit: participants
+  population:
+    description: "First-year algebra students in three classes taught by the author at a general public high school\
+      \ in a large Midwestern US city."
+    age: unreported
+  context:
+    setting: "Regular algebra lessons; adding and subtracting polynomials, three days"
+  arms:
+  - id: worked-examples
+    description: "Practice worksheets on which each worked example was followed by three similar problems."
+    size:
+      value: 25
+      unit: participants
+  - id: conventional-practice
+    description: "Conventional practice: worksheets with no problems worked out."
+    size:
+      value: 23
+      unit: participants
+
+comparisons:
+- id: examples-vs-practice
+  kind: between-groups
+  index_arm: worked-examples
+  reference_arm: conventional-practice
+  description: "Worked examples followed by problems against practice problems only."
+
+observations:
+- id: posttest1-errors
+  sample:
+    value: 48
+    unit: participants
+  comparison_ref: examples-vs-practice
+  outcome:
+    construct: Adding and subtracting polynomials
+    source_language: POSTTEST 1, single error
+    measure: test scored correct or incorrect
+    scale: number of errors
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest at the start of the second day
+  result:
+    measure_type: other
+    model: Two-way ANOVA, group by achievement level, on errors
+    descriptives: "mean errors 2.1 (SD 1.80) with examples, 2.8 (SD 1.83) without"
+    interpretation: Not significant; no statistic or effect size printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "However, these differences were not statistically significant"
+  source_location: Results (p. 6), Table 2 (p. 11)
+- id: posttest2-errors
+  sample:
+    value: 43
+    unit: participants
+  comparison_ref: examples-vs-practice
+  outcome:
+    construct: Adding and subtracting polynomials
+    source_language: POSTTEST 2, single error
+    measure: test scored correct or incorrect
+    scale: number of errors
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest at the start of the third day
+  result:
+    measure_type: other
+    model: Two-way ANOVA, group by achievement level, on errors
+    descriptives: "mean errors 3.7 (SD 2.43) with examples, 4.2 (SD 2.78) without"
+    interpretation: Not significant; no statistic or effect size printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "However, these differences were not statistically significant"
+  source_location: Results (p. 6), Table 2 (p. 11)
+- id: posttest1-mastery
+  sample:
+    value: 48
+    unit: participants
+  comparison_ref: examples-vs-practice
+  outcome:
+    construct: Reaching mastery in adding and subtracting polynomials
+    source_language: mastery (80% correct)
+    measure: share of students reaching 80% correct on posttest 1
+    scale: percent of students
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest at the start of the second day
+  result:
+    measure_type: other
+    statistic: chi square = 4.15, df = 1
+    p_value: < .05
+    descriptives: 58% with examples, 29% without
+    interpretation: "More students reached mastery with examples; no significant difference in mastery on posttest\
+      \ 2."
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "58% of the WE students and 29% of the CP students achieved mastery."
+  source_location: Results (p. 6)
+- id: mean-posttest1-worked-examples
+  sample:
+    value: 25
+    unit: participants
+  arm_ref: worked-examples
+  outcome:
+    construct: Adding and subtracting polynomials
+    source_language: POSTTEST 1, single error
+    measure: test scored correct or incorrect
+    scale: number of errors
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest at the start of the second day
+  result:
+    measure_type: mean
+    estimate: 2.1
+    sd: 1.8
+    unit: errors
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "One group's mean, read from the page image of the table; the quote is the sentence that\
+    \ points to it."
+  source_quote: "outperformed the CP group on all eight of the measures (see Table 2)."
+  source_location: Table 2 (p. 11)
+- id: mean-posttest1-conventional-practice
+  sample:
+    value: 23
+    unit: participants
+  arm_ref: conventional-practice
+  outcome:
+    construct: Adding and subtracting polynomials
+    source_language: POSTTEST 1, single error
+    measure: test scored correct or incorrect
+    scale: number of errors
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest at the start of the second day
+  result:
+    measure_type: mean
+    estimate: 2.8
+    sd: 1.83
+    unit: errors
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "One group's mean, read from the page image of the table; the quote is the sentence that\
+    \ points to it."
+  source_quote: "outperformed the CP group on all eight of the measures (see Table 2)."
+  source_location: Table 2 (p. 11)
+- id: mean-posttest2-worked-examples
+  sample:
+    value: 20
+    unit: participants
+  arm_ref: worked-examples
+  outcome:
+    construct: Adding and subtracting polynomials
+    source_language: POSTTEST 2, single error
+    measure: test scored correct or incorrect
+    scale: number of errors
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest at the start of the third day
+  result:
+    measure_type: mean
+    estimate: 3.7
+    sd: 2.43
+    unit: errors
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "One group's mean, read from the page image of the table; the quote is the sentence that\
+    \ points to it."
+  source_quote: "outperformed the CP group on all eight of the measures (see Table 2)."
+  source_location: Table 2 (p. 11)
+- id: mean-posttest2-conventional-practice
+  sample:
+    value: 23
+    unit: participants
+  arm_ref: conventional-practice
+  outcome:
+    construct: Adding and subtracting polynomials
+    source_language: POSTTEST 2, single error
+    measure: test scored correct or incorrect
+    scale: number of errors
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest at the start of the third day
+  result:
+    measure_type: mean
+    estimate: 4.2
+    sd: 2.78
+    unit: errors
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "One group's mean, read from the page image of the table; the quote is the sentence that\
+    \ points to it."
+  source_quote: "outperformed the CP group on all eight of the measures (see Table 2)."
+  source_location: Table 2 (p. 11)
+
+not_yet_extracted:
+- "Worksheets 1 and 2 scored for multiple errors \"approached significance\" (p < .10); homework and the other rows\
+  \ of Table 2 were not significant."

@@ -8,6 +8,13 @@ This file holds the current month. Earlier months are in `log/YYYY-MM.md`, moved
 
 ## 2026-12-24
 
+* **Ingest**: [claims/example-first-or-problem-first-no-detected-difference-video-examples](claims/example-first-or-problem-first-no-detected-difference-video-examples.md) — read in the paper itself, with its record in observations/
+* **Ingest**: [claims/example-videos-beat-problems-only-higher-education-maths](claims/example-videos-beat-problems-only-higher-education-maths.md) — read in the paper itself, with its record in observations/
+* **Ingest**: [claims/examples-to-explain-in-algebra-tutor-raise-conceptual-knowledge](claims/examples-to-explain-in-algebra-tutor-raise-conceptual-knowledge.md) — read in the paper itself, with its record in observations/
+* **Ingest**: [claims/faded-examples-in-maths-game-raise-proportional-reasoning-gains](claims/faded-examples-in-maths-game-raise-proportional-reasoning-gains.md) — read in the paper itself, with its record in observations/
+* **Ingest**: [claims/problem-after-each-example-no-detected-test-gain-secondary](claims/problem-after-each-example-no-detected-test-gain-secondary.md) — read in the paper itself, with its record in observations/
+* **Ingest**: [claims/worked-example-worksheets-high-school-algebra-carroll-1992](claims/worked-example-worksheets-high-school-algebra-carroll-1992.md) — read in the paper itself, with its record in observations/
+* **Update**: [patterns/worked-examples](patterns/worked-examples.md) — new section "Compared with": 13 comparisons from seven studies; the example-first row of the situation table no longer says "never"
 * **Ingest**: [claims/information-intervention-welfare-gains](claims/information-intervention-welfare-gains.md) — Ingested from reg-wiswall-2014 (Determinants of College Major Choice: Identification using an Information Experiment) via eval_harness.py + ingest_extractions.py
 * **Ingest**: [claims/younger-students-higher-major-choice-elasticity](claims/younger-students-higher-major-choice-elasticity.md) — Ingested from reg-wiswall-2014 (Determinants of College Major Choice: Identification using an Information Experiment) via eval_harness.py + ingest_extractions.py
 * **Ingest**: [claims/risk-aversion-inflates-earnings-responsiveness](claims/risk-aversion-inflates-earnings-responsiveness.md) — Ingested from reg-wiswall-2014 (Determinants of College Major Choice: Identification using an Information Experiment) via eval_harness.py + ingest_extractions.py

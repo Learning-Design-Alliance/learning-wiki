@@ -6,19 +6,41 @@ description: "A reusable example-first policy for a structured task, qualified b
 canonical: true
 status: review
 generated:
-  by: codex/unspecified
-  at: 2026-09-30
+  by: claude/unspecified
+  at: 2026-12-24
 grain_size: lesson
 ---
 
 # Worked Examples
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 46 claims (20 for, 23 mixed, 3 against) · 46 studies (29 causal, 6 review, 4 design, 4 theoretical, 3 quant-synthesis), `q1`–`q3` · 11 of 46 report an effect size · 34 claims rest on one study
+> **Evidence** · 53 claims (23 for, 27 mixed, 3 against) · 53 studies (36 causal, 6 review, 4 design, 4 theoretical, 3 quant-synthesis), `q1`–`q3` · 14 of 53 report an effect size · 40 claims rest on one study
 
 ## Description and scope
 
 A reusable policy for selecting and adapting correct solution models on structured tasks. It instantiates the [conditional principle](../principles/worked-examples.md). The study configurations below are evidence; the response-dependent policy is an **untested design proposal**. Use it to gather better evidence, not to certify a latent learner state.
+
+## Compared with
+
+Seven studies, with eight separate groups of learners, set worked examples against another way of practising, or one way of using them against another. Against practice problems alone, examples did better on some tests given soon after study, and no clear difference was found on others, including every test here of transfer to new kinds of problem. Whether to add problems, start with the example or fade its steps is not settled here: the answer changed with the learners and with what was tested. No study here has a usable test of whether a gain lasts beyond a day or two.
+
+These are a selection of published trials, not a full review (Carroll 1992 is a conference paper). "No clear difference" means the test was not significant; it does not mean the two were equal. The papers print no confidence intervals for these differences, so the p value stands in for the uncertainty, and an effect size is given only where the paper prints one.
+
+| What was compared | Study, learners and when tested | Which did better, and by how much |
+|---|---|---|
+| **Examples only** (four videos) against **problems only** (the same four tasks) | [van Harsel 2019](../claims/example-videos-beat-problems-only-higher-education-maths.md) [+M] · Dutch higher education, mean age 19: engineering students and trainee primary teachers. Same session | **Examples only**, in both groups. Engineering 10.4 against 5.7 of 16 (r = .55, p < .001); trainee teachers 3.0 against 0.6 (p < .001; the printed r = .41 does not fit the paper's own test statistic) |
+| **Example, then problem** (two pairs) against **problems only** | [van Harsel 2019](../claims/example-videos-beat-problems-only-higher-education-maths.md) [+M] · The same two groups. Same session | Engineering: **no clear difference**, 7.2 against 5.7 of 16 (r = .15, p = .218). Trainee teachers: **pairs**, 4.3 against 0.6 (r = .58, p = .001) |
+| **Examples to explain plus tutor problems** (correct, incorrect or both) against **tutor problems only** | [Booth 2013](../claims/examples-to-explain-in-algebra-tutor-raise-conceptual-knowledge.md) [+M] · US high school, Algebra 1. Soon after finishing the unit | Concepts: **examples**, 63% against 58%, adjusted for pretest (partial η² = .05, p < .05). Solving practised equations (p = .86) and new kinds (partial η² = .03, p = .07): **no clear difference** |
+| **Examples to explain plus problems** (correct or incorrect) against **problems only**, on worksheets | [Barbieri 2016](../claims/incorrect-examples-no-overall-learning-effect.md) [~M] · US middle school, nearly all grade 8. End of a unit of five to seven weeks | **No clear difference** in gains across the three groups (partial ω² = .003, p = .310); the authors call the study slightly underpowered. Low scorers at the start gained more from incorrect examples (β = −.18, p = .045) |
+| **Each example followed by one problem** against **problems only**, on worksheets | [Carroll 1992, study 1](../claims/worked-example-worksheets-high-school-algebra-carroll-1992.md) [+W] · US high school, first-year algebra. End of the lesson, and next day | End of lesson: **examples**, 0.9 against 2.3 errors (p < .04), with low achievers gaining most (p < .02). Next day: 1.3 against 2.6 errors, not reported as significant. No effect size printed |
+| **Each example followed by three problems** against **problems only**, on worksheets | [Carroll 1992, study 2](../claims/worked-example-worksheets-high-school-algebra-carroll-1992.md) [~W] · The same students, next topic. Days 2 and 3 | Mean errors: **no clear difference**, 2.1 against 2.8, then 3.7 against 4.2. Reaching 80% correct on day 2: **examples**, 58% against 29% (p < .05) |
+| **Maths game with faded examples** against **the same game without them** | [ter Vrugte 2017](../claims/faded-examples-in-maths-game-raise-proportional-reasoning-gains.md) [+M] · Dutch prevocational school, ages 12 to 15. After two sessions of play | Gain: **faded examples**, 2.1 against 0.4 of 16 items (d = 0.60, p = .008); both groups could open one complete example per subgame. Items in new contexts: **no clear difference** (partial η² = .002, p = .639) |
+| **Example, then problem** against **examples only** (four tasks each) | [van Harsel 2019](../claims/example-videos-beat-problems-only-higher-education-maths.md) [~M] · The same two groups of students. Same session | Engineering: **examples only**, 10.4 against 7.2 of 16 (r = .37, p = .003). Trainee teachers: **no clear difference**, 3.0 for examples only against 4.3 (r = .21, p = .166) |
+| **Example, then an extra problem** against **the example only** | [Baars 2017](../claims/problem-after-each-example-no-detected-test-gain-secondary.md) [~M] · Dutch secondary school, mean age 14.6, heredity. Same session | **No clear difference** in test scores (p = .153; after restudy p = .239). No effect size printed |
+| **Example first** against **problem first**, in pairs | [van Harsel 2019](../claims/example-first-or-problem-first-no-detected-difference-video-examples.md) [~M] · The same two groups of students. Same session | **No clear difference**. Engineering 7.2 against 9.1 of 16 (r = .20, p = .131); trainee teachers 4.3 against 1.9 (r = .37, p = .019, cut-off .008) |
+| **Example first** against **problem first**, in pairs | [Große 2015](../claims/identical-example-problem-order-advantage-not-detected-at-final-test.md) [~M] · German academic-track school, grade 8, mean age 13.6, modelling problems. Same session | Turning a situation into maths: **example first**, 2.0 against 1.5 of 4 (p = .015). Full modelling problem: **no clear difference** (p = .866). No effect size printed for the pair |
+| **Fading** (a step left out at a time) against **example, then problem** | [Große 2015](../claims/fading-and-principle-prompts-improve-probability-transfer.md) [~M] · The same grade 8 study. Same session | Turning a situation into maths: **pairs** beat backward fading, 2.0 against 1.3 of 4 (p = .009); against forward fading, 1.6, **no clear difference** (p = .056). Fading against both kinds of pair together: **no clear difference** on any of three outcomes (p = .129, .733, .452) |
+| **Backward fading** (last step left out first) against **forward fading** | [Große 2015](../claims/fading-and-principle-prompts-improve-probability-transfer.md) [~M] · The same grade 8 study. Same session | Solving the equations: **backward**, 0.66 against 0.51 of 1 (p = .047, though the four groups did not differ overall, p = .173). Turning a situation into maths (p = .432) and the full problem (p = .965): **no clear difference** |
 
 ## Inputs: establish the design brief
 
@@ -63,7 +85,7 @@ Ask for three facts when the brief omits them: **what a learner does on a first 
 | If the brief says… | Then change… | Basis |
 |---|---|---|
 | A first lesson on a structured procedure for learners who have not met it | Open with a fully worked example with the reasoning for each step visible, then a comparable problem | [Example-based sequences outperform problem-only practice for novices](../claims/worked-examples-with-practice-improve-transfer.md) [+M]; [Example–problem sequences reduce cognitive load](../claims/worked-example-problem-sequences.md) [+M] |
-| One lesson with room for about four pairs | Sequence example → problem in each pair, never problem → example | [Example-first beat problem-first on an immediate test](../claims/worked-example-problem-sequences.md) [+M] |
+| One lesson with room for about four pairs | Sequence example → problem in each pair as the default. Starting with the problem is not ruled out: the order made no detected difference in two groups of higher-education students | [Example-first beat problem-first on an immediate test](../claims/worked-example-problem-sequences.md) [+M]; [No detected order difference with video examples](../claims/example-first-or-problem-first-no-detected-difference-video-examples.md) [~M] |
 | The paired problem is identical to the example | Vary the paired problem's surface or numbers, and do not expect an order effect to last to a final test | [Order advantage not detected at the final test](../claims/identical-example-problem-order-advantage-not-detected-at-final-test.md) [~M] |
 | A unit of several lessons | Move from full examples to examples with the last step left out, then two steps, then bare problems | [Fading worked steps eases the move to problem solving](../claims/fading-worked-steps-facilitates-example-to-problem-transition.md) [+M] |
 | Learners will be tested on the principles, not only the procedure | Fade the steps that apply the principles to be learned, and prompt learners to name the principle at each step | [Learners learned most about the faded principles](../claims/learners-learn-most-about-faded-principles.md) [+M]; [Backward fading and principle prompts supported transfer](../claims/fading-and-principle-prompts-improve-probability-transfer.md) [+M] |
@@ -155,3 +177,10 @@ This pattern is scoped to selecting solution support for structured tasks. Open-
 - Renkl, A., Atkinson, R.K. & Große, C.S. (2004). How Fading Worked Solution Steps Works – A Cognitive Load Perspective. Instructional Science. https://doi.org/10.1023/B:TRUC.0000021815.74806.f6
 - Sweller, J., & Cooper, G. A. (1985). The use of worked examples as a substitute for problem solving in learning algebra. *Cognition and Instruction, 2*(1), 59-89. [https://doi.org/10.1207/s1532690xci0201_3](https://doi.org/10.1207/s1532690xci0201_3)
 - Gupta, U., & Zheng, R. Z. (2020). Cognitive Load in Solving Mathematics Problems: Validating the Role of Motivation and the Interaction Among Prior Knowledge, Worked Examples, and Task Difficulty. European Journal of STEM Education, 5(1), 05. https://doi.org/10.20897/ejsteme/9252
+- van Harsel, M., Hoogerheide, V., Verkoeijen, P., & van Gog, T. (2019). Effects of different sequences of examples and problems on motivation and learning. *Contemporary Educational Psychology, 58*, 260–275. [doi:10.1016/j.cedpsych.2019.03.005](https://doi.org/10.1016/j.cedpsych.2019.03.005)
+- Booth, J. L., Lange, K. E., Koedinger, K. R., & Newton, K. J. (2013). Using example problems to improve student learning in algebra: Differentiating between correct and incorrect examples. *Learning and Instruction, 25*, 24–34. [doi:10.1016/j.learninstruc.2012.11.002](https://doi.org/10.1016/j.learninstruc.2012.11.002)
+- Barbieri, C., & Booth, J. L. (2016). Support for struggling students in algebra: Contributions of incorrect worked examples. *Learning and Individual Differences, 48*, 36–44. [doi:10.1016/j.lindif.2016.04.001](https://doi.org/10.1016/j.lindif.2016.04.001)
+- Baars, M., van Gog, T., de Bruin, A., & Paas, F. (2017). Effects of problem solving after worked example study on secondary school children's monitoring accuracy. *Educational Psychology, 37*(7), 810–834. [doi:10.1080/01443410.2016.1150419](https://doi.org/10.1080/01443410.2016.1150419)
+- Große, C. S. (2015). Fostering modeling competencies: Benefits of worked examples, problems to be solved, and fading procedures. *European Journal of Science and Mathematics Education, 3*(4), 364–375. [doi:10.30935/scimath/9444](https://doi.org/10.30935/scimath/9444)
+- ter Vrugte, J., de Jong, T., Vandercruysse, S., Wouters, P., van Oostendorp, H., & Elen, J. (2017). Computer game-based mathematics education: Embedded faded worked examples facilitate knowledge acquisition. *Learning and Instruction, 50*, 44–53. [doi:10.1016/j.learninstruc.2016.11.007](https://doi.org/10.1016/j.learninstruc.2016.11.007)
+- Carroll, W. M. (1992, April). The use of worked examples in teaching algebra. Paper presented at the Annual Meeting of the American Educational Research Association, San Francisco, CA. [ERIC ED353130](https://eric.ed.gov/?id=ED353130)
