@@ -126,8 +126,9 @@ observations:
     implementation_detail: observed
     outcome_timing: observed
     effect_size: observed
-  observability_notes: "The percentages are the paper's covariate-adjusted ones; Table 2's raw posttest means are\
-    \ .60 for control against .62, .65 and .60 for the three example groups on conceptual knowledge."
+  observability_notes: "The percentages come from the covariate-adjusted analysis and differ from the raw means,\
+    \ so they are read as adjusted, though the paper does not label them so; Table 2's raw posttest means are .60\
+    \ for control against .62, .65 and .60 for the three example groups on conceptual knowledge."
   source_quote: "students who received example-based assignments outscored control students on a posttest measure\
     \ of conceptual knowledge (63% vs. 58% correct, F(1,113) = 5.28, p < .05, ηp2=.05)."
   source_location: Section 3.2 (manuscript p. 15)
@@ -163,8 +164,9 @@ observations:
     implementation_detail: observed
     outcome_timing: observed
     effect_size: unreported
-  observability_notes: "The percentages are the paper's covariate-adjusted ones; Table 2's raw posttest means are\
-    \ .60 for control against .62, .65 and .60 for the three example groups on conceptual knowledge."
+  observability_notes: "The percentages come from the covariate-adjusted analysis and differ from the raw means,\
+    \ so they are read as adjusted, though the paper does not label them so; Table 2's raw posttest means are .60\
+    \ for control against .62, .65 and .60 for the three example groups on conceptual knowledge."
   source_quote: "they performed just as well on isomorphic post-test problems (42% correct vs. 41% in control group,\
     \ F(1,113) = 0.03, p = .86, and trended toward better performance on a measure of procedural transfer skill\
     \ (24% vs. 16% correct, F(1,113) = 3.43, p = .07, ηp2=.03)."
@@ -202,8 +204,9 @@ observations:
     implementation_detail: observed
     outcome_timing: observed
     effect_size: observed
-  observability_notes: "The percentages are the paper's covariate-adjusted ones; Table 2's raw posttest means are\
-    \ .60 for control against .62, .65 and .60 for the three example groups on conceptual knowledge."
+  observability_notes: "The percentages come from the covariate-adjusted analysis and differ from the raw means,\
+    \ so they are read as adjusted, though the paper does not label them so; Table 2's raw posttest means are .60\
+    \ for control against .62, .65 and .60 for the three example groups on conceptual knowledge."
   source_quote: "they performed just as well on isomorphic post-test problems (42% correct vs. 41% in control group,\
     \ F(1,113) = 0.03, p = .86, and trended toward better performance on a measure of procedural transfer skill\
     \ (24% vs. 16% correct, F(1,113) = 3.43, p = .07, ηp2=.03)."

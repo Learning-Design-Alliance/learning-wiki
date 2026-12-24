@@ -154,6 +154,8 @@ observations:
     implementation_detail: observed
     outcome_timing: observed
     effect_size: unreported
+  observability_notes: "The two percentages and the chi square fit groups of 24 and 24 (14 and 7 students), not\
+    \ the 25 and 23 of Table 2; the paper does not explain the difference."
   source_quote: "58% of the WE students and 29% of the CP students achieved mastery."
   source_location: Results (p. 6)
 - id: mean-posttest1-worked-examples

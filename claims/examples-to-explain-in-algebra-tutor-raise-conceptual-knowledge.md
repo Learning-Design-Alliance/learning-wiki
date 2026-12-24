@@ -49,7 +49,7 @@ In Experiment 1, students in nine US Algebra 1 classrooms were randomly assigned
 
 ## Discussion
 
-The percentages are adjusted for pretest; the raw posttest means in the paper's table are closer together. The second experiment in the paper had no problems-only group, so it does not test this claim: there, the three kinds of example showed only a trend towards a difference overall (p < .10), and in the follow-up comparison eighth-graders given both correct and incorrect examples scored above those given only correct ones (p = .05).
+The percentages appear to be adjusted for pretest, though the paper does not label them so; the raw posttest means in the paper's table are closer together. The second experiment in the paper had no problems-only group, so it does not test this claim: there, the three kinds of example showed only a trend towards a difference overall (p < .10), and in the follow-up comparison eighth-graders given both correct and incorrect examples scored above those given only correct ones (p = .05).
 
 ## Related Claims
 

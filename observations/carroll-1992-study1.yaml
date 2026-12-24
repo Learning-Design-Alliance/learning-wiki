@@ -116,7 +116,8 @@ observations:
     label: test the following day
   result:
     measure_type: other
-    model: Two-way ANOVA, group by achievement level, on errors
+    p_value: < .10
+    model: "Analysis of covariance with pretest errors as covariate; the ANOVA result for this test is not printed"
     descriptives: "mean errors 1.3 (SD 1.16) with examples, 2.6 (SD 2.66) without"
     interpretation: "The paper names only the end-of-lesson test and homework as significant; for this test it says\
       \ only that an analysis of covariance approached significance (p < .10)."
@@ -128,7 +129,8 @@ observations:
     implementation_detail: observed
     outcome_timing: observed
     effect_size: unreported
-  observability_notes: "No F or p is printed for the group effect in the ANOVA on this test."
+  observability_notes: "No F or p is printed for the group effect in the ANOVA on this test; the p given is the\
+    \ covariance analysis, which the paper describes as approaching significance."
   source_quote: "The ANOVAs showed these differences to be significant on CLASSTEST"
   source_location: Results (p. 5), Table 1 (p. 10)
 - id: mean-classtest-worked-examples

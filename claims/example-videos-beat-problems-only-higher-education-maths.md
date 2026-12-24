@@ -52,7 +52,7 @@ van Harsel, M., Hoogerheide, V., Verkoeijen, P., & van Gog, T. (2019). Effects o
 
 `q3 · randomised experiment` · `i3 · large by the authors' own scale, r = .551` · `n=124` · `causal · r2`
 
-124 first-year students in electrical or mechanical engineering at a Dutch university of applied sciences (mean age 19) were randomly assigned to four orders of [example](../elements/worked-examples.md) videos and [practice problems](../elements/practice.md) on the trapezoidal rule. On new problems of the same type, right after training, the examples-only group scored higher than the problems-only group and higher than the example–problem group. Example–problem pairs did not reliably beat problems only (p = .218); problem–example pairs did (p = .006, r = .356). No differences were detected on two transfer tasks. The group sizes the paper prints do not match its own effect-size formula for three of the four groups. A test one week later was thrown out by the authors because they had made it easier than the first.
+124 first-year students in electrical or mechanical engineering at a Dutch university of applied sciences (mean age 19) were randomly assigned to four orders of [example](../elements/worked-examples.md) videos and [practice problems](../elements/practice.md) on the trapezoidal rule. On new problems of the same type, right after training, the examples-only group scored higher than the problems-only group and higher than the example–problem group. Example–problem pairs did not reliably beat problems only (7.24 against 5.69 of 16, p = .218); problem–example pairs did (p = .006, r = .356). No differences were detected on two transfer tasks. The group sizes the paper prints do not match its own effect-size formula for three of the four groups. A test one week later was thrown out by the authors because they had made it easier than the first.
 
 > "we found that participants in the EEEE Condition scored significantly higher than those in the PPPP Condition (U = 189, p < .001, r = 0.551)."
 
@@ -62,7 +62,7 @@ van Harsel, M., Hoogerheide, V., Verkoeijen, P., & van Gog, T. (2019). Effects o
 
 `q3 · randomised experiment` · `i2 · medium by the authors' own scale, r = .414` · `n=81` · `causal · r2`
 
-81 first-year students training to be primary teachers in the Netherlands (mean age 19) did the same tasks. Examples only beat problems only, and so did example–problem pairs (p = .001, r = .576). No reliable difference was detected between examples only and example–problem pairs. No differences were detected on two transfer tasks. Scores were low in every group, and the two-problem test was unreliable (alpha .33). There was no delayed test.
+81 first-year students training to be primary teachers in the Netherlands (mean age 19) did the same tasks. Examples only beat problems only, and so did example–problem pairs (4.26 against 0.56 of 16, p = .001, r = .576). No reliable difference was detected between examples only and example–problem pairs. No differences were detected on two transfer tasks. Scores were low in every group, and the two-problem test was unreliable (alpha .33). There was no delayed test.
 
 > "participants scored significantly higher in the EEEE (U = 71, p < .001, r = 0.414) and EPEP Condition (U = 55.50, p = .001, r = 0.576) than in the PPPP Condition."
 
