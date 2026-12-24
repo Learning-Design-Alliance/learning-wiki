@@ -12,11 +12,11 @@ newest_evidence: 2021
 sources:
   - id: sarama-2021
     resource: "https://doi.org/10.1177/23328584211026657"
-    title: "Sarama, J., Clements, D. H., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Shi, J., & Cong, M. (2021). Testing a theoretical assumption of a learning-trajectories approach in teaching length measurement to kindergartners. AERA Open, 7(1), 1–15. https://doi.org/10.1177/23328584211026657"
+    title: "Sarama, J., Clements, D. H., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Shi, J., & Cong, M. (2021). Testing a theoretical assumption of a learning-trajectories approach in teaching length measurement to kindergartners. *AERA Open, 7*(1), 1–15. [doi:10.1177/23328584211026657](https://doi.org/10.1177/23328584211026657)"
     author: "Sarama, J., Clements, D. H., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Shi, J., & Cong, M."
     q: 3
     i: "?"
-    n: "187 kindergartners (185 at posttest)"
+    n: 187 kindergartners (185 at posttest)
     kind: causal
     rigour: 2
 ---
