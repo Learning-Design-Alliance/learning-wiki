@@ -45,13 +45,15 @@
     
       <link rel="stylesheet" href="../../branding/lda-theme.css">
     
+      <link rel="stylesheet" href="../../branding/lda-bar.css">
+    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
     
     
-  </head>
+  <script src="../../branding/lda-bar.js" data-palette="../../"></script></head>
   
   
     
@@ -84,43 +86,26 @@
 
   
 
-<header class="md-header md-header--shadow" data-md-component="header">
-  <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../.." title="Learning Design Wiki" class="md-header__button md-logo" aria-label="Learning Design Wiki" data-md-component="logo">
-      
-  <img src="../../branding/lda-monogram-lapis.svg" alt="logo">
-
-    </a>
-    <label class="md-header__button md-icon" for="__drawer">
-      
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
-    </label>
-    <div class="md-header__title" data-md-component="header-title">
-      <div class="md-header__ellipsis">
-        <div class="md-header__topic">
-          <span class="md-ellipsis">
-            Learning Design Wiki
-          </span>
-        </div>
-        <div class="md-header__topic" data-md-component="header-topic">
-          <span class="md-ellipsis">
-            
-              Long-Term Memory
-            
-          </span>
-        </div>
-      </div>
-    </div>
-    
-      
-        <form class="md-header__option" data-md-component="palette">
+<header class="lda-bar is-wiki has-search" data-md-component="header"><label class="lda-menu" for="__drawer" aria-label="Menu" title="Menu"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6.5h18M3 12h18M3 17.5h18"/></svg></label><a class="mark" href="https://www.learningdesignalliance.org" aria-label="Learning Design Alliance"><svg aria-hidden="true" focusable="false" width="157" height="68" viewBox="35 40 157 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M156.697 100C157.088 100 157.444 100.228 157.606 100.584L160.353 106.584C160.655 107.246 160.171 108 159.442 108H139.303C138.912 108 138.556 107.772 138.394 107.416L135.648 101.416C135.345 100.754 135.829 100 136.558 100H156.697ZM53.4473 40C54.4823 40.0001 54.9531 40.3765 54.9531 41.0352C54.9531 41.694 54.6705 41.9767 54.0117 42.4473L51.0938 44.6113C50.0585 45.3643 49.9648 45.6474 49.9648 47.1533V97.7881H69.0703C73.8702 97.7881 75.2818 96.9407 77.1641 93.835L79.7998 89.5996C80.1365 89.0104 80.3981 88.6483 80.9883 88.5781V47.1533C80.9883 45.6474 80.8937 45.3643 79.8584 44.6113L76.9414 42.4473C76.2826 41.9767 76 41.694 76 41.0352C76.0001 40.3764 76.4706 40 77.5059 40H103.671C122.871 40.0002 136.235 53.0826 136.235 72C136.235 90.9174 122.871 104 103.671 104H36.5059C35.4708 104 35.0002 103.623 35 102.965C35 102.306 35.2826 102.023 35.9414 101.553L38.8584 99.3877C39.8937 98.6348 39.9883 98.3526 39.9883 96.8467V47.1533C39.9883 45.6474 39.8937 45.3643 38.8584 44.6113L35.9414 42.4473C35.2826 41.9767 35 41.694 35 41.0352C35.0001 40.3764 35.4707 40 36.5059 40H53.4473ZM145.312 40C146.169 40 146.456 40.2792 146.885 41.1855L176.27 102.536C176.77 103.512 176.127 104 175.197 104H167.619C166.69 104 166.475 103.651 166.046 102.814L136.589 41.4639C136.16 40.5577 136.733 40 137.662 40H145.312ZM160.867 40C161.725 40 162.011 40.2792 162.44 41.1855L191.825 102.536C192.326 103.512 191.682 104 190.753 104H183.175C182.245 104 182.031 103.651 181.602 102.814L152.145 41.4639C151.716 40.5577 152.288 40 153.218 40H160.867ZM90.9648 97.9766H100.847C115.058 97.9766 125.694 90.0704 125.694 72C125.694 53.9295 115.058 46.0234 100.847 46.0234H90.9648V97.9766Z" fill="currentColor"/>
+</svg></a><a class="name" href="../../">Learning Design Wiki</a><form class="lt-header-search" action="../../search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the wiki" ></form><nav class="sites" aria-label="Learning Design Alliance sites"><a href="https://reports.learningdesignalliance.org">Reports</a><a href="https://sim.learningdesignalliance.org">Simulator</a><a href="../../" aria-current="true">Wiki</a></nav><span class="tools"><a href="https://github.com/Learning-Design-Alliance/learning-wiki" aria-label="Learning Design Wiki on GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5C9.34,21.58 9.5,21.27 9.5,21C9.5,20.77 9.5,20.14 9.5,19.31C6.73,19.91 6.14,17.97 6.14,17.97C5.68,16.81 5.03,16.5 5.03,16.5C4.12,15.88 5.1,15.9 5.1,15.9C6.1,15.97 6.63,16.93 6.63,16.93C7.5,18.45 8.97,18 9.54,17.76C9.63,17.11 9.89,16.67 10.17,16.42C7.95,16.17 5.62,15.31 5.62,11.5C5.62,10.39 6,9.5 6.65,8.79C6.55,8.54 6.2,7.5 6.75,6.15C6.75,6.15 7.59,5.88 9.5,7.17C10.29,6.95 11.15,6.84 12,6.84C12.85,6.84 13.71,6.95 14.5,7.17C16.41,5.88 17.25,6.15 17.25,6.15C17.8,7.5 17.45,8.54 17.35,8.79C18,9.5 18.38,10.39 18.38,11.5C18.38,15.32 16.04,16.16 13.81,16.41C14.17,16.72 14.5,17.33 14.5,18.26C14.5,19.6 14.5,20.68 14.5,21C14.5,21.27 14.66,21.59 15.17,21.5C19.14,20.16 22,16.42 22,12A10,10 0 0,0 12,2Z"/></svg></a><button type="button" class="lda-theme" hidden><svg class="system" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M8.5 20h7M12 16.5V20"/></svg><svg class="sun" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><svg class="moon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></button></span></header><div hidden><form class="md-header__option" data-md-component="palette">
   
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
     
-      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 16H3V4h18m0-2H3c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h7v2H8v2h8v-2h-2v-2h7a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
       </label>
     
@@ -128,7 +113,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_2">
     
       <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -139,26 +124,7 @@
       
     
     
-      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
-    
-    
-    
-    
-      <form class="lt-header-search" action="../../search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the wiki" ></form><div class="md-header__source">
-        <a href="https://github.com/Learning-Design-Alliance/learning-wiki" title="Go to repository" class="md-source" data-md-component="source">
-  <div class="md-source__icon md-icon">
-    
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
-  </div>
-  <div class="md-source__repository">
-    Learning-Design-Alliance/learning-wiki
-  </div>
-</a>
-      </div>
-    
-  </nav>
-  
-</header>
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script></div>
     
     <div class="md-container" data-md-component="container">
       
@@ -1119,7 +1085,7 @@
 <h1 id="long-term-memory">Long-Term Memory<a class="headerlink" href="#long-term-memory" title="Permanent link">&para;</a></h1>
 <blockquote>
 <p><strong>Learner Variable</strong> · <a href="../">All learner variables</a><br />
-<strong>Evidence</strong> · 371 claims (213 show a difference, 92 mixed, 66 no difference) · 246 studies (140 causal, 51 review, 20 quant-synthesis, 16 theoretical, 11 associational, 5 design, 3 qualitative), <code>q1</code>–<code>q4</code> · 71 of 246 report an effect size · 360 claims rest on one study</p>
+<strong>Evidence</strong> · 373 claims (216 show a difference, 91 mixed, 66 no difference) · 250 studies (143 causal, 51 review, 20 quant-synthesis, 16 theoretical, 12 associational, 5 design, 3 qualitative), <code>q1</code>–<code>q4</code> · 71 of 250 report an effect size · 361 claims rest on one study</p>
 </blockquote>
 <h2 id="description">Description<a class="headerlink" href="#description" title="Permanent link">&para;</a></h2>
 <p>Long-term memory holds information, such as words, facts, events, concepts and procedures, so that it can be retrieved and used later, over spans from hours to decades, and in principle indefinitely. Skills and knowledge get there through repeated practice and use, and stay accessible while they continue to be used. It matters for learning because what is stored there is the base for everything that follows: the <a href="../prior-knowledge/">prior knowledge</a> and vocabulary that support reading and writing, and the arithmetic facts and procedures that free a learner to work on new mathematics problems. It develops through childhood and adolescence as the brain systems supporting it mature, and older learners lean more on memory-based strategies, for example in mathematics. It is measured with standardised memory batteries that ask learners to recall stories, lists or figures after a delay. It is distinct from <a href="../working-memory/">working memory</a>, which holds information briefly while it is being used; rehearsal and use move material from one to the other.</p>
@@ -1254,12 +1220,9 @@
 <li><a href="../../claims/self-derivation-extends-science-curriculum/">Self-derivation through memory integration extends to science curriculum content, with open-ended performance comparable to general-knowledge stimuli</a> [+W] — instruction changes it</li>
 <li><a href="../../claims/surface-similarity-no-effect-integration/">Surface-feature similarity of passage pairs does not affect self-derivation performance or patterns of episode-detail endorsement</a> [-M] — instruction changes it</li>
 <li><a href="../../claims/exp1-authentic-setting-retention-benefit/">An authentic (greenhouse) video setting improves retention but not application of instructional video content in Experiment 1</a> [+M] — instruction changes it</li>
-<li>Delayed-recall errors greatly exceeded immediate-recall errors, more so under the orderly procedure (4.33 times) than the random procedure (2.6 times) [+W] — instruction changes it</li>
-<li>In delayed recall, the random procedure reversed the pattern, exceeding the orderly procedure by 16.4% fewer errors [~W] — instruction changes it</li>
 <li><a href="../../claims/exp2-setting-retention-nonreplication-no-context-effects/">In Experiment 2 the authentic-setting effect on retention did not replicate and reinstating the setting as a test background produced no context effects</a> [-M] — instruction changes it</li>
 <li><a href="../../claims/reading-model-domain-specificity-multiplication/">In the reading fluency contrast model, numerical abilities and serial retrieval fluency predict multiplication fluency but working memory does not, indicating partial domain-specificity</a> [+W] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/numerical-abilities-retrieval-fluency-predict-multiplication-baseline/">Numerical abilities and serial retrieval fluency predict third-grade multiplication fluency, while working memory shows no significant association in the baseline model</a> [+W] — learners who differ on it differ in outcomes</li>
-<li>Incidental learning of nonsense syllables with no intent to secure permanence can nonetheless be retained long term [+W] — instruction changes it</li>
 <li><a href="../../claims/signed-pe-positive-memory-relation/">Choice-outcome-incorporated (signed) prediction error shows a positive relationship with recognition memory</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/cve-no-effect-between-session-offline-learning-pd/">Contrary to predictions, post-practice cardiovascular exercise produced no detectable effect on between-session offline change scores</a> [-M] — instruction changes it</li>
 <li><a href="../../claims/distributed-practice-beats-cramming-principle/">Distributed (spaced) learning is reported to work best compared with massed study in one long session</a> [+M] — instruction changes it</li>
@@ -1343,7 +1306,6 @@
 <li><a href="../../claims/simulation-improves-knowledge-retention/">Technology-enhanced simulation may result in superior retention of clinical knowledge and skills compared to traditional teaching methods alone, with durable retention for months to years</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/sbl-long-term-retention-uncertain/">The long-term impact of simulation-based learning on knowledge retention and clinical practice remains uncertain</a> [~W] — instruction changes it</li>
 <li><a href="../../claims/pbl-other-outcomes-orthopaedics/">PBL is not superior to traditional teaching for grasping knowledge points and memory ability, but is superior for literature retrieval, expression, learning motivation, thinking and imaging reading in orthopaedics education</a> [-M] — instruction changes it</li>
-<li>SBME improves knowledge retention in medical students, with retention demonstrated at delayed testing in three studies [+W] — instruction changes it</li>
 <li><a href="../../claims/hf-simulation-retention-controversial/">Long-term retention of high-fidelity simulation benefits is controversial: one RCT found no difference at 3 months while another found improvement after a median of 107 days</a> [~M] — instruction changes it</li>
 <li><a href="../../claims/drawing-idioms-no-significant-immediate-recall-gain/">Drawing mental images of idioms does not significantly improve immediate idiom recall among Iranian EFL learners</a> [-M] — instruction changes it</li>
 <li><a href="../../claims/drawing-idioms-significant-delayed-recall-gain/">Drawing mental images of idioms significantly improves delayed idiom recall among Iranian EFL learners</a> [+M] — instruction changes it</li>
@@ -1351,29 +1313,19 @@
 <li><a href="../../claims/location-null-retention-chemistry/">School location shows no significant difference in chemistry retention scores</a> [-M] — instruction changes it</li>
 <li><a href="../../claims/strategy-location-interaction-null-retention/">The strategy-by-location interaction is not significant for retention, indicating similar retention across strategies in both locations</a> [-M] — instruction changes it</li>
 <li><a href="../../claims/transportation-mediation-of-retention/">Transportation into the discourse accounted for long-term retention of the material but not for the initial advantage of the story over the textbook</a> [+M] — instruction changes it</li>
-<li>Arts-integrated and conventional science instruction produced no statistically significant difference in overall long-term retention of science content [-M] — instruction changes it</li>
 <li><a href="../../claims/creative-drama-descriptive-retention-advantage/">Descriptively, the creative drama group's retention scores were higher than the control group's despite the non-significant test</a> [~M] — instruction changes it</li>
-<li>The web-based ITS did not significantly influence retention one month after instruction [-M] — instruction changes it</li>
 <li><a href="../../claims/pbl-delayed-delayed-posttest-outperformance/">On a delayed delayed-post-test covering all 30 items, the PBL group (mean 23.80) outperformed the control group (mean 17.15)</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/pbl-improves-efl-vocabulary-recall/">PBL-taught Iranian EFL learners achieved significantly higher vocabulary recall (total post-test) than conventionally taught learners</a> [+M] — instruction changes it</li>
-<li>PBL-taught learners showed significantly higher vocabulary retention on delayed post-tests in all modules except module 3 [~M] — instruction changes it</li>
-<li>Spanish B1 learners taught equivocal words through joke-telling retained more vocabulary on a two-week delayed post-test than learners taught the same items conventionally [+M] — instruction changes it</li>
 <li><a href="../../claims/keyword-method-delayed-recall-advantage/">The keyword method group significantly outperformed the traditional group on a delayed recall posttest three weeks later</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/technology-supported-teaching-higher-retention-four-months/">Technology-supported teaching produced higher learning retention four months later, while control-group retention fell below its pre-test level</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/7e-unpretested-posttest-retention-stability/">Unpretested groups showed no significant difference between their own post-test and retention test scores</a> [-M] — instruction changes it</li>
 <li><a href="../../claims/subtitled-videos-better-long-term-vocabulary-retention/">Subtitled-video viewing outperformed traditional instruction on long-term vocabulary retention at a three-week delay</a> [+M] — instruction changes it</li>
-<li>Retention of physics content: the Results section reports a significant STAD-versus-ICI difference at p = 0.053, while the Discussion reports no significant difference in retention [~M] — instruction changes it</li>
-<li>The article reports that students taught with animated instructional material showed retention ability beyond those taught without it [+W] — instruction changes it</li>
 <li><a href="../../claims/poster-group-posttest-retention-no-difference/">No significant difference between the experimental group's post-test and its 21-day retention test scores</a> [-M] — instruction changes it</li>
-<li>Humorous-song treatment shows no significant difference between EFL learners' immediate and delayed listening recall [-M] — instruction changes it</li>
 <li><a href="../../claims/text-production-no-significant-long-term-vocabulary-retention/">Text production's advantage in retaining new GFL vocabulary after one and three weeks is reported as non-significant, although the printed p values (.037 and .029) fall below the article's own .05 criterion</a> [-M] — instruction changes it</li>
-<li>Word-recall advantage of musical mnemonic persists across repeated trials including a delayed trial 10 days later [+M] — instruction changes it</li>
 <li><a href="../../claims/learning-cycle-higher-retention-8-months/">Learning cycle approach-based teaching produced higher retention test scores eight months after implementation</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/delayed-recall-treatments-beat-control/">Both treatments significantly outperform control on delayed Form and Meaning Recall of Repeating and Non-repeating chunks</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/pbi-tbi-outperform-control-formulaic-sequences/">PBI and TBI groups show more learning gains than a control group in formulaic-sequence retention, especially on the delayed test</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/tbi-surpasses-pbi-two-cases/">TBI outperformed PBI on delayed Form and Meaning Recall of Repeating chunks; on immediate Form Recognition of Non-repeating chunks the two treatments scored almost the same</a> [~M] — instruction changes it</li>
-<li>Female students had significantly higher electrochemistry retention scores than male students. [+W] — learners who differ on it differ in outcomes</li>
-<li>There was no significant interaction effect of instructional strategy and gender on students' mean retention scores in electrochemistry. [-W] — instruction changes it</li>
 <li><a href="../../claims/teacher-assisted-consolidation-improves-retention/">Teacher-assisted consolidation (CALT) produced significantly higher long-term retention than computer-aided consolidation (CALC) among computer-aided learners.</a> [+W] — instruction changes it</li>
 <li><a href="../../claims/neurosave-variable-retention-followup/">Confidence retention at last follow-up was variable, with some technical steps showing limited retention without ongoing practice</a> [~W] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/sbe-supports-knowledge-skills-acquisition/">Systematic review evidence indicates SBE supports skills and knowledge acquisition, with short-term retention holding up but long-term retention unresolved</a> [~M] — measured as an outcome of the instruction studied</li>
@@ -1421,7 +1373,6 @@
 <li><a href="../../claims/rpg-higher-one-week-retention-slang/">The RPG condition showed 21–27% higher one-week vocabulary retention than the control, whose retention declined</a> [+W] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/prequestions-postquestions-beat-restudy-children-exp1/">In 5th graders, both prequestions and postquestions yield greater delayed cued recall and multiple choice performance than restudy</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/postquestions-beat-prequestions-cued-recall-children/">Postquestions produce better delayed cued recall than prequestions in children, in both experiments</a> [+M] — measured as an outcome of the instruction studied</li>
-<li>Decision making based on information extracted from long-term memory is more complex and particularly undesirable when associated with danger [~M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/incidental-contact-no-detectable-effect/">Incidental contact of a few hours with a domain during a months- or years-long retention interval shows no detectable effect on retention</a> [-M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/acquired-knowledge-structures-mediate-long-term-retention/">Knowledge structures formed at acquisition, rather than quasi-permanent storage of specific items, mediate very long-term retention of course knowledge, consistent with Neisser's schema account over Bahrick's permastore account.</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/lt-wm-overcomes-proactive-interference/">Proactive interference in LT-WM is overcome by temporal distinctiveness and by integrated memory encodings, as when a trained subject recalled most of an earlier digit list despite maximal interference</a> [~M] — learners who differ on it differ in outcomes</li>
@@ -1467,7 +1418,7 @@
 <li><a href="../../claims/ci-fewer-retention-errors-random-group/">The random-acquisition group made significantly fewer retention errors than the blocked group, localized in the random retention sequence</a> [~M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/expanding-vs-equal-interval-retrieval-schedules/">Expanding retrieval schedules benefit short-delay retention, whereas equal-interval schedules benefit long-delay retention</a> [~M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/retrieval-practice-beats-repeated-study-long-term-retention/">Retrieval practice during learning produces substantially better long-term retention than repeated studying</a> [+M] — measured as an outcome of the instruction studied</li>
-<li><a href="../../claims/meaning-recall-strategy-differences/">Repetition strategy type significantly affects meaning recall at one-week and six-week delays, with the oral group showing meaning attrition</a> [+W] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/meaning-recall-strategy-differences/">Meaning recall differed significantly between oral, written and oral+written repetition groups at one-week and six-week delays, with the oral group lowest</a> [+W] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/pb-ars-no-significant-long-term-retention/">PB-ARS shows no statistically significant effect on long-term (10-week) retention of orthodontic knowledge</a> [-M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/hm-amnesic-decay-rate-normal-acquisition-deficit/">Amnesic patient H. M. showed essentially the same long-term decay rate as normal subjects, with the deficit localized to initial degree of learning</a> [~M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/prior-performance-fails-to-predict-later-memory-across-periods/">Prior memory performance does not uniformly predict later retention; deviations are systematic across four retention periods</a> [~M] — learners who differ on it differ in outcomes</li>
@@ -1523,12 +1474,14 @@
 <li><a href="../../claims/vr-social-platforms-no-longterm-retention-effect/">Desktop-based VR social platforms did not notably impact long-term knowledge retention in online synchronous learning</a> [-M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/information-processing-theory-vr-alignment/">The article frames VR-based learning as an experiential cognitive tool aligned with the Information Processing Learning Theory and describes encoding, working-memory activation, and long-term retention</a> [+W] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/ivr-extraneous-load-harms-retention/">Immersive VR may introduce extra cognitive demands, including higher cognitive load, which can negatively shape long-term retention</a> [+M] — measured as an outcome of the instruction studied</li>
-<li><a href="../../claims/normal-speed-beats-2x-compressed-delayed-cued-recall/">Listening to normal-speed speech improves delayed cued recall by 27% relative to time-compressed (2x) speech in university students</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/normal-speed-beats-2x-compressed-delayed-cued-recall/">Listening to normal-speed speech improves delayed cued recall by 27 percentage points over time-compressed (2x) speech in university students (68.1% against 41.1% correct)</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/experimental-groups-outperform-control-recall/">Both experimental groups outperformed the test-only control group on meaning recall at immediate and delayed posttests</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/no-ri-difference-surgical-percutaneous-6month-retention/">Six-month skill retention, measured by the retention index, did not differ significantly between surgical and percutaneous cricothyroidotomy after simulation-based training</a> [-W] — measured as an outcome of the instruction studied</li>
-<li><a href="../../claims/group-time-interaction-recall/">The Group × Time interaction on meaning recall was significant for each combination except LCD × Delayed posttest</a> [~W] — measured as an outcome of the instruction studied</li>
-<li><a href="../../claims/cd-timing-encoding-versus-retention-recall/">The timing of contextual-diversity benefits on meaning recall differs: LCD yields slightly larger immediate gains while HCD yields greater delayed gains</a> [~W] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/cd-timing-encoding-versus-retention-recall/">High and low contextual diversity did not differ significantly on meaning recall at either posttest, although raw gains slightly favoured low diversity immediately and high diversity a week later</a> [~W] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/ivr-delayed-recall-transfer-advantage/">IVR-supported pupils performed better on delayed recall and transfer tests than the traditional-instruction group</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/ai-tools-short-term-memory-limited-communication/">Students taught English without AI tools did best on short-term memory (83% above average) but trailed the AI-tool group on long-term memory (56% vs 95%) and speaking scores</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/immersive-involvement-direct-retention-ai-vr/">Immersive involvement directly predicts perceived knowledge retention in AI-driven VR learning</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/dropping-items-after-one-delayed-recall-57-percent-later-recall/">Dropping a word pair from practice after one correct recall following a delay leaves it often forgotten: such pairs were recalled 57% of the time at the final session</a> [+M] — measured as an outcome of the instruction studied</li>
 </ul>
 <h2 id="measures">Measures<a class="headerlink" href="#measures" title="Permanent link">&para;</a></h2>
 <ul>
@@ -1640,7 +1593,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      <span class="lda-footer-links"><a href="https://www.learningdesignalliance.org">Learning Design Alliance</a> · <a href="https://reports.learningdesignalliance.org">Research reports</a> · <a href="https://wiki.learningdesignalliance.org">Wiki</a> · <a href="https://lazuli.design">Lazuli</a></span> &copy; Learning Design Alliance — content licensed CC BY-SA 4.0 where copyright applies; pages are written largely by AI (<a href="https://wiki.learningdesignalliance.org/checks/#who-wrote-this-and-the-license">who wrote this, and the license</a>)
+      &copy; Learning Design Alliance — content licensed CC BY-SA 4.0 where copyright applies; pages are written largely by AI (<a href="https://wiki.learningdesignalliance.org/checks/#who-wrote-this-and-the-license">who wrote this, and the license</a>)
     </div>
   
   
@@ -1665,5 +1618,7 @@
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
-  </body>
+  <footer class="lda-foot is-wiki"><nav aria-label="Learning Design Alliance"><a class="mark" href="https://www.learningdesignalliance.org" aria-label="Learning Design Alliance"><svg aria-hidden="true" focusable="false" width="157" height="68" viewBox="35 40 157 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M156.697 100C157.088 100 157.444 100.228 157.606 100.584L160.353 106.584C160.655 107.246 160.171 108 159.442 108H139.303C138.912 108 138.556 107.772 138.394 107.416L135.648 101.416C135.345 100.754 135.829 100 136.558 100H156.697ZM53.4473 40C54.4823 40.0001 54.9531 40.3765 54.9531 41.0352C54.9531 41.694 54.6705 41.9767 54.0117 42.4473L51.0938 44.6113C50.0585 45.3643 49.9648 45.6474 49.9648 47.1533V97.7881H69.0703C73.8702 97.7881 75.2818 96.9407 77.1641 93.835L79.7998 89.5996C80.1365 89.0104 80.3981 88.6483 80.9883 88.5781V47.1533C80.9883 45.6474 80.8937 45.3643 79.8584 44.6113L76.9414 42.4473C76.2826 41.9767 76 41.694 76 41.0352C76.0001 40.3764 76.4706 40 77.5059 40H103.671C122.871 40.0002 136.235 53.0826 136.235 72C136.235 90.9174 122.871 104 103.671 104H36.5059C35.4708 104 35.0002 103.623 35 102.965C35 102.306 35.2826 102.023 35.9414 101.553L38.8584 99.3877C39.8937 98.6348 39.9883 98.3526 39.9883 96.8467V47.1533C39.9883 45.6474 39.8937 45.3643 38.8584 44.6113L35.9414 42.4473C35.2826 41.9767 35 41.694 35 41.0352C35.0001 40.3764 35.4707 40 36.5059 40H53.4473ZM145.312 40C146.169 40 146.456 40.2792 146.885 41.1855L176.27 102.536C176.77 103.512 176.127 104 175.197 104H167.619C166.69 104 166.475 103.651 166.046 102.814L136.589 41.4639C136.16 40.5577 136.733 40 137.662 40H145.312ZM160.867 40C161.725 40 162.011 40.2792 162.44 41.1855L191.825 102.536C192.326 103.512 191.682 104 190.753 104H183.175C182.245 104 182.031 103.651 181.602 102.814L152.145 41.4639C151.716 40.5577 152.288 40 153.218 40H160.867ZM90.9648 97.9766H100.847C115.058 97.9766 125.694 90.0704 125.694 72C125.694 53.9295 115.058 46.0234 100.847 46.0234H90.9648V97.9766Z" fill="currentColor"/>
+</svg></a><a class="lda" href="https://www.learningdesignalliance.org">Learning Design Alliance</a><a href="https://reports.learningdesignalliance.org">Research reports</a><a href="https://sim.learningdesignalliance.org">Simulator</a><a href="../../" aria-current="true">Wiki</a><a href="https://lazuli.design">Lazuli</a></nav></footer></body>
 </html>

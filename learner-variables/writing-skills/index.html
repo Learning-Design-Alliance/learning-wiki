@@ -45,13 +45,15 @@
     
       <link rel="stylesheet" href="../../branding/lda-theme.css">
     
+      <link rel="stylesheet" href="../../branding/lda-bar.css">
+    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
     
     
-  </head>
+  <script src="../../branding/lda-bar.js" data-palette="../../"></script></head>
   
   
     
@@ -84,43 +86,26 @@
 
   
 
-<header class="md-header md-header--shadow" data-md-component="header">
-  <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../.." title="Learning Design Wiki" class="md-header__button md-logo" aria-label="Learning Design Wiki" data-md-component="logo">
-      
-  <img src="../../branding/lda-monogram-lapis.svg" alt="logo">
-
-    </a>
-    <label class="md-header__button md-icon" for="__drawer">
-      
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
-    </label>
-    <div class="md-header__title" data-md-component="header-title">
-      <div class="md-header__ellipsis">
-        <div class="md-header__topic">
-          <span class="md-ellipsis">
-            Learning Design Wiki
-          </span>
-        </div>
-        <div class="md-header__topic" data-md-component="header-topic">
-          <span class="md-ellipsis">
-            
-              Writing Skills
-            
-          </span>
-        </div>
-      </div>
-    </div>
-    
-      
-        <form class="md-header__option" data-md-component="palette">
+<header class="lda-bar is-wiki has-search" data-md-component="header"><label class="lda-menu" for="__drawer" aria-label="Menu" title="Menu"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6.5h18M3 12h18M3 17.5h18"/></svg></label><a class="mark" href="https://www.learningdesignalliance.org" aria-label="Learning Design Alliance"><svg aria-hidden="true" focusable="false" width="157" height="68" viewBox="35 40 157 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M156.697 100C157.088 100 157.444 100.228 157.606 100.584L160.353 106.584C160.655 107.246 160.171 108 159.442 108H139.303C138.912 108 138.556 107.772 138.394 107.416L135.648 101.416C135.345 100.754 135.829 100 136.558 100H156.697ZM53.4473 40C54.4823 40.0001 54.9531 40.3765 54.9531 41.0352C54.9531 41.694 54.6705 41.9767 54.0117 42.4473L51.0938 44.6113C50.0585 45.3643 49.9648 45.6474 49.9648 47.1533V97.7881H69.0703C73.8702 97.7881 75.2818 96.9407 77.1641 93.835L79.7998 89.5996C80.1365 89.0104 80.3981 88.6483 80.9883 88.5781V47.1533C80.9883 45.6474 80.8937 45.3643 79.8584 44.6113L76.9414 42.4473C76.2826 41.9767 76 41.694 76 41.0352C76.0001 40.3764 76.4706 40 77.5059 40H103.671C122.871 40.0002 136.235 53.0826 136.235 72C136.235 90.9174 122.871 104 103.671 104H36.5059C35.4708 104 35.0002 103.623 35 102.965C35 102.306 35.2826 102.023 35.9414 101.553L38.8584 99.3877C39.8937 98.6348 39.9883 98.3526 39.9883 96.8467V47.1533C39.9883 45.6474 39.8937 45.3643 38.8584 44.6113L35.9414 42.4473C35.2826 41.9767 35 41.694 35 41.0352C35.0001 40.3764 35.4707 40 36.5059 40H53.4473ZM145.312 40C146.169 40 146.456 40.2792 146.885 41.1855L176.27 102.536C176.77 103.512 176.127 104 175.197 104H167.619C166.69 104 166.475 103.651 166.046 102.814L136.589 41.4639C136.16 40.5577 136.733 40 137.662 40H145.312ZM160.867 40C161.725 40 162.011 40.2792 162.44 41.1855L191.825 102.536C192.326 103.512 191.682 104 190.753 104H183.175C182.245 104 182.031 103.651 181.602 102.814L152.145 41.4639C151.716 40.5577 152.288 40 153.218 40H160.867ZM90.9648 97.9766H100.847C115.058 97.9766 125.694 90.0704 125.694 72C125.694 53.9295 115.058 46.0234 100.847 46.0234H90.9648V97.9766Z" fill="currentColor"/>
+</svg></a><a class="name" href="../../">Learning Design Wiki</a><form class="lt-header-search" action="../../search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the wiki" ></form><nav class="sites" aria-label="Learning Design Alliance sites"><a href="https://reports.learningdesignalliance.org">Reports</a><a href="https://sim.learningdesignalliance.org">Simulator</a><a href="../../" aria-current="true">Wiki</a></nav><span class="tools"><a href="https://github.com/Learning-Design-Alliance/learning-wiki" aria-label="Learning Design Wiki on GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5C9.34,21.58 9.5,21.27 9.5,21C9.5,20.77 9.5,20.14 9.5,19.31C6.73,19.91 6.14,17.97 6.14,17.97C5.68,16.81 5.03,16.5 5.03,16.5C4.12,15.88 5.1,15.9 5.1,15.9C6.1,15.97 6.63,16.93 6.63,16.93C7.5,18.45 8.97,18 9.54,17.76C9.63,17.11 9.89,16.67 10.17,16.42C7.95,16.17 5.62,15.31 5.62,11.5C5.62,10.39 6,9.5 6.65,8.79C6.55,8.54 6.2,7.5 6.75,6.15C6.75,6.15 7.59,5.88 9.5,7.17C10.29,6.95 11.15,6.84 12,6.84C12.85,6.84 13.71,6.95 14.5,7.17C16.41,5.88 17.25,6.15 17.25,6.15C17.8,7.5 17.45,8.54 17.35,8.79C18,9.5 18.38,10.39 18.38,11.5C18.38,15.32 16.04,16.16 13.81,16.41C14.17,16.72 14.5,17.33 14.5,18.26C14.5,19.6 14.5,20.68 14.5,21C14.5,21.27 14.66,21.59 15.17,21.5C19.14,20.16 22,16.42 22,12A10,10 0 0,0 12,2Z"/></svg></a><button type="button" class="lda-theme" hidden><svg class="system" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M8.5 20h7M12 16.5V20"/></svg><svg class="sun" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><svg class="moon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></button></span></header><div hidden><form class="md-header__option" data-md-component="palette">
   
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
     
-      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 16H3V4h18m0-2H3c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h7v2H8v2h8v-2h-2v-2h7a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
       </label>
     
@@ -128,7 +113,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_2">
     
       <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -139,26 +124,7 @@
       
     
     
-      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
-    
-    
-    
-    
-      <form class="lt-header-search" action="../../search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the wiki" ></form><div class="md-header__source">
-        <a href="https://github.com/Learning-Design-Alliance/learning-wiki" title="Go to repository" class="md-source" data-md-component="source">
-  <div class="md-source__icon md-icon">
-    
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
-  </div>
-  <div class="md-source__repository">
-    Learning-Design-Alliance/learning-wiki
-  </div>
-</a>
-      </div>
-    
-  </nav>
-  
-</header>
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script></div>
     
     <div class="md-container" data-md-component="container">
       
@@ -1119,7 +1085,7 @@
 <h1 id="writing-skills">Writing Skills<a class="headerlink" href="#writing-skills" title="Permanent link">&para;</a></h1>
 <blockquote>
 <p><strong>Learner Variable</strong> · <a href="../">All learner variables</a><br />
-<strong>Evidence</strong> · 289 claims (200 show a difference, 53 mixed, 36 no difference) · 178 studies (104 causal, 29 associational, 21 review, 13 quant-synthesis, 5 design, 4 theoretical, 2 qualitative), <code>q1</code>–<code>q4</code> · 55 of 178 report an effect size · 283 claims rest on one study</p>
+<strong>Evidence</strong> · 298 claims (204 show a difference, 56 mixed, 38 no difference) · 184 studies (110 causal, 29 associational, 21 review, 13 quant-synthesis, 5 design, 4 theoretical, 2 qualitative), <code>q1</code>–<code>q4</code> · 58 of 184 report an effect size · 292 claims rest on one study</p>
 </blockquote>
 <h2 id="description">Description<a class="headerlink" href="#description" title="Permanent link">&para;</a></h2>
 <p>Writing skills run from the foundational to the compositional. At the foundation are the motor skills of handwriting, knowledge of letters and print, spelling, punctuation, capitalisation and writing speed. Composition is the expression of ideas in writing: setting goals for a piece, deciding on content and structure, and shaping it for an audience and purpose. Genre knowledge is knowing the elements, vocabulary and order a narrative, persuasive or informative text calls for, and argumentative reasoning is the ability to make and support a claim with evidence and judge other people's arguments. The Learner Variability Navigator covers these as five factors across early childhood, the primary and secondary grades and adult learning.</p>
@@ -1190,7 +1156,7 @@
 <li><a href="../../claims/pathway-project-potentially-positive-writing-quality/">The Pathway to Academic Success Project has potentially positive effects on writing quality for English learners in grades 7-12</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/ca-methods-more-effective-than-traditional-writing-college/">The review reports that cognitive apprenticeship instructional methods were significantly more effective than traditional methods for college-level writing skills</a> [+W] — instruction changes it</li>
 <li><a href="../../claims/summarization-improves-learning/">Training in text structure improves college students' summaries, but summarizing has not been shown here to improve recall or writing more than rereading or other active reading</a> [+M] — instruction changes it</li>
-<li><a href="../../claims/unconstrained-topic-writing-yields-frivolous-resolutions/">Unconstrained topic writing produces frivolous resolutions that perpetuate non-argumentative practices</a> [+W] — instruction changes it</li>
+<li><a href="../../claims/unconstrained-topic-writing-yields-frivolous-resolutions/">One debate educator argues that unregulated topic writing lets frivolous resolutions into parliamentary debate and perpetuates non-argumentative practices</a> [+W] — instruction changes it</li>
 <li><a href="../../claims/vocabulary-uniquely-related-word-reading-spelling-kindergarten/">Vocabulary is uniquely and positively related to word reading and spelling in kindergartners after accounting for phonological awareness, alphabet knowledge fluency, and letter writing automaticity</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/writing-skills-correlate-with-vibe-coding/">Written-communication skills significantly correlate with vibe-coding performance, but the association does not remain significant after controlling for domain-general cognitive ability</a> [~M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/literacy-factor-predicts-early-writing/">A higher-order early literacy factor (reading and spelling) is uniquely and positively related to kindergarten compositional fluency and first-grade writing fluency and quality</a> [+M] — instruction changes it</li>
@@ -1271,9 +1237,6 @@
 <li><a href="../../claims/reading-comprehension-differential-correlations-writing-dimensions/">Reading comprehension is differentially correlated with the three dimensions of written composition in Grade 2: moderate relations with quality and correctness but weak relations with productivity</a> [~M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/reading-comprehension-component-skill-of-writing/">Reading comprehension is hypothesized and tested as a component skill of writing, with reading-to-writing directionality supported by prior longitudinal evidence</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/total-effects-vary-writing-dimensions/">Total effects of oral language, cognition, transcription, and reading comprehension vary largely across the three dimensions of written composition</a> [+M] — learners who differ on it differ in outcomes</li>
-<li>Better adult writers show slightly greater temporal regularity in handwriting strokes, with the total stroke period showing the least variability [+M] — learners who differ on it differ in outcomes</li>
-<li>Following a slow rhythmic beat while writing words slows habituated writers and produces speed uncertainties that harm form quality [+M] — an instructional effect differs with it</li>
-<li>In good adult writers, maximum speed within an arc rises with radial length (Spearman rank correlation 0.96 across 33 segments), approaching a fixed limit; poorer writers and children show much lower correlation [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/diew-complete-mediation-discourse-oral-language-transcription-writing/">Discourse-level oral language, spelling, and handwriting fluency completely mediate the relations of language and cognitive skills to writing quality in Grade 1</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/inference-independently-related-to-writing-quality-grade-1/">Inference, but not theory of mind, is independently related to writing quality after accounting for transcription skills and working memory</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/total-effects-on-writing-quality-ranking/">Total effects on writing quality are largest for discourse-level oral language (.46), working memory (.43), and spelling (.37)</a> [+M] — instruction changes it</li>
@@ -1293,7 +1256,6 @@
 <li><a href="../../claims/elementary-schools-uniform-handwriting-instruction/">The six elementary schools' handwriting grades were fairly close, suggesting fairly uniform handwriting instruction across the system</a> [-M] — instruction changes it</li>
 <li><a href="../../claims/writing-fluency-related-writing-quality-beginning-writers/">Grade 2 writing fluency is moderately and independently related to Grade 2 writing quality among beginning writers</a> [+W] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/fluency-completely-mediattranscription-writing-quality/">Writing fluency completely mediates the relations of Grade 1 spelling and handwriting fluency to Grade 2 writing quality</a> [+W] — learners who differ on it differ in outcomes</li>
-<li>In Bird's school-wide testing, speed correlated positively with comprehension and accuracy but negatively with handwriting legibility. [~M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/nat-chinese-handwriting-construction-accuracy-gains/">NAT produced large gains in Chinese handwriting construction and accuracy but no significant effect on directionality was detected</a> [~M] — instruction changes it</li>
 <li><a href="../../claims/handwriting-specificity-rank-correlation-transfer/">Children's handwriting specificity transfers across scripts: 90% of Cyrillic–Latin feature rank correlations were significant and correlation levels increased with grade</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/fine-motor-transfer-cyrillic-to-latin/">Fine motor handwriting skills transfer positively from Cyrillic to Latin: Latin-script writing quality improved with grade despite zero Latin experience</a> [+M] — learners who differ on it differ in outcomes</li>
@@ -1313,19 +1275,15 @@
 <li><a href="../../claims/expert-networks-do-not-improve-semantic-quality/">Pre-reading expert referent networks and post-reading network-based writing feedback do not improve semantic quality of integration</a> [-M] — instruction changes it</li>
 <li><a href="../../claims/structural-quality-increases-delayed-writing/">Structural quality of integration (GCsim) increases substantially at delayed writing three days later</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/tablet-handwriting-app-initial-level-interaction/">In a 12-week kindergarten trial, the benefit of tablet-app handwriting training over paper-and-pencil-only training depended on children's initial handwriting level, as shown by a three-way interaction between condition, initial level and time</a> [+M] — an instructional effect differs with it</li>
-<li>In the Ramayana sub-study, software-group stories scored higher for strong descriptions of characters or actions at both story stages [+W] — instruction changes it</li>
 <li><a href="../../claims/high-initial-level-no-learning-effect/">Kindergarteners with a high initial handwriting level showed no learning effect on the transfer task in either the tablet-app or the traditional condition</a> [-M] — an instructional effect differs with it</li>
 <li><a href="../../claims/low-initial-level-no-tablet-advantage/">Kindergarteners with a low initial handwriting level improved significantly in both conditions, with no detectable advantage of tablet-app training over traditional instruction</a> [-M] — an instructional effect differs with it</li>
 <li><a href="../../claims/medium-initial-level-tablet-benefit-transfer/">Kindergarteners with a medium initial handwriting level made significantly greater paper-based progress when handwriting training partially used the tablet app than when it was entirely traditional</a> [+M] — an instructional effect differs with it</li>
-<li>No preparation process (software cartooning, paper cartooning, or teacher's normal planning) produced clearly different written stories [-W] — instruction changes it</li>
-<li>Children using a visual story software process produced more on-topic story content than a control group using brainstorming and independent writing [+M] — instruction changes it</li>
 <li><a href="../../claims/gender-ses-effects-kinematic-components/">Gender and socioeconomic differences in handwriting are concentrated in kinematic components</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/girls-outperform-boys-handwriting-total-score/">Girls outperform boys in overall handwriting total score among second graders</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/ses-index-predicts-handwriting-total-score/">Higher school socioeconomic index predicts higher handwriting total score</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/low-performers-lower-ses-schools/">Low-performing handwriting students tend to attend schools with lower socioeconomic index</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/cmc-effect-unequal-across-language-skills/">The effect of CMC on L2 learning was not equal across the four language skills (listening, speaking, reading, writing)</a> [~W] — instruction changes it</li>
 <li><a href="../../claims/tepbll-eight-skills-knowledge-promoted/">TEPBLL promotes eight language skills and knowledge areas: speaking, listening, reading, writing, vocabulary, creative and critical thinking, intercultural awareness, and content knowledge</a> [+M] — instruction changes it</li>
-<li>Blogging activities improved students' writing skills and helped develop writer identities across studies [+M] — instruction changes it</li>
 <li><a href="../../claims/siwi-writing-trait-gains-elementary-dhh/">SIWI improved discourse-level writing traits in both personal narrative and persuasive genres among grade 3-5 d/hh students</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/siwi-written-language-gains-elementary-dhh/">SIWI improved written language accuracy and complexity outcomes, especially for personal narrative writing</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/control-group-also-improved-writing/">The control group's writing skills also improved significantly over the 8 weeks under traditional instruction</a> [+M] — instruction changes it</li>
@@ -1333,20 +1291,16 @@
 <li><a href="../../claims/facebook-peer-comments-outperform-paper-pen/">Facebook-based peer comments outperform paper-and-pen peer comments on post-test writing quality</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/paper-pen-peer-comments-improve-writing-quality/">Paper-and-pen peer comment activities significantly improve students' writing quality over a semester</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/dbi-writing-no-scoring-type-differential/">Treatment effects did not differ by CBM-W scoring procedure or WJ III subtest, with students appearing to improve both basic and more complex writing skills</a> [+M] — instruction changes it</li>
-<li>Students reported coaching improved six academic skills, including self-advocacy, grades and GPA, writing, persistence, study skills, and on-time assignment submission [+M] — instruction changes it</li>
 <li><a href="../../claims/vocabulary-highest-writing-aspect-contribution/">In the experimental group, vocabulary was the largest stepwise-regression contributor to writing achievement (90% partial contribution)</a> [+M] — learners who differ on it differ in outcomes</li>
-<li>Small group teaching appears an effective strategy for raising writing skills among pupils between Levels 3c and 4b [+M] — instruction changes it</li>
 <li><a href="../../claims/lexical-bundles-posttest-group-difference/">Experimental group outperformed control group on paragraph writing fluency at posttest</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/lexical-bundles-instruction-improved-writing-fluency-pre-post/">Lexical bundles instruction significantly improved Iranian EFL learners' paragraph writing production fluency from pretest to posttest</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/lexical-bundles-gain-confound-writing-practice/">The fluency gain's cause is unresolved: it may reflect lexical bundles instruction or simply more paragraph writing practice</a> [~W] — instruction changes it</li>
 <li><a href="../../claims/blended-genre-skill-confidence-advanced/">Blended-section students reported somewhat greater confidence in genre-based writing skills, with one third rating their research-genre skills advanced versus one fifth of control students</a> [+M] — instruction changes it</li>
-<li>Students in the Statecraft X intervention class outperformed control class students on all four essay criteria in a summative writing task [+M] — instruction changes it</li>
 <li><a href="../../claims/srsd-pow-tree-increases-persuasive-elements-rural/">SRSD for POW + TREE instruction increases the total number of persuasive elements written by Grade 5–6 rural students compared with business-as-usual control</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/srsd-pow-tree-increases-words-written-rural/">SRSD for POW + TREE instruction increases the total number of words written by Grade 5–6 rural students compared with control, with smaller effects than for elements</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/srsd-effects-decay-but-maintain/">SRSD intervention effects on elements and words decrease from posttest to maintenance but remain statistically significant</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/srsd-effects-vary-by-writing-ability/">SRSD intervention effects on total elements vary by writing ability, favoring nonstruggling over struggling writers at maintenance</a> [~M] — an instructional effect differs with it</li>
 <li><a href="../../claims/srsd-largest-effects-reasons-explanations/">The largest SRSD effects in rural Grade 5–6 classrooms are for writing reasons and explanations, with smaller effects for topic and ending sentences</a> [+M] — instruction changes it</li>
-<li>Thirteen weeks of journal writing improved EFL students' writing fluency more than regular writing instruction alone [+M] — instruction changes it</li>
 <li><a href="../../claims/digital-workshop-improves-6plus1-writing-dimensions/">Digital writing workshop participation improved the 6+1 analytic writing dimensions of ideas, organisation, word choice, sentence fluency and spelling</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/flipped-classroom-improves-functional-writing-esp-business-majors/">Flipped classroom instruction produces higher functional writing skills than traditional teaching among third-year ESP business majors</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/supplementary-exercises-improve-organized-efl-writing/">Supplementary exercises targeting outlining, coherence, and unity developed experimental-group students' writing skills to some extent in a controlled pre/post-test experiment</a> [+M] — instruction changes it</li>
@@ -1355,44 +1309,24 @@
 <li><a href="../../claims/connected-knowing-better-predictor-of-writing/">The article argues connected ways of knowing are better predictors of quality argumentative writing performance than separate ways of knowing</a> [+W] — instruction changes it</li>
 <li><a href="../../claims/ways-of-knowing-predict-post-instruction-writing/">Ways of knowing were associated with post-instruction argumentative writing performance but not pre-instruction performance in one single-group pre-post study with no comparison group</a> [~M] — instruction changes it</li>
 <li><a href="../../claims/tbl-writing-learner-reported-progress/">Learners in the task-based writing course reported progress on content, organization, vocabulary, fluency and logic</a> [+W] — instruction changes it</li>
-<li>Third graders' text production performance varied by task type, with simpler lexical tasks easier than productive composition tasks [+M] — instruction changes it</li>
 <li><a href="../../claims/wikis-improve-business-writing-skills-efl/">Wiki-based instruction improved business writing more than traditional instruction among 60 second-year Business Administration EFL students at one Saudi university</a> [+W] — instruction changes it</li>
 <li><a href="../../claims/emi-caf-writing-non-significant/">Written-complexity, accuracy, and fluency measures show non-significant changes after one year of EMI, with descriptive shifts toward more subordinate clauses and longer sentences</a> [-M] — instruction changes it</li>
 <li><a href="../../claims/argument-quality-week-one-not-significant/">Argument quality differences between treatment and control groups were not statistically significant in the first week of online discussion</a> [-M] — instruction changes it</li>
 <li><a href="../../claims/concept-mapping-prewriting-improves-efl-argumentative-essays/">Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/web-medium-shapes-skill-gains-pattern/">Web-based advantages concentrate in skills practiced through the medium: the web group's interaction occurred mostly through reading and writing</a> [+W] — instruction changes it</li>
-<li>Contextual teaching and learning produces higher argumentative writing scores than non-contextual instruction in university students [+M] — instruction changes it</li>
-<li>High critical-thinking students write better arguments under contextual than non-contextual instruction [~M] — an instructional effect differs with it</li>
-<li>Instructional model interacts with critical thinking ability in affecting argumentative writing skill [~M] — an instructional effect differs with it</li>
-<li>Low critical-thinking students do worse in contextual than non-contextual instruction for argumentative writing [~M] — an instructional effect differs with it</li>
 <li><a href="../../claims/pre-task-planning-improves-essay-organization/">Pre-task planning, whether individual or collaborative, with or without teacher feedback, improves structural organization and clarity of argumentative essays relative to no planning</a> [+W] — instruction changes it</li>
-<li>SRSD interventions produce large effect sizes on writing outcomes for students with EBD and meet standards for an evidence-based practice [+M] — instruction changes it</li>
-<li>E-portfolio students were more confident in judging their writing skills (content, organization, word choice, conventions) than conventional-group students [+M] — instruction changes it</li>
 <li><a href="../../claims/er-writing-effect-sizes-small-to-large/">Enhanced extensive reading yields small-to-large effect sizes across writing subscales, with the largest effects in spelling/mechanics and fluency</a> [+M] — instruction changes it</li>
-<li>In the experimental group's skill rankings, search-engine searching, research proposal writing, and results interpretation ranked highest, while annotated bibliography, literature review, and introduction writing ranked lowest [+M] — instruction changes it</li>
 <li><a href="../../claims/pal-tier2-accelerated-writing-growth/">PAL lesson plans delivered in a Tier 2 RtI model produced an accelerated rate of growth in writing skills for at-risk second graders</a> [+M] — instruction changes it</li>
-<li>Seventh-graders using the CWB online interactive writing system significantly outperform a paper-and-pencil control group in argumentation on the post-test [+M] — instruction changes it</li>
-<li>Seventh-graders using the CWB online interactive writing system significantly outperform the paper-and-pencil control group in text organization and structure on the post-test [+M] — instruction changes it</li>
 <li><a href="../../claims/peer-review-composition-quality-perception/">Students perceive peer review as improving composition quality, with ideas and structure benefiting most</a> [+M] — instruction changes it</li>
-<li>The authors report that traditional paper-and-pencil writing class helped already-skilled writers more, while weaker writers benefited less, over the study's short duration [~W] — an instructional effect differs with it</li>
-<li>The CWB online interactive system group shows significantly greater total-score progress in Chinese essay writing than the paper-and-pencil control group [+M] — instruction changes it</li>
-<li>The largest active-learning gains occurred in searching topics and keywords in search engines (skill 6) and writing and interpreting results of research tools (skill 12) [+M] — instruction changes it</li>
 <li><a href="../../claims/bw-outperforms-pw-expressive-writing-growth/">The blueprint writing (BW) intervention produced significantly greater growth in expressive writing than the standard process writing (PW) intervention for combined student subgroups</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/absi-multimodal-higher-writing-scores/">ABSI activity-report writing scores were significantly higher for the multi-modal treatment group than the ABSI-only comparison group</a> [+M] — instruction changes it</li>
-<li>Academic vocabulary instruction improves standardized written expression [-M] — instruction changes it</li>
 <li><a href="../../claims/absi-multimodal-improves-coherence-and-argument-quality/">Multi-modal instruction within ABSI improved both multi-modal representation coherence and argument quality scores</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/improv-gains-special-needs-students/">Students with special needs and lower-performing students showed the largest gains in writing fluency after the improv sequence</a> [+W] — an instructional effect differs with it</li>
 <li><a href="../../claims/explicit-task-based-outperform-implicit-self-study-classified-ads/">Explicit and task-based genre instruction lead EFL students to outperform implicit and self-study instruction on lexical and discourse features of classified ads.</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/self-study-no-instruction-insufficient-classified-ads/">No-instruction (self-study) is insufficient for L2 students learning classified ad features without instruction.</a> [+M] — instruction changes it</li>
-<li>Online-instruction group fails to improve content-building skill despite gains in other writing components [~M] — instruction changes it</li>
-<li>SEED PD had no impact on student writing quality [-M] — instruction changes it</li>
-<li>Graphic novel instruction did not significantly improve EFL students' reading comprehension, writing, or analytical reading skills compared to plain text instruction [-M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/writing-workshop-improves-basic-writing-skills-prospective-teachers/">Overall basic writing skills test scores rose significantly from pre-test to post-test after a writing workshop-based program, in one uncontrolled pre-post study of prospective English teachers</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/blended-strategy-benefits-independent-of-prior-skill-and-time/">Benefits of blended strategy instruction on source-based essay quality remain significant regardless of prior reading and writing skills or time on task</a> [-M] — an instructional effect differs with it</li>
 <li><a href="../../claims/blended-strategy-training-improves-source-based-essay-quality/">Blended reading and writing strategy training produces higher quality source-based essays than reading-only, writing-only, or control conditions</a> [+M] — measured as an outcome of the instruction studied</li>
-<li>EFL students' writing skill rose from pre-test to post-test after scaffolding through the writing process approach in one uncontrolled pre-post study, while most students still had difficulty with basic elements such as grammar. [~M] — measured as an outcome of the instruction studied</li>
-<li>Status-marking errors (nonstandard verb forms, subject-verb agreement, double negatives, object pronouns as subject) were rare in both groups [-M] — measured as an outcome of the instruction studied</li>
-<li>EFL students' writing skills rose significantly from pre-test to post-test in one uncontrolled pre-post study of teacher scaffolding within a writing process approach. [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/writing-workshop-improves-punctuation-component/">Punctuation scores rose significantly from pre-test to post-test after the writing workshop program, in one uncontrolled pre-post study</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/writing-workshop-improves-spelling-component/">Spelling scores rose from pretest to posttest after the writing workshop program among prospective teachers of English in Egypt, in one uncontrolled pre-post study</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/web-assisted-instruction-reduced-writing-errors-business-communication/">Web-assisted instruction with adaptive LSA modules reduced average error counts in most writing error categories compared to teacher-led instruction alone</a> [+M] — measured as an outcome of the instruction studied</li>
@@ -1427,7 +1361,7 @@
 <li><a href="../../claims/addie-elearning-fluency-efl/">ADDIE-designed e-learning improves fluency in EFL creative writing more than traditional instruction</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/pbl-improves-scientific-writing-skills-geography-higher-ed/">Problem-based learning has a significant effect on university students' scientific writing skills compared with conventional instruction</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/pbl-and-problem-solving-influence-scientific-writing/">Problem-based learning together with problem-solving skills significantly influences students' scientific writing skills</a> [+M] — measured as an outcome of the instruction studied</li>
-<li><a href="../../claims/explicit-instruction-indirect-effect-via-integration/">Explicit instruction through video-modelling affected socio-scientific content learning indirectly, through learning of argument–counterargument integration processes</a> [+W] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/explicit-instruction-indirect-effect-via-integration/">Explicit instruction through video-modelling without a guide, compared with no instructional aids, was linked to greater socio-scientific content learning only indirectly, through gains in argument–counterargument integration</a> [+W] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/eduball-improves-reading-writing-vs-traditional-pe/">One year of Eduball PE produces greater progress in reading and writing skills than traditional PE, with a trend for mathematical skills</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/scenario-based-reading-writing-improves-vet-text-quality/">Scenario-based reading and writing education yields a small significant positive effect on VET students' text quality over one semester</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/persuasive-purpose-longer-end-stage-pauses/">A persuasive communicative purpose produces longer average pauses at the end of writing than an informative purpose, and this persists regardless of writer competence</a> [-M] — an instructional effect differs with it</li>
@@ -1437,7 +1371,7 @@
 <li><a href="../../claims/moodle-peer-feedback-no-fluency-gain/">Moodle e-peer feedback did not significantly improve students' writing fluency</a> [-M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/gamification-boosts-engagement-not-writing-skills-lam/">Digital game mechanics in a blended Edmodo setting enhanced on-topic contributions but may not improve argumentative writing skill</a> [-W] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/srsd-transcription-spelling-weakest-spellers/">The spelling benefit of the transcription component was moderated by pretest spelling, emerging only among students with pretest scores of 12.38 or below</a> [~M] — an instructional effect differs with it</li>
-<li><a href="../../claims/blended-teaching-skill-differential-reading-listening-writing/">Blended teaching’s gains differ by skill: reading benefits most (11.7%), listening next (10.0%), and writing least (4.4%)</a> [+M] — an instructional effect differs with it</li>
+<li><a href="../../claims/blended-teaching-skill-differential-reading-listening-writing/">Students in blended teaching outscored traditionally taught students most in reading (11.7%), then listening (10.0%), and least in writing (4.4%)</a> [+M] — an instructional effect differs with it</li>
 <li><a href="../../claims/chatbot-writing-peers-mixed-writing-outcomes/">Chatbots facilitate argumentative writing as writing peers, but logical-fallacy training may reduce writing self-efficacy and is less effective than website learning</a> [~M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/chatbots-facilitate-language-tasks-limited-listening-writing/">Chatbots facilitate speaking, reading, writing, vocabulary, and grammar learning, but are rarely used for listening practice and limited to argumentative writing</a> [+W] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/creative-writing-dimension-gains-cooperative-learning/">Among students in the cooperative-learning experimental group, creative writing dimension scores rose from pre-test to post-test in fluency, originality, textual organization and expressive resources, but not in elaboration or flexibility</a> [~M] — measured as an outcome of the instruction studied</li>
@@ -1447,25 +1381,34 @@
 <li><a href="../../claims/narrative-pair-more-arguments-than-expository-pair/">Reading two narrative texts led tenth graders to include more arguments in their essays than reading two expository texts</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/argument-writing-transformed-causal-essays/">Argument writing produced more transformed and more causal essays than narrative or summary writing (Experiment 1)</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/multiple-web-sources-transformed-causal-essays/">Writing from multiple web sources produced more transformed and causal essays than writing from a textbook chapter (Experiment 1)</a> [+M] — measured as an outcome of the instruction studied</li>
-<li><a href="../../claims/dvz-improves-argumentation-writing/">Debating via Zoom significantly improved students' argumentation (evidence-based) writing from pre-test to post-test, with the experimental group ahead on essay introduction</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/dvz-improves-argumentation-writing/">Students in classes that debated via Zoom scored higher than non-randomised comparison classes on argumentation writing at post-test, including the essay introduction</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/gai-assisted-writing-improves-text-quality-synthesis/">GAI-assisted academic writing significantly improves the quality of student texts, especially coherence, discursive organization, lexical richness, and argumentation, and strengthens self-editing autonomy</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/deep-level-features-time-condition-achievement-interaction/">Feedback effects on deep-level argumentative writing features depended on the interaction of time, feedback condition, and achievement level</a> [~M] — an instructional effect differs with it</li>
 <li><a href="../../claims/teacher-language-modification-training-effects/">Teacher training in instructional language modification improved students' written expression and listening comprehension, but gains were not maintained</a> [~M] — measured as an outcome of the instruction studied</li>
-<li><a href="../../claims/instagram-caption-process-approach-writing-effect/">Vocational high school students who wrote Instagram captions through a process approach scored higher on English recount writing than a comparison class</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/instagram-caption-process-approach-writing-effect/">Vocational high school students who wrote Instagram captions through a process approach scored higher in recount writing than a conventionally taught class</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/ai-chatbots-improve-vocabulary-grammar-writing-efl/">AI chatbot use in EFL contexts is associated with improvements in vocabulary acquisition, grammar mastery, and writing fluency</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/siwi-no-effect-broad-written-language/">No statistically significant SIWI effect on the Woodcock–Johnson IV broad written language composite (d = 0.27), unlike the first RCT</a> [-M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/name-letters-anchor-spelling-analogies/">Preschool children used letters from their own names and significant others' names as anchors for analogical reasoning about spelling within peer discussion</a> [+W] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/siwi-improves-genre-writing-traits/">SIWI improves deaf students' genre writing traits relative to business-as-usual instruction, with effect sizes of d = 0.70 for information reports and d = 1.11 for recounts</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/ai-and-teacher-feedback-beat-control-revised-essay-quality/">Both AI-generated and teacher feedback produced higher revised-essay quality than a no-feedback control in undergraduate argumentative writing</a> [+M] — measured as an outcome of the instruction studied</li>
-<li><a href="../../claims/srsd-improves-written-expression-vs-control-not-comparison/">Both SRSD conditions improved written expression over the control group, but the integrated program did not significantly exceed the writing-only comparison program</a> [~M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/srsd-improves-written-expression-vs-control-not-comparison/">Both SRSD conditions improved written expression over the control group, and the integrated program's gains exceeded the writing-only program's at posttest and maintenance but not at midpoint</a> [~M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/content-length-theme-least-responsive/">Content, story length, and theme were the writing measures least responsive to the integrated program relative to the active comparison condition</a> [~M] — measured as an outcome of the instruction studied</li>
-<li><a href="../../claims/multimodal-genai-writing-quality-main-effect/">Instructional condition significantly affects posttest academic writing quality, with a larger modality effect for writing quality (d = 0.46) than for CT dispositions (d = 0.34)</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/multimodal-genai-writing-quality-main-effect/">Posttest academic writing quality differed across multimodal GenAI, text-based GenAI and no-GenAI classes, with a larger multimodal-over-text difference for writing quality (d = 0.46) than for self-reported CT dispositions (d = 0.34)</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/structure-writing-strategy-knowledge-crossover/">Integrated-program gains in story structure and writing-strategy knowledge held over the control group throughout but were matched or surpassed by the writing-only comparison group at posttest and maintenance</a> [~M] — measured as an outcome of the instruction studied</li>
-<li><a href="../../claims/reading-strategy-knowledge-predicts-written-expression/">Reading-strategy knowledge and reading comprehension significantly predicted written-expression improvement in the integrated group</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/reading-strategy-knowledge-predicts-written-expression/">Within the integrated group, midpoint reading-strategy knowledge and reading comprehension were moderately correlated with written-expression scores</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/srsd-integrated-improves-story-organization/">The integrated program produced superior story organization relative to both comparison and control groups at every tested time point</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/writing-subdimensions-evidence-use-analytical-depth/">The multimodal advantage in writing quality is strongest for evidence use and analytical depth, and weaker for argument structure and coherence</a> [~M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/sentences-no-effects-handwriting-composing/">The Sentences curriculum showed no effects on handwriting fluency or discourse-level composing outcomes</a> [-M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/chatbot-support-improves-academic-writing-quality/">University students given chatbot-assisted support did moderately better on academic writing quality, organization and argument logic than a control group</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/argumentative-writing-quality-yearlong-genre-instruction/">Argumentative writing quality rose overall from pretest through cycle 2 of a yearlong genre-based curriculum, with the timing of gains differing by grade</a> [~M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/compare-contrast-quality-cycle1-gains-stable-cycle2/">Compare-and-contrast writing quality improved significantly from pretest to end of cycle 1 but showed no further change when source-based writing was introduced in cycle 2</a> [~M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/frequency-tracking-large-gains-clarity-accuracy-appropriateness/">Experimental-group students showed large pre-to-post gains in clarity, accuracy, and appropriateness of expression and a moderate gain in disciplinary language, while controls showed no significant change</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/qualitative-explicit-ethical-representation-posttest/">Qualitative content analysis showed experimental-group writings had more explicit written representation of ethical implications and more precise, professional expression than control writings</a> [+W] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/error-patterns-fewer-in-experimental-group/">Recurring error patterns in past simple habitual expressions were consistently fewer in the experimental group than the control group</a> [+W] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/three-domain-cognitive-linguistic-improvements/">Oral expression, written expression and reading comprehension scores were all higher after a 6-week structured programme than before it in one group of 26 university students, with oral expression changing most</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/cursive-letter-programme-no-effect-phonological-awareness-writing-motor/">In a study of a six-week cursive letter programme, handwriting, tapping and control groups did not differ significantly over time in phonological awareness, capital letter knowledge, letter writing or fine motor skills</a> [-M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/debate-before-or-after-srsd-no-difference-in-text-quality/">Whether debating comes before or after SRSD writing lessons makes no significant difference to ninth graders' argumentative text quality</a> [-M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/tapping-vs-handwriting-letters-younger-older-preschoolers/">Younger preschoolers appeared to learn cursive letters better by tapping than by handwriting, while older preschoolers did about equally well with both</a> [~M] — measured as an outcome of the instruction studied</li>
 </ul>
 <h2 id="measures">Measures<a class="headerlink" href="#measures" title="Permanent link">&para;</a></h2>
 <ul>
@@ -1587,7 +1530,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      <span class="lda-footer-links"><a href="https://www.learningdesignalliance.org">Learning Design Alliance</a> · <a href="https://reports.learningdesignalliance.org">Research reports</a> · <a href="https://wiki.learningdesignalliance.org">Wiki</a> · <a href="https://lazuli.design">Lazuli</a></span> &copy; Learning Design Alliance — content licensed CC BY-SA 4.0 where copyright applies; pages are written largely by AI (<a href="https://wiki.learningdesignalliance.org/checks/#who-wrote-this-and-the-license">who wrote this, and the license</a>)
+      &copy; Learning Design Alliance — content licensed CC BY-SA 4.0 where copyright applies; pages are written largely by AI (<a href="https://wiki.learningdesignalliance.org/checks/#who-wrote-this-and-the-license">who wrote this, and the license</a>)
     </div>
   
   
@@ -1612,5 +1555,7 @@
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
-  </body>
+  <footer class="lda-foot is-wiki"><nav aria-label="Learning Design Alliance"><a class="mark" href="https://www.learningdesignalliance.org" aria-label="Learning Design Alliance"><svg aria-hidden="true" focusable="false" width="157" height="68" viewBox="35 40 157 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M156.697 100C157.088 100 157.444 100.228 157.606 100.584L160.353 106.584C160.655 107.246 160.171 108 159.442 108H139.303C138.912 108 138.556 107.772 138.394 107.416L135.648 101.416C135.345 100.754 135.829 100 136.558 100H156.697ZM53.4473 40C54.4823 40.0001 54.9531 40.3765 54.9531 41.0352C54.9531 41.694 54.6705 41.9767 54.0117 42.4473L51.0938 44.6113C50.0585 45.3643 49.9648 45.6474 49.9648 47.1533V97.7881H69.0703C73.8702 97.7881 75.2818 96.9407 77.1641 93.835L79.7998 89.5996C80.1365 89.0104 80.3981 88.6483 80.9883 88.5781V47.1533C80.9883 45.6474 80.8937 45.3643 79.8584 44.6113L76.9414 42.4473C76.2826 41.9767 76 41.694 76 41.0352C76.0001 40.3764 76.4706 40 77.5059 40H103.671C122.871 40.0002 136.235 53.0826 136.235 72C136.235 90.9174 122.871 104 103.671 104H36.5059C35.4708 104 35.0002 103.623 35 102.965C35 102.306 35.2826 102.023 35.9414 101.553L38.8584 99.3877C39.8937 98.6348 39.9883 98.3526 39.9883 96.8467V47.1533C39.9883 45.6474 39.8937 45.3643 38.8584 44.6113L35.9414 42.4473C35.2826 41.9767 35 41.694 35 41.0352C35.0001 40.3764 35.4707 40 36.5059 40H53.4473ZM145.312 40C146.169 40 146.456 40.2792 146.885 41.1855L176.27 102.536C176.77 103.512 176.127 104 175.197 104H167.619C166.69 104 166.475 103.651 166.046 102.814L136.589 41.4639C136.16 40.5577 136.733 40 137.662 40H145.312ZM160.867 40C161.725 40 162.011 40.2792 162.44 41.1855L191.825 102.536C192.326 103.512 191.682 104 190.753 104H183.175C182.245 104 182.031 103.651 181.602 102.814L152.145 41.4639C151.716 40.5577 152.288 40 153.218 40H160.867ZM90.9648 97.9766H100.847C115.058 97.9766 125.694 90.0704 125.694 72C125.694 53.9295 115.058 46.0234 100.847 46.0234H90.9648V97.9766Z" fill="currentColor"/>
+</svg></a><a class="lda" href="https://www.learningdesignalliance.org">Learning Design Alliance</a><a href="https://reports.learningdesignalliance.org">Research reports</a><a href="https://sim.learningdesignalliance.org">Simulator</a><a href="../../" aria-current="true">Wiki</a><a href="https://lazuli.design">Lazuli</a></nav></footer></body>
 </html>

@@ -45,13 +45,15 @@
     
       <link rel="stylesheet" href="../../branding/lda-theme.css">
     
+      <link rel="stylesheet" href="../../branding/lda-bar.css">
+    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
     
     
-  </head>
+  <script src="../../branding/lda-bar.js" data-palette="../../"></script></head>
   
   
     
@@ -84,43 +86,26 @@
 
   
 
-<header class="md-header md-header--shadow" data-md-component="header">
-  <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../.." title="Learning Design Wiki" class="md-header__button md-logo" aria-label="Learning Design Wiki" data-md-component="logo">
-      
-  <img src="../../branding/lda-monogram-lapis.svg" alt="logo">
-
-    </a>
-    <label class="md-header__button md-icon" for="__drawer">
-      
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
-    </label>
-    <div class="md-header__title" data-md-component="header-title">
-      <div class="md-header__ellipsis">
-        <div class="md-header__topic">
-          <span class="md-ellipsis">
-            Learning Design Wiki
-          </span>
-        </div>
-        <div class="md-header__topic" data-md-component="header-topic">
-          <span class="md-ellipsis">
-            
-              Interest
-            
-          </span>
-        </div>
-      </div>
-    </div>
-    
-      
-        <form class="md-header__option" data-md-component="palette">
+<header class="lda-bar is-wiki has-search" data-md-component="header"><label class="lda-menu" for="__drawer" aria-label="Menu" title="Menu"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6.5h18M3 12h18M3 17.5h18"/></svg></label><a class="mark" href="https://www.learningdesignalliance.org" aria-label="Learning Design Alliance"><svg aria-hidden="true" focusable="false" width="157" height="68" viewBox="35 40 157 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M156.697 100C157.088 100 157.444 100.228 157.606 100.584L160.353 106.584C160.655 107.246 160.171 108 159.442 108H139.303C138.912 108 138.556 107.772 138.394 107.416L135.648 101.416C135.345 100.754 135.829 100 136.558 100H156.697ZM53.4473 40C54.4823 40.0001 54.9531 40.3765 54.9531 41.0352C54.9531 41.694 54.6705 41.9767 54.0117 42.4473L51.0938 44.6113C50.0585 45.3643 49.9648 45.6474 49.9648 47.1533V97.7881H69.0703C73.8702 97.7881 75.2818 96.9407 77.1641 93.835L79.7998 89.5996C80.1365 89.0104 80.3981 88.6483 80.9883 88.5781V47.1533C80.9883 45.6474 80.8937 45.3643 79.8584 44.6113L76.9414 42.4473C76.2826 41.9767 76 41.694 76 41.0352C76.0001 40.3764 76.4706 40 77.5059 40H103.671C122.871 40.0002 136.235 53.0826 136.235 72C136.235 90.9174 122.871 104 103.671 104H36.5059C35.4708 104 35.0002 103.623 35 102.965C35 102.306 35.2826 102.023 35.9414 101.553L38.8584 99.3877C39.8937 98.6348 39.9883 98.3526 39.9883 96.8467V47.1533C39.9883 45.6474 39.8937 45.3643 38.8584 44.6113L35.9414 42.4473C35.2826 41.9767 35 41.694 35 41.0352C35.0001 40.3764 35.4707 40 36.5059 40H53.4473ZM145.312 40C146.169 40 146.456 40.2792 146.885 41.1855L176.27 102.536C176.77 103.512 176.127 104 175.197 104H167.619C166.69 104 166.475 103.651 166.046 102.814L136.589 41.4639C136.16 40.5577 136.733 40 137.662 40H145.312ZM160.867 40C161.725 40 162.011 40.2792 162.44 41.1855L191.825 102.536C192.326 103.512 191.682 104 190.753 104H183.175C182.245 104 182.031 103.651 181.602 102.814L152.145 41.4639C151.716 40.5577 152.288 40 153.218 40H160.867ZM90.9648 97.9766H100.847C115.058 97.9766 125.694 90.0704 125.694 72C125.694 53.9295 115.058 46.0234 100.847 46.0234H90.9648V97.9766Z" fill="currentColor"/>
+</svg></a><a class="name" href="../../">Learning Design Wiki</a><form class="lt-header-search" action="../../search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the wiki" ></form><nav class="sites" aria-label="Learning Design Alliance sites"><a href="https://reports.learningdesignalliance.org">Reports</a><a href="https://sim.learningdesignalliance.org">Simulator</a><a href="../../" aria-current="true">Wiki</a></nav><span class="tools"><a href="https://github.com/Learning-Design-Alliance/learning-wiki" aria-label="Learning Design Wiki on GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5C9.34,21.58 9.5,21.27 9.5,21C9.5,20.77 9.5,20.14 9.5,19.31C6.73,19.91 6.14,17.97 6.14,17.97C5.68,16.81 5.03,16.5 5.03,16.5C4.12,15.88 5.1,15.9 5.1,15.9C6.1,15.97 6.63,16.93 6.63,16.93C7.5,18.45 8.97,18 9.54,17.76C9.63,17.11 9.89,16.67 10.17,16.42C7.95,16.17 5.62,15.31 5.62,11.5C5.62,10.39 6,9.5 6.65,8.79C6.55,8.54 6.2,7.5 6.75,6.15C6.75,6.15 7.59,5.88 9.5,7.17C10.29,6.95 11.15,6.84 12,6.84C12.85,6.84 13.71,6.95 14.5,7.17C16.41,5.88 17.25,6.15 17.25,6.15C17.8,7.5 17.45,8.54 17.35,8.79C18,9.5 18.38,10.39 18.38,11.5C18.38,15.32 16.04,16.16 13.81,16.41C14.17,16.72 14.5,17.33 14.5,18.26C14.5,19.6 14.5,20.68 14.5,21C14.5,21.27 14.66,21.59 15.17,21.5C19.14,20.16 22,16.42 22,12A10,10 0 0,0 12,2Z"/></svg></a><button type="button" class="lda-theme" hidden><svg class="system" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M8.5 20h7M12 16.5V20"/></svg><svg class="sun" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><svg class="moon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></button></span></header><div hidden><form class="md-header__option" data-md-component="palette">
   
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
     
-      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 16H3V4h18m0-2H3c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h7v2H8v2h8v-2h-2v-2h7a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
       </label>
     
@@ -128,7 +113,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_2">
     
       <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -139,26 +124,7 @@
       
     
     
-      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
-    
-    
-    
-    
-      <form class="lt-header-search" action="../../search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the wiki" ></form><div class="md-header__source">
-        <a href="https://github.com/Learning-Design-Alliance/learning-wiki" title="Go to repository" class="md-source" data-md-component="source">
-  <div class="md-source__icon md-icon">
-    
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
-  </div>
-  <div class="md-source__repository">
-    Learning-Design-Alliance/learning-wiki
-  </div>
-</a>
-      </div>
-    
-  </nav>
-  
-</header>
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script></div>
     
     <div class="md-container" data-md-component="container">
       
@@ -1108,7 +1074,7 @@
 <h1 id="interest">Interest<a class="headerlink" href="#interest" title="Permanent link">&para;</a></h1>
 <blockquote>
 <p><strong>Learner Variable</strong> · <a href="../">All learner variables</a><br />
-<strong>Evidence</strong> · 367 claims (263 show a difference, 59 mixed, 45 no difference) · 254 studies (114 causal, 66 associational, 27 review, 21 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), <code>q1</code>–<code>q4</code> · 65 of 254 report an effect size · 360 claims rest on one study</p>
+<strong>Evidence</strong> · 374 claims (266 show a difference, 60 mixed, 48 no difference) · 262 studies (121 causal, 67 associational, 28 review, 20 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), <code>q1</code>–<code>q4</code> · 67 of 262 report an effect size · 366 claims rest on one study</p>
 </blockquote>
 <h2 id="description">Description<a class="headerlink" href="#description" title="Permanent link">&para;</a></h2>
 <p>Interest is a learner's attraction to a topic. Research separates individual interest, a lasting disposition a learner brings, from situational interest, which material or activity sparks in the moment and which can grow into individual interest over time. Interest is measured by self-report, choice and persistence. It predicts attention, depth of processing and course choice, it moderates the effect of materials (seductive details catch interest without helping learning), and it is an outcome of designs that show relevance or give learners choice. It is a narrower case of <a href="../motivation/">motivation</a>.</p>
@@ -1148,7 +1114,7 @@
 <li><a href="../../claims/interest-autonomy-purpose-boost-motivation/">Autonomy, meaningful purpose, and interest improve intrinsic motivation and deeper processing</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/cignition-tutoring-confidence-enjoyment-gains/">Cignition group tutoring produced slightly higher math confidence and enjoyment than control in an RCT</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/cognitive-ability-curiosity-positive-correlation/">Cognitive ability and curiosity are positively correlated in young adults</a> [+W] — learners who differ on it differ in outcomes</li>
-<li><a href="../../claims/cognitive-apprenticeship-attitude-anxiety-confidence-effects/">Cognitive apprenticeship students became more anxious about mathematics but reported gains in self-confidence, rapport, and enjoyment</a> [+M] — instruction changes it</li>
+<li><a href="../../claims/cognitive-apprenticeship-attitude-anxiety-confidence-effects/">Cognitive apprenticeship students' mathematics anxiety rose slightly while controls' fell, a difference that was not significant; interviews and teacher logs suggested they enjoyed the approach and grew in confidence</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/collective-enterprise-care-science-interest/">Collective enterprise and care in equitable classroom cultures are positively associated with students' science interest</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/conscientiousness-moderates-difficulty-enjoyment-adaptive-its/">Conscientiousness exploratorily moderated the effect of ITS condition on subjective difficulty and enjoyment</a> [~W] — instruction changes it</li>
 <li><a href="../../claims/curiosity-shifted-diffuse-to-critical/">Curiosity about AI shifted between pre- and post-survey, from 71% to 50%, which the authors interpret as a move from diffuse curiosity to concrete critical engagement</a> [~M] — instruction changes it</li>
@@ -1180,7 +1146,6 @@
 <li><a href="../../claims/no-significant-predictors-tertiary-gpa/">Neither cognitive ability, curiosity, nor epistemic behavior significantly predicts tertiary academic performance in the heterogeneous sample</a> [-M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/nonparticipant-barriers-professional-development/">Non-participation in intensive professional development reflected enjoyment, preparation, and conceptions of professional development, not experience or science background</a> [+W] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/openscied-equitable-participation-engagement/">OpenSciEd materials equitably support student participation and engagement across racial, gender, and linguistic groups, per field-test SEET and teacher-report data</a> [+M] — instruction changes it</li>
-<li><a href="../../claims/sophie2-high-perceived-usability-and-value/">Participants rated SOPHIE 2.0 as engaging, easy to use, and clinically relevant in a self-service format</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/enjoyment-predicts-attitude-ease-intention-genai/">Perceived enjoyment of GenAI tools is positively associated with in-service teachers' attitudes, perceived ease of use and behavioural intention in a Dominican Republic survey</a> [+W] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/personalization-improves-easy-kc-accuracy-algebra-its/">Personalizing algebra story problems to student interests improved accuracy on easy knowledge components within the tutoring unit</a> [+W] — an instructional effect differs with it</li>
 <li><a href="../../claims/cognitive-ability-predicts-secondary-gpa-more-than-curiosity/">Secondary academic performance is predicted by cognitive ability more strongly than by curiosity</a> [+W] — learners who differ on it differ in outcomes</li>
@@ -1312,8 +1277,6 @@
 <li><a href="../../claims/correlational-interrelatedness-history-reasoning-constructs/">Self-reported learning gains and correlational analyses suggest interrelations among second-order and strategy knowledge, epistemological beliefs, explanation ability, topic knowledge, and interest</a> [~M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/discrepancy-resolution-drives-enjoyment-or-frustration/">After high-confidence errors, resolving the discrepancy with additional information produced enjoyment, while failure to resolve it produced frustration</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/high-confidence-errors-intensify-epistemic-emotions-and-anger/">Making high-confidence errors about educational misconceptions intensifies preservice teachers' surprise, curiosity, confusion, and achievement-related anger</a> [+M] — instruction changes it</li>
-<li>Primary children need more skilled books incorporating salient interest-producing elements [+W] — instruction changes it</li>
-<li>Surprise and plot are the leading positive interest factors in children's story preferences [+M] — instruction changes it</li>
 <li><a href="../../claims/both-manipulations-increase-maintained-situational-interest/">Both choice and utility value manipulations increase maintained situational interest in regression by similar small amounts</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/choice-decreases-distraction-uv-interest-interaction/">Choice decreases self-reported distraction during the lesson, while utility value's effect on distraction depends on baseline interest in statistics</a> [~M] — an instructional effect differs with it</li>
 <li><a href="../../claims/utility-value-increases-usefulness-beliefs-unmoderated/">Directly-communicated utility value increases beliefs about the usefulness of regression, unmoderated by baseline confidence or interest</a> [-M] — an instructional effect differs with it</li>
@@ -1366,25 +1329,17 @@
 <li><a href="../../claims/teacher-enjoyment-anxiety-no-significant-differences/">Teacher enjoyment and anxiety show no significant condition differences</a> [-M] — instruction changes it</li>
 <li><a href="../../claims/reading-enjoyment-linked-to-orthography/">Reading enjoyment is strongly associated with better orthographic skills through books read per year</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/grit-and-enjoyment-predict-language-success/">Grit and enjoyment are key positive-psychology predictors of language learning success</a> [+M] — learners who differ on it differ in outcomes</li>
-<li>Instructional strategy has a significant main effect on primary students’ posttest interest in mathematics [+M] — instruction changes it</li>
 <li><a href="../../claims/high-curiosity-higher-reading-comprehension/">Students with high curiosity achieved higher reading comprehension scores than students with low curiosity</a> [+W] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/strategy-curiosity-interaction-reading/">Teaching strategy and curiosity interact: INSERT suits high-curiosity students while SQ3R suits low-curiosity students</a> [~W] — an instructional effect differs with it</li>
 <li><a href="../../claims/diaries-report-books-pique-curiosity/">Most students reported in diaries that each book in a mostly science-fiction reading set increased their science curiosity, with 24 to 29 of 30 saying so per book</a> [+W] — instruction changes it</li>
-<li>High-interest students outperformed medium- and low-interest students, while medium- and low-interest students did not differ [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/no-interaction-model-interest-pbl-higher-all-levels/">No interaction between learning model and learning interest: PBL outperformed DI at every interest level</a> [-M] — an instructional effect differs with it</li>
 <li><a href="../../claims/absl-favorite-activities-ranking/">Interviewed students named competing theories, news and concept cartoons as their favourite argumentation activities, giving reasons that differed by activity, chiefly easier argument creation and better expression of ideas</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/togra-subscales-enjoyment-greatest-change/">ToGRA subscale gains favored the treatment group on careers, enjoyment and leisure, with enjoyment showing the greatest change</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/every-circuit-enjoyment-ratings/">Experimental-group students rated the Every Circuit system highly enjoyable, with all nine responses between 7 and 9 on a 1-10 scale</a> [+M] — instruction changes it</li>
-<li>Self-reported sympathy and interest toward mathematics on the paired interest/love items differed significantly from pre-test to post-test after Second Life-based instruction, with post-test scores favored in one uncontrolled pre-post study (z=3.01, p&lt;.05) [+M] — instruction changes it</li>
 <li><a href="../../claims/enjoyment-positively-related-task-ability/">Students' perceived enjoyment of learning was positively related to their perceived ability to perform actual auditing tasks</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/enjoyment-positively-related-knowledgeability/">Students' perceived enjoyment of learning was positively related to their perceived knowledgeability</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/rpg-increased-perceived-enjoyment-learning/">The role-playing game increased students' perceived enjoyment of learning from pretest to posttest</a> [+M] — instruction changes it</li>
-<li>In the final interview the experimental and control groups differed significantly in interest in other forms of life, with the experimental group extending interest to emotional needs [+W] — instruction changes it</li>
-<li>A majority of students rated the gamified courses enjoyable or very enjoyable, with some reporting reduced school-related stress compared with non-gamified classes [+M] — instruction changes it</li>
-<li>Students in two gamified undergraduate media studies courses reported high enjoyment and that gamification held their attention at mid-course and term end [+M] — instruction changes it</li>
 <li><a href="../../claims/students-want-argumentation-activities-continued-science/">Most students wanted argumentation-based activities continued, mainly in science lessons</a> [+W] — instruction changes it</li>
-<li>Students found the virtual museum application enjoyable, useful, and motivating. [+M] — instruction changes it</li>
-<li>Students in the mixed condition expressed higher situational interest than those working individually only [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/voting-process-itself-fosters-motivation/">The voting process itself, rather than topic-congruence with individual interests, appears responsible for the motivation benefit</a> [-W] — an instructional effect differs with it</li>
 <li><a href="../../claims/humour-instructor-likability-effect/">Humorous elements increase perceived instructor likability but show inconsistent effects on situational interest and learning atmosphere</a> [~M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/actual-interest-acts-through-actual-effort/">Actual interest predicts test achievement indirectly through actual effort across all three learning tasks, while triggered interest does not carry forward into actual interest</a> [~M] — learners who differ on it differ in outcomes</li>
@@ -1483,7 +1438,7 @@
 <li><a href="../../claims/educational-reasoning-type-no-effect-utility-value/">Neither form of educational reasoning (empirical findings vs. reflection example) differentially affected utility value ratings</a> [-M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/epistemic-aim-understanding-higher-utility-value/">Student teachers with an epistemic aim of understanding rate the perceived utility value of educational sciences higher</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/utility-value-essay-intervention-no-additional-effect/">The utility value short intervention (essay writing) added no effect beyond reading examples of the usefulness of educational sciences</a> [-M] — measured as an outcome of the instruction studied</li>
-<li><a href="../../claims/tgfu-se-better-sport-enjoyment-tgfu/">Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/tgfu-se-better-sport-enjoyment-tgfu/">Junior high classes taught with hybrid TGfU-SE reported higher sport enjoyment than classes taught with TGfU alone on all four enjoyment components</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/storybook-enjoyment-interest-and-choice/">Students attributed their enjoyment of the reading programme chiefly to interesting storybooks and the freedom to choose books</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/pbl-deeper-meaningful-enjoyable-learning-interviews/">In interviews, students said PBL gave them deeper and more meaningful learning, more specialty knowledge, and more enjoyable and active learning</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/si-context-over-individual-interest-regressions/">Situational interest (SI) factors were mainly influenced by the activity context rather than by II, with exceptions in the PE test sequences</a> [~M] — measured as an outcome of the instruction studied</li>
@@ -1508,6 +1463,14 @@
 <li><a href="../../claims/maintained-interest-unchanged-vr-video/">Neither VR nor video significantly changed maintained interest in classroom management</a> [-M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/activated-situational-interest-most-influenced/">Of three self-rated interest dimensions, activated situational interest rose most among students who used an electrochemistry simulation</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/simulation-interaction-situational-interest/">Self-rated situational interest rose more among students who used an electrochemistry simulation than among students doing paper exercises</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/context-personalization-increases-interest-learning-content/">Elementary students given tasks set in their own interests reported more interest in the learning content than students given magnetism tasks, a difference accounted for by interest in the task context</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/ai-math-interest-quantile-differences/">Interest increases in AI-supported learning were concentrated among students in the middle and upper portions of the interest distribution; students with initially low interest showed no reliable change</a> [~W] — an instructional effect differs with it</li>
+<li><a href="../../claims/control-greater-gain-school-science-liking/">Liking for school science over other subjects rose descriptively more in a comparison class than in a fifth-grade class taught scientific thinking, but the difference was not significant (p = 0.18)</a> [-W] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/obe-redesign-large-self-reported-gains-intelligent-control/">Students' self-ratings of engagement, practical application, innovation and career relevance rose from the start to the end of an OBE-redesigned intelligent control course (one cohort, no comparison group)</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/control-value-video-writing-manipulates-control-not-value/">A video and writing task meant to raise control, value and enjoyment raises 7th graders' self-reported control but not their self-reported value or enjoyment</a> [-M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/rag-ai-tutor-no-significant-self-reported-interest-self-efficacy/">Access to a RAG AI tutor makes no statistically significant difference to self-reported individual interest or self-efficacy in an undergraduate course</a> [-M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/self-reported-enjoyment-highest-combined-pe-imagery-english-lowest-imagery-alone/">Adolescents rated a session combining physical education, motor imagery and English as more enjoyable than any other combination, and motor imagery alone as least enjoyable</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/interested-readers-store-meaning-less-verbatim/">Readers with more personal interest in a topic represent more of a text's meaning and less of its exact wording</a> [+M] — learners who differ on it differ in outcomes</li>
 </ul>
 <h2 id="the-evidence-by-question">The evidence by question<a class="headerlink" href="#the-evidence-by-question" title="Permanent link">&para;</a></h2>
 <ul>
@@ -1606,7 +1569,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      <span class="lda-footer-links"><a href="https://www.learningdesignalliance.org">Learning Design Alliance</a> · <a href="https://reports.learningdesignalliance.org">Research reports</a> · <a href="https://wiki.learningdesignalliance.org">Wiki</a> · <a href="https://lazuli.design">Lazuli</a></span> &copy; Learning Design Alliance — content licensed CC BY-SA 4.0 where copyright applies; pages are written largely by AI (<a href="https://wiki.learningdesignalliance.org/checks/#who-wrote-this-and-the-license">who wrote this, and the license</a>)
+      &copy; Learning Design Alliance — content licensed CC BY-SA 4.0 where copyright applies; pages are written largely by AI (<a href="https://wiki.learningdesignalliance.org/checks/#who-wrote-this-and-the-license">who wrote this, and the license</a>)
     </div>
   
   
@@ -1631,5 +1594,7 @@
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
-  </body>
+  <footer class="lda-foot is-wiki"><nav aria-label="Learning Design Alliance"><a class="mark" href="https://www.learningdesignalliance.org" aria-label="Learning Design Alliance"><svg aria-hidden="true" focusable="false" width="157" height="68" viewBox="35 40 157 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M156.697 100C157.088 100 157.444 100.228 157.606 100.584L160.353 106.584C160.655 107.246 160.171 108 159.442 108H139.303C138.912 108 138.556 107.772 138.394 107.416L135.648 101.416C135.345 100.754 135.829 100 136.558 100H156.697ZM53.4473 40C54.4823 40.0001 54.9531 40.3765 54.9531 41.0352C54.9531 41.694 54.6705 41.9767 54.0117 42.4473L51.0938 44.6113C50.0585 45.3643 49.9648 45.6474 49.9648 47.1533V97.7881H69.0703C73.8702 97.7881 75.2818 96.9407 77.1641 93.835L79.7998 89.5996C80.1365 89.0104 80.3981 88.6483 80.9883 88.5781V47.1533C80.9883 45.6474 80.8937 45.3643 79.8584 44.6113L76.9414 42.4473C76.2826 41.9767 76 41.694 76 41.0352C76.0001 40.3764 76.4706 40 77.5059 40H103.671C122.871 40.0002 136.235 53.0826 136.235 72C136.235 90.9174 122.871 104 103.671 104H36.5059C35.4708 104 35.0002 103.623 35 102.965C35 102.306 35.2826 102.023 35.9414 101.553L38.8584 99.3877C39.8937 98.6348 39.9883 98.3526 39.9883 96.8467V47.1533C39.9883 45.6474 39.8937 45.3643 38.8584 44.6113L35.9414 42.4473C35.2826 41.9767 35 41.694 35 41.0352C35.0001 40.3764 35.4707 40 36.5059 40H53.4473ZM145.312 40C146.169 40 146.456 40.2792 146.885 41.1855L176.27 102.536C176.77 103.512 176.127 104 175.197 104H167.619C166.69 104 166.475 103.651 166.046 102.814L136.589 41.4639C136.16 40.5577 136.733 40 137.662 40H145.312ZM160.867 40C161.725 40 162.011 40.2792 162.44 41.1855L191.825 102.536C192.326 103.512 191.682 104 190.753 104H183.175C182.245 104 182.031 103.651 181.602 102.814L152.145 41.4639C151.716 40.5577 152.288 40 153.218 40H160.867ZM90.9648 97.9766H100.847C115.058 97.9766 125.694 90.0704 125.694 72C125.694 53.9295 115.058 46.0234 100.847 46.0234H90.9648V97.9766Z" fill="currentColor"/>
+</svg></a><a class="lda" href="https://www.learningdesignalliance.org">Learning Design Alliance</a><a href="https://reports.learningdesignalliance.org">Research reports</a><a href="https://sim.learningdesignalliance.org">Simulator</a><a href="../../" aria-current="true">Wiki</a><a href="https://lazuli.design">Lazuli</a></nav></footer></body>
 </html>

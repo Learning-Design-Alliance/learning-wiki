@@ -45,13 +45,15 @@
     
       <link rel="stylesheet" href="../../branding/lda-theme.css">
     
+      <link rel="stylesheet" href="../../branding/lda-bar.css">
+    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
     
     
-  </head>
+  <script src="../../branding/lda-bar.js" data-palette="../../"></script></head>
   
   
     
@@ -84,43 +86,26 @@
 
   
 
-<header class="md-header md-header--shadow" data-md-component="header">
-  <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../.." title="Learning Design Wiki" class="md-header__button md-logo" aria-label="Learning Design Wiki" data-md-component="logo">
-      
-  <img src="../../branding/lda-monogram-lapis.svg" alt="logo">
-
-    </a>
-    <label class="md-header__button md-icon" for="__drawer">
-      
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
-    </label>
-    <div class="md-header__title" data-md-component="header-title">
-      <div class="md-header__ellipsis">
-        <div class="md-header__topic">
-          <span class="md-ellipsis">
-            Learning Design Wiki
-          </span>
-        </div>
-        <div class="md-header__topic" data-md-component="header-topic">
-          <span class="md-ellipsis">
-            
-              Communication Skills
-            
-          </span>
-        </div>
-      </div>
-    </div>
-    
-      
-        <form class="md-header__option" data-md-component="palette">
+<header class="lda-bar is-wiki has-search" data-md-component="header"><label class="lda-menu" for="__drawer" aria-label="Menu" title="Menu"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6.5h18M3 12h18M3 17.5h18"/></svg></label><a class="mark" href="https://www.learningdesignalliance.org" aria-label="Learning Design Alliance"><svg aria-hidden="true" focusable="false" width="157" height="68" viewBox="35 40 157 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M156.697 100C157.088 100 157.444 100.228 157.606 100.584L160.353 106.584C160.655 107.246 160.171 108 159.442 108H139.303C138.912 108 138.556 107.772 138.394 107.416L135.648 101.416C135.345 100.754 135.829 100 136.558 100H156.697ZM53.4473 40C54.4823 40.0001 54.9531 40.3765 54.9531 41.0352C54.9531 41.694 54.6705 41.9767 54.0117 42.4473L51.0938 44.6113C50.0585 45.3643 49.9648 45.6474 49.9648 47.1533V97.7881H69.0703C73.8702 97.7881 75.2818 96.9407 77.1641 93.835L79.7998 89.5996C80.1365 89.0104 80.3981 88.6483 80.9883 88.5781V47.1533C80.9883 45.6474 80.8937 45.3643 79.8584 44.6113L76.9414 42.4473C76.2826 41.9767 76 41.694 76 41.0352C76.0001 40.3764 76.4706 40 77.5059 40H103.671C122.871 40.0002 136.235 53.0826 136.235 72C136.235 90.9174 122.871 104 103.671 104H36.5059C35.4708 104 35.0002 103.623 35 102.965C35 102.306 35.2826 102.023 35.9414 101.553L38.8584 99.3877C39.8937 98.6348 39.9883 98.3526 39.9883 96.8467V47.1533C39.9883 45.6474 39.8937 45.3643 38.8584 44.6113L35.9414 42.4473C35.2826 41.9767 35 41.694 35 41.0352C35.0001 40.3764 35.4707 40 36.5059 40H53.4473ZM145.312 40C146.169 40 146.456 40.2792 146.885 41.1855L176.27 102.536C176.77 103.512 176.127 104 175.197 104H167.619C166.69 104 166.475 103.651 166.046 102.814L136.589 41.4639C136.16 40.5577 136.733 40 137.662 40H145.312ZM160.867 40C161.725 40 162.011 40.2792 162.44 41.1855L191.825 102.536C192.326 103.512 191.682 104 190.753 104H183.175C182.245 104 182.031 103.651 181.602 102.814L152.145 41.4639C151.716 40.5577 152.288 40 153.218 40H160.867ZM90.9648 97.9766H100.847C115.058 97.9766 125.694 90.0704 125.694 72C125.694 53.9295 115.058 46.0234 100.847 46.0234H90.9648V97.9766Z" fill="currentColor"/>
+</svg></a><a class="name" href="../../">Learning Design Wiki</a><form class="lt-header-search" action="../../search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the wiki" ></form><nav class="sites" aria-label="Learning Design Alliance sites"><a href="https://reports.learningdesignalliance.org">Reports</a><a href="https://sim.learningdesignalliance.org">Simulator</a><a href="../../" aria-current="true">Wiki</a></nav><span class="tools"><a href="https://github.com/Learning-Design-Alliance/learning-wiki" aria-label="Learning Design Wiki on GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5C9.34,21.58 9.5,21.27 9.5,21C9.5,20.77 9.5,20.14 9.5,19.31C6.73,19.91 6.14,17.97 6.14,17.97C5.68,16.81 5.03,16.5 5.03,16.5C4.12,15.88 5.1,15.9 5.1,15.9C6.1,15.97 6.63,16.93 6.63,16.93C7.5,18.45 8.97,18 9.54,17.76C9.63,17.11 9.89,16.67 10.17,16.42C7.95,16.17 5.62,15.31 5.62,11.5C5.62,10.39 6,9.5 6.65,8.79C6.55,8.54 6.2,7.5 6.75,6.15C6.75,6.15 7.59,5.88 9.5,7.17C10.29,6.95 11.15,6.84 12,6.84C12.85,6.84 13.71,6.95 14.5,7.17C16.41,5.88 17.25,6.15 17.25,6.15C17.8,7.5 17.45,8.54 17.35,8.79C18,9.5 18.38,10.39 18.38,11.5C18.38,15.32 16.04,16.16 13.81,16.41C14.17,16.72 14.5,17.33 14.5,18.26C14.5,19.6 14.5,20.68 14.5,21C14.5,21.27 14.66,21.59 15.17,21.5C19.14,20.16 22,16.42 22,12A10,10 0 0,0 12,2Z"/></svg></a><button type="button" class="lda-theme" hidden><svg class="system" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M8.5 20h7M12 16.5V20"/></svg><svg class="sun" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><svg class="moon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></button></span></header><div hidden><form class="md-header__option" data-md-component="palette">
   
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
     
-      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 16H3V4h18m0-2H3c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h7v2H8v2h8v-2h-2v-2h7a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
       </label>
     
@@ -128,7 +113,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_2">
     
       <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -139,26 +124,7 @@
       
     
     
-      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
-    
-    
-    
-    
-      <form class="lt-header-search" action="../../search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the wiki" ></form><div class="md-header__source">
-        <a href="https://github.com/Learning-Design-Alliance/learning-wiki" title="Go to repository" class="md-source" data-md-component="source">
-  <div class="md-source__icon md-icon">
-    
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
-  </div>
-  <div class="md-source__repository">
-    Learning-Design-Alliance/learning-wiki
-  </div>
-</a>
-      </div>
-    
-  </nav>
-  
-</header>
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script></div>
     
     <div class="md-container" data-md-component="container">
       
@@ -1119,7 +1085,7 @@
 <h1 id="communication-skills">Communication Skills<a class="headerlink" href="#communication-skills" title="Permanent link">&para;</a></h1>
 <blockquote>
 <p><strong>Learner Variable</strong> · <a href="../">All learner variables</a><br />
-<strong>Evidence</strong> · 239 claims (163 show a difference, 45 mixed, 31 no difference) · 190 studies (78 causal, 32 review, 26 associational, 21 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), <code>q1</code>–<code>q4</code> · 32 of 190 report an effect size · 235 claims rest on one study</p>
+<strong>Evidence</strong> · 243 claims (166 show a difference, 46 mixed, 31 no difference) · 192 studies (81 causal, 32 review, 26 associational, 21 quant-synthesis, 15 design, 10 qualitative, 7 theoretical), <code>q1</code>–<code>q4</code> · 34 of 192 report an effect size · 239 claims rest on one study</p>
 </blockquote>
 <h2 id="description">Description<a class="headerlink" href="#description" title="Permanent link">&para;</a></h2>
 <p>Communication is expressing one's thoughts, ideas and emotions and understanding those of others. Language is its main medium (spoken and signed language, reading and writing, listening), but it also includes gesture, drawing, numbers and technology, and the use of more than one language. Using several modes, and mixing languages when a learner's vocabularies do not overlap, is described as extending thinking and making ideas easier for others to engage with. It is measured through vocabulary and language tests, self-assessments of oral competence, and, in mathematics, by coding the detail and soundness of students' spoken explanations and their participation in discussion.</p>
@@ -1167,7 +1133,6 @@
 <li><a href="../../claims/mode-specific-advantages-productive-written-vs-receptive-oral/">Mode-specific advantages: SCMC favors productive and written L2 outcomes; FTF favors receptive and oral outcomes</a> [~W] — instruction changes it</li>
 <li><a href="../../claims/multimedia-expressive-vocabulary-environmentally-disadvantaged/">Technology-enhanced stories (any digital addition, not multimedia alone) significantly improve expressive vocabulary for children disadvantaged by environmental factors such as low parental education</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/oral-language-measures-do-not-predict-reading-struggle/">Oral language measures of syntax, listening comprehension, and oral vocabulary do not predict which English learners will struggle with learning to read</a> [-W] — learners who differ on it differ in outcomes</li>
-<li><a href="../../claims/socratic-test-pilot-beyond-recall/">Pilot students reported the conversational format forced explanation of reasoning, with a majority agreeing it combats rote memorization</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/positioning-students-as-sources-increases-productive-participation-in-science-discourse/">Positioning students as sources increases productive participation in science discourse</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/prek-mathematics-no-oral-language-effects/">Pre-K Mathematics with DLM Early Childhood Express Math shows no discernible effects on preschool oral language</a> [-M] — instruction changes it</li>
 <li><a href="../../claims/prek-mathematics-no-phonological-effects/">Pre-K Mathematics with DLM Early Childhood Express Math shows no discernible effects on preschool phonological processing</a> [-M] — instruction changes it</li>
@@ -1193,9 +1158,7 @@
 <li><a href="../../claims/language-predicts-executive-residual-variance/">Language proficiency predicts residual variance in executive performance not explained by processing speed at all preschool age points</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/oral-grammar-inhibition-planning-predict-later-syntactic-complexity/">Sixth-grade syntactic complexity of narrative writing is predicted by fourth-grade oral grammar, inhibition, and planning in addition to initial syntactic complexity</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/preschoolers-creative-communicative-collaborative-tasks/">Children exhibited creative and communicative ways of thinking and working in collaborative tasks</a> [+M] — instruction changes it</li>
-<li>Expressive language in kindergarten explains 24% of the variance in kindergarten arithmetic controlling for number naming and procedural counting knowledge [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/expressive-vocabulary-predicts-self-regulation-trajectory/">Higher expressive vocabulary predicts membership in faster self-regulation trajectories</a> [+W] — learners who differ on it differ in outcomes</li>
-<li>Kindergarten expressive language predicts grade 1 arithmetic, adding 4.6% of explained variance beyond kindergarten arithmetic [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/phonological-awareness-not-arithmetic-predictor/">Phonological awareness at age 4–5 does not predict later arithmetic skills despite being predicted by early oral language</a> [~M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/ell-early-reading-intervention-word-level-gains/">Supplemental first-grade interventions for ELLs improved phonological and word-level skills but not comprehension, with comprehension gains emerging at one-year follow-up</a> [~M] — instruction changes it</li>
 <li><a href="../../claims/pavesi-1986-formal-instruction-ahh-attainment/">Formally instructed learners proceed further down the Accessibility Hierarchy in ultimate attainment of relativization than untutored learners (review-reported, citing Pavesi 1986)</a> [+W] — instruction changes it</li>
@@ -1235,7 +1198,6 @@
 <li><a href="../../claims/ece-improves-communication-skills-perceptions/">In three studies from Indian medical schools, most medical students reported that early clinical exposure improved their communication skills</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/pbl-associated-perceived-critical-thinking-communication-improvements-medical-students/">PBL is associated with perceived improvements in critical thinking and communication skills among undergraduate medical students in both resource-limited and resource-rich settings</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/pbl-effective-resource-limited-settings-collaboration-compensates/">Cross-sectional studies in resource-limited settings suggest PBL is associated with perceived critical-thinking and communication gains, with collaborative discussion possibly compensating for infrastructural constraints</a> [+M] — instruction changes it</li>
-<li>PBL structured steps develop teamwork and communication skills in OB/GYN students [+M] — instruction changes it</li>
 <li><a href="../../claims/school-based-physical-activity-no-effect-language-expression/">School-based physical activity shows no significant effect on language expression achievement</a> [-M] — instruction changes it</li>
 <li><a href="../../claims/simulation-increases-empathy-communication-skills/">Simulation increases participants' empathy, communication and interpersonal skills and decreases anxiety</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/tbl-significant-pbl-not-communication/">TBL significantly improves communication skills while PBL does not</a> [~M] — instruction changes it</li>
@@ -1252,21 +1214,14 @@
 <li><a href="../../claims/scenario-simulation-improves-doctor-patient-communication/">Scenario simulation combined with case teaching improved doctor-patient communication skills more than traditional lecture-based training</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/vs-rp-no-difference-communication-skills/">Virtual simulations and real persons show no significant difference in enhancing communication skills</a> [-M] — instruction changes it</li>
 <li><a href="../../claims/pbl-questionnaire-positive-outcomes-radiology/">Questionnaire surveys in most included studies indicate positive PBL effects on learning interest, scope of knowledge, team spirit, and oral expression</a> [+M] — instruction changes it</li>
-<li><a href="../../claims/tbl-enhances-communication-skills-questionnaires/">TBL enhances students' communication skills more than LBL according to student questionnaires</a> [+M] — instruction changes it</li>
+<li><a href="../../claims/tbl-enhances-communication-skills-questionnaires/">More TBL than LBL students report that their pedagogy greatly enhanced their communication skills</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/pbl-questionnaire-superiority-six-outcomes/">Questionnaire results show PBL superior to conventional teaching for learning interest, independent analysis skills, scope of knowledge, self-study, team spirit, and oral expression</a> [+M] — instruction changes it</li>
-<li>Cooperative TGT significantly improves Grade 11 students' mathematics communication compared with conventional teaching [+M] — instruction changes it</li>
 <li><a href="../../claims/oral-vocabulary-no-moderation-tri-effects/">Fall oral vocabulary skills did not moderate TRI treatment effects for struggling English learners on any outcome</a> [-M] — an instructional effect differs with it</li>
-<li>Mathematics understanding and communication gains from Cooperative TGT were not sustained after the intervention was withdrawn [~M] — instruction changes it</li>
 <li><a href="../../claims/no-moderation-parent-reported-social-skills/">Congruent communication does not moderate CBC's effect on parent-reported children's social skills</a> [-M] — an instructional effect differs with it</li>
-<li>Post-test percentage scores rose on all eight tested communicative sub-skills under the multimedia package [+M] — instruction changes it</li>
 <li><a href="../../claims/time-varying-congruence-no-moderation/">Time-varying (within-dyad) congruent communication does not moderate the CBC effect on teacher-reported social skills</a> [-M] — an instructional effect differs with it</li>
 <li><a href="../../claims/skill-grade-moderation-reading/">Grade level moderates the SKILL effect on reading comprehension, benefiting Grades 3–4 but not Grades 1–2, while oral and written language effects do not vary by grade</a> [~M] — instruction changes it</li>
-<li>A chemistry class taught with inserted fiction excerpts showed more student questions, peer challenge and evidence-based argumentation, a shift the authors do not attribute to the fiction itself [+W] — instruction changes it</li>
 <li><a href="../../claims/skill-improves-oral-narration-posttest/">SKILL intervention significantly improves oral narrative comprehension and production immediately after treatment in at-risk Grade 1–4 students</a> [+M] — instruction changes it</li>
-<li>The literature review reports multiple ways YouTube can support language learning, including listening skills, reading comprehension and learner autonomy [+W] — instruction changes it</li>
-<li>The PRIMR literacy intervention had a positive impact on Kenyan pupils' literacy outcomes, including letter sound identification fluency, oral reading fluency, reading comprehension, and the percentage of pupils reading at the Ministry of Education benchmark, though not on all combinations of language, grade, and school type. [~M] — instruction changes it</li>
 <li><a href="../../claims/process-approach-posttest-all-variables/">The Experimental group significantly outperformed the Control group on each post-test variable, including Content, Organization, Expression and Mechanical Accuracy</a> [+M] — instruction changes it</li>
-<li>The trial group improved a shortened FCE-style interview overall (p = 0.024), with significant gains in pronunciation, discourse and lexis but not grammar [+M] — instruction changes it</li>
 <li><a href="../../claims/no-moderation-expressive-vocabulary/">Initial preschool language skill did not moderate the LLLI intervention effect on kindergarten expressive vocabulary</a> [-M] — an instructional effect differs with it</li>
 <li><a href="../../claims/cl-interviews-anxiety-participation/">Interviewed students reported reduced anxiety, more active participation, and improved listening and oral skills under CL</a> [+W] — instruction changes it</li>
 <li><a href="../../claims/llli-no-main-effect-kindergarten-outcomes/">LLLI exposure in preschool produced no statistically significant main effects on kindergarten expressive vocabulary, decoding, or passage comprehension</a> [-M] — instruction changes it</li>
@@ -1275,28 +1230,17 @@
 <li><a href="../../claims/cort-breadth-improves-communication-skills-pre-post/">A four-week CoRT BREADTH training program was followed by statistically significant pre-to-post gains in university students' communication skills</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/oct-post-task-outperformed-control/">Experimental group taught with oral communicative tasks significantly outperformed the control group on all post-task speaking components</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/robotics-social-skills-interpretation/">The authors report the robotics methodology also supported social skills such as communication, collaborative work, creativity, autonomy and leadership</a> [+W] — instruction changes it</li>
-<li>Experiment group vocabulary gains persisted at the five-month follow-up, with no significant posttest-to-follow-up decline [+M] — instruction changes it</li>
-<li>Posttest expressive language scores were significantly higher in the experiment group than the control group, while receptive language scores did not differ significantly [~M] — instruction changes it</li>
-<li><a href="../../claims/problem-solving-strategy-more-effective-communication/">Problem solving strategy is more effective than the scientific approach for 10th-grade students' mathematical communication ability</a> [+M] — instruction changes it</li>
-<li>The Interactive Story Reading Method produced significant pretest-to-posttest gains in expressive language vocabulary in the experiment group [+M] — instruction changes it</li>
-<li>Children taught with the Interactive Story Reading Method gained significantly in receptive vocabulary from pretest to posttest, as did the control group, with no significant posttest difference between the groups [~W] — instruction changes it</li>
-<li>Children whose parents received dialogic reading training acquire significantly more expressive vocabulary words from pre-test to post-test [+M] — instruction changes it</li>
-<li>Talk of the Town showed no evidence of improving oral language skills among children with weaker reading comprehension (ACE secondary outcome) [-M] — instruction changes it</li>
+<li><a href="../../claims/problem-solving-strategy-more-effective-communication/">10th-grade students taught with a problem solving strategy scored higher in mathematical communication than students taught with the scientific approach in a quasi-experiment</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/dm-instruction-improves-cohesive-writing/">Explicit discourse-markers instruction improved EFL learners' scores on discourse cloze tests requiring them to choose discourse markers</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/discourse-differences-telecollaborative-vs-face-to-face-essays/">Virtual and face-to-face collaborative writers differ in discourse: control groups use cohesive devices and paragraphing more, virtual groups add more new relevant ideas</a> [~M] — instruction changes it</li>
 <li><a href="../../claims/task-cycle-activities-reported-benefits/">Students reported that analysing authentic TED talks was motivating and that self/peer evaluation of their video-recorded speaking tasks helped them overcome anxiety and track their progress</a> [+W] — instruction changes it</li>
 <li><a href="../../claims/drama-large-positive-effect-social-communication-skills/">Drama method has a large, positive effect on social communication skills according to a random-effects meta-analysis of 24 studies</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/drama-effect-no-difference-subject-area/">The effect of drama on social communication skills does not differ significantly by subject area, with Mathematics showing the lowest effect size</a> [-M] — an instructional effect differs with it</li>
-<li>Tatar-school teachers in course groups taught with communicatively developing methods scored higher than control groups on eight oral-speech characteristics, with no sample size or statistical test reported [+W] — instruction changes it</li>
-<li>Hybrid learning produced significantly higher oral communicative-competency post-test scores than conventional methods among B.Ed in-service teachers [+M] — instruction changes it</li>
-<li>Oral language skills indicatively support writing in younger pupils and struggling writers, with oral language influence on writing partly mediated through reading [~M] — learners who differ on it differ in outcomes</li>
-<li>Within the experimental group, oral communicative-competency scores rose significantly from pre-test to post-test after hybrid learning [+M] — instruction changes it</li>
 <li><a href="../../claims/language-learners-expression-difficulty-reflection/">Reflection in language learning contexts is hindered by learners' difficulty expressing thoughts in the target language</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/teacher-training-natural-communication-social-stories-improved-social-skills-autism/">Teacher training in natural communication strategies and social stories improved social skills of students with autism versus control</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/childrens-literature-program-improves-oral-communication/">The program significantly improved linguistic life skills (oral interpersonal communication) versus control</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/both-approaches-improve-all-four-skills/">Both teaching approaches significantly improve all four mathematical skills within groups</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/reflective-learning-higher-math-communication-gains/">Reflective learning produces significantly higher mean gains in mathematical communication skill than lecture-discussion</a> [+M] — instruction changes it</li>
-<li>Synectics workshops significantly increase perceived supportive communication skills, retained three months later [+M] — instruction changes it</li>
 <li><a href="../../claims/learners-reported-session-improved-skills/">Most learners reported the session improved their confidence in caring for post-ROSC patients, communication, and leadership skills</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/patient-in-classroom-communication-pilot/">A pilot subsample showed improved communication skills in the patient-in-classroom group, but this finding is preliminary</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/ai-sp-noninferior-communication-skills/">Structurally designed AI-SPs are noninferior to human SPs in communication skill improvement, with unique advantages for self-efficacy</a> [+M] — measured as an outcome of the instruction studied</li>
@@ -1319,7 +1263,6 @@
 <li><a href="../../claims/parent-child-communication-buffers-unwellness/">Mother-child communication buffers the negative unwellness–Chinese relationship and father-child communication buffers the unwellness–English relationship; no moderation for mathematics</a> [~M] — an instructional effect differs with it</li>
 <li><a href="../../claims/mother-child-communication-main-effect/">Only mother-child communication is positively associated with performance in all three subjects; father-child communication and non-academic activity involvement show no association</a> [~M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/resident-presentation-preparation-benefits/">Residents who prepared and gave supervised video lectures all reported learning a lot from it, and most advisors valued teaching a colleague</a> [+W] — measured as an outcome of the instruction studied</li>
-<li>Experimental-group students rated the simulation course as improving enthusiasm, practical operation ability, and teamwork, with weaker gains in doctor-patient communication [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/cognitive-aptitudes-unique-variance-t3-gpa/">Cognitive aptitudes each explain unique variance in future academic performance, jointly 5.77% (numerical 3.08%, verbal 1.54%, abstract reasoning 1.15%)</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/prior-community-work-experience-linked-higher-competence/">CBR worker competence varied between workers with consistent rankings over time, and those with prior community work experience tended to score higher</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/multimodal-training-role-plays-feedback-field-practice/">Multi-modal training combining role-plays with immediate feedback, field practice and participatory teaching contributed to early competence development</a> [+M] — measured as an outcome of the instruction studied</li>
@@ -1362,7 +1305,7 @@
 <li><a href="../../claims/generative-gain-improvement-higher-than-discovery/">The improvement (normalized gain) in written mathematical communication ability was higher under generative learning assisted by teaching aids than under discovery learning</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/bebs-child-language-gains/">Dialogic book-sharing training improved child language, with receptive gains at post-test and expressive gains persisting at 6-month follow-up</a> [~M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/pinter-communication-better-than-traditional/">Mathematical communication skills of 7th-grade algebra students taught with the PINTER model are better than those of students taught with traditional learning</a> [+M] — measured as an outcome of the instruction studied</li>
-<li><a href="../../claims/pbl-confidence-social-communication-skills/">PBL curricula instill more confidence in social and communication skills among undergraduate medical students</a> [+W] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/pbl-confidence-social-communication-skills/">Five studies suggest that undergraduate medical students taught with PBL feel more confident in their social and communication skills</a> [+W] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/higher-mpk-greater-gains/">Higher mathematical prior knowledge was associated with greater increases in problem-solving, communication, and self-proficiency within the TAI class</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/mps-mc-spr-positive-correlation/">Mathematical problem solving, communication, and self-proficiency were positively and significantly correlated</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/tai-improves-mathematical-communication/">TAI cooperative learning produced a greater increase in mathematical communication ability than conventional lecturing at all prior-knowledge levels</a> [+M] — measured as an outcome of the instruction studied</li>
@@ -1376,7 +1319,7 @@
 <li><a href="../../claims/speaking-gain-differs-by-feedback-source-group4-beats-group2/">Feedback source explained 11% of variance in public speaking competence gain, with Group 4 improving significantly more than Group 2</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/behavioral-engagement-gain-correlates-speaking-competence/">Gains in behavioral and total engagement correlated weakly with public speaking competence gains; cognitive and emotional engagement gains did not</a> [~M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/within-group-speaking-competence-gains-by-source/">Groups 1, 3, and 4 improved significantly in public speaking competence, while Group 2's improvement was not significant</a> [~M] — measured as an outcome of the instruction studied</li>
-<li><a href="../../claims/sctm-communication-performance/">SCTM improved mathematical communication most, with CI lowest and CAM intermediate</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/sctm-communication-performance/">Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on mathematical communication, with cognitive apprenticeship alone (CAM) intermediate and conventional instruction (CI) lowest</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/ipbl-skill-growth-communication-analytical-vs-traditional/">Industry-enriched PBL students showed larger self-reported skill growth than traditional-curriculum peers, particularly in communication (31% vs. 7%) and analytical skills (30% vs. 6%)</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/facebook-brightspace-no-difference-speaking-performance/">English speaking performance showed a slight, non-significant decrease with no statistically significant difference between the Facebook and Brightspace groups</a> [-M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/pbl-outperformed-di-communication/">Grade XI students taught statistics with differentiated PBL scored higher on mathematical communication than students taught with differentiated DI</a> [+M] — measured as an outcome of the instruction studied</li>
@@ -1400,14 +1343,19 @@
 <li><a href="../../claims/vr-decreases-language-anxiety-public-speaking/">VR shows potential to decrease language learning anxiety, particularly public speaking anxiety, though students in one reviewed study felt anxious using it</a> [~M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/vr-slt-most-trained-skills/">The most frequently trained communication and social skills in VR studies for children with communication disorders are functional communication/pragmatic skills and speech recognition/receptive vocabulary</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/er-vipe-ed-workplace-mtpot-gain/">In the real ED workplace, interprofessional performance scores showed a small but significant rise from pre-test to post-test 10 days to 2 months after ER-VIPE in one single-group pre-post study, with communication showing the greatest gain</a> [+M] — measured as an outcome of the instruction studied</li>
-<li><a href="../../claims/oral-language-dimension-gains-significant/">All six oral-language dimensions improved significantly, with the largest gains in verbal fluency, phonological development, pragmatic skills, and receptive and expressive vocabulary</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/oral-language-dimension-gains-significant/">In one uncontrolled pre-post study, scores on all six oral-language dimensions were significantly higher after a rhymes, chants, and tongue twisters intervention, with the largest rises in verbal fluency, phonological development, pragmatic skills, and vocabulary</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/oral-language-global-gain-rhymes-chants-tongue-twisters/">Global oral language scores increased significantly from 41.50 to 46.01 after a systematic rhymes, chants, and tongue twisters intervention in children aged 3–5</a> [+M] — measured as an outcome of the instruction studied</li>
-<li><a href="../../claims/ai-simulation-higher-communication-self-efficacy/">Multimodal AI-supported simulation produced higher baseline-adjusted communication self-efficacy than conventional role-play</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/ai-simulation-higher-communication-self-efficacy/">Nursing students in multimodal AI-supported simulation reported higher baseline-adjusted communication self-efficacy than those in conventional role-play</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/five-themes-ai-empathy-simulation-interviews/">Thematic analysis of student interviews identified five themes covering empathy awareness, emotional immersion, communication confidence, multimodal feedback, and adaptation to AI-mediated interaction</a> [~W] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/initial-language-skills-moderate-intervention-effect/">Baseline language skills moderate the intervention effect: children with poorer initial expressive language show stronger and more persistent effects</a> [+W] — an instructional effect differs with it</li>
 <li><a href="../../claims/td-ses-dcd-language-expression-null/">Parents rated typically developing children higher on six of seven SES-DCD domains after the program than before, but not on language expression, with no control-group ratings</a> [-W] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/preschool-language-intervention-effects-fade-by-fourth-grade/">Preschool language-intervention effects on expressive language persist at a 7-month follow-up (d = 0.493) but fade completely by 4 years (d = 0.100)</a> [~M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/chatbot-raises-efl-oral-expression-posttest/">Third-level EFL students who practiced with AI chatbots scored significantly higher than control students on post-test oral expression across fluency, lexical variety, pronunciation, and communicative interaction</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/frequency-tracking-large-gains-clarity-accuracy-appropriateness/">Experimental-group students showed large pre-to-post gains in clarity, accuracy, and appropriateness of expression and a moderate gain in disciplinary language, while controls showed no significant change</a> [+W] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/expressive-bilingual-dictionary-interaction/">Expressive vocabulary showed no overall intervention effect, but the effect differed by language background, with bilingual students in the dictionary-based condition showing the largest gains</a> [~M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/traditional-literacy-control-gains/">Neurodiverse EFL learners in a traditional literacy class also gained from pretest to posttest on engagement, social belonging and oral communication, by less than learners in a multimodal storytelling class</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/multimodal-storytelling-within-group-gains/">Neurodiverse EFL learners in the multimodal storytelling experimental group showed large, statistically significant pretest-to-posttest gains on all three outcome measures</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/multimodal-storytelling-posttest-outcomes-neurodiverse/">Neurodiverse middle school EFL learners in a multimodal storytelling class had higher posttest engagement, social belonging and oral communication ratings than learners in a traditional literacy class</a> [+M] — measured as an outcome of the instruction studied</li>
 </ul>
 <h2 id="measures">Measures<a class="headerlink" href="#measures" title="Permanent link">&para;</a></h2>
 <ul>
@@ -1523,7 +1471,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      <span class="lda-footer-links"><a href="https://www.learningdesignalliance.org">Learning Design Alliance</a> · <a href="https://reports.learningdesignalliance.org">Research reports</a> · <a href="https://wiki.learningdesignalliance.org">Wiki</a> · <a href="https://lazuli.design">Lazuli</a></span> &copy; Learning Design Alliance — content licensed CC BY-SA 4.0 where copyright applies; pages are written largely by AI (<a href="https://wiki.learningdesignalliance.org/checks/#who-wrote-this-and-the-license">who wrote this, and the license</a>)
+      &copy; Learning Design Alliance — content licensed CC BY-SA 4.0 where copyright applies; pages are written largely by AI (<a href="https://wiki.learningdesignalliance.org/checks/#who-wrote-this-and-the-license">who wrote this, and the license</a>)
     </div>
   
   
@@ -1548,5 +1496,7 @@
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
-  </body>
+  <footer class="lda-foot is-wiki"><nav aria-label="Learning Design Alliance"><a class="mark" href="https://www.learningdesignalliance.org" aria-label="Learning Design Alliance"><svg aria-hidden="true" focusable="false" width="157" height="68" viewBox="35 40 157 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M156.697 100C157.088 100 157.444 100.228 157.606 100.584L160.353 106.584C160.655 107.246 160.171 108 159.442 108H139.303C138.912 108 138.556 107.772 138.394 107.416L135.648 101.416C135.345 100.754 135.829 100 136.558 100H156.697ZM53.4473 40C54.4823 40.0001 54.9531 40.3765 54.9531 41.0352C54.9531 41.694 54.6705 41.9767 54.0117 42.4473L51.0938 44.6113C50.0585 45.3643 49.9648 45.6474 49.9648 47.1533V97.7881H69.0703C73.8702 97.7881 75.2818 96.9407 77.1641 93.835L79.7998 89.5996C80.1365 89.0104 80.3981 88.6483 80.9883 88.5781V47.1533C80.9883 45.6474 80.8937 45.3643 79.8584 44.6113L76.9414 42.4473C76.2826 41.9767 76 41.694 76 41.0352C76.0001 40.3764 76.4706 40 77.5059 40H103.671C122.871 40.0002 136.235 53.0826 136.235 72C136.235 90.9174 122.871 104 103.671 104H36.5059C35.4708 104 35.0002 103.623 35 102.965C35 102.306 35.2826 102.023 35.9414 101.553L38.8584 99.3877C39.8937 98.6348 39.9883 98.3526 39.9883 96.8467V47.1533C39.9883 45.6474 39.8937 45.3643 38.8584 44.6113L35.9414 42.4473C35.2826 41.9767 35 41.694 35 41.0352C35.0001 40.3764 35.4707 40 36.5059 40H53.4473ZM145.312 40C146.169 40 146.456 40.2792 146.885 41.1855L176.27 102.536C176.77 103.512 176.127 104 175.197 104H167.619C166.69 104 166.475 103.651 166.046 102.814L136.589 41.4639C136.16 40.5577 136.733 40 137.662 40H145.312ZM160.867 40C161.725 40 162.011 40.2792 162.44 41.1855L191.825 102.536C192.326 103.512 191.682 104 190.753 104H183.175C182.245 104 182.031 103.651 181.602 102.814L152.145 41.4639C151.716 40.5577 152.288 40 153.218 40H160.867ZM90.9648 97.9766H100.847C115.058 97.9766 125.694 90.0704 125.694 72C125.694 53.9295 115.058 46.0234 100.847 46.0234H90.9648V97.9766Z" fill="currentColor"/>
+</svg></a><a class="lda" href="https://www.learningdesignalliance.org">Learning Design Alliance</a><a href="https://reports.learningdesignalliance.org">Research reports</a><a href="https://sim.learningdesignalliance.org">Simulator</a><a href="../../" aria-current="true">Wiki</a><a href="https://lazuli.design">Lazuli</a></nav></footer></body>
 </html>

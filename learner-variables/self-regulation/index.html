@@ -45,13 +45,15 @@
     
       <link rel="stylesheet" href="../../branding/lda-theme.css">
     
+      <link rel="stylesheet" href="../../branding/lda-bar.css">
+    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
     
     
-  </head>
+  <script src="../../branding/lda-bar.js" data-palette="../../"></script></head>
   
   
     
@@ -84,43 +86,26 @@
 
   
 
-<header class="md-header md-header--shadow" data-md-component="header">
-  <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../.." title="Learning Design Wiki" class="md-header__button md-logo" aria-label="Learning Design Wiki" data-md-component="logo">
-      
-  <img src="../../branding/lda-monogram-lapis.svg" alt="logo">
-
-    </a>
-    <label class="md-header__button md-icon" for="__drawer">
-      
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
-    </label>
-    <div class="md-header__title" data-md-component="header-title">
-      <div class="md-header__ellipsis">
-        <div class="md-header__topic">
-          <span class="md-ellipsis">
-            Learning Design Wiki
-          </span>
-        </div>
-        <div class="md-header__topic" data-md-component="header-topic">
-          <span class="md-ellipsis">
-            
-              Self-Regulation
-            
-          </span>
-        </div>
-      </div>
-    </div>
-    
-      
-        <form class="md-header__option" data-md-component="palette">
+<header class="lda-bar is-wiki has-search" data-md-component="header"><label class="lda-menu" for="__drawer" aria-label="Menu" title="Menu"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6.5h18M3 12h18M3 17.5h18"/></svg></label><a class="mark" href="https://www.learningdesignalliance.org" aria-label="Learning Design Alliance"><svg aria-hidden="true" focusable="false" width="157" height="68" viewBox="35 40 157 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M156.697 100C157.088 100 157.444 100.228 157.606 100.584L160.353 106.584C160.655 107.246 160.171 108 159.442 108H139.303C138.912 108 138.556 107.772 138.394 107.416L135.648 101.416C135.345 100.754 135.829 100 136.558 100H156.697ZM53.4473 40C54.4823 40.0001 54.9531 40.3765 54.9531 41.0352C54.9531 41.694 54.6705 41.9767 54.0117 42.4473L51.0938 44.6113C50.0585 45.3643 49.9648 45.6474 49.9648 47.1533V97.7881H69.0703C73.8702 97.7881 75.2818 96.9407 77.1641 93.835L79.7998 89.5996C80.1365 89.0104 80.3981 88.6483 80.9883 88.5781V47.1533C80.9883 45.6474 80.8937 45.3643 79.8584 44.6113L76.9414 42.4473C76.2826 41.9767 76 41.694 76 41.0352C76.0001 40.3764 76.4706 40 77.5059 40H103.671C122.871 40.0002 136.235 53.0826 136.235 72C136.235 90.9174 122.871 104 103.671 104H36.5059C35.4708 104 35.0002 103.623 35 102.965C35 102.306 35.2826 102.023 35.9414 101.553L38.8584 99.3877C39.8937 98.6348 39.9883 98.3526 39.9883 96.8467V47.1533C39.9883 45.6474 39.8937 45.3643 38.8584 44.6113L35.9414 42.4473C35.2826 41.9767 35 41.694 35 41.0352C35.0001 40.3764 35.4707 40 36.5059 40H53.4473ZM145.312 40C146.169 40 146.456 40.2792 146.885 41.1855L176.27 102.536C176.77 103.512 176.127 104 175.197 104H167.619C166.69 104 166.475 103.651 166.046 102.814L136.589 41.4639C136.16 40.5577 136.733 40 137.662 40H145.312ZM160.867 40C161.725 40 162.011 40.2792 162.44 41.1855L191.825 102.536C192.326 103.512 191.682 104 190.753 104H183.175C182.245 104 182.031 103.651 181.602 102.814L152.145 41.4639C151.716 40.5577 152.288 40 153.218 40H160.867ZM90.9648 97.9766H100.847C115.058 97.9766 125.694 90.0704 125.694 72C125.694 53.9295 115.058 46.0234 100.847 46.0234H90.9648V97.9766Z" fill="currentColor"/>
+</svg></a><a class="name" href="../../">Learning Design Wiki</a><form class="lt-header-search" action="../../search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the wiki" ></form><nav class="sites" aria-label="Learning Design Alliance sites"><a href="https://reports.learningdesignalliance.org">Reports</a><a href="https://sim.learningdesignalliance.org">Simulator</a><a href="../../" aria-current="true">Wiki</a></nav><span class="tools"><a href="https://github.com/Learning-Design-Alliance/learning-wiki" aria-label="Learning Design Wiki on GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5C9.34,21.58 9.5,21.27 9.5,21C9.5,20.77 9.5,20.14 9.5,19.31C6.73,19.91 6.14,17.97 6.14,17.97C5.68,16.81 5.03,16.5 5.03,16.5C4.12,15.88 5.1,15.9 5.1,15.9C6.1,15.97 6.63,16.93 6.63,16.93C7.5,18.45 8.97,18 9.54,17.76C9.63,17.11 9.89,16.67 10.17,16.42C7.95,16.17 5.62,15.31 5.62,11.5C5.62,10.39 6,9.5 6.65,8.79C6.55,8.54 6.2,7.5 6.75,6.15C6.75,6.15 7.59,5.88 9.5,7.17C10.29,6.95 11.15,6.84 12,6.84C12.85,6.84 13.71,6.95 14.5,7.17C16.41,5.88 17.25,6.15 17.25,6.15C17.8,7.5 17.45,8.54 17.35,8.79C18,9.5 18.38,10.39 18.38,11.5C18.38,15.32 16.04,16.16 13.81,16.41C14.17,16.72 14.5,17.33 14.5,18.26C14.5,19.6 14.5,20.68 14.5,21C14.5,21.27 14.66,21.59 15.17,21.5C19.14,20.16 22,16.42 22,12A10,10 0 0,0 12,2Z"/></svg></a><button type="button" class="lda-theme" hidden><svg class="system" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M8.5 20h7M12 16.5V20"/></svg><svg class="sun" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><svg class="moon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></button></span></header><div hidden><form class="md-header__option" data-md-component="palette">
   
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
     
-      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 16H3V4h18m0-2H3c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h7v2H8v2h8v-2h-2v-2h7a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
       </label>
     
@@ -128,7 +113,7 @@
     
     
     
-    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_2">
     
       <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
@@ -139,26 +124,7 @@
       
     
     
-      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
-    
-    
-    
-    
-      <form class="lt-header-search" action="../../search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the wiki" ></form><div class="md-header__source">
-        <a href="https://github.com/Learning-Design-Alliance/learning-wiki" title="Go to repository" class="md-source" data-md-component="source">
-  <div class="md-source__icon md-icon">
-    
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
-  </div>
-  <div class="md-source__repository">
-    Learning-Design-Alliance/learning-wiki
-  </div>
-</a>
-      </div>
-    
-  </nav>
-  
-</header>
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script></div>
     
     <div class="md-container" data-md-component="container">
       
@@ -1130,7 +1096,7 @@
 <h1 id="self-regulation">Self-Regulation<a class="headerlink" href="#self-regulation" title="Permanent link">&para;</a></h1>
 <blockquote>
 <p><strong>Learner Variable</strong> · <a href="../">All learner variables</a><br />
-<strong>Evidence</strong> · 324 claims (227 show a difference, 58 mixed, 39 no difference) · 243 studies (98 causal, 53 associational, 45 review, 19 quant-synthesis, 13 theoretical, 12 qualitative, 3 design), <code>q1</code>–<code>q4</code> · 49 of 243 report an effect size · 312 claims rest on one study</p>
+<strong>Evidence</strong> · 329 claims (231 show a difference, 59 mixed, 39 no difference) · 248 studies (102 causal, 53 associational, 46 review, 19 quant-synthesis, 13 theoretical, 12 qualitative, 3 design), <code>q1</code>–<code>q4</code> · 50 of 248 report an effect size · 317 claims rest on one study</p>
 </blockquote>
 <h2 id="description">Description<a class="headerlink" href="#description" title="Permanent link">&para;</a></h2>
 <p>Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.</p>
@@ -1168,12 +1134,11 @@
 <li><a href="../../claims/adults-find-pronunciation-harder-than-children/">Adult learners generally find pronunciation more difficult than children and are unlikely to achieve native-like pronunciation, though experience and self-monitoring offset this somewhat</a> [~M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/argumentation-quality-associated-with-reasoning-self-regulation-co-occurrence/">Argumentation quality is associated with denser co-occurrence of scientific reasoning and self-regulation processes</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/ef-predicts-preschool-math-growth/">Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year</a> [+W] — learners who differ on it differ in outcomes</li>
-<li><a href="../../claims/co-regulation-stronger-presence-relationships-than-self-regulation/">Co-regulation shows stronger relationships with the three CoI presences than self-regulation in an online case-based course</a> [+M] — learners who differ on it differ in outcomes</li>
+<li><a href="../../claims/co-regulation-stronger-presence-relationships-than-self-regulation/">Co-regulation correlated more strongly than self-regulation with social and cognitive presence in an online case-based course; neither correlated significantly with teaching presence</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/reappraisal-and-suppression-reverse-linked-to-ef/">Emotion regulation is concurrently associated with executive performance in the reverse direction, with habitual suppression linked to diminished EF</a> [+W] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/ef-significant-effect-semantic-fluency-preschool/">Executive function performance significantly predicts semantic fluency in preschool children</a> [+W] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/memorization-strategies-peer-tutoring-variety-explicit-frequency/">For facilitation of memorization, strategy variety was highest in the peer tutoring group while frequency was highest in the explicit instruction group</a> [~M] — instruction changes it</li>
 <li><a href="../../claims/task-orientation-partially-mediates-ef-math/">Growth in task orientation partially mediates the association between executive function and mathematics achievement in preschoolers</a> [+W] — learners who differ on it differ in outcomes</li>
-<li>In a game-based problem-solving study, trait self-regulation scores related significantly only to knowledge map scores, with higher planning, self-monitoring, effort and self-efficacy going with better knowledge map performance [~M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/inhibitory-control-strongest-reappraisal-correlate/">Inhibitory control is the strongest concurrent correlate of cognitive reappraisal among EF components</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/kipp-prek-possible-executive-function-impact/">KIPP Pre-K combined with KIPP early elementary school may also have a positive impact on students' executive function</a> [+W] — instruction changes it</li>
 <li><a href="../../claims/metacognitive-alone-not-effective-regulation/">Metacognitive activity alone does not equate to effective regulation; unaccompanied metacognitive processes may be counterproductive</a> [~M] — learners who differ on it differ in outcomes</li>
@@ -1194,18 +1159,15 @@
 <li><a href="../../claims/self-assessment-improves-self-regulated-learning/">Self Assessment Improves Self Regulated Learning</a> [+W] — instruction changes it</li>
 <li><a href="../../claims/self-regulated-learning-predicts-achievement/">Self Regulated Learning Predicts Achievement</a> [+S] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/serial-mediation-affordance-efficacy-motivation-srl/">Self-efficacy and learning motivation serially mediate the link from AIGC affordance to self-regulated learning</a> [+W] — instruction changes it</li>
-<li>Self-regulated learning strategies account for up to 51% of the variance in academic performance, with metacognitive regulation strategies the strongest predictors [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/genai-metacognitive-laziness/">Some GenAI tools can inhibit productive struggle by reducing cognitive effort (metacognitive laziness)</a> [-W] — instruction changes it</li>
 <li><a href="../../claims/drawing-attention-variety-no-instruction-peer-tutoring/">Strategy variety for drawing attention was higher in the no-instruction and peer tutoring groups, while frequency was higher in the instruction groups</a> [~M] — instruction changes it</li>
 <li><a href="../../claims/ef-associated-with-reappraisal-and-lower-suppression-adolescents/">Stronger executive function is concurrently associated with greater cognitive reappraisal and less expressive suppression in adolescents</a> [+W] — learners who differ on it differ in outcomes</li>
-<li>Students in grades 2-12 whose teachers received STRP training used 19 of 35 framework metacognitive behaviors in reading [+M] — instruction changes it</li>
 <li><a href="../../claims/sel-skills-plus-academics-full-potential/">Students with belonging, purpose, collaboration, goal-setting, and perseverance skills alongside academic knowledge are more likely to reach their full potential</a> [+W] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/successful-readers-global-support-strategy-difference/">Successful readers out-use less successful readers on global and support strategies but not problem-solving strategies</a> [+M] — learners who differ on it differ in outcomes</li>
-<li><a href="../../claims/teacher-modeling-internalizes-reading-strategies/">Teacher modeling with worked examples helped EFL students internalize reading comprehension strategies</a> [+W] — instruction changes it</li>
-<li>The authors conclude that bilingual students can benefit from instruction in metacognitive strategy use [+W] — instruction changes it</li>
+<li><a href="../../claims/teacher-modeling-internalizes-reading-strategies/">In questionnaire comments, some EFL students valued the teacher's worked examples of reading strategies, which the author read as supporting their internalization of the strategies</a> [+W] — instruction changes it</li>
 <li><a href="../../claims/tefa-t-improves-metacognitive-skills/">Students taught with the TEFA-T model rated their own metacognitive skills higher than a conventionally taught class</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/web-based-srl-training-subscale-interactions-planning-metacognition-volition/">Web-based SRL training interventions produced statistically significant group by time interactions on the SRL subscales planning, self-motivation, volition, elaboration and metacognition, but not on goal-setting or reflection</a> [~M] — instruction changes it</li>
-<li><a href="../../claims/peer-feedback-groups-add-self-motivation-volition-reflection-gains-to-web-based-srl-training/">With peer feedback groups added to web-based SRL training (Group TDP), students showed statistically significant gains in self-motivation, volition and reflection, beyond the planning and metacognition gains also seen in Group TD; goal-setting and elaboration gains stayed non-significant</a> [~W] — instruction changes it</li>
+<li><a href="../../claims/peer-feedback-groups-add-self-motivation-volition-reflection-gains-to-web-based-srl-training/">In Group TDP (web-based SRL training, diary and peer feedback groups), students reported statistically significant gains in self-motivation, volition and reflection, beyond the planning and metacognition gains also seen in Group TD; self-reported goal-setting and elaboration gains stayed non-significant</a> [~W] — instruction changes it</li>
 <li><a href="../../claims/mindfulness-positive-effects-educator-wellbeing/">Mindfulness and stress management skills may produce positive effects on educator sleep, self-regulation, self-compassion, and job satisfaction</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/mindfulness-positive-school-climate-outcomes/">Mindfulness practices are linked to positive school climate outcomes including compassion, well-being, and self-regulation</a> [+W] — instruction changes it</li>
 <li><a href="../../claims/metacognition-efficiency-effectiveness-outcomes-claim/">The paper reports that metacognition—students thinking about how they understand their own learning—supports more efficient and effective learning and improved outcomes</a> [+M] — learners who differ on it differ in outcomes</li>
@@ -1215,14 +1177,12 @@
 <li><a href="../../claims/chatgpt-metacognitive-laziness-fan-2025/">As cited second-hand in an AI-literacy framework paper: ChatGPT use improved short-term essay scores but triggered metacognitive laziness with no significant knowledge-transfer gains</a> [~M] — instruction changes it</li>
 <li><a href="../../claims/ai-feedback-support-or-dependence-self-regulation/">AI feedback supports or undermines self-regulated practice depending on whether it supports or substitutes for internal monitoring</a> [~W] — instruction changes it</li>
 <li><a href="../../claims/genai-collapses-srl-cycle-transitions/">GenAI use collapses SRL cycle transitions, with metacognitive activity restructuring around the tool</a> [+M] — instruction changes it</li>
-<li>genAI-supported work can improve while the constructive processing underlying durable expertise erodes (the performance–metacognition dilemma) [~W] — instruction changes it</li>
 <li><a href="../../claims/srl-moderates-cognitive-load-critical-thinking/">Self-regulated learning moderates the cognitive load–critical thinking relationship, buffering the negative effect of load</a> [+M] — an instructional effect differs with it</li>
 <li><a href="../../claims/srl-moderates-indirect-ai-effect/">Self-regulated learning moderates the indirect effect of AI use on critical thinking through cognitive load</a> [+M] — an instructional effect differs with it</li>
 <li><a href="../../claims/ai-srl-impact-metacognitive-cognitive-motivation-underexplored/">AI's direct impact on SRL concentrates on metacognitive and cognitive aspects while motivation remains underexplored</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/chatgpt-autonomy-self-directed-learning/">Students report heightened autonomy in English learning through self-directed regulation, personalized feedback, and active evaluation of ChatGPT suggestions</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/effort-performance-drivers-offloading/">Both performance-oriented goals and effort minimization motivate offloading, and effort's effect disappears when performance monitoring is considered simultaneously</a> [~M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/genai-overreliance-harms-self-regulated-learning/">Evidence suggests over-reliance on generative AI may negatively affect students' self-regulated learning behaviors, potentially harming retention and transfer to novel contexts</a> [+M] — instruction changes it</li>
-<li>GenAI and metacognitive self-reports did not robustly predict behavioral regulation or final task performance [-M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/subjective-expectations-drive-offloading/">Metacognitive evaluations of effort and performance, rather than objective performance, drive spontaneous offloading</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/srl-uneven-only-execution-monitoring-predicts-gains/">Students' SRL profile under automated scoring was uneven, and only Execution-and-Monitoring was significantly associated with score gains</a> [~M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/chatgpt-teaching-self-efficacy-cognitive-strategies/">Teaching a ChatGPT agent improves students' self-regulated learning, specifically self-efficacy and use of cognitive strategies</a> [+M] — instruction changes it</li>
@@ -1232,7 +1192,6 @@
 <li><a href="../../claims/srl-strategies-associated-lower-digital-distraction/">In association-rule mining of survey data from 530 college students in online courses, goal setting, environment structuring and time management were the strategies most often associated with lower digital distraction</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/sem-variance-explained-outcomes/">The structural model explains about half the variance in critical thinking and technical problem-solving and about a third in metacognitive self-regulation</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/llm-math-interactions-request-dominated-grade9/">Grade-9 students' LLM-supported mathematical interactions are strongly request-dominated, with little explicit planning, monitoring, or evaluation</a> [+W] — instruction changes it</li>
-<li>Novice programmers' GenAI use produces a widening gap in outcomes by metacognitive skill (attributed to Prather et al.) [+W] — an instructional effect differs with it</li>
 <li><a href="../../claims/within-session-hs-shifts-toward-closure-srl-increases/">Within a single LLM session, students' help-seeking shifts toward answer- and verification-seeking while explicit self-regulation modestly increases</a> [~W] — instruction changes it</li>
 <li><a href="../../claims/challenge-emotions-mediation-genai-literacy-srlb/">Challenge emotions mediate the association between GenAI literacy and GenAI-assisted self-regulated learning behaviors, with a relatively small indirect effect</a> [~M] — instruction changes it</li>
 <li><a href="../../claims/genai-metacognitive-laziness-and-autonomy/">Frequent generative AI use for essay writing can foster metacognitive laziness, reducing intrinsic motivation and learning autonomy</a> [+M] — instruction changes it</li>
@@ -1262,10 +1221,6 @@
 <li><a href="../../claims/metacognition-gates-genai-use-quality/">Metacognitive awareness shapes whether learners use ChatGPT reflectively or copy shallowly, and metacognitive support sustains self-regulated learning</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/socratic-prompts-reflection-directive-overload-qualitative/">Qualitatively, Socratic prompts supported reflective monitoring while directive feedback was associated with overload and resistance</a> [~M] — instruction changes it</li>
 <li><a href="../../claims/socratic-feedback-comprehension-monitoring-task-orientation/">Socratic feedback is associated with higher task orientation and comprehension monitoring than directive feedback; on feedback regulation it has no main effect, but its effect depends on agent type</a> [~M] — instruction changes it</li>
-<li>Metacognitive planning measured by the Cognitive Assessment System correlates with standardized achievement at values ranging from .12 to .50 across ages 5 to 17 [+W] — learners who differ on it differ in outcomes</li>
-<li>Metacognitive strategic planning measured by think-aloud protocol showed a .94 correlation with science program placement in one study of 34 eleventh-graders [+W] — learners who differ on it differ in outcomes</li>
-<li>Metacognitive strategy correlations with achievement vary widely across studies, from negative values near -.28 to values such as .66 and .94 [~W] — learners who differ on it differ in outcomes</li>
-<li>Some strategy-achievement correlations are near zero or negative even within the same instrument family, including 3rd-graders' strategy use (-.05) and elaboration (.00) [-W] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/student-involvement-stronger-effects/">Higher levels of student involvement in self-monitoring lead to stronger intervention effects (preliminary evidence)</a> [+M] — an instructional effect differs with it</li>
 <li><a href="../../claims/genai-collaboration-supports-metacognition-feasibility/">Human–GenAI collaborative interactions show promise for supporting metacognition and sociometacognition, based on an exploratory expert case study</a> [+W] — instruction changes it</li>
 <li><a href="../../claims/learning-diary-alone-no-self-regulation-gain/">Keeping a structured learning diary without further intervention did not improve university students' self-regulation</a> [-M] — instruction changes it</li>
@@ -1381,15 +1336,11 @@
 <li><a href="../../claims/sdl-nurtures-autonomy-curiosity-self-regulation/">SDL is associated with nurturing autonomy, curiosity, and self-regulation qualities in medical students</a> [+W] — instruction changes it</li>
 <li><a href="../../claims/automated-feedback-efficiency-limitation/">Automated scoring and feedback technologies help trainees save time and self-monitor progress, but VR assessment may measure efficiency rather than safe practices</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/learning-plans-effects-limited-goal-setting/">Learning plans helped students as a framework and focus for learning, but effects were limited to setting a wide range of learning objectives and increased focus</a> [~M] — instruction changes it</li>
-<li><a href="../../claims/mentor-guided-srl-positive-resident-practice/">Mentor-guided SRL approaches positively affected residents' practice, including progressive independence in goal setting and improved practice habits</a> [+M] — instruction changes it</li>
-<li>Homework solutions showed experimental students using multiple strategies correctly while control students made additive errors [+W] — instruction changes it</li>
-<li>Strategy teaching increased students' use of problem-solving strategies and reduced error types in ratio problems [+M] — instruction changes it</li>
-<li>College students given web-based metacognitive skills training rated their self-plan, self-monitor and total metacognitive scores higher at posttest than pretest, but gained more than a control group only on self-plan [+M] — instruction changes it</li>
+<li><a href="../../claims/mentor-guided-srl-positive-resident-practice/">Residents in mentor-guided SRL approaches became progressively more independent in goal setting and improved in the tasks they practised, in two studies (review-reported)</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/simulation-game-increases-deep-learning-strategy/">Playing a web-based simulation game produces significantly higher deep-learning strategy use than no-game conventional teaching, controlling for pre-game strategy use</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/self-monitoring-strategies-improve-self-monitoring-levels/">Fifth-graders taught Social Studies with self-monitoring strategies differed significantly from a formal-curriculum group on a self-monitoring post-test, which the authors read as scores closer to the scale's ideal value</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/qualitative-views-self-monitoring-strategies/">Teachers and students reported that self-monitoring strategies supported academic self-monitoring but produced little behavioral change and were not used for self-regulation</a> [~W] — instruction changes it</li>
 <li><a href="../../claims/strategy-timing-no-significant-difference/">Timing of self-monitoring strategies (during class vs. at the end of class) made no significant difference to self-monitoring or achievement outcomes</a> [-M] — instruction changes it</li>
-<li>Students reported coaching improved six executive functioning skills, including self-talk, emotion regulation, problem solving, planning, life balance, and task initiation [+M] — instruction changes it</li>
 <li><a href="../../claims/cognitive-training-autonomous-self-directed-learners/">Cognitive strategy training is associated with more self-directed, autonomous learners than memory strategy training, per the author's interpretation</a> [+W] — instruction changes it</li>
 <li><a href="../../claims/collaborative-self-assessment-raises-self-regulation-geometry/">Collaborative learning with self-assessment promotes higher self-regulated learning strategies than traditional teaching in high-school geometry</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/strategy-training-no-social-metacognitive-effect/">Neither training type significantly changes social strategy use, and the memory-trained group shows no significant metacognitive-strategy-use difference</a> [-M] — instruction changes it</li>
@@ -1402,23 +1353,17 @@
 <li><a href="../../claims/mbsr-improves-teacher-self-regulation-wellbeing/">In one small non-randomised waitlist-controlled study, MBSR reduced teachers' self-reported strain with large effects, with smaller and mixed effects on wellbeing and self-regulation competences</a> [+W] — instruction changes it</li>
 <li><a href="../../claims/i-control-null-goal-setting-and-reappraisal-effects/">I Control showed no significant effects on student-reported goal-setting abilities (ICGS) or on the ERQ-CA reappraisal and suppression scales</a> [-M] — instruction changes it</li>
 <li><a href="../../claims/mbsr-improves-self-regulation-competences/">In one small non-randomised waitlist-controlled study, MBSR improved teachers' self-reported self-efficacy and emotion regulation, with mixed effects across self-regulation competences</a> [+W] — instruction changes it</li>
-<li>SSS showed no detectable effects on metacognitive activity, self-efficacy, self-management of learning, support of classmates' learning, self-regulation of arousal, self-efficacy for self-regulated learning, inattention, or self-control [-M] — instruction changes it</li>
 <li><a href="../../claims/kits-no-effect-t2-self-regulation/">The KITS intervention shows no statistically significant effect on children's self-regulation immediately before kindergarten entry</a> [-M] — instruction changes it</li>
 <li><a href="../../claims/kits-direct-effect-kindergarten-self-regulation/">The KITS school readiness intervention produces a significant direct positive effect on children's self-regulation at the end of kindergarten (d = .29) in children with developmental disabilities and behavioral difficulties</a> [+W] — instruction changes it</li>
-<li><a href="../../claims/explicit-instruction-increases-reading-strategy-use/">Explicit instruction in reading strategies was essential to bring about increased use of reading strategies by experimental-group learners</a> [+M] — instruction changes it</li>
+<li><a href="../../claims/explicit-instruction-increases-reading-strategy-use/">Grade 11 ESL learners given explicit reading strategy instruction reported using some reading strategies more often than control-group learners</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/strategy-use-positively-affects-comprehension-grade11-esl/">Perceived reading strategy use positively affected reading comprehension among Grade 11 ESL learners</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/self-regulation-gains-from-self-evaluation-sections/">In one one-group study, students were reported to monitor problem-solving and correct irrelevant strategies by the end of a digital-literacy course that included self-evaluation sections; no pre-post result for self-regulation is reported</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/learning-journals-improve-self-regulated-learning/">Using learning journals produces statistically significant gains in pre-service teachers' self-regulated learning relative to traditional instruction</a> [+M] — instruction changes it</li>
-<li>Learning strategies instruction increases sixth graders' awareness of learning strategies [+M] — instruction changes it</li>
 <li><a href="../../claims/strategy-instruction-improves-metacognitive-skill-use/">Strategy instruction improves students' use of metacognitive skills, though knowledge of strategy-topic fit remains limited</a> [~M] — instruction changes it</li>
-<li>The Self-Access CAPT Group reported the highest frequency of self-monitoring of language learning but more difficulties and fewer strategies than the Collaborative Group [~M] — instruction changes it</li>
-<li>In the experimental group, 9% of pupils reached the 4th level in self-analysis, self-goal-setting and self-planning, 15% in self-organizing and 5% in self-assessing, while self-correction was the hardest skill to achieve [+M] — instruction changes it</li>
-<li>Learners' reciprocity patterns shifted from other-regulation toward self-regulation across the G-DA course [+M] — instruction changes it</li>
 <li><a href="../../claims/metacognitive-training-increases-writing-self-monitoring/">EFL students interviewed after metacognitive strategy training said they had become more self-reliant in monitoring their writing processes and progress</a> [+W] — instruction changes it</li>
 <li><a href="../../claims/after-school-intervention-improves-executive-function/">An after-school EF/VS intervention improves directly assessed executive function in kindergarten and first-grade children (intent-to-treat)</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/self-regulation-greater-growth-enhanced/">The STP-PreK Enhanced group shows greater growth in emotion regulation and executive functioning than the other groups</a> [+M] — instruction changes it</li>
 <li><a href="../../claims/metacognitive-instruction-increases-monitoring-assessment-not-planning/">Explicit metacognitive strategy instruction increases ESL learners' use of monitoring and assessment strategies but not planning strategies</a> [~M] — instruction changes it</li>
-<li>Explicit strategy instruction increased memory strategy use in EFL college learners, though not overall strategy use. [~M] — instruction changes it</li>
 <li><a href="../../claims/indirect-strategies-stronger-correlation-with-vocabulary-knowledge/">Indirect vocabulary learning strategies correlate more highly with both depth (r=0.78) and breadth (r=0.66) of vocabulary knowledge than direct strategies (r=0.58, r=0.51).</a> [+M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/no-relationship-strategies-recognition-and-control-vocabulary/">No significant relationships were found between vocabulary learning strategy use and recognition vocabulary, or between strategy use and vocabulary in the control group</a> [-M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/histo-embryo-instagram-supports-self-regulated-learning/">Students integrate educational Instagram content into self-regulated learning strategies including rapid revision, self-assessment, and consolidation</a> [+M] — measured as an outcome of the instruction studied</li>
@@ -1478,7 +1423,7 @@
 <li><a href="../../claims/extended-checklist-presence-increased-self-monitoring/">The presence of the extended checklist increased self-monitoring regardless of whether it was tailored (post hoc)</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/motor-intervention-accelerates-executive-function-growth/">The same motor skills intervention accelerated the development of executive function in young children</a> [+W] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/f3-self-regulation-only-group-failure/">In a failing PBCL group, the member facing the most challenges relied on self-regulation instead of co- and socially-shared regulation</a> [~W] — learners who differ on it differ in outcomes</li>
-<li><a href="../../claims/metacognitive-questioning-metacognition-gains/">Metacognitive questioning raises eighth-graders' post-intervention metacognition scores relative to regular classroom activities</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/metacognitive-questioning-metacognition-gains/">Eighth-graders in classes using metacognitive questioning reported higher post-intervention metacognition than those in regular classes</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/no-interaction-self-monitoring-task-complexity-performance/">Think-aloud self-monitoring did not interact with task complexity in its effect on problem-solving performance</a> [-W] — an instructional effect differs with it</li>
 <li><a href="../../claims/self-monitoring-during-illustration-inspection/">Self-monitoring during illustration inspection was higher for prompted comparison, with no condition differences during reading or drawing</a> [~M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/self-monitoring-events-during-drawing-majority/">The majority of self-monitoring events occurred during drawing construction in the draw condition</a> [+M] — measured as an outcome of the instruction studied</li>
@@ -1495,12 +1440,17 @@
 <li><a href="../../claims/cpssm-high-mai-higher-self-perceived-creativity/">Students with high baseline metacognitive awareness reported higher self-perceived creativity than moderately aware peers, with no statistically significant between-group differences in problem-solving, strategy use, group metacognition, or knowledge</a> [~M] — learners who differ on it differ in outcomes</li>
 <li><a href="../../claims/chatbot-instruction-raises-efl-self-regulation/">ChatBot-assisted instruction raised EFL students' self-regulation, with scores increasing from 14.51 to 19.65</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/pedagogical-agent-metacognitive-support-raises-self-regulation/">Students given metacognitive support by a pedagogical agent in a flipped classroom reported significantly higher self-regulation than students without it</a> [+M] — measured as an outcome of the instruction studied</li>
-<li><a href="../../claims/digital-games-improve-executive-functions-preschool/">A 16-session Lumosity and Tetris game program produced higher post-test executive function scores than control in Saudi preschool children aged 5-6</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/metacognitive-talk-effects-maintained-six-months/">Both parental metacognitive talk gains and child metacognition gains are maintained at six-month follow-up</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/parental-talk-improves-toddler-metacognition/">Enhancing parental metacognitive talk improves toddlers' early metacognition measured via eye-tracking</a> [+M] — measured as an outcome of the instruction studied</li>
-<li><a href="../../claims/combined-training-improves-executive-functions/">Joint phonological-awareness and executive-function training improves the executive functions themselves, with persistent one-year effects</a> [+M] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/mlp-srl-strategy-transfer-science/">Students reported transferring goal setting and error analysis strategies from the MLP-SRL math program to other school subjects and daily life</a> [+W] — measured as an outcome of the instruction studied</li>
 <li><a href="../../claims/successful-collocation-learners-use-metacognitive-strategies/">Successful learners of lexical collocations employed varied cognitive and metacognitive strategies, with notable emphasis on metacognitive strategies</a> [+M] — learners who differ on it differ in outcomes</li>
+<li><a href="../../claims/ai-self-study-rooms-raise-self-regulation/">AI self-study rooms raised primary-school students' self-reported self-regulation relative to traditional self-study rooms over 10 weeks</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/flipped-classroom-self-regulated-learning-scaffolds/">Flipped classroom environments support self-regulated learning when explicit guidance in planning, monitoring, and evaluation is provided</a> [~W] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/sga-ls-goal-setting-time-management-communication/">In non-randomised school volleyball classes, self-reported goal setting and time management rose with SGA plus explicit life skills teaching and ended higher than with direct instruction or control, while communication was only maintained</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/self-regulatory-reading-class-higher-goal-setting-reflection-scores-yunnan/">A freshman class taught a self-regulatory reading method scored higher on goal-setting and on reflecting and adjusting than a comparison class</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/breathing-self-talk-athletes-self-rated-concentration-confidence-goal-setting/">Elite athletes trained in combined breathing control and self-talk rated their concentration, confidence and goal setting higher than control athletes one week before competition</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/attention-training-cognitive-restructuring-gains-by-week-four-athletes/">In college student-athletes, attention training and cognitive restructuring showed gains by week four, while goal setting and emotional regulation took until week six</a> [+M] — measured as an outcome of the instruction studied</li>
+<li><a href="../../claims/team-based-learning-large-class-higher-self-reported-self-monitoring-than-lecture/">Students taught a large general education course with team-based learning reported slightly higher self-monitoring than a lecture-taught cohort, after adjusting for pre-test scores</a> [+M] — measured as an outcome of the instruction studied</li>
 </ul>
 <h2 id="the-evidence-by-question">The evidence by question<a class="headerlink" href="#the-evidence-by-question" title="Permanent link">&para;</a></h2>
 <ul>
@@ -1615,7 +1565,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      <span class="lda-footer-links"><a href="https://www.learningdesignalliance.org">Learning Design Alliance</a> · <a href="https://reports.learningdesignalliance.org">Research reports</a> · <a href="https://wiki.learningdesignalliance.org">Wiki</a> · <a href="https://lazuli.design">Lazuli</a></span> &copy; Learning Design Alliance — content licensed CC BY-SA 4.0 where copyright applies; pages are written largely by AI (<a href="https://wiki.learningdesignalliance.org/checks/#who-wrote-this-and-the-license">who wrote this, and the license</a>)
+      &copy; Learning Design Alliance — content licensed CC BY-SA 4.0 where copyright applies; pages are written largely by AI (<a href="https://wiki.learningdesignalliance.org/checks/#who-wrote-this-and-the-license">who wrote this, and the license</a>)
     </div>
   
   
@@ -1640,5 +1590,7 @@
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
-  </body>
+  <footer class="lda-foot is-wiki"><nav aria-label="Learning Design Alliance"><a class="mark" href="https://www.learningdesignalliance.org" aria-label="Learning Design Alliance"><svg aria-hidden="true" focusable="false" width="157" height="68" viewBox="35 40 157 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M156.697 100C157.088 100 157.444 100.228 157.606 100.584L160.353 106.584C160.655 107.246 160.171 108 159.442 108H139.303C138.912 108 138.556 107.772 138.394 107.416L135.648 101.416C135.345 100.754 135.829 100 136.558 100H156.697ZM53.4473 40C54.4823 40.0001 54.9531 40.3765 54.9531 41.0352C54.9531 41.694 54.6705 41.9767 54.0117 42.4473L51.0938 44.6113C50.0585 45.3643 49.9648 45.6474 49.9648 47.1533V97.7881H69.0703C73.8702 97.7881 75.2818 96.9407 77.1641 93.835L79.7998 89.5996C80.1365 89.0104 80.3981 88.6483 80.9883 88.5781V47.1533C80.9883 45.6474 80.8937 45.3643 79.8584 44.6113L76.9414 42.4473C76.2826 41.9767 76 41.694 76 41.0352C76.0001 40.3764 76.4706 40 77.5059 40H103.671C122.871 40.0002 136.235 53.0826 136.235 72C136.235 90.9174 122.871 104 103.671 104H36.5059C35.4708 104 35.0002 103.623 35 102.965C35 102.306 35.2826 102.023 35.9414 101.553L38.8584 99.3877C39.8937 98.6348 39.9883 98.3526 39.9883 96.8467V47.1533C39.9883 45.6474 39.8937 45.3643 38.8584 44.6113L35.9414 42.4473C35.2826 41.9767 35 41.694 35 41.0352C35.0001 40.3764 35.4707 40 36.5059 40H53.4473ZM145.312 40C146.169 40 146.456 40.2792 146.885 41.1855L176.27 102.536C176.77 103.512 176.127 104 175.197 104H167.619C166.69 104 166.475 103.651 166.046 102.814L136.589 41.4639C136.16 40.5577 136.733 40 137.662 40H145.312ZM160.867 40C161.725 40 162.011 40.2792 162.44 41.1855L191.825 102.536C192.326 103.512 191.682 104 190.753 104H183.175C182.245 104 182.031 103.651 181.602 102.814L152.145 41.4639C151.716 40.5577 152.288 40 153.218 40H160.867ZM90.9648 97.9766H100.847C115.058 97.9766 125.694 90.0704 125.694 72C125.694 53.9295 115.058 46.0234 100.847 46.0234H90.9648V97.9766Z" fill="currentColor"/>
+</svg></a><a class="lda" href="https://www.learningdesignalliance.org">Learning Design Alliance</a><a href="https://reports.learningdesignalliance.org">Research reports</a><a href="https://sim.learningdesignalliance.org">Simulator</a><a href="../../" aria-current="true">Wiki</a><a href="https://lazuli.design">Lazuli</a></nav></footer></body>
 </html>
