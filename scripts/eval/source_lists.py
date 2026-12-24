@@ -307,18 +307,34 @@ def classify(entries: list) -> list:
     return entries
 
 
+SERIES = re.compile(r"^(?:(?:final |technical |evaluation |full |research )?report|final|working paper|"
+                    r"(?:ncee|nces|rel|ncser|wwc|edworkingpaper|ncsall|working paper|report|no|number|volume|series|publication)?"
+                    r"(?: ?no)?(?: ?[0-9]+[a-z]?)+)$")
+
+
+def same_report(title: str, eric: str) -> bool:
+    """ERIC's title is ours, or ours followed only by the series and number ERIC adds ("... Final Report. NCEE
+    2016-4004"). A snapshot, an appendix, a brief or a quick review of the same report is another document."""
+    ours = norm_title(title)
+    if norm_title(eric) == ours:
+        return True
+    parts = [p for p in re.split(r"\. |\.$", eric) if p.strip()]
+    return any(norm_title(". ".join(parts[:i])) == ours and all(SERIES.match(norm_title(p)) for p in parts[i:])
+               for i in range(1, len(parts)))
+
+
 def eric_twin(e: dict) -> "dict | None":
     """The same work in ERIC, with full text ERIC hosts, found by its title through
     ERIC's own API. Many WestEd, Learning Policy Institute and Education Trust reports
     are deposited there, and ERIC is the sanctioned route to them where the publisher's
-    robots.txt refuses crawlers. Accepted only on an exact normalised-title match."""
+    robots.txt refuses crawlers. Accepted only on a title match (`same_report`)."""
     from eval import discover_articles as da
     title = e["title"]
     words = [w for w in re.findall(r"[A-Za-z]{4,}", title)][:12]
     if len(words) < 3:
         return None
     for hit in da.search_eric('title:(' + " ".join(words) + ')', 5):
-        if norm_title(hit["title"]) == norm_title(title):
+        if same_report(title, hit["title"]):
             return {**hit, "topic_hint": f"{e['list']}: {e['group']} (via ERIC)", "list_key": e["key"]}
     return None
 

@@ -10,7 +10,6 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-23
 sources:
   - id: maynard-2015
     resource: "https://eric.ed.gov/?id=ED562325"
@@ -34,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r2` · `q3` · `i0` negligible
-> **Currency** · newest study 2018 · checked against its sources 2026-11-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 

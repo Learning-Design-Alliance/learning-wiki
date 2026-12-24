@@ -216,9 +216,11 @@ def build() -> str:
          f"{n(dois_removed)} DOIs removed as the wrong paper, {n(dois_flagged)} flagged for a person; "
          f"{n(len(authorities))} book citations verified by a person.")
     step("4. A verifiable source for every claim",
-         "A claim whose evidence has no DOI after a Crossref and DataCite search is removed, unless it rests on a report "
-         "from a named evaluation organisation (What Works Clearinghouse, MDRC, RAND and others) or a principle, pattern "
-         "or ten or more designs depend on it, in which case it says so in an *Evidence quality* line.",
+         "A claim whose evidence has no DOI after a Crossref and DataCite search is removed, unless its report's own "
+         "text shows sound research or a principle, pattern or ten or more designs depend on it, in which case it says so in "
+         "an *Evidence quality* line. Two models check each such report against a fixed list for its kind of study (who was "
+         "compared, how groups were formed, how many were analysed), and every yes must quote the report. Who published it "
+         "is hidden from them and counts for nothing.",
          "Whether the DOI'd source is any good.",
          f"{n(cs['with_doi'])} of {n(cs['claims'])} claims ({pct(cs['with_doi'], cs['claims'])}) cite a DOI; "
          f"{n(groups.get(REMOVAL_GROUPS[0][0], 0))} claims removed for having none.")

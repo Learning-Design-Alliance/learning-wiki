@@ -452,6 +452,13 @@ def run(args) -> None:
         _run_chained_step([sys.executable, "-u", "scripts/remove_research_practice.py", "--apply"],
                           SCRAPE_CONSOLE_LOG_PATH)
 
+        # A new claim with no DOI stands on how its report's study was done, not on who published it
+        # (maintainer, 2026-12-24). The batch's reports are judged here; `--failing --new` lists the
+        # claims resting only on reports that failed, for remove_pages.py.
+        print(f"\n=== judging the reports behind new claims with no DOI ===", flush=True)
+        _run_chained_step([sys.executable, "-u", "scripts/report_quality.py", "--new", "--budget", "5"],
+                          SCRAPE_CONSOLE_LOG_PATH)
+
         # After verify, deliberately: these are Related Claims links, not citation edits,
         # and verify_citation_edits.py is right to refuse them. Without this step every
         # batch's claims land as orphans (1,226 of 2,248 claim pages had no link in or

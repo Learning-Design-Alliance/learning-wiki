@@ -354,28 +354,33 @@ def check_claims_missing_evidence(pages: dict[str, Path]) -> list[dict]:
                     "type": "claim_no_doi",
                     "detail": "Evidence section has no DOI or URL",
                 })
-            elif not re.search(r"10\.\d{4,9}/", evidence_section) and not EVAL_ORG.search(evidence_section):
-                # A URL alone (an ERIC record, PubMed, Google Scholar) is not a DOI, and CLAUDE.md's
-                # claim rule asks for one or an evaluation report. Reported as a warning, not counted
-                # (maintainer, 2026-11-22): 7,402 claims were in this state when it was added.
+            elif not re.search(r"10\.\d{4,9}/", evidence_section) and report_state(path.stem) != "pass":
+                # A URL alone (an ERIC record, PubMed, Google Scholar) is not a DOI, and CLAUDE.md's claim
+                # rule asks for one or for a report that shows sound research (scripts/report_quality.py).
+                # Reported as a warning, not counted (maintainer, 2026-11-22).
                 issues.append({
                     "file": str(path.relative_to(WIKI_ROOT)),
                     "type": "claim_url_only",
-                    "detail": "Evidence cites a URL but no DOI and no evaluation report",
+                    "detail": "Evidence cites a URL but no DOI, and its report " + (
+                        "failed the quality check" if report_state(path.stem) == "fail" else "has not been judged"),
                     "warning": True,
                 })
     return issues
 
 
-# The evaluation organisations whose reports keep a claim with no DOI (CLAUDE.md, 2026-10-15).
-EVAL_ORG = re.compile(
-    r"ies\.ed\.gov|whatworks\.ed\.gov|What Works Clearinghouse|Institute of Education Sciences|"
-    r"Regional Educational Laboratory|\bREL\b|mathematica|\bMDRC\b|mdrc\.org|American Institutes for Research|"
-    r"\bAIR\b|air\.org|\bRAND\b|rand\.org|Abt Associates|abtassociates|\bSRI\b|sri\.com|WestEd|wested\.org|"
-    r"Westat|Child Trends|childtrends|consortium\.uchicago|consortium-chicago|ccsr\.uchicago|"
-    r"toandthrough\.uchicago|Consortium on School Research|\bNWEA\b|nwea\.org|Learning Policy Institute|"
-    r"learningpolicyinstitute|Urban Institute|urban\.org|\bCRESST\b|cresst|\bCREDO\b|credo\.stanford|"
-    r"Education Endowment Foundation|educationendowmentfoundation|\bEEF\b", re.I)
+
+
+_REPORTS = None
+
+
+def report_state(slug):
+    """'pass', 'fail' or None for the reports behind a claim with no DOI (scripts/report_quality.py)."""
+    global _REPORTS
+    if _REPORTS is None:
+        import report_quality as rq
+        have = rq.load()
+        _REPORTS = {s: rq.standing_of(ids, have) for s, ids in rq.no_doi_claims().items()} if have else {}
+    return _REPORTS.get(slug)
 
 
 def check_principles_missing_claims(pages: dict[str, Path]) -> list[dict]:
