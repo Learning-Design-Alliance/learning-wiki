@@ -54,3 +54,6 @@ Doroudi, Aleven & Brunskill (2019), Where's the reward? doi:10.1007/s40593-019-0
 
 ### 2026-12-24 · claim · process:article-ingest
 Cited the kindergarten length-measurement order trial and narrowed the 'no claim tests' sentences to what it covers. Sarama et al. (2021), Testing a theoretical assumption of a learning-trajectories approach, doi:10.1177/23328584211026657
+
+### 2026-12-24 · claim · process:article-ingest
+Cited three studies of teaching each trajectory level against skipping to the target, kept apart from the order question, and the 1966 prerequisites-first experiment. Clements et al. (2021), Comparing the efficacy of early arithmetic instruction based on a learning trajectory and teaching-to-a-target, doi:10.1037/edu0000633; doi:10.3102/0002831219842788; doi:10.1007/s11858-019-01122-z

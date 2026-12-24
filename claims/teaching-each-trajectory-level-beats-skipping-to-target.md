@@ -1,14 +1,14 @@
 ---
 type: claim
-title: "In one randomized trial, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start"
-description: "In one randomized trial, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start"
+title: "In two randomized trials, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start"
+description: "In two randomized trials, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start"
 id: teaching-each-trajectory-level-beats-skipping-to-target
 status: review
 generated:
   by: "process:article-ingest"
   at: 2026-12-24
 evidence_strength: moderate
-newest_evidence: 2020
+newest_evidence: 2021
 sources:
   - id: clements-2019
     resource: "https://doi.org/10.3102/0002831219842788"
@@ -28,24 +28,39 @@ sources:
     n: "25 kindergartners in 2 classes"
     kind: causal
     rigour: 1
+  - id: clements-2021
+    resource: "https://doi.org/10.1037/edu0000633"
+    title: "Clements, D. H., Sarama, J., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Joswick, C., Cong, M., & Joseph, E. (2021). Comparing the efficacy of early arithmetic instruction based on a learning trajectory and teaching-to-a-target. Journal of Educational Psychology, 113(7), 1323–1337. https://doi.org/10.1037/edu0000633"
+    author: "Clements, D. H., Sarama, J., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Joswick, C., Cong, M., & Joseph, E."
+    q: 3
+    i: 3
+    n: "291 kindergartners"
+    kind: causal
+    rigour: 2
 ---
 
-# In one randomized trial, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start
+# In two randomized trials, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 3 studies · 3 causal `r1`–`r2` · `q2`–`q3` · `i2`–`i3`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
-A learning trajectory here is a goal, an ordered set of levels of thinking, and activities matched to each level. Both studies ask whether the levels between a child and a target can be skipped. That is a different question from whether one order of the same levels beats another, which [a separate trial of trajectory order against its reverse](trajectory-order-beats-reverse-order-length-kindergarten.md) tested.
+A learning trajectory here is a goal, an ordered set of levels of thinking, and activities matched to each level. All three studies ask whether the levels between a child and a target can be skipped. That is a different question from whether one order of the same levels beats another, which [a separate trial of trajectory order against its reverse](trajectory-order-beats-reverse-order-length-kindergarten.md) tested.
 
 ## Subclaims
 `q3 i2` Preschoolers given shape puzzles one level above their own, level by level, scored higher on a shape-composition test than those given only target-level puzzles (g = 0.55). [→ Clements 2019](#clements-2019)
 
 `q3 i?` That advantage was mainly on puzzles like those taught. On the two items that needed mental imagery without blocks there was no reliable difference, and the skip group gained slightly more on one of them. [→ Clements 2019](#clements-2019)
 
+`q3 i3` Kindergartners taught arithmetic one-to-one, one level at a time, scored higher at posttest than those given only problems three levels above their starting level (d = 1.20 as printed; adjusted difference 0.53 on the z-scored test, 95% credible interval 0.37 to 0.68). [→ Clements 2021](#clements-2021)
+
+`q3 i?` Among kindergartners who started at the most basic arithmetic level, more of the level-by-level group solved a change-unknown problem, the type the skip group had practised (49.5% against 26.3%). [→ Clements 2021](#clements-2021)
+
+`q3 i?` The estimated arithmetic advantage was largest for children low in both arithmetic and counting (0.96, 95% credible interval 0.74 to 1.20). None was detected for children high in arithmetic and low in counting (0.05, interval −0.47 to 0.51). [→ Clements 2021](#clements-2021)
+
 `q2 i?` In two classes at a school for gifted children, 6 of 13 kindergartners taught level by level moved up at least one full level and none of 12 in the skip class did. The skip class also met its hardest problems first, and no significance test is reported. [→ Clements 2020](#clements-2020)
 
-`q3 i?` Instructors' field notes described more unproductive frustration in the skip group; this was not systematically coded. [→ Clements 2019](#clements-2019)
+`q3 i?` In both trials instructors' field notes described more unproductive frustration in the skip group; this was not systematically coded. [→ Clements 2019](#clements-2019) [→ Clements 2021](#clements-2021)
 
 ## Evidence
 
@@ -73,13 +88,27 @@ Both kindergarten classes of a university-affiliated programme for gifted childr
 
 At a posttest the week after teaching, 6 level-by-level children had moved up one or two levels and 7 had not changed. In the skip class 1 had moved up part of a level, 5 had not changed and 6 had dropped, 5 of them by part of a level. Mean proportion correct (standard deviation) rose from 0.18 (0.29) to 0.28 (0.36) and from 0.19 (0.31) to 0.25 (0.34) (Table 2 and manuscript page 19). Every child in both classes improved within at least one level. Posttest assessors did not know the children's group. The authors do not conclude that following each level is necessary. Numbers were read from the accepted manuscript, not the published version.
 
+### Clements 2021
+
+Clements, D. H., Sarama, J., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Joswick, C., Cong, M., & Joseph, E. (2021). Comparing the efficacy of early arithmetic instruction based on a learning trajectory and teaching-to-a-target. *Journal of Educational Psychology, 113*(7), 1323–1337. [doi:10.1037/edu0000633](https://doi.org/10.1037/edu0000633)
+
+`q3 · peer-reviewed randomized trial, no preregistration reported` · `i3 · large effect as printed, d = 1.20, with the standardiser not stated` · `n=291 kindergartners` · `causal · r2`
+
+Kindergartners from 16 classrooms in four schools of an urban district in a US Mountain West state were randomly assigned, child by child after the pretest, to level-by-level teaching (143) or the skip condition (148). Both had one-to-one sessions built on story problems, averaging 206 and 212 minutes. Level-by-level children started just above their own level, moved up as they succeeded, could pass the target, and were also taught counting where gaps held them back. **Skip children got problems three levels above their pretest level throughout, without scaffolds that drew on earlier levels**, but with encouragement, feedback, manipulatives and modelled solutions.
+
+The outcome was an arithmetic test after the intervention; the article does not say how long after, and there was no delayed test. Mean posttest scores were 0.368 and −0.299 on a z-scored Rasch scale. The adjusted treatment estimate was 0.53 (95% credible interval 0.37 to 0.68). The printed d of 1.20 is from the baseline model, and the article does not say how it was standardised; it is larger than either of those differences on the z-scored scale, so read it with care. Level-by-level children answered 46.18% of posttest items correctly and skip children 30.27%. The estimated advantage excluded zero in eight of nine combinations of starting arithmetic and counting (Tables 2 and 4, Figure 2, manuscript pages 23–28).
+
+Limits the authors state: volunteer schools; time taught varied by child; level-by-level children sat a midpoint test that used the posttest's items, which skip children did not, so they met some items once more; instructors were not at first trained for the higher levels; little demographic information; one-to-one teaching. The authors add that the result for children who started high may partly reflect a target that stayed fixed even after a child reached it. Whether testers knew the children's group is not stated. Numbers were read from the accepted manuscript, not the published version.
+
 ## Discussion
 
-**What the comparison is.** Level-by-level teaching took children from their own level through each level above it. The skip condition left out the levels in between. In the randomized trial the skip group stayed at the target level, so it says nothing about the order in which levels should be taught. In the 2020 study the skip class also moved from harder to easier problems, so order and skipping cannot be separated there.
+**What the comparison is.** Level-by-level teaching took children from their own level through each level above it. The skip condition left out the levels in between. In the two randomized trials the skip group stayed at the target level, so those trials say nothing about the order in which levels should be taught. In the 2020 study the skip class also moved from harder to easier problems, so order and skipping cannot be separated there.
 
-**What it cannot separate.** Level-by-level teaching also meant adjusting tasks to the child and giving [scaffolds](../elements/scaffolding.md) that the skip condition withheld on purpose, because they would have lowered the level of the task. The advantage may come from meeting the levels in between, from that adjustment, or from both.
+**What it cannot separate.** Level-by-level teaching also meant adjusting tasks to the child and giving [scaffolds](../elements/scaffolding.md) that the skip condition withheld on purpose, because they would have lowered the level of the task. In the 2021 trial it included counting instruction where a child needed it. The advantage may come from meeting the levels in between, from that adjustment, or from both.
 
-**What was not found or not tested.** Skipping did not stop learning: all children in the 2020 study improved within some level. There is no delayed test, no whole-class teaching and no topic outside early mathematics. None of this argues against passing over levels a child has already mastered, since level-by-level children also started above their own level.
+**Whether the studies share children.** None of the articles reports shared participants. The 2019 children were preschoolers in one school district, the 2020 children attended a programme for gifted children, and the 2021 children came from four other schools; the 2021 article calls the 2020 study its pilot. The 2019 and 2021 articles do not name their districts, so whether any child took part in both is not stated. The three are not independent in another sense: the same research team ran them under one grant, on trajectories the team developed.
+
+**What was not found or not tested.** Skipping did not stop learning: all children in the 2020 study improved within some level, and the authors of the 2021 trial say children benefited in both conditions. There is no delayed test, no whole-class teaching and no topic outside early mathematics. None of this argues against passing over levels a child has already mastered, since level-by-level children also started above their own level.
 
 ## Related Claims
 - [In one randomized trial, kindergartners taught length measurement in learning-trajectory order scored higher at posttest than those taught through the trajectory in reverse](trajectory-order-beats-reverse-order-length-kindergarten.md) — the order question, which this claim does not answer

@@ -16,6 +16,18 @@ sources:
     resource: "https://doi.org/10.1177/23328584211026657"
     title: "Sarama, J., Clements, D. H., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Shi, J., & Cong, M. (2021). Testing a theoretical assumption of a learning-trajectories approach in teaching length measurement to kindergartners. AERA Open, 7(1), 1–15. https://doi.org/10.1177/23328584211026657"
     author: "Sarama, J., Clements, D. H., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Shi, J., & Cong, M."
+  - id: clements-2019
+    resource: "https://doi.org/10.3102/0002831219842788"
+    title: "Clements, D. H., Sarama, J., Baroody, A. J., Joswick, C., & Wolfe, C. B. (2019). Evaluating the efficacy of a learning trajectory for early shape composition. American Educational Research Journal, 56(6), 2509–2530. https://doi.org/10.3102/0002831219842788"
+    author: "Clements, D. H., Sarama, J., Baroody, A. J., Joswick, C., & Wolfe, C. B."
+  - id: clements-2020
+    resource: "https://doi.org/10.1007/s11858-019-01122-z"
+    title: "Clements, D. H., Sarama, J., Baroody, A. J., & Joswick, C. (2020). Efficacy of a learning trajectory approach compared to a teach-to-target approach for addition and subtraction. ZDM, 52(4), 637–648. https://doi.org/10.1007/s11858-019-01122-z"
+    author: "Clements, D. H., Sarama, J., Baroody, A. J., & Joswick, C."
+  - id: clements-2021
+    resource: "https://doi.org/10.1037/edu0000633"
+    title: "Clements, D. H., Sarama, J., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Joswick, C., Cong, M., & Joseph, E. (2021). Comparing the efficacy of early arithmetic instruction based on a learning trajectory and teaching-to-a-target. Journal of Educational Psychology, 113(7), 1323–1337. https://doi.org/10.1037/edu0000633"
+    author: "Clements, D. H., Sarama, J., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Joswick, C., Cong, M., & Joseph, E."
 ---
 
 # Developmental progressions as an organizing framework for early math instruction and assessment
@@ -47,6 +59,7 @@ Developmental progressions are "sequences of skills and concepts that children a
 - [Targeted instruction in number and operations improves young children's early math achievement, with a moderate level of supporting evidence](../claims/number-operations-instruction-improves-early-math-achievement.md) [+M]
 - [Implementing the guide's five recommendations together improves students' math achievement, while no component's isolated effectiveness was established](../claims/five-recommendations-together-improve-achievement.md) [+W]
 - [In one randomized trial, kindergartners taught length measurement in learning-trajectory order scored higher at posttest than those taught through the trajectory in reverse](../claims/trajectory-order-beats-reverse-order-length-kindergarten.md) [+W]
+- [In two randomized trials, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start](../claims/teaching-each-trajectory-level-beats-skipping-to-target.md) [+M]
 
 ## Related Theories
 
@@ -60,3 +73,6 @@ Developmental progressions are "sequences of skills and concepts that children a
 ## Key Sources
 - Frye, D., Baroody, A. J., Burchinal, M., Carver, S. M., Jordan, N. C., & McDowell, J. (2013). Teaching math to young children: A practice guide (NCEE 2014-4005). Washington, DC: National Center for Education Evaluation and Regional Assistance (NCEE), Institute of Education Sciences, U.S. Department of Education. https://ies.ed.gov/ncee/wwc/PracticeGuide/18
 - Sarama, J., Clements, D. H., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Shi, J., & Cong, M. (2021). Testing a theoretical assumption of a learning-trajectories approach in teaching length measurement to kindergartners. *AERA Open, 7*(1), 1–15. [doi:10.1177/23328584211026657](https://doi.org/10.1177/23328584211026657)
+- Clements, D. H., Sarama, J., Baroody, A. J., Joswick, C., & Wolfe, C. B. (2019). Evaluating the efficacy of a learning trajectory for early shape composition. *American Educational Research Journal, 56*(6), 2509–2530. [doi:10.3102/0002831219842788](https://doi.org/10.3102/0002831219842788)
+- Clements, D. H., Sarama, J., Baroody, A. J., & Joswick, C. (2020). Efficacy of a learning trajectory approach compared to a teach-to-target approach for addition and subtraction. *ZDM, 52*(4), 637–648. [doi:10.1007/s11858-019-01122-z](https://doi.org/10.1007/s11858-019-01122-z)
+- Clements, D. H., Sarama, J., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Joswick, C., Cong, M., & Joseph, E. (2021). Comparing the efficacy of early arithmetic instruction based on a learning trajectory and teaching-to-a-target. *Journal of Educational Psychology, 113*(7), 1323–1337. [doi:10.1037/edu0000633](https://doi.org/10.1037/edu0000633)

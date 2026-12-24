@@ -1,0 +1,230 @@
+# Clements, Sarama, Baroody, Kutaka, Chernyavskiy, Joswick, Cong & Joseph (2021): kindergartners
+# taught arithmetic one learning-trajectory level at a time, against problems three levels up.
+#
+# Recorded: the treatment contrast (d and the model estimate), posttest means, the model-based
+# effects by starting knowledge, correctness rates, and the field-note finding.
+#
+# The d of 1.20 and the model estimate of 0.53 are both printed. The article says scores were
+# z-scored but not how d was standardised, so the two are kept apart and nothing is reconciled.
+#
+# Read from the accepted manuscript on ERIC (ED619003); page and table numbers are its own.
+
+schema_version: 2
+study:
+  key: clements-2021
+  citation: >-
+    Clements, D. H., Sarama, J., Baroody, A. J., Kutaka, T. S., Chernyavskiy, P., Joswick, C., Cong, M.,
+    & Joseph, E. (2021). Comparing the efficacy of early arithmetic instruction based on a learning
+    trajectory and teaching-to-a-target. Journal of Educational Psychology, 113(7), 1323–1337.
+  doi: 10.1037/edu0000633
+  design:
+    family: randomized-controlled-trial
+    design_detail: >-
+      Children were randomly assigned individually, after the pretest, by random number generator.
+      Bayesian hierarchical linear model with weakly informative priors; the final model was chosen by
+      WAIC and dropped the random intercepts for classroom and instructor team.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+appears_in:
+  - claim: teaching-each-trajectory-level-beats-skipping-to-target
+    anchor: clements-2021
+    bearing: supports
+evidence_base:
+  unit: participants
+  size: {value: 291, unit: participants}
+  additional_sizes:
+    - {value: 319, unit: participants, note: "children with permission forms; 28 left the study, with no detected difference in attrition between conditions"}
+    - {value: 16, unit: classes, note: "kindergarten classrooms"}
+    - {value: 4, unit: schools, note: "schools in one urban district, volunteered by administrators"}
+  population:
+    description: >-
+      Kindergartners in four schools of an urban district; schools ranged from 28.7% to 52.6% non-White
+      students and from 3.0% to 43.8% eligible for free or reduced lunch. Child-level demographics were
+      not available beyond gender.
+    age_or_stage: "Kindergarten"
+    age: unreported
+    prior_knowledge: "207 of the 291 children were categorised at the most basic arithmetic level before teaching"
+  context:
+    setting: "One-to-one sessions in available school spaces, taught mainly by trained graduate students who worked in both conditions"
+    geography: "Mountain West state, United States"
+    delivery_mode: "In person, one to one, story problems"
+    duration: "Averages of 13.4 and 14.3 sessions, 206 and 212 minutes"
+  arms:
+    - id: consecutive-levels
+      description: >-
+        Learning-trajectory instruction: problems one level above the level attained, moving up on
+        success and past the target where reached; counting instruction where counting gaps held a child
+        back; scaffolds chosen for the child.
+      size: {value: 143, unit: participants}
+      dose: {amount: 206, unit: minutes, detail: "mean (SD 35.2), in a mean of 13.4 sessions (SD 2.34)"}
+      delivery: {grouping: individual, role: add-on, basis: inferred}
+      implementation_notes:
+        - "Children in this arm also took a mid-assessment made of posttest items; skip children did not"
+    - id: skip-to-target
+      description: >-
+        Teach-to-target instruction: story problems three levels above the pretest level throughout, with
+        encouragement, feedback, manipulatives and modelled strategies, but no scaffolds reflecting
+        earlier levels.
+      size: {value: 148, unit: participants}
+      dose: {amount: 212, unit: minutes, detail: "mean (SD 34.1), in a mean of 14.3 sessions (SD 2.27)"}
+      delivery: {grouping: individual, role: add-on, basis: inferred}
+      implementation_notes:
+        - "Skips the levels between the child's own and the target; it does not teach the levels in another order"
+        - "The arms differ in adjustment, scaffolding and counting instruction as well as in which levels were taught"
+        - "The target stayed fixed for a child who reached it, which the authors note may affect results for high starters"
+comparisons:
+  - id: consecutive-vs-skip
+    kind: between-groups
+    index_arm: consecutive-levels
+    reference_arm: skip-to-target
+    description: "Each level in turn against problems three levels above the starting level."
+observations:
+  - id: arithmetic-posttest-model-estimate
+    comparison_ref: consecutive-vs-skip
+    sample: {value: 291, unit: participants}
+    outcome: &outcome
+      construct: "Early addition and subtraction"
+      source_language: "posttest arithmetic ability"
+      measure: "34-item arithmetic posttest (21 pretest items plus 13) adapted from the REMA and TEMA-3; Cronbach's alpha .91"
+      scale: "Rasch score, grand-mean centred and z-scored"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time: &time
+      label: "posttest after the intervention, interval not stated; no delayed test"
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.53
+      standard_error: 0.08
+      ci_lower: 0.37
+      ci_upper: 0.68
+      interval_type: credible
+      model: "Bayesian model with pretest arithmetic, pretest counting, condition and their interactions, random intercepts for classroom and instructor team"
+      clustering:
+        - {statistic: ICC, level: "classroom", value: 0.01}
+        - {statistic: ICC, level: "instructor team", value: 0.01}
+    moderators:
+      reported:
+        - variable: "Pretest arithmetic and pretest counting"
+          relationship: "Three-way interaction with condition, 0.17 (95% credible interval 0.04 to 0.30 in Table 4; 0.03 to 0.30 in the text)"
+          source_quote: "the three-way interaction between counting pretest, arithmetic pretest, and treatment condition was statistically significant"
+        - variable: "Child gender, dosage, instructional team"
+          relationship: "Findings did not vary"
+          source_quote: "Findings did not vary by the assigned instructional team, child gender, or dosage"
+      candidate: []
+    observability: &obs
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: observed
+    observability_notes: "Whether testers knew the children's condition is not stated."
+    source_quote: "Treatment (Skip is reference) 0.53 0.08 0.37 0.68"
+    source_location: "Table 4, manuscript p. 25"
+  - id: arithmetic-posttest-d
+    comparison_ref: consecutive-vs-skip
+    sample: {value: 291, unit: participants}
+    outcome: *outcome
+    time: *time
+    result:
+      measure_type: cohens_d
+      estimate: 1.2
+      model: "Main effect of condition in the baseline model"
+      note: "The standardiser is not stated and no interval is printed. Both the printed difference in z-scored posttest means and the model estimate are smaller."
+    observability: *obs
+    source_quote: "The magnitude of the difference between the LT and Skip conditions at posttest is considered large (d = 1.20; the main effect of intervention condition in the baseline model)."
+    source_location: "Section 4.2, manuscript p. 25"
+  - &mean
+    id: posttest-mean-consecutive
+    arm_ref: consecutive-levels
+    sample: {value: 143, unit: participants}
+    outcome: *outcome
+    time: *time
+    result: {measure_type: mean, estimate: 0.368, unit: "z-scored Rasch score", note: "Printed with 0.0670 in parentheses, which the table does not label as a standard error or a standard deviation"}
+    observability: {population_detail: partial, implementation_detail: observed, outcome_timing: partial, effect_size: unreported}
+    source_quote: "At posttest, when more arithmetic items were added to preclude a ceiling effect, LT children had higher scores relative to their Skip peers."
+    source_location: "Table 2, manuscript p. 23"
+  - <<: *mean
+    id: posttest-mean-skip
+    arm_ref: skip-to-target
+    sample: {value: 148, unit: participants}
+    result: {measure_type: mean, estimate: -0.2991, unit: "z-scored Rasch score", note: "Printed with 0.0786 in parentheses, which the table does not label"}
+  - &cell
+    id: effect-low-arithmetic-low-counting
+    comparison_ref: consecutive-vs-skip
+    outcome: *outcome
+    time: *time
+    result: &cellresult
+      measure_type: mean_difference
+      estimate: 0.96
+      ci_lower: 0.74
+      ci_upper: 1.2
+      interval_type: credible
+      model: "Model-based effect at one standard deviation below the mean on both pretests"
+    observability: *obs
+    source_quote: "0.96 (0.74, 1.20) for children who initially had low scores in both arithmetic and counting"
+    source_location: "Section 4.2, manuscript p. 26; Figure 2, p. 27"
+  - <<: *cell
+    id: effect-high-arithmetic-low-counting
+    result:
+      <<: *cellresult
+      estimate: 0.05
+      ci_lower: -0.47
+      ci_upper: 0.51
+      model: "Model-based effect at one standard deviation above the mean on pretest arithmetic and below on counting"
+      note: "The only one of nine cells whose interval includes zero. Point estimate from Figure 2, interval from the text."
+    source_quote: "The exception was the cell of children whose pretest scores were high in arithmetic and low in counting, which showed the smallest treatment effect (95% CI: -0.47, 0.51)."
+    source_location: "Section 4.2, manuscript pp. 25-26; Figure 2, p. 27"
+  - id: change-unknown-basic-starters
+    comparison_ref: consecutive-vs-skip
+    sample: {value: 207, unit: participants}
+    outcome:
+      <<: *outcome
+      construct: "Solving a change-unknown problem"
+      source_language: "target level of thinking"
+      measure: "Correct answer to a change-unknown problem, the type the skip group practised"
+      scale: "Percentage answering correctly"
+    time: *time
+    result:
+      measure_type: other
+      statistic: "chi-square = 11.806, df = 1"
+      p_value: "0.0006"
+      note: "49.5% (46 of 93) of level-by-level children and 26.3% (30 of 114) of skip children who started at the most basic arithmetic level. Unadjusted."
+    observability: {population_detail: partial, implementation_detail: observed, outcome_timing: partial, effect_size: unreported}
+    source_quote: "At posttest, nearly half of children (49.5%, n = 46) in the LT condition determined the correct answer relative to 26.3% (n = 30) of their SKIP peers."
+    source_location: "Section 4.4, manuscript p. 28"
+  - id: frustration-field-notes
+    comparison_ref: consecutive-vs-skip
+    outcome:
+      construct: "Frustration during sessions"
+      source_language: "counter-productive frustration"
+      measure: "Interventionists' qualitative field notes"
+      direction: lower-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time: {label: "during the instructional sessions"}
+    result:
+      measure_type: qualitative
+      perspective: researcher
+      finding: "Interventionists' notes described more counter-productive frustration in the skip group."
+    observability: {population_detail: partial, implementation_detail: observed, outcome_timing: observed, effect_size: unreported}
+    source_quote: "the Skip group expressed more counter-productive frustration than the LT group"
+    source_location: "Discussion, manuscript p. 31"
+derived:
+  - id: posttest-difference
+    metric: difference
+    value: 0.6671
+    source: computed
+    method: difference
+    inputs:
+      - {observation: posttest-mean-consecutive, field: estimate}
+      - {observation: posttest-mean-skip, field: estimate}
+    computed_by: claude/unspecified
+    note: "Calculated from the data reported in Clements et al. (2021), Table 2; not reported by the source."

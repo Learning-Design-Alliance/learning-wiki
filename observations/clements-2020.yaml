@@ -45,8 +45,8 @@ evidence_base:
     description: >-
       Kindergartners identified as gifted in one university-affiliated programme, selected because such
       children were thought the most likely to be able to skip levels. Table 1 lists 20 of 26 as White.
-    age_or_stage: "Kindergarten; mean age 5.5 in Table 1 (its column is headed months)"
-    age: unreported
+    age_or_stage: "Kindergarten; Table 1 prints mean ages of 5.4 and 5.5 under a column headed months, read here as years"
+    age: {mean: 5.5, unit: years}
     prior_knowledge: "Pretest levels ranged from none to 2-Find Result on the adding/subtracting trajectory"
   context:
     setting: "One-to-one instruction by one or two instructors per child"
