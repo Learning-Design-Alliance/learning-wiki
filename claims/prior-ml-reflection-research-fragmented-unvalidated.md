@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Prior machine learning research on reflection detection covers only partial models with no evidence of empirical validity and mostly no reported inter-rater reliability
-description: Prior machine learning research on reflection detection covers only partial models with no evidence of empirical validity and mostly no reported inter-rater reliability
+title: "Earlier machine learning models for detecting reflection in writing covered only some aspects of reflection and reported no evidence of empirical validity"
+description: "Earlier machine learning models for detecting reflection in writing covered only some aspects of reflection and reported no evidence of empirical validity"
 id: prior-ml-reflection-research-fragmented-unvalidated
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Prior machine learning research on reflection detection covers only partial models with no evidence of empirical validity and mostly no reported inter-rater reliability
+# Earlier machine learning models for detecting reflection in writing covered only some aspects of reflection and reported no evidence of empirical validity
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Existing ML studies of reflection detection use less comprehensive models that lack evidence of empirical validity, and apart from two papers did not report inter-rater reliability values. [→ Thomas Daniel Ullmann 2019](#thomas-daniel-ullmann-2019)
+`q2 i?` Existing ML studies of reflection detection use less comprehensive models that lack evidence of empirical validity, and only two of the papers reported inter-rater reliability values. [→ Thomas Daniel Ullmann 2019](#thomas-daniel-ullmann-2019)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Thomas Daniel Ullmann. (2019). Automated Analysis of Reflection in Writing: Vali
 
 `q2 · i?` · `design · r2`
 
-Narrative literature review of ML-based approaches (e.g. Yusuf 2011, Cheng 2017, Liu et al. 2018, Kovanović et al. 2018); the review reports the models "show any evidence for empirical validity" was missing and that apart from two papers inter-rater reliability was not reported.
+Narrative literature review of ML-based approaches (Yusuff 2011, Cheng 2017, Liu et al. 2018, Kovanović et al. 2018); it reports that none of the models came with evidence of empirical validity, and that only two of the papers (Liu et al. and Kovanović et al.) reported inter-rater reliability, which was high in both.
 
 > "Furthermore, the review shows that none of the models show any evidence for empirical validity. While many of the mentioned categories can be traced back to the theory or reflective thinking and thus have face validity, evidence of empirical validity would have strengthened the case"
 

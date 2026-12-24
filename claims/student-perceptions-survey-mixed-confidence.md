@@ -66,7 +66,7 @@ Descriptive Likert results from the Group A (N = 10) post-quiz survey (Table 3).
 ## Related Claims
 - [First-year medical students using ChatGPT-4.0 or external online resources scored significantly higher on an initial resource-supported quiz than students using institutional resources](chatgpt-external-resources-higher-initial-quiz-than-institutional.md) — related
 - [Participants who used ChatGPT V4 consistently reported higher post-session ratings than those who used V3.5 across enjoyment, comfort, clarity, quality, and classroom-integration preferences.](gpt4-users-rate-experience-higher-than-gpt35.md) — related
-- [Wary Thinkers share over-reliance and privacy concerns with Pessimists but acknowledge ChatGPT's time-saving benefits](wary-thinkers-overreliance-privacy-time-saving.md) — related
+- [One group of instructional designers ("Wary Thinkers") worries about over-reliance on ChatGPT, privacy and copyright but acknowledges that it saves time](wary-thinkers-overreliance-privacy-time-saving.md) — related
 - [Students' main AI challenges are content reliability and depth, and most expect AI to serve as tutor, creative partner, and critical thinking partner rather than mere content generator](student-critical-ai-role-expectations.md) — related
 - [Students rated ChatGPT highly for completing activities more quickly, among the highest-scoring survey items in both courses](chatgpt-rated-high-for-speed-of-completion.md) — related
 - [Students perceived peer group feedback as contextually rich but sometimes subjective, and ChatGPT-4o feedback as more objective and well structured but occasionally lacking contextual sensitivity](student-perceptions-human-contextual-ai-objective-structured.md) — related

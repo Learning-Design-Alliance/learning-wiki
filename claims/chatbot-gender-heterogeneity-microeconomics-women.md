@@ -56,7 +56,7 @@ Subgroup ITT analysis in the Microeconomics RCT (915 randomized students) with f
 - [Women score lower than men in high-stakes final exams across advanced undergraduate STEM courses, with mean differences of 2.5 to ~7 points on a 100-point scale](gender-gap-high-stakes-exams-advanced-stem.md) — related
 - [End-of-course survey respondents strongly recommended the chatbot, but attitudinal outcomes showed no consistent treatment effects and survey participation was differentially selective](chatbot-student-attitudes-null-survey-selective.md) — related
 - [The GenAI-integrated group outperformed controls across course assessment components, with Cohen's d ranging from 0.65 to 0.88, and a higher proportion earning B+ or higher](genai-group-better-course-performance.md) — related
-- [The tutored group also obtained significantly higher final (indicative exam) grades than the non-tutored group after the 11-week intervention](peer-tutoring-final-grade-advantage.md) — related
+- [Low-scoring high school English students who accepted in-class peer tutoring had higher final exam grades after 11 weeks than low-scoring students who declined it](peer-tutoring-final-grade-advantage.md) — related
 - [No significant gender difference in scenario scores before or after training.](no-gender-difference-trauma-scenario-scores.md) — related
 - [Women participated in the case-study course more than men regardless of allocation group](women-participate-more-than-men-case-study.md) — related
 - [Undergraduate women earned slightly but significantly higher course grades than men in both life and physical science STEM courses](women-higher-course-grades-stem-courses.md) — related

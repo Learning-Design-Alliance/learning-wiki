@@ -46,7 +46,7 @@ The report cites this second-hand finding (Pardos et al., 2014) to argue researc
 ## Related Claims
 - [Including demographic variables as predictors can reduce actionability by de-emphasizing correlated actionable risk factors and by discounting intervention effects](demographic-predictors-reduce-actionability.md) — related
 - [In an IES-funded randomized controlled trial, students with lower prior mathematics achievement gained more from ASSISTments homework support than students with higher prior achievement](assistments-greater-gains-lower-prior-achievement.md) — related
-- [During observed playlist sessions, students were mostly on task and concentrating, though off-task behavior rose when the digital notebook was repeated](bromp-observation-mostly-on-task-concentrating.md) — related
+- [During three of four observed playlist sessions, students were mostly on task and concentrating; off-task behavior was far more frequent in the session where the digital notebook was used for a second day in a row](bromp-observation-mostly-on-task-concentrating.md) — related
 - [Teachers link low motivation and buy-in to middle-school developmental constraints, peer norms, and prior negative experiences with math or i-Ready](motivation-buy-in-theme-persistence.md) — related
 - [Emote-aloud protocols show learner emotions correlate systematically with AutoTutor dialogue features](emote-aloud-emotions-correlate-with-dialogue-features.md) — related
 - [The grain level for emotion labels in sensor-free affect detection ranges from seconds to weeks depending on the collection approach](sensor-free-emotion-grain-varies.md) — related

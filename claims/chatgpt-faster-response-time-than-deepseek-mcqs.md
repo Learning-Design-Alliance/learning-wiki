@@ -49,7 +49,7 @@ Response-time comparison across the same 209 orthopedic MCQs entered into both m
 - [ChatGPT achieved a significantly higher total accuracy than DeepSeek on orthopedic MCQs (80.4% vs 74.2%, P=.04)](chatgpt-outperforms-deepseek-orthopedic-mcq-accuracy.md) — related
 - [ChatGPT's Reason function and DeepSeek's DeepThink function did not differ significantly in MCQ accuracy (84.7% vs 80.4%, P=.12)](reason-vs-deepthink-mcq-accuracy-not-significant.md) — related
 - [Both LLMs showed high interrater reliability on orthopedic MCQs (ChatGPT κ=0.81; DeepSeek κ=0.78)](llm-interrater-reliability-orthopedic-mcqs-kappa.md) — related
-- [In the one human-vs-LLM comparison, human-written MCQs outperformed ChatGPT-generated MCQs in quality and validity, while AI was far faster](humans-outperform-chatgpt-mcq-quality.md) — related
+- [In the one human-versus-LLM comparison a review found, human-written MCQs scored higher overall than ChatGPT-generated ones (30 versus 20 of 50), while the AI was far faster](humans-outperform-chatgpt-mcq-quality.md) — related
 - [7.7% of orthopedic MCQs produced completely false responses from both LLMs, suggesting item construction flaws](mcqs-failed-by-both-llms-suggest-item-flaws.md) — related
 - [DeepSeek's detailed explanations yielded higher social science post-test gains than ChatGPT (25.9% vs 17.7%)](deepseek-social-science-posttest-advantage.md) — related
 - [ChatGPT-5 outperformed DeepSeek-V3 on grammatical clarity and distractor reasonableness, with small effect sizes](chatgpt5-superior-grammar-distractors-small-effects.md) — related

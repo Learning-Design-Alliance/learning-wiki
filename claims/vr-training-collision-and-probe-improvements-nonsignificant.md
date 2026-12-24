@@ -64,7 +64,7 @@ In the same trial, distance travelled by the probe was one of the five automatic
 
 
 ## Related Claims
-- [VR training reduced camera path length in inexperienced surgeons, a statistically significant improvement over untrained controls (p = 0.02)](vr-training-reduces-camera-path-length.md) — related
-- [VR training reduced depth of collisions with surrounding tissue in inexperienced surgeons relative to untrained controls (p = 0.02)](vr-training-reduces-collision-depth.md) — related
+- [VR training reduced camera path length on a VR simulator test in inexperienced surgeons, a statistically significant improvement over untrained controls (p = 0.02)](vr-training-reduces-camera-path-length.md) — related
+- [VR training reduced depth of collisions with surrounding tissue on a VR simulator test in inexperienced surgeons relative to untrained controls (p = 0.02)](vr-training-reduces-collision-depth.md) — related
 - [Novice performance on the PoLaRS simulator showed significant decreases in time, path length and collisions across trials within the test group from pre-test to post-test](polars-training-improves-performance-parameters.md) — related
-- [A 5-hour VR arthroscopy training program reduced standard-test completion time in inexperienced surgeons compared with untrained controls (p = 0.03)](vr-training-reduces-arthroscopy-task-time.md) — related
+- [A 5-hour VR arthroscopy training program reduced completion time on a VR simulator test in inexperienced surgeons compared with untrained controls (p = 0.03)](vr-training-reduces-arthroscopy-task-time.md) — related

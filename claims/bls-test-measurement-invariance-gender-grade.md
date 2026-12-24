@@ -69,7 +69,7 @@ Authors' interpretation in the Discussion of Study 2 findings: girls scored bett
 
 ## Related Claims
 - [Teacher-rated grades show girls rated slightly higher than boys, but gender is unrelated to test performance](gender-grades-not-test-performance.md) — reports the opposite
-- [Exploratory sub-group analyses suggested PAL worked better for girls than boys in literacy and numeracy, with small effects](pal-gender-subgroup-girls-benefit.md) — related
+- [Physically Active Lessons had no overall effect on attainment; an exploratory analysis suggested girls gained more than boys in literacy, but not significantly in numeracy](pal-gender-subgroup-girls-benefit.md) — related
 - [No significant gender difference in word-problem performance on either formatted or unformatted test forms](no-gender-difference-either-test-form.md) — reports the opposite
 - [SEL competency associations with reading are invariant by sex, but associations of Self-Awareness and Self-Management with numeracy are significantly stronger for boys than girls](sel-numeracy-associations-stronger-boys.md) — related
 - [Gender effects were limited: girls scored higher on comprehension and intelligence pre-tests, but boys made greater comprehension gains](gender-effects-limited-comprehension-gains.md) — related

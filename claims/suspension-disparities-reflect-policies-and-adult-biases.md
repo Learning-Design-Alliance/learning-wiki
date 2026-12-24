@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Racial differences in suspension rates reflect policies and adult biases, not differences in behavior
-description: Racial differences in suspension rates reflect policies and adult biases, not differences in behavior
+title: "A 2020 guide, citing earlier studies, states that Black and Native girls' higher suspension rates reflect policies and adult biases, not differences in behavior"
+description: "A 2020 guide, citing earlier studies, states that Black and Native girls' higher suspension rates reflect policies and adult biases, not differences in behavior"
 id: suspension-disparities-reflect-policies-and-adult-biases
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Racial differences in suspension rates reflect policies and adult biases, not differences in behavior
+# A 2020 guide, citing earlier studies, states that Black and Native girls' higher suspension rates reflect policies and adult biases, not differences in behavior
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Differences in suspension rates are a result of policies and adult biases, not differences in behavior; Black and Native girls are not more likely to misbehave but are more likely to be disciplined. [→ “...and they cared”: How to create better 2020](#and-they-cared-how-to-create-better-2020)
+`q2 i?` According to studies the guide cites, differences in girls' suspension rates are a result of policies and adult biases, not differences in behavior; Black and Native girls are not more likely to misbehave but are more likely to be disciplined. [→ “...and they cared”: How to create better 2020](#and-they-cared-how-to-create-better-2020)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ sources:
 
 `q2 · i?` · `review · r1`
 
-The guide’s background section states, citing cited research, that "these differences in rates of suspensions are a result of policies and adult biases — not a result of differences in behavior." It adds that policies can be leveraged to reduce harmful discipline practices; no effect size is printed.
+The guide’s background section states, citing earlier studies, that "these differences in rates of suspensions are a result of policies and adult biases — not a result of differences in behavior." The differences are between Black and Native girls and White girls. It adds that policies can be leveraged to reduce harmful discipline practices; no effect size is printed.
 
 > "these differences in rates of suspensions are a result of policies and adult biases — not a result of differences in behavior."
 

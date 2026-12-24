@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Half of the reviewed research education programs included a mentoring component and programs were often multifaceted with experiential learning
-description: Half of the reviewed research education programs included a mentoring component and programs were often multifaceted with experiential learning
+title: "In a review of 68 research education programs for nurses and allied health staff, 37 included mentoring, and several evaluations found it was needed throughout the program and beyond"
+description: "In a review of 68 research education programs for nurses and allied health staff, 37 included mentoring, and several evaluations found it was needed throughout the program and beyond"
 id: research-education-programs-mentoring-experiential
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Half of the reviewed research education programs included a mentoring component and programs were often multifaceted with experiential learning
+# In a review of 68 research education programs for nurses and allied health staff, 37 included mentoring, and several evaluations found it was needed throughout the program and beyond
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Programs were multifaceted, often encompassed experiential learning, and half included a mentoring component. [→ King 2022](#king-2022)
+`q3 i?` Most programs mixed teaching methods and commonly included experiential learning; 37 of 68 included mentoring, and several evaluations of those programs found that mentoring was required throughout the program and beyond. [→ King 2022](#king-2022)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ King, O., West, E., Lee, S., Glenister, K., Quilliam, C., Wong, S. A., & Beks, H
 
 `q3 · i?` · `review · r3`
 
-Narrative synthesis of program characteristics across the 68 included programs in the scoping review. The review reports programs were "multifaceted, often encompassed experiential learning, with half including a mentoring component"; program characteristics were tabulated per program.
+Narrative synthesis of program characteristics across the 68 included programs in the scoping review. The review reports programs were "multifaceted, often encompassed experiential learning, with half including a mentoring component"; the results section counts mentoring in 37 programs. Seven cited evaluations of mentored programs illustrated that mentoring was required throughout the life of the program and beyond, and three papers on programs without it named it as a critical element for future programs. The review does not compare outcomes with and without mentoring.
 
 > "Programs were multifaceted, often encompassed experiential learning, with half including a mentoring component."
 

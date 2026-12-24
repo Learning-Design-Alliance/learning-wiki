@@ -45,6 +45,6 @@ Tailor-made post tests (open-ended, multiple-choice and scalar items) based on t
 
 
 ## Related Claims
-- [Explicit correction improves adult L2 learners' responses on corrected suffixation items during the feedback session](explicit-correction-improves-feedback-session-responses.md) — related
+- [Adult learners of French whose errors were explicitly corrected did better on the corrected suffixation items than uncorrected learners, but showed no evidence of generalizing the rules to new items](explicit-correction-improves-feedback-session-responses.md) — related
 - [A controlled experiment tested whether various types of negative feedback affect adult second-language learners' acquisition of abstract constraints on an overgeneralized rule (the English dative alternation).](negative-feedback-types-dative-alternation-experiment.md) — related
 - [Interactional feedback occurs in naturalistic learner-learner conversation outside the classroom, but at a very low frequency](low-frequency-feedback-naturalistic-conversation-partners.md) — related

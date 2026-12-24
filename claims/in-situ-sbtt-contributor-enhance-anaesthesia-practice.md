@@ -45,7 +45,7 @@ Qualitative inductive content analysis of follow-up focus group interviews with 
 
 
 ## Related Claims
-- [SBTT increases awareness of teamwork through role clarification and precise communication, including a defined team leader](sbtt-awareness-teamwork-roles-communication.md) — a narrower finding that bears on this claim
+- [Anaesthesia personnel report that in situ simulation-based team training made them more aware of teamwork through role clarification and precise communication, including a defined team leader](sbtt-awareness-teamwork-roles-communication.md) — a narrower finding that bears on this claim
 - [In situ SBTT provides an experience of coping after an initial failed scenario, which participants saw as significant for transfer of learning](sbtt-second-scenario-coping-experience.md) — a narrower finding that bears on this claim
 - [Participants report that realism and fidelity in SBTT are important for learning outcome and transfer of learning](sbtt-realism-fidelity-learning-outcome.md) — a narrower finding that bears on this claim
 - [Participants report that knowledge and behaviour gains from SBTT decline without frequent training, describing learning as fresh produce](sbtt-frequency-needed-for-sustained-transfer.md) — related

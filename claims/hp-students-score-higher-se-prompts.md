@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s40593-019-00184-0"
     title: "Fabic, G. V. F., Mitrovic, A., & Neshatian, K. (2019). Evaluation of Parsons Problems with Menu-Based Self-Explanation Prompts in a Mobile Python Tutor. International Journal of Artificial Intelligence in Education, 29, 507–535. https://doi.org/10.1007/s40593-019-00184-0"
     author: "Fabic, G. V. F., Mitrovic, A., & Neshatian, K."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # High prior knowledge students scored significantly higher on SE prompts overall and on conceptual SE prompts, but not on procedural SE prompts
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` HP students' scores for SE prompts were significantly higher overall (U = 11, p = .008) and for conceptual SE prompts (U = 13, p = .014), but not for the procedural SE prompts (U = 19, p = .063). [→ Fabic 2019](#fabic-2019)
+`q2 i?` HP students' scores for SE prompts were significantly higher overall (U = 11, p = .008) and for conceptual SE prompts (U = 13, p = .014), but not for the procedural SE prompts (U = 19, p = .063). [→ Fabic 2019](#fabic-2019)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Fabic, G. V. F., Mitrovic, A., & Neshatian, K. (2019). Evaluation of Parsons Problems with Menu-Based Self-Explanation Prompts in a Mobile Python Tutor. International Journal of Artificial Intelligence in Education, 29, 507–535. https://doi.org/10.1007/s40593-019-00184-0
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-SE prompt answers were marked like multiple-choice test questions. HP students scored 73.83% (sd = 10.05) overall vs. LP students' 56.68% (sd = 14.36). Conceptual SE scores were 76.04% (HP) vs. 59.28% (LP); procedural SE scores showed no significant difference (p = .063).
+Within the group that received self-explanation prompts, the nine students with high pre-test scores were compared with the nine with low pre-test scores. SE prompt answers were marked like multiple-choice test questions. HP students scored 73.83% (sd = 10.05) overall vs. LP students' 56.68% (sd = 14.36). Conceptual SE scores were 76.04% (HP) vs. 59.28% (LP); procedural SE scores showed no significant difference (p = .063).
 
 > "The HP students' scores for SE prompts were significantly higher overall, and for conceptual SE prompts, but not for the procedural SE prompts (Table 10)."
 

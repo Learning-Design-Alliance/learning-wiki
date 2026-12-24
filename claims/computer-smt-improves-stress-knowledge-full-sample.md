@@ -42,7 +42,7 @@ Cluster randomized controlled trial of 12 work units (N=263) in a manufacturing 
 > "A repeated-measures mixed-model ANOVA revealed a statistically significant group × time interaction on knowledge about stress management (F=6.028, p=0.003)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 and Table 3 give baseline group means the opposite way round (knowledge: intervention 3.0 and control 2.8 in Table 2, 2.8 and 3.0 in Table 3), so one table has its group labels swapped. The text agrees with Table 3.
 
 ## Related Claims
 - [Among participants who spent at least 3 days completing the program, computer-based stress management training improved knowledge about stress management, with group × time interactions for problem-solving and avoidance and suppression significant only before the study's Bonferroni correction](computer-smt-coping-gains-with-sufficient-time.md) — related

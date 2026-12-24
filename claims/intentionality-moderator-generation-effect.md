@@ -45,6 +45,6 @@ Subset moderator analysis of intentionality in the multi-level meta-analysis. Th
 
 
 ## Related Claims
-- [Incidental vocabulary acquisition through comprehensible input is more powerful than intentional vocabulary learning](incidental-vocabulary-acquisition-more-powerful-than-intentional.md) — related
-- [Incidentally acquired vocabulary is retained over time while intentionally learned (focus-on-form) words are rapidly forgotten](incidental-vocabulary-retained-intentional-forgotten.md) — related
+- [One narrative review argues that vocabulary picked up from comprehensible input is learned more efficiently and lasts better than words studied intentionally, although studies it cites found larger gains from intentional study](incidental-vocabulary-acquisition-more-powerful-than-intentional.md) — related
+- [Words gained from reading alone held up at a delayed test while much of the gain from direct word study was lost, though the students taught directly still scored higher](incidental-vocabulary-retained-intentional-forgotten.md) — related
 - [Reading comprehension did not differ significantly between incidental and intentional groups](comprehension-no-significant-difference-hypertext-gloss.md) — related

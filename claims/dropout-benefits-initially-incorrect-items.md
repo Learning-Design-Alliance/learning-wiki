@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q3 i?` Initially incorrect items were significantly more likely to be correct at final test in the 23-drop group than in either conventional group. [→ Pyc 2007](#pyc-2007)
-`q3 i?` In Experiment 1, the 23-drop group also showed an advantage for initially incorrect items over both conventional groups. [→ Pyc 2007 (2)](#pyc-2007-2)
+`q3 i?` In Experiment 1, the 23-drop group also recalled more initially incorrect items than the 1-5-9 group; its advantage over the 5-5-5 group did not reach significance (p = .067). [→ Pyc 2007 (2)](#pyc-2007-2)
 
 ## Evidence
 
@@ -66,7 +66,7 @@ Experiment 1 conditional analyses (Table 1), t(63) = 1.90, p = .067 versus 5-5-5
 
 ## Related Claims
 - [Dropping initially correct items incurred a cost relative to a long-ISI conventional schedule in Experiment 2, but this was offset by gains on initially incorrect items](dropout-cost-for-initially-correct-items.md) — related
-- [The effectiveness of dropout schedules depends critically on the length of the interval between presentations of an item](dropout-effectiveness-depends-on-interval.md) — related
+- [The effectiveness of dropout retrieval schedules may depend on the interval between presentations of an item: a 23-item initial interval matched conventional recall in fewer trials, a 5-item interval lowered recall](dropout-effectiveness-depends-on-interval.md) — related
 - [A 23-item-ISI dropout schedule achieved final cued-recall performance similar to conventional schedules while using significantly fewer test-restudy trials in two experiments](dropout-long-isi-similar-performance-fewer-trials.md) — related
-- [The authors' findings add to evidence that expanding-interval schedules are not more effective than fixed-interval schedules of practice](expanding-not-better-than-fixed-interval.md) — related
+- [An expanding retrieval schedule (1-5-9) gave no better final recall of word pairs than a fixed schedule (5-5-5) with the same number of trials](expanding-not-better-than-fixed-interval.md) — related
 - [A short-ISI dropout schedule (5-drop) used significantly fewer trials but yielded lower final test performance than conventional schedules in Experiment 1](short-isi-dropout-lower-performance.md) — related

@@ -54,7 +54,6 @@ Exploratory RVE meta-regression across studies comparing intensity categories; t
 - [Effects of active breaks on mathematical achievement are small and lose significance under Robust Variance Estimation](active-breaks-math-achievement-mixed-significance.md) — related
 - [In most reviewed studies (16 of 20), attention and/or on-task behavior was significantly better after classroom-based physical activity in students aged 7–16](cbpa-improves-attention-on-task-schoolchildren.md) — related
 - [Exercise effect sizes on ADHD functional outcomes are not related to exercise intensity, mean age of participants, or gender distribution](exercise-adhd-effects-unrelated-to-intensity-age-gender.md) — related
-- [Pooled active-break effect estimates are robust to sensitivity analyses varying within-study correlation and excluding individual studies](active-breaks-pooled-estimates-robust-sensitivity.md) — related
 - [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic physical activity interventions](mvpa-aerobic-pa-benefits-executive-functions.md) — related
 - [The intended intensity of PAL depends on the desired learning outcome, setting, and teacher capability](pal-intensity-learning-outcome-dependence.md) — related
 - [Moderators of active-break effects on attention: exercise intensity and the person delivering the break are key, unresolved factors](active-break-moderators-intensity-deliverer.md) — related

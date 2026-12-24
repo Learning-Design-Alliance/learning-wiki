@@ -65,7 +65,7 @@ Review-level synthesis in the Results section on emotional development outcomes.
 
 ## Related Claims
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — related
-- [Embedding movement into routine lessons was perceived as feasible, acceptable and beneficial when designed as whole-class, creative, curriculum-based activity](movement-feasible-whole-class-design.md) — related
+- [In co-design workshops, ten secondary teachers and seven young people saw movement in routine lessons as feasible and acceptable when it was whole-class, creative and tied to the curriculum](movement-feasible-whole-class-design.md) — related
 - [Restorative circles are associated with development of social-emotional skills and improved school climate, but reactive circles also produced negative outcomes such as frustration and disappointment](restorative-circles-socioemotional-and-mixed-outcomes.md) — related
 - [AI-supported adaptive systems are reported to enhance adult learner engagement, motivation, and outcomes when aligned with learner goals and prior knowledge](ai-adaptive-systems-enhance-adult-engagement.md) — related
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — related

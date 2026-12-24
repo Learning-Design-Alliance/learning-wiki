@@ -13,7 +13,7 @@ generated:
 # Morphological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 47 claims (32 show a difference, 7 mixed, 8 no difference) · 27 studies (15 causal, 8 quant-synthesis, 2 associational, 1 review, 1 qualitative), `q2`–`q4` · 9 of 27 report an effect size · 46 claims rest on one study
+> **Evidence** · 47 claims (32 show a difference, 7 mixed, 8 no difference) · 27 studies (15 causal, 8 quant-synthesis, 2 associational, 1 review, 1 qualitative), `q2`–`q4` · 8 of 27 report an effect size · 46 claims rest on one study
 
 ## Description
 Morphological awareness is recognising and using morphemes, the smallest meaningful parts of words, such as the root and prefix in *replay*. This page also covers morphological knowledge, the LVN's name for the same capacity in older children. Learners who understand morphemes can treat them as building blocks, recognising, understanding and producing longer, more complex words when reading and writing. It also includes knowing how stress and pronunciation change between related words (*sign* and *signature*) and how some morphemes carry grammatical meaning (adding *-ed* for the past tense). It is measured with tasks in which learners choose or complete the right word form, such as picking the suffix that fits a sentence.
@@ -42,7 +42,7 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 ## Claims
 <!-- Claims reporting findings about this variable, with evidence tags -->
 - [Explicit correction did not produce evidence of learned morphological generalizations to novel stimuli in adult L2 learners](../claims/correction-no-learned-generalizations-novel-stimuli.md) [-M] — instruction changes it
-- [Explicit morphology instruction raises EFL secondary students' morphological awareness more than regular EFL instruction alone](../claims/emi-raises-efl-morphological-awareness.md) [+M] — instruction changes it
+- [A class of EFL secondary students given explicit morphology instruction outscored a class given regular EFL instruction alone on a morphological awareness post-test](../claims/emi-raises-efl-morphological-awareness.md) [+M] — instruction changes it
 - [Learners' grammar noticing centers more on syntax than morphology, with syntax issues encountered by all participants](../claims/syntax-outweighs-morphology-in-grammar-noticing.md) [+W] — instruction changes it
 - [Morphological awareness contributes to pseudoword reading and reading comprehension beyond phonological awareness](../claims/morphological-awareness-contributes-reading-development.md) [+M] — learners who differ on it differ in outcomes
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](../claims/morphological-instruction-improves-literacy.md) [~W] — instruction changes it

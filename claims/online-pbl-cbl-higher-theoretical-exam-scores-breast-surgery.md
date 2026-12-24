@@ -99,7 +99,7 @@ Same RCT, Results section, reporting the two examination subsections. Basic theo
 - [ChatGPT-guided PBL residents scored significantly higher on a nephrology theoretical exam than traditionally taught residents](chatgpt-pbl-higher-theoretical-exam-nephrology.md) — related
 - [SPOC+EIL improves ability-analysis and total written scores but not basic knowledge scores relative to LBL](spoc-eil-ability-scores-not-basic-knowledge.md) — related
 - [The randomized trial assigned 70 residents equally to BOPPPS-plus-flipped-classroom or traditional teaching with no significant baseline differences](boppps-flipped-og-trial-baseline-comparable.md) — related
-- [CBL multimodal imaging teaching produced higher final theoretical examination and case analysis scores than traditional teaching](cbl-multimodal-higher-final-theory-and-case-analysis.md) — related
+- [Postgraduate ophthalmology residents taught with case-based multimodal imaging scored higher on the final theory and case analysis examinations than an earlier, traditionally taught cohort](cbl-multimodal-higher-final-theory-and-case-analysis.md) — related
 - [A larger proportion of CBL multimodal students reached the top score ranges on image analysis, final theory and case analysis examinations](cbl-multimodal-higher-proportion-top-score-ranges.md) — related
 - [Students in the flipped classroom group scored higher on the final theory exam than lecture-group students (8.2 ± 0.7 vs 7.0 ± 0.8)](flipped-classroom-higher-theory-exam-scores-endodontics.md) — related
 - [Online PBL is as effective as traditional face-to-face PBL, with no significant difference in knowledge outcomes or assignment grades](online-pbl-equivalent-to-face-to-face-pbl.md) — related
@@ -116,7 +116,7 @@ Same RCT, Results section, reporting the two examination subsections. Basic theo
 - [CoI-based blended learning did not significantly improve overall SPD management knowledge scores compared with face-to-face teaching](coi-blended-learning-no-knowledge-total-gain.md) — related
 - [Blended learning produced higher total knowledge scores than didactic teaching and web-based e-learning in a clinical research module](bl-higher-knowledge-score-than-dt-wel.md) — related
 - [Students in an integrated PBL pharmacology/CPT programme had significantly higher prescribing knowledge scores than students in a traditional programme](pbl-programme-higher-prescribing-knowledge.md) — related
-- [Blended ALS training with e-learning produced knowledge post-test scores statistically equivalent to traditional face-to-face training](blended-als-knowledge-posttest-equivalent.md) — related
+- [Blended ALS training with e-learning and traditional face-to-face training led to knowledge post-test scores that did not differ significantly](blended-als-knowledge-posttest-equivalent.md) — related
 - [PACS-based experiential education yields significantly higher image description and diagnosis scores than traditional radiology teaching, with no significant difference in total or MCQ scores](pacs-experiential-higher-diagnosis-scores.md) — related
 - [Randomized trial: flipped classroom combined with PBL yields significantly higher post-quiz total scores than traditional lecture-based teaching in a hyperthyroidism endocrinology internship](flipped-pbl-combination-higher-post-quiz-hyperthyroidism.md) — related
 - [Online lectures with integrated assessment can produce results superior to the classroom for large courses, per some experimental evidence](online-integrated-assessment-superior-large-courses.md) — related

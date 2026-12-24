@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Professional development needs roughly 50 hours in a specific area, and long-term content-specific support outperforms one-shot sessions
-description: Professional development needs roughly 50 hours in a specific area, and long-term content-specific support outperforms one-shot sessions
+title: "A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions"
+description: "A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions"
 id: fifty-hours-content-specific-pd
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 3
 ---
 
-# Professional development needs roughly 50 hours in a specific area, and long-term content-specific support outperforms one-shot sessions
+# A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
@@ -30,7 +30,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Darling-Hammond and colleagues suggest professional development must consist of roughly 50 hours in a specific area to affect teaching and learning. [→ Tina Ehsanipour & Florencia Gomez Zaccarelli 2017](#tina-ehsanipour-florencia-gomez-zaccarelli-2017)
-`q2 i?` Long-term, content-specific support has more effect on teacher pedagogy and student learning than one-shot sessions. [→ Tina Ehsanipour & Florencia Gomez Zaccarelli 2017](#tina-ehsanipour-florencia-gomez-zaccarelli-2017)
+`q2 i?` The review cites Darling-Hammond et al. (2009) for long-term, content-specific support having more of an effect on teacher pedagogy and therefore student learning, and itself judges one-shot sessions less impactful. [→ Tina Ehsanipour & Florencia Gomez Zaccarelli 2017](#tina-ehsanipour-florencia-gomez-zaccarelli-2017)
 
 ## Evidence
 
@@ -40,7 +40,7 @@ Tina Ehsanipour & Florencia Gomez Zaccarelli. (2017). Exploring Coaching for Pow
 
 `q2 · i?` · `review · r3`
 
-The paper cites Darling-Hammond et al. (2009), a nationwide survey finding 59% of teachers rated content-related professional development as useful or very useful, and argues one-shot sessions are not as impactful as consistent, content-specific opportunities.
+The paper cites Darling-Hammond et al. (2009) for the 50-hour figure, mentions a nationwide survey in which 59% of teachers rated content-related professional development as useful or very useful, and argues one-shot sessions are not as impactful as consistent, content-specific opportunities.
 
 > "Darling-Hammond, Wei, Andree, Richardson, & Orphanos (2009) suggest that in order for professional development to have an impact on teaching and learning, it must consist of roughly 50 hours in a specific area ."
 
@@ -71,7 +71,7 @@ The paper cites Darling-Hammond et al. (2009), a nationwide survey finding 59% o
 - [In elementary grades, students in schools with extensive standards-related professional development reported significantly larger improvements in academic demand, rigor, instructional clarity, and teacher support than students in schools with limited professional development](extensive-pd-larger-instructional-improvements-elementary.md) — related
 - [Professional development frequency shows no significant relationship to didactic teaching, while quality and basic-skills content do](pd-frequency-null-didactic-quality-content-positive.md) — related
 - [Teachers need professional development geared specifically to the curricula they teach, not only generic teaching skills or general content knowledge](teachers-need-curriculum-specific-professional-development.md) — a broader claim this one bears on
-- [Active learning opportunities in professional development moderate gains in teachers' skills, with alternating input-praxis design far outperforming blocked design for teaching-method use](active-learning-moderates-skill-gains.md) — related
+- [In professional development for inclusive education, more active learning went with larger gains in teachers' skills, and alternating input and practice beat blocked sessions](active-learning-moderates-skill-gains.md) — related
 - [Course-integrated implementations of active learning more often reported sustained skill development, while one-off sessions more often reported engagement and perceived relevance gains](course-integrated-vs-one-off-outcome-patterns.md) — a narrower finding that bears on this claim
 - [Teaching peers develops peer teachers' professional attitudes and a student-centred approach to teaching](peer-teaching-develops-professional-teacher-attitudes.md) — related
 - [Extended professional development of 50 or more hours is needed before teachers substantially change their practice](fifty-hour-professional-development-practice-change.md) — possibly the same claim (merge candidate)

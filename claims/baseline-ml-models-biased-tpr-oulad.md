@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Standard ML models predicting student pass/fail from VLE data exhibit biased true-positive rates across demographic subgroups
-description: Standard ML models predicting student pass/fail from VLE data exhibit biased true-positive rates across demographic subgroups
+title: "A baseline logistic-regression model predicting student pass/fail from virtual learning environment data had unequal true-positive rates across demographic subgroups"
+description: "A baseline logistic-regression model predicting student pass/fail from virtual learning environment data had unequal true-positive rates across demographic subgroups"
 id: baseline-ml-models-biased-tpr-oulad
 status: review
 generated:
@@ -22,7 +22,7 @@ sources:
     rigour: 2
 ---
 
-# Standard ML models predicting student pass/fail from VLE data exhibit biased true-positive rates across demographic subgroups
+# A baseline logistic-regression model predicting student pass/fail from virtual learning environment data had unequal true-positive rates across demographic subgroups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -55,6 +55,6 @@ Baseline LR and XGBoost classifiers were trained on OULAD (25,690 students); gro
 - [Using demographic variables as predictors risks reinforcing biases embedded in training labels, including self-fulfilling prophecies](demographic-predictors-reinforce-training-label-bias.md) — related
 - [Bias in predicting learning productivity, measured as accuracy differences across gender and parental educational background, was highly dependent on the ML method used](bias-dependent-on-ml-method.md) — related
 - [Education algorithm fairness is measured with a diverse set of metrics, most commonly ABROCA, TPR/TNR, FPR/FNR disparity metrics, and group difference in performance](education-fairness-metrics-diverse-set.md) — related
-- [The scoring models showed no meaningful demographic bias in pairwise standardized mean differences or mixed-effects prediction error analysis](no-meaningful-demographic-bias-naep-scoring-models.md) — reports the opposite
+- [Large language models scoring ten NAEP maths items showed no meaningful demographic bias relative to human scores](no-meaningful-demographic-bias-naep-scoring-models.md) — reports the opposite
 - [Demographic variables (gender, URM, first-generation, SES) were of low importance in the DFW classification models, and subgroup classification accuracy was approximately equal to the overall model](demographic-variables-low-importance-dfw-models.md) — related
 - [Dropout-prediction models showed accuracy disparities between males and females across MOOC datasets even without demographic features](mooc-dropout-accuracy-disparities-without-demographic-features.md) — related

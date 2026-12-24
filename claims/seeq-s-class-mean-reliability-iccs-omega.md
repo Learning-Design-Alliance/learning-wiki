@@ -46,4 +46,4 @@ Reliability reporting from the Method section of the large-scale validation samp
 
 
 ## Related Claims
-- [Most variance in students' momentary classroom emotions lies at the within-person level, yet person-aggregated state measures are fairly reliable (ICC(2) from 0.735 to 0.901)](aggregated-state-emotions-reliable-icc2.md) — related
+- [Most variance in students' momentary classroom emotions lies within students, yet averaging about 22 reports per student gives a fairly reliable person-level measure (ICC(2) 0.735 to 0.901)](aggregated-state-emotions-reliable-icc2.md) — related

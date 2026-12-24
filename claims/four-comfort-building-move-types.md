@@ -48,5 +48,5 @@ Interaction analysis of a 1-h video episode selected from approximately 80 h of 
 - [Challenging the epistemic activity of finding the one correct answer defuses the risk of being wrong](challenging-epistemic-activity-defuses-risk.md) — a narrower finding that bears on this claim
 - [Mutual sharing of vulnerability by veteran and novice teachers helps build a safe space for taking risks](mutual-vulnerability-sharing-builds-safety.md) — a narrower finding that bears on this claim
 - [Ignoring the emotion strategy neither recognizes nor explores the displayed emotion, closing the discursive space](ignoring-emotion-closes-discursive-space.md) — related
-- [Students' resolution of both direct and soft disagreements promoted collective knowledge advancement while maintaining a positive socio-emotional climate](resolution-promotes-collective-knowledge-advancement.md) — related
+- [In an online science club, fifth graders who resolved direct and soft disagreements during peer critique went on to correct misunderstandings and improve their group models](resolution-promotes-collective-knowledge-advancement.md) — related
 - [Reframing a content question as a pedagogical task repositions teachers away from problem-solver risk and creates opportunities to practice CKT](pedagogical-reframing-repositions-teachers.md) — related

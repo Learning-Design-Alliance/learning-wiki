@@ -63,6 +63,6 @@ Table 2 total‐score row prints the standardized effect size for the pre–post
 
 
 ## Related Claims
-- [Across the reviewed studies, simulation-based interventions consistently improved paediatric undergraduate learning outcomes, including clinical reasoning, procedural skills and confidence](sbe-consistently-improved-paediatric-ume-outcomes.md) — a broader claim this one bears on
+- [A scoping review of 30 studies concludes that simulation-based education improves paediatric undergraduate clinical reasoning, procedural skills and confidence, though it pooled no results and some studies found no advantage over the comparison](sbe-consistently-improved-paediatric-ume-outcomes.md) — a broader claim this one bears on
 - [Self-perceived clinical competence (COM-VA) increased significantly from a median of 6.82 preintervention to 7.38 postsimulation](niv-training-comva-competence-increase.md) — related
 - [Post‐simulation satisfaction and self‐confidence in learning were positively correlated with general self‐efficacy](cl-satisfaction-selfconfidence-gse-correlation.md) — related

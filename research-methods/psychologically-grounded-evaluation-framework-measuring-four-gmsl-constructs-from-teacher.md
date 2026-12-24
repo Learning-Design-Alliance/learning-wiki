@@ -23,7 +23,7 @@ The paper proposes a survey-based framework for evaluating GMSL that measures th
 
 ### Claims
 - [GPT-4 reframings of unsupportive teacher utterances are rated as more growth mindset supportive than the original utterances across all survey dimensions](../claims/gpt4-reframings-outperform-original-utterances.md) [+M]
-- [Model reframings consistently receive better ratings than expert-teacher reframings, including 23% higher challenge-seeking behavior](../claims/model-reframings-beat-expert-teacher-reframings.md) [+M]
+- [Teachers and students rated GPT-4's reframings of unsupportive teacher utterances better than two expert teachers' reframings, and students were more likely to say they would choose a harder assignment](../claims/model-reframings-beat-expert-teacher-reframings.md) [+M]
 
 ## Related Research Methods
 -

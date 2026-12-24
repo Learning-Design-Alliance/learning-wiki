@@ -49,7 +49,7 @@ Quasi-experimental pre-test post-test study with matched pairs randomly assigned
 - [AR instruction has no significant effect on motherboard assembly theoretical-knowledge self-efficacy](ar-no-effect-theoretical-self-efficacy.md) — related
 - [AR-supported learners complete motherboard assembly in shorter time and with less help than print-material learners](ar-shorter-assembly-less-help.md) — related
 - [Intelligent AR tutoring produces significantly higher post-test performance than non-intelligent AR training for motherboard assembly](intelligent-ar-tutor-outperforms-traditional-ar-posttest.md) — related
-- [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related
+- [Undergraduates taught with tablets and mobile access to course materials scored higher on a course achievement test than those taught by lectures with computer access to the materials](mobile-learning-improves-achievement-quasi-experiment.md) — related
 - [Detailed analogies produce significantly higher post-test success in learning computer hardware than traditional instruction](detailed-analogies-improve-computer-hardware-learning.md) — related
 - [AI-enabled personalized STEM education yields a statistically significant overall effect of g = 0.455, which its authors class as small, compared with traditional non-AI instruction in K-12 schools](ai-personalized-stem-overall-effect-g0455.md) — a broader claim this one bears on
 - [Retail apprentices in classes taught with IVR gained more domain-specific knowledge than those in classes taught with paper-based tasks](ivr-larger-knowledge-gain-retail-vet.md) — related

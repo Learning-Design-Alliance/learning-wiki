@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.3205/zma001805"
     title: "Paridon H. (2026). Evidence-based teaching: The examination and use of psychological theories in medical education research using the example of cognitive load theory. GMS Journal for Medical Education. [doi:10.3205/zma001805](https://doi.org/10.3205/zma001805)"
     author: Paridon H.
-    q: 3
+    q: 2
     i: 2
     kind: theoretical
     rigour: 2
@@ -49,7 +49,7 @@ When learners must mentally integrate information that is physically or temporal
 
 `q4 i2` A meta-analysis of 58 independent comparisons (n=2426) found that spatially integrating mutually referring text and diagrams produced a medium-to-large learning benefit over spatially separated presentation, g=0.63. [→ Schroeder Cenkci 2018](#schroeder-cenkci-2018)
 
-`q3 i2` A meta-analysis showed integrated designs improve learning across many moderator variables with an overall effect size of g=0.63. [→ Paridon H 2026](#paridon-h-2026)
+`q2 i2` A review for medical educators cites the Schroeder and Cenkci meta-analysis (g=0.63) and adds that the split-attention effect has mainly been shown for learners with low prior knowledge. [→ Paridon H 2026](#paridon-h-2026)
 
 `q2 i?` Learning from integrated information sources imposes lower extraneous load than learning from sources distributed in space or time, yielding better learning. [→ Paas 2020](#paas-2020)
 
@@ -81,9 +81,9 @@ The article reports, citing Schroeder and Cenkci (2018), a meta-analysis of 36 s
 
 Paridon H. (2026). Evidence-based teaching: The examination and use of psychological theories in medical education research using the example of cognitive load theory. GMS Journal for Medical Education. [doi:10.3205/zma001805](https://doi.org/10.3205/zma001805)
 
-`q3 · i2` · `theoretical · r2`
+`q2 · i2` · `theoretical · r2`
 
-The review reports a meta-analysis on spatial contiguity and split-attention effects in multimedia learning environments, finding integrated designs improve learning with overall effect size g=0.63 across many moderator variables.
+This narrative article reports no new data. It cites the Schroeder and Cenkci (2018) meta-analysis, the same one described above, for the benefit of integrated designs (g=0.63), and notes that the effect has mainly been shown for learners with low prior knowledge and not for those with high prior knowledge.
 
 > "A meta-analysis showed that integrated designs improve learning across many moderator variables with an overall effect size of g=0.63"
 
@@ -187,10 +187,9 @@ Boundary conditions follow from the same mechanism. Integration benefits are lar
 - [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — related
 - [Expertise Reversal Guidance Hurts Experts](expertise-reversal-effect.md) — related
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](redundancy-hurts-learning.md) — related
-- [Most surveyed Algerian university teachers of English (61.9%) report presenting words and corresponding graphics simultaneously](teachers-report-simultaneous-words-graphics-presentation.md) — related
 - [A narrative review cites one study in which simultaneous notes, worked example and explanation aided understanding, and another in which temporally contiguous instruction lowered perceived cognitive load](temporal-contiguity-lower-cognitive-load.md) — related
 - [The authors of one robot-projection study interpret co-located AI guidance as most useful when instructions and task share a spatial frame, as in drawing](spatial-colocation-benefit-task-dependent.md) — a narrower finding that bears on this claim
-- [Step-linked visual grounding externalizes spatial reasoning: synchronized diagrams that reveal auxiliary lines step by step reduce split-attention effort](step-linked-visualization-externalizes-reasoning.md) — a narrower finding that bears on this claim
+- [Students using a geometry AI tutor valued diagrams that draw auxiliary lines step by step with the text, and one said this spared scrolling back and forth to the figure](step-linked-visualization-externalizes-reasoning.md) — a narrower finding that bears on this claim
 - [The authors conclude real-time AI feedback reduces extraneous cognitive load and mitigates fear of failure with expensive laboratory equipment](ai-feedback-reduces-cognitive-load-and-fear-of-failure.md) — related
 - [Contiguity principles: near placement and simultaneous presentation of corresponding words and pictures improve transfer](contiguity-principles-mayer-2008.md) — possibly the same claim (merge candidate)
 - [Modality effect: presenting explanatory text in spoken rather than written form with visual information increases effective working memory capacity and learning](modality-effect-narration-over-text.md) — related
@@ -221,7 +220,7 @@ Boundary conditions follow from the same mechanism. Integration benefits are lar
 - [In Experiment 1, text-picture integration did not differ significantly between spatial and normal audio guides](no-text-picture-integration-effect-experiment-1.md) — related
 - [No split-attention difference in comprehension or learning efficiency between text+picture on a mobile device and text on a mobile device plus real objects](no-split-attention-effect-mobile-text-picture-versus-text-real-objects.md) — a narrower finding that bears on this claim
 - [Learner pacing is a proposed moderator that may explain the absence of a split-attention effect in visually-based mobile learning](self-pacing-may-moderate-split-attention-in-mobile-learning.md) — related
-- [Learners in the integrated-format condition experienced fewer cognitive-load challenges than learners in the split-attention condition](split-attention-integrated-format-fewer-challenges.md) — a narrower finding that bears on this claim
+- [Learners given a problem and its questions on one page reported less difficulty than learners whose questions were on the back of the page](split-attention-integrated-format-fewer-challenges.md) — a narrower finding that bears on this claim
 - [BCP settings may increase cognitive load and psychotherapists report BCP is more tiring and strenuous than face-to-face psychotherapy](bcp-increases-cognitive-load-and-fatigue.md) — related
 - [The authors explain the hybrid CI + VR paradox (highest Knowledge gains but more modest Understanding gains) via split-attention and expertise reversal effects](split-attention-explains-hybrid-paradox.md) — a narrower finding that bears on this claim
 - [Two-dimensional molecular dynamics simulations with fixed-wall boundary conditions are preferable for many educational purposes](two-dimensional-md-preferred-education.md) — related

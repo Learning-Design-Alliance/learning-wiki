@@ -41,7 +41,7 @@ Based on students' accounts, the article supports instructional changes in gradu
 - [Graduate physics core courses, particularly electricity and magnetism, were perceived to emphasize mathematical technique and rapid pacing at the expense of conceptual engagement](../claims/core-courses-math-focused-hinder-ltp.md) [+W]
 - [Core-course instructors report their major goal is teaching mathematically challenging problem solving, expect students to make conceptual connections on their own, and do not assess conceptual understanding](../claims/faculty-core-course-goals-quantitative-no-concept-assessment.md) [+W]
 - [Graduate students perceive the physics core courses as focused exclusively on quantitative problem solving with little focus on concepts](../claims/grads-perceive-core-courses-exclusively-quantitative.md) [+W]
-- [Students' learning outcomes skew toward quantitative proficiency because assessment and practice prioritize equations even when teaching emphasizes concepts, and faculty agree assessment emphasis drives student focus](../claims/intent-versus-implementation-assessment-skew.md) [+W]
+- [Physics students reported improving more in quantitative than conceptual skills when homework and exams prioritized equations, and faculty said students focus on what exams emphasize](../claims/intent-versus-implementation-assessment-skew.md) [+W]
 
 ## Related Strategies
 - 

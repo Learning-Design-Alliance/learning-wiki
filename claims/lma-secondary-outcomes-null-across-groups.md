@@ -45,5 +45,5 @@ Instructor-rated secondary outcomes during clinical practice (Table 5) showed no
 
 
 ## Related Claims
-- [Additional mannequin simulation training beyond a brief session does not improve medical students' LMA placement success ratings in real patients](additional-mannequin-training-no-lma-placement-benefit.md) — related
+- [About 20 minutes of additional mannequin training beyond a brief session did not significantly improve medical students' LMA placement ratings in real patients](additional-mannequin-training-no-lma-placement-benefit.md) — related
 - [Both training groups improve across all LMA outcomes between their first and fourth patient](lma-improvement-first-to-fourth-patient.md) — related

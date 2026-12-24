@@ -46,7 +46,7 @@ Observational outcomes from the rural cluster-randomized trial, using partial in
 
 ## Related Claims
 - [The BASC School Problems effect is driven by significant improvements in Learning Problems and Attention Problems subscales favoring CBC](cbc-improves-learning-attention-problems-subscale.md) — related
-- [CBC and behavioral plan implementation were delivered with high fidelity in the rural trial](cbc-fidelity-high-rural-trial.md) — related
+- [In a rural trial, teachers in the consultation condition delivered 82% of observed behaviour-plan steps, two thirds of them at a quality rated highly effective](cbc-fidelity-high-rural-trial.md) — related
 - [CBC improves teacher-reported school problems among rural K-3 students with disruptive behaviors more than business as usual](cbc-improves-teacher-reported-school-problems-rural.md) — related
 - [The teacher-parent relationship improves under CBC and partially mediates CBC effects on several student outcomes](teacher-parent-relationship-partially-mediate-cbc-effects.md) — related
 - [TAPP improves school-related behavioral problems per teacher ratings in the rural trial (effect size = +0.45)](tapp-rural-trial-behavior-problems-improvement.md) — related

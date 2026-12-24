@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1080/02796015.2006.12087971"
     title: "Rouse, H. L., & Fantuzzo, J. W. (2006). Validity of the Dynamic Indicators for Basic Early Literacy Skills as an Indicator of Early Literacy for Urban Kindergarten Children. School Psychology Review, 35(3), 341-355. https://doi.org/10.1080/02796015.2006.12087971"
     author: "Rouse, H. L., & Fantuzzo, J. W."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1080/02796015.2006.12087971"
     title: "Rouse, H. L., & Fantuzzo, J. W. (2006). Validity of the Dynamic Indicators for Basic Early Literacy Skills as an Indicator of Early Literacy for Urban Kindergarten Children. School Psychology Review, 35(3), 341-355. https://doi.org/10.1080/02796015.2006.12087971"
     author: "Rouse, H. L., & Fantuzzo, J. W."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -32,12 +32,12 @@ sources:
 # Kindergarten DIBELS subtests significantly predict first-grade TerraNova vocabulary, language, and reading outcomes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
 > **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2009**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Regressions predicted Vocabulary (45.1% of variance), Language (41%), and Reading (32%), with Letter Naming Fluency the strongest predictor on each. [→ Rouse 2006](#rouse-2006)
-`q3 i?` For TerraNova Reading, Letter Naming Fluency and Phoneme Segmentation Fluency were significant predictors but Nonsense Word Fluency was not. [→ Rouse 2006 (2)](#rouse-2006-2)
+`q2 i?` Regressions predicted Vocabulary (45.1% of variance), Language (41%), and Reading (32%), with Letter Naming Fluency the strongest predictor on each. [→ Rouse 2006](#rouse-2006)
+`q2 i?` For TerraNova Reading, Letter Naming Fluency and Phoneme Segmentation Fluency were significant predictors but Nonsense Word Fluency was not. [→ Rouse 2006 (2)](#rouse-2006-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Rouse, H. L., & Fantuzzo, J. W. (2006). Validity of the Dynamic Indicators for Basic Early Literacy Skills as an Indicator of Early Literacy for Urban Kindergarten Children. School Psychology Review, 35(3), 341-355. https://doi.org/10.1080/02796015.2006.12087971
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Simultaneous regression on first-grade TerraNova Vocabulary found that "DIBELS dimensions accounted for 45.1% of the variance in Vocabulary"; Letter Naming Fluency was the strongest predictor, followed by Phoneme Segmentation Fluency.
 
@@ -55,7 +55,7 @@ Simultaneous regression on first-grade TerraNova Vocabulary found that "DIBELS d
 
 Rouse, H. L., & Fantuzzo, J. W. (2006). Validity of the Dynamic Indicators for Basic Early Literacy Skills as an Indicator of Early Literacy for Urban Kindergarten Children. School Psychology Review, 35(3), 341-355. https://doi.org/10.1080/02796015.2006.12087971
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Regression on first-grade TerraNova Reading found "Letter Naming Fluency and Phoneme Segmen- tation Huency were significant predictors of Reading, but Nonsense Word Fluency was not significant." The Language regression was also significant (F[3,285] = 65.31, p < .0001; 41% of variance).
 
@@ -68,7 +68,7 @@ Regression on first-grade TerraNova Reading found "Letter Naming Fluency and Pho
 - [In first grade, students with lower fall self-regulation (HTKS) scores demonstrated weaker literacy skill gains by spring](fall-htks-predicts-literacy-gains.md) — related
 - [Fall RRRP predicted spring reading outcomes, with Part 1 predicting decoding and comprehension and Part 2 predicting vocabulary and gains in comprehension and vocabulary](rrrp-parts-differentially-predict-reading-outcomes.md) — related
 - [Kindergarten DIBELS subtests show significant concurrent positive relationships with standardized early literacy measures in urban kindergartners](dibels-kindergarten-concurrent-literacy-validity.md) — related
-- [Nonsense Word Fluency adds no unique predictive information about first-grade reading when considered simultaneously with other DIBELS subtests](nwf-no-unique-predictive-contribution.md) — a narrower finding that bears on this claim
+- [Nonsense Word Fluency adds no significant unique prediction of first-grade TerraNova scores once Letter Naming and Phoneme Segmentation Fluency are considered](nwf-no-unique-predictive-contribution.md) — a narrower finding that bears on this claim
 - [Kindergarten DIBELS subtests predict first-grade instructional reading, with Letter Naming Fluency the strongest predictor](dibels-predict-first-grade-reading.md) — related
 - [Only letter naming among rapid-naming measures showed significant correlation with reading and writing](letters-rapid-naming-significant-correlation-reading-writing.md) — related
 - [DIBELS subtests share a significant multivariate relationship with TERA early reading dimensions (Early Literacy Competence variate)](dibels-tera-canonical-early-literacy-competence.md) — related

@@ -45,7 +45,7 @@ Quasi-experimental comparison of 101 tutored tutees and 112 non-tutored controls
 
 
 ## Related Claims
-- [The tutored group also obtained significantly higher final (indicative exam) grades than the non-tutored group after the 11-week intervention](peer-tutoring-final-grade-advantage.md) — related
+- [Low-scoring high school English students who accepted in-class peer tutoring had higher final exam grades after 11 weeks than low-scoring students who declined it](peer-tutoring-final-grade-advantage.md) — related
 - [Within the tutored group, grades rose significantly from baseline to both the first partial and final exams, then held steady between the two intervention measurements](tutee-within-group-grade-gains.md) — related
 - [Peer tutors and non-tutor participants in PA-PBL showed no statistically significant difference in examination performance](pa-pbl-tutor-nontutor-no-difference.md) — related
 - [First-year students taught by intervention-group peer tutors showed significantly larger knowledge-score gains than control students (partial η2 = 0.18)](pal-fa-student-knowledge-gains.md) — related

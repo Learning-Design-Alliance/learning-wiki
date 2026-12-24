@@ -42,10 +42,10 @@ Analysis of Covariance (ANCOVA) conducted to assess whether the effect of master
 > "the co-variance between Gender and Group (Gender*Group) yielded F= 0.423 and p=0.517 which was not significant since p>.05"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Group sizes conflict in the article: the text gives the experimental class as 60 students (29 females and 41 males, which is 70) and the control class as 50, while Table 1 gives control 70 and experimental 50.
 
 ## Related Claims
-- [Students taught the mole concept with mastery learning instructional strategy performed better (mean score 15.50) than controls taught conventionally (mean score 7.04) in a quasi-experimental Nigerian study.](mastery-learning-better-mole-concept-achievement-nigeria.md) — related
+- [Students taught the mole concept with a mastery learning strategy gained more (mean gain 15.50) than controls taught conventionally (mean gain 7.04) in a quasi-experimental Nigerian study.](mastery-learning-better-mole-concept-achievement-nigeria.md) — related
 - [Under cooperative learning instruction, there was no statistically significant gender difference in trigonometry achievement, though female students scored higher on average](cooperative-learning-no-gender-difference-trigonometry.md) — related
 - [Gender did not significantly influence achievement among students taught Geography with PowerPoint presentation](powerpoint-no-gender-difference-geography.md) — related
 - [Gender had no significant influence on performance when taught solubility with practical activities](no-gender-difference-practical-activities-solubility.md) — related

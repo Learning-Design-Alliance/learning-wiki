@@ -45,9 +45,9 @@ Post-testing survey in the randomized cadaveric study of 24 primary care physici
 
 
 ## Related Claims
-- [Randomized cadaveric study: mentored cadaver practice after lecture and video doubles accurate subacromial injection rate versus lecture and video alone](cadaver-practice-improves-sai-accuracy.md) — related
+- [Randomised cadaveric study: ten minutes of mentored cadaver practice after a lecture and video gave more accurate subacromial injections (8 of 12) than the lecture and video alone (3 of 12)](cadaver-practice-improves-sai-accuracy.md) — related
 - [Simulated cadaver practice does not significantly improve observed injection technique scores over lecture and video alone](no-technique-score-difference-simulation.md) — related
-- [Personalised video-assisted feedback in simulation significantly increases student satisfaction and self-confidence compared to structured self-debriefing](personalised-video-feedback-raises-satisfaction-self-confidence.md) — related
+- [Personalised video-assisted feedback after simulation raises students' self-confidence in learning, but not their satisfaction, compared with structured self-debriefing](personalised-video-feedback-raises-satisfaction-self-confidence.md) — related
 - [A chatbot-based self-directed learning program raises nursing students' self-confidence in mechanical ventilation nursing more than video lectures alone](chatbot-sdl-raises-ventilation-self-confidence.md) — related
 - [In an RCT of ICU nurses summarised by a scoping review, the simulation-based education group improved within-group in knowledge, confidence and competence but did not differ from the video-only control at 6 weeks](sbe-icu-within-group-gains-no-between-group.md) — related
 - [Personalised video-assisted feedback raises confidence in learning but not satisfaction with current learning](personalised-video-feedback-confidence-not-satisfaction-subdimension.md) — related

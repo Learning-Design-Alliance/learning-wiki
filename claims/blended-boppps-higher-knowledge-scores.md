@@ -48,7 +48,7 @@ Meta-analysis pooling knowledge scores from 39 studies with 6106 students; knowl
 - [Blended BOPPPS teaching is associated with higher practical skills scores than LBL](blended-boppps-higher-practice-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher classroom satisfaction than LBL](blended-boppps-higher-satisfaction.md) — related
-- [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — related
+- [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](blended-boppps-favorable-subjective-outcomes.md) — related
 - [Subgroup analyses show some blended BOPPPS effects are not significant for specific specialties and platforms](blended-boppps-subgroup-null-results.md) — a narrower finding that bears on this claim
 - [Differences among the six novel teaching strategies are minor, and in pairwise meta-analysis only BOPPPS and SBL significantly beat LBL on all three outcomes](minor-differences-among-novel-strategies-pairwise.md) — related
 - [BOPPPS teaching yields significantly higher teaching satisfaction than LBL (OR 3.64)](boppps-higher-teaching-satisfaction-vs-lbl.md) — related

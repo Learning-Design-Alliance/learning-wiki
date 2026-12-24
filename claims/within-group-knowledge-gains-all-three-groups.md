@@ -47,5 +47,5 @@ Within-group paired comparisons of knowledge scores over the two-week rotation s
 ## Related Claims
 - [Both e-lecturing and eHistoLab instruction significantly improved histology knowledge from pre-test to post-test](both-methods-improved-histology-knowledge.md) — related
 - [Both game-based blended learning and interactive lecture produce significant pre-to-post EBM competency gains](both-groups-significant-ebm-gains.md) — related
-- [All three learning groups' knowledge scores rose significantly from pre-test to post-test after watching the online video, with change measured within each group](significant-within-group-knowledge-gain-all-three-video-groups.md) — possibly the same claim (merge candidate)
+- [Residents' knowledge scores rose from pre-test to post-test after an online video, and the gain was similar whether the video was uninterrupted or broken up by logic puzzles or short answer questions](significant-within-group-knowledge-gain-all-three-video-groups.md) — possibly the same claim (merge candidate)
 - [Both blended and traditionally trained teacher groups improved significantly on all four TPACK-based ICT knowledge dimensions from pretest to posttest](both-groups-pre-post-tpack-gains.md) — related

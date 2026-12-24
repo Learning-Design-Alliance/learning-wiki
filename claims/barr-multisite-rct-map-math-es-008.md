@@ -50,4 +50,4 @@ A multi-site student-level randomized trial in six high schools in Maine, Califo
 - [BARR produces a larger statistically significant effect on NWEA MAP math scores in a single-school student-level randomized study, stronger for struggling students](barr-suburban-rct-map-math-es-033.md) — related
 - [Two student-level randomized studies in California, Maine, and Minnesota high schools found significant positive impacts on NWEA MAP reading (average effect size +0.09)](barr-student-level-rcts-nwea-map-reading-009.md) — related
 - [PLC at Work has a statistically significant positive effect on state-administered ACT Aspire math achievement scores (effect size = +0.08) after less than two years of implementation](plc-at-work-significant-math-effect.md) — related
-- [A multi-site randomized controlled trial found Woot Math's adaptivity contributed significant effects in learning and retention](woot-math-rct-adaptivity-significant-effects.md)
+- [Woot Math reports that a multi-site randomized trial found significant effects of its adaptivity on learning and retention](woot-math-rct-adaptivity-significant-effects.md)

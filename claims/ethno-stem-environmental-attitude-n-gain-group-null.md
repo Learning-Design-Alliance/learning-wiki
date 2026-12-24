@@ -47,4 +47,4 @@ Mann-Whitney tests on environmental attitudes N-gain across achievement groups s
 ## Related Claims
 - [Ethno-STEM learning implementation produces no significant pretest-posttest change in seventh-graders' environmental attitudes](ethno-stem-no-environmental-attitude-change.md) — related
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — related
-- [An outdoor education program produced higher post-test environmental attitudes, uses and concern than traditional lecturing among pre-service classroom teachers](outdoor-education-posttest-advantage-attitudes-uses-concern.md) — related
+- [Pre-service classroom teachers in an outdoor environmental education course reported stronger environmental attitudes, uses and concern afterward than those in a lecture course on another campus](outdoor-education-posttest-advantage-attitudes-uses-concern.md) — related

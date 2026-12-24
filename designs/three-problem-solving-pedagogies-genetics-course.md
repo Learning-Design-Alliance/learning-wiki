@@ -17,7 +17,7 @@ sources:
 # Three cognitive-psychology-based problem-solving pedagogies for biology: prediction, faded worked examples, and tell-then-practice case studies
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article organizes problem-solving instruction into three pedagogies with distinct timing and theoretical grounding. Prediction activities use guided inquiry, including contrasting cases, before instruction, drawing on constructivism and desirable difficulties. Faded worked examples provide step-by-step expert solutions with progressively removed support after instruction, grounded in cognitive load theory. Tell-then-practice case studies apply recently learned concepts to real-world scenarios, grounded in constructivism and motivation through case framing.

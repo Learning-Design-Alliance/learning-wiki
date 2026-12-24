@@ -64,4 +64,4 @@ The same evaluation (Kentucky Center for Statistics, 2019) reports that See Blue
 
 
 ## Related Claims
-- [The intervention significantly benefited 6th-grade students but showed no significant effects for 7th or 8th graders](assistments-grade-6-differential-impact.md) — reports the opposite
+- [With ASSISTments, 6th graders scored slightly higher than matched comparison students (effect size 0.07), while 7th and 8th graders showed no significant difference](assistments-grade-6-differential-impact.md) — reports the opposite

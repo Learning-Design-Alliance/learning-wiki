@@ -52,4 +52,4 @@ Problems in the article itself, found on checking this page against it: The achi
 - [The most frequent potential challenges of IVR in physics education are discomfort, unreliable interaction, orchestration issues, high costs, and extraneous cognitive load](ivr-challenges-physics-learning-review.md) — a broader claim this one bears on
 - [Adverse effects of IVR simulation in nursing education are generally mild visual and vestibular symptoms](ivr-adverse-effects-mild-visual-vestibular.md) — related
 - [No significant safety issues arose in VR-IWS use; one young participant reported minor dizziness in one session only](vr-iws-no-significant-safety-issues.md) — related
-- [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
+- [Trainee teachers' simulator sickness scores did not change significantly after a first session in a virtual classroom](vr-immersion-no-cybersickness.md) — related

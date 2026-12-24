@@ -45,4 +45,3 @@ The discourse analysis quotes this reviewed study's comparison of rater groups: 
 
 
 ## Related Claims
-- [SP ratings and blinded third-party rater consensus show moderate-to-strong agreement](sp-tp-rater-agreement-moderate-strong.md) — related

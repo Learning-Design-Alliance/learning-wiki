@@ -51,4 +51,4 @@ Mixed-effects logistic regression on decentralized-control expert-detection item
 - [Children abstracted synchronicity from the video, and older children retained that abstraction a week later](children-abstract-synchronicity-from-video.md) — related
 - [No evidence that children of either age group acquired an abstract understanding of containment from the video](containment-abstraction-null-result.md) — related
 - [Children who watched the video remembered engine-part movements better than controls, with comparable memory immediately and a week later](video-improves-part-movement-memory-children.md) — related
-- [Watching the video improved children's ability to detect real car-engine experts, with the advantage widening with age](video-improves-expert-detection-age-interaction.md) — related
+- [Children who watched a video on how car engines work were better at picking out real car-engine experts than children who had not, with the advantage widening with age](video-improves-expert-detection-age-interaction.md) — related

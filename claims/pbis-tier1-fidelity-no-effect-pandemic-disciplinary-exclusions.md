@@ -64,12 +64,11 @@ Treatment-effect GLMMs with a four-condition indicator (PSM comparison, Tier 1 o
 
 - [SWPBIS reduces the odds of receiving an office discipline referral](swpbis-reduces-office-discipline-referrals.md) — the general claim this finding bears on, with the studies behind it
 
-- [Students in MTSS-coached schools were significantly less likely to have at least one behavior incident](mtss-coaching-lower-likelihood-behavior-incident.md) — related
+- [Students in MTSS-coached schools were significantly less likely than matched students in uncoached schools to have at least one behavior incident](mtss-coaching-lower-likelihood-behavior-incident.md) — related
 - [Schools implementing all three PBIS tiers with fidelity had significantly fewer students with OSS, fewer days missed from OSS, and fewer OSS incidents than matched non-PBIS schools during 2020–21](pbis-three-tiers-fidelity-fewer-oss-pandemic.md) — related
 - [School-based interventions produce a small but statistically significant reduction in school exclusion](school-based-interventions-small-significant-reduction-exclusion.md) — related
 - [The Kauffman School produced substantial positive impacts on achievement growth in mathematics, English language arts, and science each year through 2021-22, except during the 2020-21 pandemic year](kauffman-school-achievement-growth-impacts-math-ela-science.md) — related
 - [Schools implementing MTSS with higher fidelity show less absenteeism](mtss-fidelity-lower-absenteeism.md) — related
-- [Propensity score matching produced baseline-equivalent treatment and comparison groups on all measured variables](psm-baseline-equivalence-mtss-study.md) — related
 - [SW-PBIS implementation showed no statistically significant longitudinal effects on elementary and middle school academic achievement in Minnesota](swpbis-no-significant-academic-achievement-effects-minnesota.md) — related
 - [SW-PBIS showed no significant effect on school-level suspension rates in Minnesota](swpbis-no-significant-suspension-rate-effects.md) — related
 - [PBIS implementation fidelity was estimated to decline across tiers, from 65% of Tier 1 schools to 18% of Tier 3 schools meeting standards](pbis-tier-implementation-fidelity-declines.md) — related

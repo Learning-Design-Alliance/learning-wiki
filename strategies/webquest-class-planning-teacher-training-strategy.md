@@ -39,7 +39,7 @@ The authors recommend, in light of their results, that technologies such as WebQ
 
 ## Claims
 
-- [Using a WebQuest significantly enhances 4th graders' spiritual intelligence in favor of the experimental group](../claims/webquest-enhances-spiritual-intelligence-experimental.md) [+W]
+- [4th graders who used a WebQuest rated themselves higher on a spiritual intelligence scale than an untreated control group](../claims/webquest-enhances-spiritual-intelligence-experimental.md) [+W]
 
 ## Related Patterns
 - [WebQuest](../patterns/webquest.md): carries out the whole pattern

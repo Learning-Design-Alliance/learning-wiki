@@ -41,7 +41,7 @@ The article recommends that "Educators should consider incorporating puzzle-base
 ## Claims
 
 - [Both game-based blended learning and interactive lecture produce significant pre-to-post EBM competency gains](../claims/both-groups-significant-ebm-gains.md) [+W]
-- [Advantage of game-based blended learning increases with cognitive complexity of EBM tasks, with no significant difference for question formulation](../claims/effect-size-gradient-ebm-task-complexity.md) [+W]
+- [Medical students taught evidence-based medicine with puzzle-based blended learning outscored lecture students on searching, appraising and applying evidence, but not on formulating questions](../claims/effect-size-gradient-ebm-task-complexity.md) [+W]
 - [Evidence appraisal showed the largest domain-level improvement in the intervention group, rising from 1.14 to 6.07](../claims/evidence-appraisal-largest-domain-gain.md) [+W]
 - [Game-based blended learning produces higher post-intervention total EBM competency scores than traditional lecture after covariate adjustment](../claims/game-based-blended-learning-superior-ebm-competency.md) [+W]
 - [Intervention group achieved significantly higher post-intervention total EBM scores than control group (13.11 vs 10.12)](../claims/intervention-group-higher-post-test-total-ebm.md) [+W]

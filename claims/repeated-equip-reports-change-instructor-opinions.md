@@ -45,4 +45,4 @@ Retrospective interview account from the PIRT researcher about ten community col
 
 
 ## Related Claims
-- [EQUIP data reports surfaced participation inequities that teachers were unaware of and motivated instructional change](equip-data-surfaces-unseen-participation-inequities.md) — related
+- [Users of EQUIP reported that its data reports showed teachers participation patterns they had not noticed and prompted them to change instruction](equip-data-surfaces-unseen-participation-inequities.md) — related

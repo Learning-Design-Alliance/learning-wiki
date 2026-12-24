@@ -46,7 +46,7 @@ Meta-regression analyses explored heterogeneity by number of judges and test len
 
 ## Related Claims
 
-- [Contextual factors (learner level, discipline, format) moderate Angoff outcomes](angoff-contextual-moderators.md)
+- [Angoff standards tend to be more lenient for undergraduates and OSCEs, and stricter for postgraduates and in dentistry](angoff-contextual-moderators.md)
 - [Angoff methods produce significantly higher pass rates than conventional fixed standard-setting methods](angoff-higher-pass-rates-than-fixed.md)
 - [Angoff (Yes/No) variant shows the highest variability in cut scores](angoff-yes-no-highest-variability.md)
 - [Mastery Angoff produces the highest cut scores and lowest pass rates among Angoff variants](mastery-angoff-highest-cut-scores.md)

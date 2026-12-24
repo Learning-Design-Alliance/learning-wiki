@@ -22,7 +22,7 @@ The review organizes secondary reading programs into ten categories based on eac
 - **Ten-category taxonomy of secondary reading program types**: The review organizes secondary reading programs into ten categories based on each program's most important and distinctive components: tutoring, cooperative learning, whole-school approaches, writing-focused, content-focused, vocabulary-focused, strategy-focused instruction, personalization, group/personalization rotation, and intensive group approaches. The authors state they "combined and adapted the recommendations of these reports to produce 10 categories of programs" drawing on Reading Next and an IES practice guide. Each category carries its own research rationale and evidence base within the synthesis. (Ariane Baye et al. (2019))
 
 ### Claims
-- [One-to-one and small-group tutoring programs improve reading outcomes for secondary struggling readers](../claims/secondary-tutoring-reading-programs-effective.md) [+M]
+- [Tutoring programs improve reading outcomes for secondary struggling readers on average, with a significant effect for one-to-one tutoring but not for small-group tutoring](../claims/secondary-tutoring-reading-programs-effective.md) [+M]
 - [Cooperative learning programs improve secondary reading outcomes](../claims/cooperative-learning-secondary-reading-effective.md) [+M]
 - [Whole-school approaches with organizational elements improve reading outcomes; those without do not](../claims/whole-school-organizational-elements-reading.md) [+M]
 - [Writing-focused approaches improve secondary reading outcomes](../claims/writing-focused-approaches-secondary-reading.md) [+M]

@@ -45,6 +45,6 @@ Descriptive observation from the quasi-experimental study's Table 2 data. The ar
 
 
 ## Related Claims
-- [Computer-assisted Jigsaw II cooperative learning produced significantly higher physics post-test achievement than individualized computer instruction.](caj2-achievement-gains-over-ici.md) — related
+- [Students taught physics with computer-assisted Jigsaw II cooperative learning scored significantly higher on the post-test than students taught with individualized computer instruction](caj2-achievement-gains-over-ici.md) — related
 - [Computer-assisted Jigsaw II students retained physics concepts significantly better than ICI students on a delayed test.](caj2-retention-gains-over-ici.md) — related
 - [All three groups gained from pretest to posttest, with the computer-assisted STAD group showing the highest mean gain score in physics achievement](stad-highest-mean-gain-achievement.md) — related

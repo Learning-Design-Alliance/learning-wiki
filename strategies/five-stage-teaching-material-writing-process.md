@@ -41,7 +41,7 @@ The experimental task asked pre-service teachers to write teaching materials thr
 ## Claims
 
 - [Scaffolding between planning and translating stages produced high-effectiveness improvement in pre-service physics teachers' ability to write teaching materials](../claims/scaffolding-high-effect-writing-teaching-materials.md) [+W]
-- [Writing teaching materials for secondary students produced larger conceptual-mastery gains than writing a paper for the lecturer in modern physics](../claims/teaching-material-writing-larger-conceptual-gains.md) [+W]
+- [Pre-service physics teachers who wrote teaching materials for secondary students gained more in modern physics concept mastery than physics students who wrote a paper for the lecturer](../claims/teaching-material-writing-larger-conceptual-gains.md) [+W]
 - [Scaffolding produced a medium-effect improvement in pre-service teachers' conceptual understanding of electromagnetism and waves and optics](../claims/scaffolding-medium-effect-conceptual-understanding.md) [+W]
 
 ## Related Strategies

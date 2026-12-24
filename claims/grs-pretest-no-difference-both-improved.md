@@ -46,7 +46,7 @@ Paired-sample t tests within each arm of the randomized trial showed significant
 
 ## Related Claims
 - [Primary learners using the Gastroscope Roaming System alongside traditional training scored higher on the gastroscopy posttest than controls after 1 month](grs-posttest-higher-than-control.md) — related
-- [All three learning groups' knowledge scores rose significantly from pre-test to post-test after watching the online video, with change measured within each group](significant-within-group-knowledge-gain-all-three-video-groups.md) — related
+- [Residents' knowledge scores rose from pre-test to post-test after an online video, and the gain was similar whether the video was uninterrupted or broken up by logic puzzles or short answer questions](significant-within-group-knowledge-gain-all-three-video-groups.md) — related
 - [Both groups improved significantly from pretest to posttest, but improvement was significantly greater in the flipped classroom condition](flipped-rct-greater-within-group-gain.md) — related
 - [Before the course, professional and volunteer mountain rescuers did not differ significantly in baseline hypothermia knowledge (pretest p = 0.062).](no-baseline-knowledge-difference-professional-volunteer-rescuers.md) — related
 - [Both teaching methods produced statistically significant pretest-to-posttest knowledge gains, with no significant difference in posttest scores between groups](pretest-posttest-gains-both-methods-no-posttest-difference.md) — related

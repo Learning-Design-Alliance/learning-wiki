@@ -75,7 +75,7 @@ Q-test moderator analyses in the same meta-analysis examined whether between-stu
 - [Minimally guided or unguided inquiry is less effective than explicit instruction, while adequately guided inquiry outperforms expository instruction (review attribution to Alfieri et al., 2011)](minimal-guidance-inquiry-inferior-explicit-instruction.md) — related
 - [Relatively guided instructional procedures are more effective than relatively unguided procedures for novice students](guided-instruction-more-effective-than-unguided-for-novices.md) — a broader claim this one bears on
 - [Guidance increases the effectiveness of inquiry-based learning, and all six guidance types were equally effective](guidance-boosts-inquiry-half-sd.md) — related
-- [Teacher Feedback Led to Increased TU Duration by 50 Percent and Two Guidance Levels](teacher-feedback-tu-improvements.md) — related
+- [Teachers' feedback from piloting a high school AI curriculum led its designers to lengthen the teaching units by about 50 percent and add two levels of student guidance](teacher-feedback-tu-improvements.md) — related
 - [Guidance improves K–12 students' learning outcomes across inquiry-based practices and STEM domains, but high levels of guidance can harm students with high knowledge or abilities](guidance-improves-k12-inquiry-outcomes-inverted-u.md) — related
 - [Teacher guidance more than doubles the effect of inquiry-based learning in science](teacher-guidance-moderates-inquiry-based-science-learning.md) — related
 - [Mathematical ability shows no significant main or interaction effect on physics achievement in a guided versus minimally guided inquiry comparison](math-ability-no-significant-effect-physics-inquiry-comparison.md) — related

@@ -48,7 +48,6 @@ Multifaceted Rasch model analysis of item ratings; the article reports that seve
 ## Related Claims
 - [The provisional instrument achieved a person separation reliability of 0.95, discriminating at least four levels of educator feedback proficiency](fqi-person-separation-reliability-095.md) — related
 - [The objective-based AI literacy assessment demonstrates psychometric stability with high reliability (KR-20 = 0.862) and approximate unidimensionality](ob-ai-literacy-assessment-psychometrically-stable.md) — related
-- [At least 97.5% of Reading items and 92.5% of Mathematics items passed the fit check, with 7 Reading and 23 Mathematics items flagged for misfit](map-k2-misfit-flagging-rates.md) — related
 - [Only about half of misfit items were flagged in common by the AllYr and LatestYr samples, which the authors found surprising](misfit-flagging-inconsistent-across-samples.md) — related
 - [Item fit findings were the same regardless of whether the AllYr or LatestYr response sample was used](map-k2-fit-findings-sample-invariant.md) — related
 - [The vast majority of Spanish Math (91%) and Reading (98%) items show no misfit across fall, winter, and spring terms](spanish-items-longitudinal-fit-no-misfit.md) — related

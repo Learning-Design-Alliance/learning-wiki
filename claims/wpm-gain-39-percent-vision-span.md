@@ -53,4 +53,4 @@ Descriptive reading-speed scores in words per minute reported in Table 9 and Fig
 - [Vision-span expansion training has no negative effect on reading comprehension scores of either group](vision-span-training-comprehension-unchanged.md) — related
 - [Training in expansion of vision span significantly increases the reading speed of EFL undergraduates from pre-test to post-test](vision-span-training-increases-efl-reading-speed.md) — related
 - [CCTV produced much larger percentage increases in reading speed (86% for 1.3M, 74% for 1M) than eccentric viewing training (16%, not significant)](cctv-larger-percentage-reading-speed-increases.md) — related
-- [Repeated listening improves oral reading fluency in second-grade students, with Listening Only outgaining Reading While Listening and Reading Only](repeated-listening-improves-oral-reading-fluency.md) — related
+- [In one seven-week study of 75 second graders, the Listening Only group gained more in oral reading fluency than the Reading Only and Reading While Listening groups](repeated-listening-improves-oral-reading-fluency.md) — related

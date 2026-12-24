@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Resident satisfaction was significantly higher in the PBL+LBL group (96%) than in the LBL-only group (80%)"
-description: "Resident satisfaction was significantly higher in the PBL+LBL group (96%) than in the LBL-only group (80%)"
+title: "Satisfaction with teaching was 96% among ultrasound residents taught with PBL plus lectures and 80% among those taught with lectures alone"
+description: "Satisfaction with teaching was 96% among ultrasound residents taught with PBL plus lectures and 80% among those taught with lectures alone"
 id: pbl-lbl-higher-resident-satisfaction-ultrasound
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Resident satisfaction was significantly higher in the PBL+LBL group (96%) than in the LBL-only group (80%)
+# Satisfaction with teaching was 96% among ultrasound residents taught with PBL plus lectures and 80% among those taught with lectures alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Overall satisfaction of the observation group was significantly higher than that of the control group (P < 0.05). [→ Lin Zi-mei 2022](#lin-zi-mei-2022)
+`q2 i?` Overall satisfaction was higher in the PBL plus lecture group (24 of 25 residents) than in the lecture-only group (20 of 25); the article reports P < 0.05, which these counts do not support. [→ Lin Zi-mei 2022](#lin-zi-mei-2022)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Feedback questionnaire survey on satisfaction with the teaching method; Table 3 
 > "Comparing the satisfaction level of the residents in the two groups, we found that the overall satisfaction level of the observation group was significantly higher than that of the control group (Table 3)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Satisfaction counts of 24/25 and 20/25 give P of about .08 (chi-square) or .19 (Fisher), not P < 0.05; the three-category table gives about .13.
 
 ## Related Claims
 - [AI-assisted PBL-CBL combined teaching increases teaching satisfaction among medical interns compared with lecture-based teaching](ai-pbl-cbl-increases-teaching-satisfaction.md) — related

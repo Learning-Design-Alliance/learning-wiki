@@ -48,5 +48,5 @@ Thematic analysis of the 20 interviews showed teachers kept sessions "inclusive 
 - [Providers identify attendee-level and system-level challenges to yoga delivery in arthritis, led by lack of UK regulation](yoga-delivery-challenges-arthritis-uk.md) — related
 - [Providers perceive interrelated mind-body benefits of yoga in arthritis spanning physical, mental, and social well-being](yoga-mindbody-benefits-perceived-arthritis.md) — related
 - [Yoga providers want arthritis-specific, evidence-based continuing training covering pathophysiology, modifications, rationale, and contraindications](arthritis-specific-yoga-training-needs.md) — related
-- [Educators' adaptations of the modified Hero Elementary resources, including accommodations and modifications, provided students with greater access to the virtual learning content](educator-adaptations-greater-access-virtual-content.md) — related
+- [Educators running a virtual science programme adapted its activities to their students' capacities, which the authors suggest gave students greater access to the content](educator-adaptations-greater-access-virtual-content.md) — related
 - [Yoga providers feel reasonably confident delivering yoga to attendees with arthritis and perceive their role as important](yoga-provider-confidence-role-arthritis.md) — related

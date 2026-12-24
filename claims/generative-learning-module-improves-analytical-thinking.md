@@ -50,6 +50,5 @@ ANCOVA of a 2x2 factorial study with 48 Grade XI students (intact classes) using
 - [Learning module and reading motivation interact in their effect on analytical thinking skills](module-reading-motivation-interaction-analytical-thinking.md) — related
 - [RICOSRE produces higher critical thinking skills than conventional learning in eleventh-grade biology](ricosre-beats-conventional-critical-thinking.md) — related
 - [Open inquiry instruction produces significantly higher metacognitive skills than conventional teaching in high school biology](open-inquiry-higher-metacognitive-skills.md) — related
-- [Think–Pair–Share instruction produces a large statistically significant achievement advantage over traditional teaching in third-grade science](tps-large-achievement-advantage-third-grade-science.md) — related
 - [The integrated approach produced significantly greater critical thinking skill improvement than the conventional method at both universities](integrated-approach-critical-thinking-improvement.md) — related
 - [The TEFA-T model improves students' critical thinking skills on all measured indicators compared with conventional instruction](tefa-t-improves-critical-thinking-skills.md) — related

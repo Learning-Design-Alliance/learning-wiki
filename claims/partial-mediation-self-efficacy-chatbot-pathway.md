@@ -45,7 +45,7 @@ Serial mediation model with bootstrapped confidence intervals (5,000 resamples).
 
 
 ## Related Claims
-- [Chatbot usage constituted a negative associative pathway to subsequent exam performance, while proof-review usage showed no detectable independent association](chatbot-usage-negative-pathway-exam.md) — related
+- [Students who used an AI chatbot more scored lower on the next exam, while use of a structured proof-review tool showed no significant association](chatbot-usage-negative-pathway-exam.md) — related
 - [Students with lower Midterm 2 scores used both GPTutor tools more frequently during the subsequent interval](lower-prior-performance-higher-tool-usage.md) — related
 - [Self-efficacy partially mediates the relationship between autonomous motivation and innovative teaching](self-efficacy-partially-mediates-motivation-innovation.md) — related
 - [Self-efficacy in sports training partially mediates the relationship between mindfulness and training competition satisfaction, with an indirect effect of 0.210 accounting for 45.3% of the total effect](self-efficacy-partially-mediates-mindfulness-satisfaction.md) — related

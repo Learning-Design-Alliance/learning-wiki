@@ -85,7 +85,7 @@ Difficulty-stratified ablation: with examples alone, 'for harder and open-ended 
 
 
 ## Related Claims
-- [Providing a mark scheme substantially improves LLM grading accuracy and consistency, with GPT-4 shifting closest to human grades](mark-scheme-improves-llm-grading.md) — related
+- [Giving LLMs a mark scheme brought their grades closer to human grades on 90 AI-written physics solutions, most of all for GPT-4](mark-scheme-improves-llm-grading.md) — related
 - [Fine-grained rubric grading of entire problems exceeds LLM bookkeeping capabilities, while parts-based grading is more reliable but misses nuances](rubric-granularity-affects-ai-grading-reliability.md) — related
 - [More complex prompts tend to elicit superior results with advanced LLM versions (authors' observation)](complex-prompts-elicit-better-llm-results.md) — related
 - [Students without teaching experience graded the English papers more leniently than teachers, by 5.2 and 5.7 points.](inexperienced-students-grade-more-leniently.md) — related

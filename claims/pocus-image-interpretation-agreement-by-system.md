@@ -65,4 +65,4 @@ Per-system comparison in the Results, shown in Figure 2. Residents' good FAST/EF
 
 ## Related Claims
 - [Residents' POCUS image acquisition quality was satisfactory overall (median 3.32 of 5), excellent for soft tissue (80% rated 5) and poor for OB-GYN (60% rated 1)](pocus-image-acquisition-quality-by-system.md) — related
-- [Emergency medicine residents assessed during real clinical practice achieved satisfactory image acquisition, satisfactory image interpretation, and good clinical integration after a mandatory POCUS course](pocus-real-practice-competence-satisfactory-overall.md) — a broader claim this one bears on
+- [After a mandatory POCUS course, emergency medicine residents' scans on shift were rated satisfactory overall for image quality and interpretation, but poor for obstetric and gynecologic scans](pocus-real-practice-competence-satisfactory-overall.md) — a broader claim this one bears on

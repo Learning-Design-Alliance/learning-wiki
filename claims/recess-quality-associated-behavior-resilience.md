@@ -50,7 +50,7 @@ Cross-sectional study (Massey, 2021) of 352 3rd and 5th graders with a mean of 2
 - [Teachers in Playworks schools reported significantly better student behavior at recess and readiness for class](playworks-better-recess-behavior-and-class-readiness.md) — related
 - [Playworks made transitions from recess to classroom learning less difficult, per teacher reports](playworks-easier-recess-to-classroom-transitions.md) — related
 - [Students in Playworks schools reported better behavior and attention in class after sports, games, and play](playworks-students-reported-better-behavior-attention-after-play.md) — related
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [Stronger executive function is concurrently associated with greater cognitive reappraisal and less expressive suppression in adolescents](ef-associated-with-reappraisal-and-lower-suppression-adolescents.md) — related
 - [Schools with Playworks programs show more physical activity, less bullying, and more attentive students than schools without](playworks-impact-findings.md) — related
 - [Recess is associated with improvements in attention, concentration, and on-task classroom behavior, with 59% of measured outcomes positive and no negative relationships](recess-improves-attention-on-task-behavior.md) — a broader claim this one bears on

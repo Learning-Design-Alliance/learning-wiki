@@ -17,7 +17,7 @@ sources:
 # The FAR model: a three-phase framework (Focus, Action, Reflection) for structuring analogy use in science teaching
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The FAR model is an instructional framework the article uses to structure analogical modeling in class. It comprises "three interconnected phases: Focus, Action, and Reflection": in Focus the teacher explicitly identifies relevant features of source and target domains; in Action students apply the analogy to explain, explore, or predict; in Reflection they critically evaluate the analogy's strengths, limits, and misconception potential. The article implemented it in the Rutherford black-box activity, aligning it with constructivist principles and meta-conceptual thinking.
@@ -37,8 +37,8 @@ The FAR model is an instructional framework the article uses to structure analog
 - understanding atomic structure and the nature of scientific models
 
 ### Claims
-- [Analogy Limits Metacognitive Reflection](../claims/analogy-limits-metacognitive-reflection.md) [+M]
-- [Phenomenographic Levels Analogical Reasoning](../claims/phenomenographic-levels-analogical-reasoning.md) [+M]
+- [Analogy Limits Metacognitive Reflection](../claims/analogy-limits-metacognitive-reflection.md) [+W]
+- [Phenomenographic Levels Analogical Reasoning](../claims/phenomenographic-levels-analogical-reasoning.md) [+W]
 
 ## Patterns Used
 - [Teaching with Analogies](../patterns/teaching-with-analogies.md): structuring its atomic-structure lesson as a full analogy sequence: the Focus phase anchors the target and maps source/target features, Action has students apply the analogy to explain and predict, and Reflection states where the analogy breaks down

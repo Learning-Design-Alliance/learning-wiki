@@ -45,6 +45,6 @@ Quasi-experimental comparison of two cohorts of 100 third-year medical examinati
 
 ## Related Claims
 - [The experimental group scored significantly higher than the control group on the practical course operation examination](flipped-virtual-simulation-higher-operation-exam-scores.md) — related
-- [Medical students using a virtual simulation experiment system achieved higher operational skill scores than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
+- [Medical students who used a virtual simulation system before hands-on experiments were rated higher on operational skills than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
 - [Students taught with the combined virtual-real model scored higher on the theoretical knowledge test than the traditionally taught control group](virtual-real-combination-higher-theoretical-test-scores.md) — related
 - [A pharmacy class that prepares for a laboratory session with a virtual simulation scores higher on knowledge, operation and design tests than a class using routine preview](virtual-simulation-pre-lab-higher-pharmacokinetics-test-scores.md) — related

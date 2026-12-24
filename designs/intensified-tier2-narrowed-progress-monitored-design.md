@@ -17,7 +17,7 @@ sources:
 # Intensified Tier II design: narrowed content targets, smaller groups, separated strands, and progress-monitoring-based pacing
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 This design pattern describes how the authors revised their Tier II preschool intervention between studies. They narrowed content within each strand "to allow more time on topic across fewer distinct content targets", reduced the maximum small-group size from 6 to 4 children, separated phonological awareness and print knowledge into distinct strands, and added regular progress-monitoring assessments that determined whether groups advanced or repeated lessons. Lesson plans also explicitly included upward and downward scaffolding instructions so within-group instruction could be differentiated.

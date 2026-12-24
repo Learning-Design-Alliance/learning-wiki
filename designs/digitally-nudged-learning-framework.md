@@ -40,7 +40,7 @@ Digitally nudged learning combines two elements of technology enhanced learning 
 
 ### Claims
 - [Digital Nudge 5 Percent Quiz Treatment Effect](../claims/digital-nudge-5-percent-quiz-treatment-effect.md) [+M]
-- [Low Voluntary Gamified Participation](../claims/low-voluntary-gamified-participation.md) [~M]
+- [Low Voluntary Gamified Participation](../claims/low-voluntary-gamified-participation.md) [~W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

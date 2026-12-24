@@ -45,6 +45,6 @@ Teachers' qualitative observation from the Results and discussion section about 
 
 
 ## Related Claims
-- [Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs](phase-appropriate-guidance-benefits-inquiry-labs.md) — a broader claim this one bears on
+- [A commentary on a review of virtual and remote science labs holds that guidance benefits student inquiry when its type is matched to the phase of inquiry](phase-appropriate-guidance-benefits-inquiry-labs.md) — a broader claim this one bears on
 - [In feedback on a guided-inquiry simulation lesson, one student comment called the worksheet insufficiently thought-provoking and another called the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
 - [Step-by-step explanations revealed one at a time, plus removed code auto-insertion and copy buttons, encouraged deeper engagement with generated explanations](step-by-step-friction-deeper-engagement.md) — related

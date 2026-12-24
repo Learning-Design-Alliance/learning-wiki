@@ -108,7 +108,7 @@ Schunn, C., Godley, A., & DeMartino, S. (2016). The reliability and validity of 
 
 ## Related Claims
 
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
+- [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
 
 - [In a re-analysis of PBL tutor-background data, neither a meta-regression nor subgroup comparisons found that tutor expertise predicts student learning](tutor-background-meta-regression-not-predictive.md) — the general claim this finding bears on, with the studies behind it
 
@@ -122,7 +122,7 @@ Schunn, C., Godley, A., & DeMartino, S. (2016). The reliability and validity of 
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](peer-assessment-improves-performance.md) — related
 - [Prior knowledge is not significantly related to test performance in this sample](prior-knowledge-not-related-to-performance.md) — related
 - [In two online comparisons, a rubric changed what peer reviewers commented on (one study) and helped peer raters place writing in quality tiers, most for complex criteria (the other); the first study says the rubric restrained reflective thinking](rubrics-improve-peer-feedback-quality.md) — related
-- [Students' application of teacher support predicts accurate answers in small-group work](student-uptake-of-support-predicts-small-group-answer-accuracy.md) — related
+- [Students who apply a teacher's support in small-group work are more likely to give accurate answers afterwards](student-uptake-of-support-predicts-small-group-answer-accuracy.md) — related
 - [Students given AI assistance in peer feedback tended to rely on the AI-generated feedback and struggled to perform the task when the assistance was removed](ai-assistance-peer-feedback-overreliance.md) — related
 - [Students apply precision-of-language as a distinct evaluation criterion, flagging hedging phrases as open to interpretation and proposing concrete substitutions](precision-of-language-evaluation-criterion.md) — related
 - [Giving students feedback about their grading bias increased their subsequent grading accuracy](grading-bias-feedback-increases-accuracy.md) — related

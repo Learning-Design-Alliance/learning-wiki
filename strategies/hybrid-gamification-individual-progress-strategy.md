@@ -39,7 +39,7 @@ The article recommends a hybrid model that balances gamified engagement with ind
 ## Claims
 
 - [The effectiveness of gamification in medical education is context-dependent, with design choices such as competition versus collaboration and personalization moderating outcomes](../claims/gamification-effectiveness-context-dependent.md) [+W]
-- [Cooperative team-based competition in a gamified course was associated with high reported enjoyment of group work, in contrast to studies using solely competitive elements](../claims/cooperative-team-competition-group-work-enjoyment.md) [+W]
+- [Most students in two gamified courses built on cooperative team competition said they enjoyed group work, though no comparison course was surveyed](../claims/cooperative-team-competition-group-work-enjoyment.md) [+W]
 
 ## Related Strategies
 

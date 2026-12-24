@@ -50,7 +50,7 @@ Synthesis of a scoping review covering 23 studies (six systematic reviews and 17
 - [Most mental health nursing assessment tools target specific competences such as physical health and therapeutic restraint, with fewer addressing crosscutting competences](mhn-tools-target-specific-over-crosscutting-competences.md) — related
 - [Of 100 assessment tools for mental health nursing competences, 66 are validated and 34 are researcher-developed](mhn-100-tools-66-validated-34-researcher-developed.md) — related
 - [There is a lack of standardized, culturally adapted, psychometrically robust assessment tools tailored to postgraduate mental health nursing](lack-standardized-culturally-adapted-postgraduate-mhn-tools.md) — related
-- [Virtual simulation teaching enhances learning outcomes and deepens professional cognition through repeated practice, trial-and-error, and error-correction feedback](vs-advantages-learning-outcomes.md) — related
+- [Nursing students report that virtual simulation helps them learn and deepens their understanding of nursing through repeated practice, safe trial and error, and corrective feedback](vs-advantages-learning-outcomes.md) — related
 - [Professional development programs improve teachers' classroom assessment practices and skills](pdp-improves-teacher-assessment-practices.md) — related
 - [Nurses report competency enhancement in pain assessment through PainScan training](qualitative-competency-enhancement-painscan.md) — a narrower finding that bears on this claim
 - [A culturally informed online intervention improved the knowledge domain of cultural competence in emergencies but not attitudes or encounters](culturally-informed-online-intervention-knowledge-domain-only.md) — a narrower finding that bears on this claim

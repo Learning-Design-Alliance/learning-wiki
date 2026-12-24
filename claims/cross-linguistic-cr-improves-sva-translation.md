@@ -48,5 +48,5 @@ Paired t-test on the ten-sentence Persian-to-English translation test for subjec
 - [Cross-linguistic consciousness-raising significantly improves EFL learners' recognition of subject-verb agreement errors relative to traditional grammar teaching](cross-linguistic-cr-improves-sva-error-recognition.md) — related
 - [Cross-linguistic consciousness-raising significantly improves EFL learners' proper use of adverb position in translation](cross-linguistic-cr-improves-adverb-translation.md) — related
 - [Cross-linguistic consciousness-raising significantly improves EFL learners' recognition of adverb-position errors](cross-linguistic-cr-improves-adverb-error-recognition.md) — related
-- [Cross-linguistic consciousness-raising significantly reduces written errors in adverb position in learners' writing production](cross-linguistic-cr-reduces-adverb-writing-errors.md) — related
+- [Intermediate English learners taught by comparing Persian and English grammar gained more on adverb position in writing than learners taught traditionally, though the difference in gains was not tested](cross-linguistic-cr-reduces-adverb-writing-errors.md) — related
 - [X-Word Grammar students improved significantly more on subject-verb agreement, borderline on tense, and not significantly on aspect/verb forms](xword-significant-subject-verb-agreement-gain.md) — related

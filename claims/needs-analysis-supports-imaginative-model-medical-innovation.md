@@ -47,6 +47,5 @@ Needs-analysis phase combining interviews with six experienced innovation educat
 ## Related Claims
 - [Fuzzy Delphi evaluation with 50 respondents yields defuzzification values confirming moderate expert agreement on the model's usability](fdm-evaluation-usability-defuzzification-values.md) — related
 - [A Nominal Group Technique with nine experts identifies and ranks 19 core learning activities for the innovation model](ngt-identifies-19-innovation-learning-activities.md) — related
-- [Experts rate the constructionism imagineering learning process via metaverse as appropriate at the highest level (Mean = 4.82, S.D. = 0.40)](cilm-process-expert-assessment-highest.md) — related
 - [Experts rate the implemented constructionism imagineering learning model via metaverse as appropriate at the highest level overall (Mean = 4.67, S.D. = 0.08)](cilm-implemented-assessment-highest.md) — related
 - [Expert focus group rated the model appropriate at the highest level](expert-evaluation-model-appropriateness.md) — related

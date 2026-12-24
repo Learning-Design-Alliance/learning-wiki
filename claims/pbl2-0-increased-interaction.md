@@ -49,4 +49,4 @@ Post-course student survey of the PBL 2.0 format in the Brain and Mind course, s
 - [In one experiment with undergraduate business majors in asynchronous online small groups, reward interdependence raised agreement that group work was beneficial and generated better ideas](reward-interdependence-benefit-attitudes.md) — related
 - [Students received the new PBL oral-health content positively, with most judging PBL a suitable format](students-received-pbl-oral-content-positively.md) — related
 - [Students identified authentic cases, collaborative learning, feedback, worksheets, journal writing, and appropriate difficulty as beneficial, with time constraints and workload as challenges](focus-group-benefits-challenges-flipped-reasoning.md) — related
-- [Students preferred face-to-face delivery over virtual delivery for both CBL and GBL](face-to-face-preferred-over-virtual.md) — related
+- [After a fully virtual flipped course, pharmacy students in both the CBL and GBL groups said they would prefer face-to-face contact](face-to-face-preferred-over-virtual.md) — related

@@ -46,7 +46,7 @@ Psychometric results for the 24-case, 59-item SCT (Cronbach's alpha 0.78) compar
 
 
 ## Related Claims
-- [Expert-derived time- and score-based training benchmarks discriminate between novice learners and expert surgeons on all six FRS VR tasks](frs-vr-benchmarks-discriminate-novice-expert.md) — related
+- [Novices' first attempts fell short of expert-derived time and score benchmarks on all six FRS VR tasks, although scores overlapped on some tasks](frs-vr-benchmarks-discriminate-novice-expert.md) — related
 - [Mitral valve simulator performance scores increase with training level, from general surgery residents to cardiothoracic residents to attending surgeons](greenhouse-scores-increase-with-training-level.md) — related
 - [On the simulator's first exercise, expert and intermediate surgeons completed the trajectory faster than inexperienced interns and novices](experts-intermediates-faster-exercise1.md) — related
 - [A composite total simulator score on an expert-informed iVR simulator significantly discriminated between novice and experienced orthopedic surgeons after a single procedure (Cohen's d = 4.2)](ivr-total-score-discriminates-novices-experienced-drf.md) — related

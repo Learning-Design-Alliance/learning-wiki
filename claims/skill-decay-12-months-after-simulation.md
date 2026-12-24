@@ -51,4 +51,4 @@ Meta-analysis of seven participant groups across five studies, six of which eval
 - [Despite decline from post-simulation levels, delayed procedural skill scores remain significantly above pre-simulation baseline](delayed-scores-above-baseline.md) — related
 - [Knowledge and skills decline significantly at 3 months after both training modalities](knowledge-and-skills-decline-significantly-at-3-months.md) — a narrower finding that bears on this claim
 - [Extremity tourniquet skill and self-confidence decline significantly at two months while remaining above baseline](extremity-tourniquet-skill-decay-two-months.md) — related
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — related

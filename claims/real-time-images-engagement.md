@@ -45,5 +45,5 @@ Authors' observational report from the Cyber-Cosmos camp. They note that real-ti
 
 
 ## Related Claims
-- [Content analysis of experimental-group journals identifies increased motivation, enhanced conceptual understanding, and interest-curiosity as primary themes of gamified learning experiences](journal-themes-motivation-understanding-curiosity.md) — related
+- [In journals about gamified lessons, pre-service teachers most often wrote of increased motivation, better conceptual understanding, and interest and curiosity](journal-themes-motivation-understanding-curiosity.md) — related
 - [Nurse Mentor Supervisors found the Super Divya animated video module entertaining, innovative, and relatable, with a storyline that maintained interest](nms-found-super-divya-entertaining-relatable.md) — related

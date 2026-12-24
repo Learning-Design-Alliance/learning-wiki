@@ -45,7 +45,7 @@ Meta-analysis of 38 effect sizes from 31 experimental or quasi-experimental pre-
 
 
 ## Related Claims
-- [The creative drama method has a large positive effect on students' skill development](creative-drama-large-effect-skills.md) — related
+- [Across 63 experimental studies, students taught with creative drama scored much higher on skill measures than students taught by other methods, with very uneven results between studies](creative-drama-large-effect-skills.md) — related
 - [Creative drama-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.712)](creative-drama-large-effect-turkish.md) — related
 - [Creative drama has a large significant positive effect on academic achievement (overall weighted ES = 1.68 under a random effects model across 40 studies)](creative-drama-positive-effect-academic-achievement.md) — related
 - [Creative drama instruction shows no statistically significant effect on retention of social studies knowledge five weeks after instruction](creative-drama-no-significant-retention-effect.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A non-negligible share of the general public holds misconceptions about the seasons, the poles, and the Sun's zenith position"
-description: "A non-negligible share of the general public holds misconceptions about the seasons, the poles, and the Sun's zenith position"
+title: "Among about 40 viewers who joined a live astronomy quiz, 23% thought summer comes from the Sun being closer and 25% put the polar day and night down to Earth's rotation"
+description: "Among about 40 viewers who joined a live astronomy quiz, 23% thought summer comes from the Sun being closer and 25% put the polar day and night down to Earth's rotation"
 id: general-public-astronomy-misconceptions-kahoot-2020
 status: review
 generated:
@@ -16,7 +16,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2301.03842"
     title: "Postiglione A., De Angelis I., Di Blasi M. (2023). AstroGarden of Roma Tre University: from presence to online tour. arXiv preprint. [doi:10.48550/arXiv.2301.03842](https://doi.org/10.48550/arXiv.2301.03842)"
     author: Postiglione A., De Angelis I., Di Blasi M.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -24,7 +24,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2301.03842"
     title: "Postiglione A., De Angelis I., Di Blasi M. (2023). AstroGarden of Roma Tre University: from presence to online tour. arXiv preprint. [doi:10.48550/arXiv.2301.03842](https://doi.org/10.48550/arXiv.2301.03842)"
     author: Postiglione A., De Angelis I., Di Blasi M.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -32,22 +32,22 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2301.03842"
     title: "Postiglione A., De Angelis I., Di Blasi M. (2023). AstroGarden of Roma Tre University: from presence to online tour. arXiv preprint. [doi:10.48550/arXiv.2301.03842](https://doi.org/10.48550/arXiv.2301.03842)"
     author: Postiglione A., De Angelis I., Di Blasi M.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# A non-negligible share of the general public holds misconceptions about the seasons, the poles, and the Sun's zenith position
+# Among about 40 viewers who joined a live astronomy quiz, 23% thought summer comes from the Sun being closer and 25% put the polar day and night down to Earth's rotation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (3 entries) · design `r2` · `q1`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Among the European Researchers' Night 2020 live-broadcast participants who answered the Kahoot! question (about 40 of 70 viewers entered the game), 23% showed the common misconception that in summer the Sun is closer to Earth. [→ Postiglione A. 2023](#postiglione-a-2023)
-`q2 i?` 25% of public participants attributed the alternating months of darkness and light at the poles to Earth's rotation rather than the inclination of Earth's rotation axis. [→ Postiglione A. 2023 (2)](#postiglione-a-2023-2)
-`q2 i?` 83% of public participants' answers correctly stated that the Sun can be found at the zenith at noon only in the region between the Tropics, while the remaining answers split between thinking this holds everywhere and thinking it holds only at the Poles. [→ Postiglione A. 2023 (3)](#postiglione-a-2023-3)
+`q1 i?` Among the European Researchers' Night 2020 live-broadcast participants who answered the Kahoot! question (about 40 of 70 viewers entered the game), 23% showed the common misconception that in summer the Sun is closer to Earth. [→ Postiglione A. 2023](#postiglione-a-2023)
+`q1 i?` 25% of quiz participants attributed the alternating months of darkness and light at the poles to Earth's rotation rather than the inclination of Earth's rotation axis. [→ Postiglione A. 2023 (2)](#postiglione-a-2023-2)
+`q1 i?` 83% of quiz participants' answers correctly stated that the Sun can be found at the zenith at noon only in the region between the Tropics, while the remaining answers split between thinking this holds everywhere and thinking it holds only at the Poles. [→ Postiglione A. 2023 (3)](#postiglione-a-2023-3)
 
 ## Evidence
 
@@ -55,7 +55,7 @@ sources:
 
 Postiglione A., De Angelis I., Di Blasi M. (2023). AstroGarden of Roma Tre University: from presence to online tour. arXiv preprint. [doi:10.48550/arXiv.2301.03842](https://doi.org/10.48550/arXiv.2301.03842)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Kahoot! answers from the European Researchers' Night 2020 YouTube live broadcast, followed live by 70 participants with about 40 entering the Kahoot! game. The authors report "a non-negligible percentage of participants (23%)" holding the summer-Sun-distance misconception; percentages are descriptive, no inferential test reported.
 
@@ -65,7 +65,7 @@ Kahoot! answers from the European Researchers' Night 2020 YouTube live broadcast
 
 Postiglione A., De Angelis I., Di Blasi M. (2023). AstroGarden of Roma Tre University: from presence to online tour. arXiv preprint. [doi:10.48550/arXiv.2301.03842](https://doi.org/10.48550/arXiv.2301.03842)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Same Kahoot! quiz during the 2020 live broadcast, on why the poles alternate between months of darkness and light: 64% answered "because of the inclination of the Earth rotation axis". Descriptive answer percentages only; the article reports no statistical test.
 
@@ -75,7 +75,7 @@ Same Kahoot! quiz during the 2020 live broadcast, on why the poles alternate bet
 
 Postiglione A., De Angelis I., Di Blasi M. (2023). AstroGarden of Roma Tre University: from presence to online tour. arXiv preprint. [doi:10.48550/arXiv.2301.03842](https://doi.org/10.48550/arXiv.2301.03842)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Same Kahoot! quiz during the 2020 broadcast, on the position of the Sun at the zenith: "83% of the answers stated that at noon the Sun can be found at the zenith only in the region between the Tropics". Descriptive percentages only; no statistical test reported.
 

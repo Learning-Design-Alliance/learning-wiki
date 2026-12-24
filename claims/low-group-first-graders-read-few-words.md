@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Low reading-group first graders read far fewer words than high-group peers, limiting elaboration
-description: Low reading-group first graders read far fewer words than high-group peers, limiting elaboration
+title: "First graders in low reading groups read silently only about 12 words a day in one classroom study, far fewer than children in high groups"
+description: "First graders in low reading groups read silently only about 12 words a day in one classroom study, far fewer than children in high groups"
 id: low-group-first-graders-read-few-words
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Low reading-group first graders read far fewer words than high-group peers, limiting elaboration
+# First graders in low reading groups read silently only about 12 words a day in one classroom study, far fewer than children in high groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` First graders in low reading groups read silently only 60 words in a five-day sample (12 words a day), while children in high groups read 10 times as many words, so low-group readers cannot elaborate meaning and strategies. [→ Walker 1989](#walker-1989)
+`q2 i?` First graders in low reading groups read silently only 60 words in a five-day sample (12 words a day), while children in high groups read 10 times as many words; Walker argues that such limited reading leaves no chance to elaborate meaning and strategies. [→ Walker 1989](#walker-1989)
 
 ## Evidence
 

@@ -48,7 +48,7 @@ The article reports Hanson et al.'s (2016) predictive validity analysis of the M
 ## Related Claims
 - [Simulation scores correlate moderately with OSCE scores (r = 0.45, p < 0.01), supporting the generalization inference](simulation-osce-moderate-correlation.md) — related
 - [In Year 2, HPAT-Ireland total and Section 2 scores correlate moderately with OSCE communication, clinical and total scores](year2-hpat-osce-correlations.md) — related
-- [End-of-rotation OSCE total score correlated moderately with FCB-CHOPS (r = 0.61) and mini-CEX (r = 0.48), indicating overlapping but non-identical constructs](osce-correlates-fcb-chops-mini-cex.md) — related
+- [In one small radiation oncology cohort, end-of-rotation OSCE scores correlated moderately with workplace-based plan-review (FCB-CHOPS, r = 0.61) and mini-CEX (r = 0.48) scores](osce-correlates-fcb-chops-mini-cex.md) — related
 - [OSCE validity correlations with other measures range from very weak to strong, suggesting OSCEs resemble narrow course examinations more than broad clinical practice](pt-osce-validity-correlations-mixed.md) — related
 - [Assessment center scores do not predict the third-year OSCE on basic clinical skills, supporting discriminant validity](ac-discriminant-basic-clinical-osce.md) — related
 - [Student performance with virtual patients correlates only weakly and non-significantly with performance with human standardized patients](vp-concurrent-validity-weak-correlation.md) — related

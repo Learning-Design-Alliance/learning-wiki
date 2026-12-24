@@ -49,6 +49,6 @@ Quasi-experimental curriculum study of 180 students in five groups; ANCOVA with 
 
 ## Related Claims
 - [The 40-item tests showed poor to moderate reliability, with the pre-course test highly random (alpha −0.022)](anatomical-test-reliability-poor-moderate.md) — related
-- [The type of repetition activity (test-only, lecture, e-learning module, or small-group dissession) did not affect long-term retention of anatomical knowledge](repetition-format-no-effect-retention.md) — related
+- [No difference in long-term retention of anatomical knowledge was found between four repetition activities (test only, lecture, e-learning module, or small-group dissection-room session)](repetition-format-no-effect-retention.md) — related
 - [A knowledge test taken 14 weeks after learning was as efficient as scheduled repetition activities for long-term recall](testing-effect-14-weeks-as-efficient-as-repetition.md) — related
 - [Without repetition, students lost about 30% of anatomical knowledge over six months, versus about 20% with any repetition activity](knowledge-loss-30-percent-without-repetition.md) — related

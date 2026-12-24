@@ -14,7 +14,7 @@ sources:
     resource: "https://www.egms.de/en/journals/zma/2021-38/zma001485.shtml"
     title: "Crome Marius, Adam Knut, Flohr Marco, Rahman Alexander, Staufenbiel Ingmar. (2021). Application of the inverted classroom model in the teaching module “new classification of periodontal and peri-implant diseases and conditions” during the COVID-19 pandemic. GMS Journal for Medical Education. https://www.egms.de/en/journals/zma/2021-38/zma001485.shtml"
     author: Crome Marius, Adam Knut, Flohr Marco, Rahman Alexander, Staufenbiel Ingmar
-    q: 3
+    q: 1
     i: 3
     kind: causal
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # In one uncontrolled pre-post study, dental students' total error rates in classifying periodontal patients were significantly lower after participation in an ICM-based, case-based periodontology module, with a medium effect size
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r1` · `q1` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Total error rates in patient case classification were significantly lower after module participation (T0 28.3% vs. T1 18.7%, Δ=9.6%), with a medium effect (r=.52). [→ Crome Marius 2021](#crome-marius-2021)
+`q1 i3` Total error rates in patient case classification were significantly lower after module participation (T0 28.3% vs. T1 18.7%, Δ=9.6%), with a medium effect (r=.52). [→ Crome Marius 2021](#crome-marius-2021)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Crome Marius, Adam Knut, Flohr Marco, Rahman Alexander, Staufenbiel Ingmar. (2021). Application of the inverted classroom model in the teaching module “new classification of periodontal and peri-implant diseases and conditions” during the COVID-19 pandemic. GMS Journal for Medical Education. https://www.egms.de/en/journals/zma/2021-38/zma001485.shtml
 
-`q3 · i3` · `causal · r1`
+`q1 · i3` · `causal · r1`
 
-Before-after comparison of 55 10th-semester dental students' classifications of 33 patient cases before (T0) and after (T1) the module; students omitting parameters were excluded, leaving n=34. The Wilcoxon signed-rank test showed the error rate "significantly lower after participation" with "effect size may be considered medium (r=.52)".
+Before-after comparison of 55 10th-semester dental students, each classifying a patient case from a set of 33 before (T0) and the same case again after (T1) the module, without a comparison group; students omitting parameters were excluded, leaving n=34. The Wilcoxon signed-rank test showed the error rate "significantly lower after participation" with "effect size may be considered medium (r=.52)". Only four of the 11 diagnostic decisions improved significantly, with small to medium effects.
 
 > "The error rate proved to be significantly lower after participation in the periodontology module (asymptotic Wilcoxon test: z=-3.066; p=.002; n=34). Based on Cohen’s guidelines, the effect size may be considered medium (r=.52) [6]."
 

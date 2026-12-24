@@ -49,7 +49,7 @@ Random-effects meta-analysis of 47 between-groups CPT studies of children aged 6
 - [Children with ADHD show decreased perceptual sensitivity (d') but no difference in response bias (lnβ) on CPTs](adhd-reduced-perceptual-sensitivity.md) — related
 - [Effect sizes in previous ADHD CPT reviews were significantly attenuated because of uncorrected measurement artifacts](artifact-attenuation-prior-reviews.md) — related
 - [CPT task parameters moderate ADHD effect sizes and modeling parameters: target frequency, ISI, task length, and trial number are associated with δ, d', and v](cpt-task-parameter-moderators.md) — related
-- [Increased motivation eliminated ADHD–TD differences on most attention measures but differences persisted in complex multitasking and commission errors](motivation-reduces-but-not-eliminates-adhd-deficits.md) — related
+- [With rewards and competition added, children with ADHD no longer differed significantly from typically developing children on most attention measures, but gaps remained in multitasking and commission errors](motivation-reduces-but-not-eliminates-adhd-deficits.md) — related
 - [Increasing extrinsic motivation via reward and competition interacts with group membership in reducing attention-task differences between children with ADHD and TD children](motivation-group-interaction-attention-adhd.md) — related
 - [The motivation manipulation improved attention performance in children with ADHD but did not change TD children's performance](motivation-improves-adhd-not-td-performance.md) — related
 - [Effect sizes for performance over time (POT) in CPT studies of ADHD are only small to moderate](small-pot-effect-sizes-adhd.md) — related

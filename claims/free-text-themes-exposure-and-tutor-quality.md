@@ -48,5 +48,5 @@ Thematic review of free-text comments by three investigators; of 62 linked quest
 ## Related Claims
 - [Students' self-rated skill, confidence and comfort for male genital examination were particularly low before the programme and rose more than for female examination, reaching similar levels afterwards, in a single-group pre-post survey](male-exam-ratings-lowest-pre-improved-more.md) — related
 - [Senior medical students' self-assessed skill, confidence and comfort in genital examination improved significantly after an integrated teaching programme with teaching associates](genital-exam-programme-improved-self-assessed-skill-confidence-comfort.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Most trained tutors reported no re-assessment of their clinical knowledge, and no description of such an evaluation mentioned a formal examination](no-formal-reassessment-of-tutor-clinical-knowledge.md) — related

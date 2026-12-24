@@ -47,5 +47,5 @@ Classification of the 21 articles' pedagogical strategies using Wu's framework, 
 ## Related Claims
 - [No reviewed game study measured behavioural change or patient/health-care outcomes; most measured knowledge and skills](no-behaviour-or-patient-outcomes-game-studies.md) — related
 - [The quality of evidence on the effectiveness of serious games in medical education is moderate as assessed by MERSQI](serious-games-medical-education-moderate-evidence.md) — related
-- [Game implementations were mostly single-institution and single-setting, limiting evidence quality and diffusion](single-institution-single-setting-implementations.md) — related
+- [Most serious-game projects in medical education were implemented at only one institution, which lowered the rated quality of their evidence](single-institution-single-setting-implementations.md) — related
 - [Public access to medical games is limited and no access standard exists](limited-public-access-medical-games.md) — related

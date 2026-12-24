@@ -48,7 +48,7 @@ Post-intervention evaluation subscales in the RCT. 68% of game subjects strongly
 - [Overall feedback on the storytelling activity was very positive, with 86.8% of students willing to participate again](positive-overall-feedback-willingness-participate-again.md) — related
 - [The European Researchers' Night was judged positively by about 85% of participants, with about 98% willing to participate again](ern-high-satisfaction-repeat-intent.md) — related
 - [Participants rated the VOC training highly on means efficacy, usefulness, and satisfaction, suggesting strong perceived value of the tool.](voc-training-high-means-efficacy-satisfaction.md) — related
-- [Motivation, participation, encouragement, fun and interest rated high during the intervention; critical thinking more modest](mbot-motivation-engagement-high.md) — related
+- [During an mBot programming unit, observers rated sixth-graders' fun, participation, encouragement, interest and motivation mostly good or excellent, but critical thinking much less often, with no comparison group for these ratings](mbot-motivation-engagement-high.md) — related
 - [Most simulator-access students reported the program improved their code management ability and said they would use it again](simulator-users-positive-subjective-satisfaction.md) — related
 - [Participants rated GBL positively: most would recommend it, found it enjoyable, and believed it improves test interpretation](gbl-positive-perceptions.md) — related
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related

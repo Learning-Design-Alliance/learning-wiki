@@ -47,7 +47,7 @@ Stepwise regression analysis on the study's SOLOM-based speaking data (Table 5, 
 ## Related Claims
 - [PBL and hybrid PBL improve EFL speaking proficiency, including fluency, grammar, vocabulary, and pronunciation](pbl-improves-efl-speaking-proficiency.md) — related
 - [Students using AI-driven EFL tools showed notable improvements in vocabulary, grammar, speaking fluency, and comprehension compared to traditional methods, per the review's synthesis](ai-efl-skill-improvements-vs-traditional.md) — related
-- [Immediate task repetition benefits oral performance, including fluency, self-correction and reduced anxiety](immediate-repetition-benefits-oral-performance.md) — related
+- [Studies of task repetition in second-language speaking report better fluency, and repeating a task may prompt self-correction and ease anxiety](immediate-repetition-benefits-oral-performance.md) — related
 - [In the experimental group, fluency was the largest stepwise-regression contributor to speaking achievement (81% partial contribution)](fluency-highest-speaking-aspect-contribution.md) — related
 - [PBL is reported to improve specific EFL language skills, including vocabulary, speaking, persuasive writing, and reading comprehension](pbl-improves-efl-language-skills.md) — related
 - [Students' self-reported ratings of how far debating via Zoom helps speaking skills rose from before to after the debates in the experimental group, and the control group's ratings also changed significantly](dvz-improves-speaking-skills.md) — related

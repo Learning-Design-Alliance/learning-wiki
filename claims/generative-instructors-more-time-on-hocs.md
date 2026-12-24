@@ -47,4 +47,4 @@ Welch's t test comparing proportion of class time on HOC questions between five 
 ## Related Claims
 - [Instructors whose lessons are generative engage students in a significantly greater proportion of class time spent working than instructors whose lessons are primarily active](generative-instructors-more-class-time-working.md) — related
 - [Knowledge of creating opportunities for generative work alone was insufficient to produce generative instruction when lesson questions required only lower-order cognitive skills](generative-work-knowledge-insufficient-without-challenging-questions.md) — related
-- [Predominantly lecture-based courses are associated with less engagement, while class discussion and group work time are associated with more](lecture-decreases-discussion-groupwork-increase-engagement.md) — related
+- [Students who report more lecture time in a course report less engagement, while those who report more class discussion and group work report more](lecture-decreases-discussion-groupwork-increase-engagement.md) — related

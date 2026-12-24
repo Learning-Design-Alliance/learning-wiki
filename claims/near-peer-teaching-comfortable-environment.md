@@ -47,7 +47,7 @@ Authors' background assertion in the introduction, citing prior literature; no d
 ## Related Claims
 - [Near-peer bootcamp improves self-reported confidence in epistaxis management, cricothyrotomy, and nasolaryngoscopy](near-peer-bootcamp-confidence-gains.md) — a narrower finding that bears on this claim
 - [A 2-hour near-peer otolaryngology bootcamp significantly improves medical students' knowledge quiz scores](near-peer-bootcamp-knowledge-quiz-gain.md) — related
-- [Peer reflective groups encourage student teachers to challenge existing theories and model collaborative professional development](peer-reflective-groups-challenge-student-teacher-views.md) — related
+- [In one interview study cited by an ERIC digest, peer reflective groups encouraged student teachers to question theories and their own views of teaching, and modeled collaborative professional development](peer-reflective-groups-challenge-student-teacher-views.md) — related
 - [Participants reported that the trust-building collaborative environment enabled open and vulnerable sharing](trust-climate-enabled-open-sharing.md) — related
 - [Unilateral positive task assessment from tutors to tutees may reinforce the notion of the tutor's role as a reading expert and foster the tutor's Reading Self-Concept](unilateral-tutor-evaluation-fosters-rsc.md) — related
 - [CYPT enhances reflective learning for both tutors and tutees beyond what faculty-led teaching fosters](cypt-reflective-learning-tutors-tutees.md) — related

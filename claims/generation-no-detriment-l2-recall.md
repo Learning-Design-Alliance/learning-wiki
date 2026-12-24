@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Generation as the sole desirable difficulty produced no detrimental effect on L2 vocabulary recall, in contrast to prior short-term findings
-description: Generation as the sole desirable difficulty produced no detrimental effect on L2 vocabulary recall, in contrast to prior short-term findings
+title: "Writing original sentences with new L2 words neither harmed nor significantly helped recall compared with ordinary exercises, three and 15 weeks later"
+description: "Writing original sentences with new L2 words neither harmed nor significantly helped recall compared with ordinary exercises, three and 15 weeks later"
 id: generation-no-detriment-l2-recall
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Generation as the sole desirable difficulty produced no detrimental effect on L2 vocabulary recall, in contrast to prior short-term findings
+# Writing original sentences with new L2 words neither harmed nor significantly helped recall compared with ordinary exercises, three and 15 weeks later
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The generation treatment did not negatively influence recall for either Confidence or Knowledge scores, unlike Barcroft (2009), who found lower short-term recall when generation was the sole study method. [→ John Duplice 2025](#john-duplice-2025)
+`q2 i?` Words practised by writing original sentences scored no lower than words practised with ordinary exercises, on self-rated Confidence or on tested Knowledge, and no higher at any single test, unlike Barcroft (2009), who found lower short-term recall when generation was the sole study method. [→ John Duplice 2025](#john-duplice-2025)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ John Duplice. (2025). Generation and L2 Vocabulary Learning: A Classroom Action 
 
 `q2 · i?` · `causal · r1`
 
-Authors' interpretation of the full pre/post dataset (Confidence and Knowledge scores at three test points). The article states there was "no adverse effect from generation either."
+Classroom study of 23 Japanese university students who met half the words in each condition, with a pre-test and tests at three and 15 weeks. Confidence was self-rated; Knowledge was a scored definition and example. No single test showed a significant difference, though Knowledge scores rose more from the pre-test for generated words (p = .009 and p = .012). The article states there was "no adverse effect from generation either."
 
 > "The results indicated that neither perceived nor actual knowledge demonstrated a significant advantage from the generation activity compared to baseline activities; however, there was no adverse effect from generation either, indicating no detriment compared to the baseline."
 

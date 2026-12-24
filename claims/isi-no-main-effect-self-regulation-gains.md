@@ -53,6 +53,6 @@ Cluster randomized control field trial with 445 first graders in 46 classrooms a
 - [For first graders with weak initial self-regulation, ISI is associated with greater self-regulation gains, increasing with teachers' A2i use](isi-greater-gains-weak-initial-self-regulation.md) — related
 - [HTKS scores show validity evidence for first graders, associating with teacher-rated social skills and problem behavior](htks-validity-first-graders.md) — related
 - [ISI teachers demonstrate stronger classroom management than control teachers, with more instructional time and fewer disruptions](isi-teachers-stronger-classroom-management.md) — related
-- [No significant effects of the intervention were detected on children's behavioral self-regulation (HTKS)](transmedia-math-supplement-no-htks-effect.md) — related
+- [A preschool math supplement of videos, digital games, and hands-on activities had no detectable effect on children's behavioral self-regulation](transmedia-math-supplement-no-htks-effect.md) — related
 - [By Spring, children in Tools classrooms showed better real-world self-regulation than control children: they got back to work after breaks and could work unsupervised far longer](tools-rct-real-world-self-regulation.md) — related
 - [In the overall sample no intervention effects were found for most self-regulation and communication dimensions across student, family, and teacher reports, and the authors report none on peer relations for third graders](no-effects-most-ses-dimensions.md) — related

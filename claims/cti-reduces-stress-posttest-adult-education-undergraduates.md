@@ -43,7 +43,7 @@ Between-group analysis of a randomized controlled trial (44 undergraduates rando
 > "The post-test showed that the mean stress of the participants in the experimental group (14.21 ± 2.79) differed significantly from that of those in the control group (32.40 ± 2.52, t[42] = -22.453, P < .001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The post-test difference (14.21 vs 32.40, SDs under 3) amounts to a d of about 6.8, implausibly large for a six-week programme, and P = .000 is printed for t(23) = 2.41, which gives about .02.
 
 ## Related Claims
 - [Experimental-group mean stress continued to decrease from post-test to follow-up, indicating a sustained CTI effect](cti-posttest-to-followup-continued-decrease.md) — related

@@ -40,7 +40,7 @@ The article grounds its study of Foreign Language Classroom Anxiety in four soci
 
 - [Flca Influences Outcomes Four Factors](../claims/flca-influences-outcomes-four-factors.md) [+W]
 - [Speaking Practice Reduced Flca Increased Self Efficacy](../claims/speaking-practice-reduced-flca-increased-self-efficacy.md) [+W]
-- [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](../claims/flca-linked-with-oral-performance-japanese-efl.md) [+W]
+- [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](../claims/flca-linked-with-oral-performance-japanese-efl.md) [+W]
 
 ## Related Theories
 

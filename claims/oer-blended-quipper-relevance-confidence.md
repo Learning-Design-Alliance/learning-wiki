@@ -1,7 +1,7 @@
 ---
 type: claim
-title: OER-based blended learning with Quipper School raised relevance and confidence motivation significantly higher than face-to-face classroom learning
-description: OER-based blended learning with Quipper School raised relevance and confidence motivation significantly higher than face-to-face classroom learning
+title: "Grade XI physics students in an OER-based blended class with Quipper School reported higher relevance and confidence, but not satisfaction, than students in a face-to-face class"
+description: "Grade XI physics students in an OER-based blended class with Quipper School reported higher relevance and confidence, but not satisfaction, than students in a face-to-face class"
 id: oer-blended-quipper-relevance-confidence
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# OER-based blended learning with Quipper School raised relevance and confidence motivation significantly higher than face-to-face classroom learning
+# Grade XI physics students in an OER-based blended class with Quipper School reported higher relevance and confidence, but not satisfaction, than students in a face-to-face class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Treatment-group students scored significantly higher than control-group students on the ARCS relevance factor (F = 8.268, Sig. .006) and the confidence factor (F = 11.481, Sig. .001). [→ Sulisworo 2017](#sulisworo-2017)
+`q2 i?` Treatment-group students rated themselves significantly higher than control-group students on the relevance factor (F = 8.268, Sig. .006) and the confidence factor (F = 11.481, Sig. .001) of an ARCS motivation questionnaire; satisfaction did not differ significantly (F = 3.776, Sig. .057). [→ Sulisworo 2017](#sulisworo-2017)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Sulisworo, D., Sulistiyo, E. N., & Akhsan, R. N. (2017). The motivation impact o
 
 `q2 · i?` · `causal · r1`
 
-One-way ANOVA in the same quasi-experiment (27 control, 34 treatment grade XI physics students, one semester). Table 3 prints relevance F = 8.268, Sig. .006 and confidence F = 11.481, Sig. .001. The article states the groups "were significantly different" on these factors; no effect size is printed.
+One-way ANOVA in the same quasi-experiment (27 control, 34 treatment grade XI physics students, one semester). Table 3 prints relevance F = 8.268, Sig. .006 and confidence F = 11.481, Sig. .001. The article states the groups "were significantly different" on these factors; no effect size is printed. The scores are students' own ratings on a 1 to 5 agreement questionnaire. The article does not say how students were placed in the two classes, and there was no pre-test.
 
 > "From Table 3 above it can be seen that the attention factor, confidence, and relevance between the control group and treatment group were significantly different at the level of error of 5% or 95% level of confidence."
 
@@ -46,7 +46,7 @@ One-way ANOVA in the same quasi-experiment (27 control, 34 treatment grade XI ph
 
 
 ## Related Claims
-- [OER-based blended learning with Quipper School raised grade XI physics students' attention motivation significantly higher than face-to-face classroom learning](oer-blended-quipper-attention-motivation.md) — related
+- [Grade XI physics students in an OER-based blended class with Quipper School reported higher attention than students in a face-to-face class](oer-blended-quipper-attention-motivation.md) — related
 - [Satisfaction motivation did not differ significantly between OER blended learning and face-to-face classroom learning](oer-blended-quipper-satisfaction-null.md) — related
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](arcs-components-all-higher-ecme.md) — related
 - [AI-featured methods significantly increased motivation across all four ARCS categories for computational problem-solving activities](ai-scaffolding-computational-problems-increases-all-arcs-motivation.md) — related

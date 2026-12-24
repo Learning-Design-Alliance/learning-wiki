@@ -46,7 +46,7 @@ Theoretical argument attributed to prior work (citing Redish, Hammer, and others
 
 ## Related Claims
 - [Introductory students treat the frictional force as governed by a special formula (e.g., equal to μsN), applying it even when they have correctly derived the equilibrium value.](friction-special-formula-belief.md) — a narrower finding that bears on this claim
-- [Students can exploit analogical reasoning effectively only if a coherent curriculum forces them to value coherence, e.g., by modeling it in class and grading for it on exams.](coherent-curriculum-value-coherence-recommendation.md) — related
+- [Lin and Singh suggest, without testing it, that students will use analogies effectively only if a coherent curriculum teaches them to value coherence, for example by modelling it in class and grading for it](coherent-curriculum-value-coherence-recommendation.md) — related
 - [One interviewed student responded negatively to equations in biology, viewing biology as tangible and perceivable and treating equations as material to memorize for exams](student-negative-epistemology-biology-tangible.md) — related
 - [Some students hold robust expectations about learning biology that impede the implementation of even well-orchestrated reforms](sticky-expectations-impede-reform.md) — related
 - [Students in a reformed biology course report that math and physics are not necessary for understanding biology, and this expectation shapes their participation in physics-based activities and exam approaches](biology-students-math-physics-unnecessary-expectation.md) — related

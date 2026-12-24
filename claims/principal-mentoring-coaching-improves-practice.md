@@ -61,7 +61,6 @@ A multistate random assignment study of the University of Washington's CEL progr
 > "A multistate, random assignment study of the program found that teachers in schools led by CEL participants had increased access to professional development and increased retention rates. However, researchers found positive effects on principal practice and student achievement only for the subset of CEL participants who were more experienced and who received higher-quality coaching."
 
 ## Discussion
-
 ## Related Claims
 
 - [Teacher coaching programs improve teachers' instructional practice by a pooled 0.49 SD across 43 causal studies](coaching-pooled-instruction-effect-0-49-sd.md) — the general claim this finding bears on, with the studies behind it

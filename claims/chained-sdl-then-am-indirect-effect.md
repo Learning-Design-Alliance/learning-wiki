@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A chained indirect effect through self-directed learning ability then autonomous motivation significantly transmits the flipped classroom effect on physical activity.
-description: A chained indirect effect through self-directed learning ability then autonomous motivation significantly transmits the flipped classroom effect on physical activity.
+title: "A small part of the flipped classroom's association with self-reported physical activity ran statistically through self-directed learning ability and then autonomous motivation"
+description: "A small part of the flipped classroom's association with self-reported physical activity ran statistically through self-directed learning ability and then autonomous motivation"
 id: chained-sdl-then-am-indirect-effect
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# A chained indirect effect through self-directed learning ability then autonomous motivation significantly transmits the flipped classroom effect on physical activity.
+# A small part of the flipped classroom's association with self-reported physical activity ran statistically through self-directed learning ability and then autonomous motivation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The chained indirect effect via SDL ability then AM was 0.04 (95% CI [0.01, 0.08]), statistically significant and theoretically capturing the sequential process from pedagogical input to behavioral output. [→ Yang Hechong 2026](#yang-hechong-2026)
+`q3 i?` The chained indirect effect via SDL ability then AM was 0.04 (95% CI [0.01, 0.08]), statistically significant and consistent with the proposed sequence from teaching to self-reported activity. [→ Yang Hechong 2026](#yang-hechong-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Yang Hechong, Cheng Shuaichao, Cheng Guangxin. (2026). The impact of the flipped
 
 `q3 · i?` · `causal · r2`
 
-SEM with bias-corrected bootstrap (5,000 resamples) in the two-arm quasi-experimental study tested the FC → SDL ability → AM → physical exercise behavior chain. The chained pathway, though modest, was statistically significant and captures the sequential process from pedagogical input to motivational internalization to behavioral output.
+SEM with bias-corrected bootstrap (5,000 resamples) in the two-arm quasi-experimental study tested the FC → SDL ability → AM → physical exercise behavior chain. The chained pathway, though modest, was statistically significant and fits the proposed sequence from teaching to motivation to behavior. The mediators and self-reported activity were measured at the same post-test, so the order was not tested.
 
 > "the chained indirect effect via SDL ability then AM was 0.04 (95% CI [0.01, 0.08])"
 
@@ -46,7 +46,7 @@ SEM with bias-corrected bootstrap (5,000 resamples) in the two-arm quasi-experim
 
 
 ## Related Claims
-- [Self-directed learning ability and autonomous motivation each significantly and partially mediate the effect of flipped classroom on physical activity.](sdl-and-am-partially-mediate-fc-pa.md) — related
+- [Self-directed learning ability and autonomous motivation each statistically accounted for part of the flipped classroom's association with self-reported physical activity](sdl-and-am-partially-mediate-fc-pa.md) — related
 - [Correlations among T2 variables support the hypothesized ability-motivation-behavior sequence, with SDL ability positively correlated with autonomous motivation and motivation with physical activity.](t2-correlations-support-ability-motivation-behavior-sequence.md) — related
-- [The flipped classroom significantly increased autonomous learning motivation, the largest motivation-factor gain](flipped-classroom-raises-autonomous-learning-motivation.md) — related
+- [College students in a flipped English class reported higher autonomous learning motivation after four months than a traditionally taught class, the largest gap of four motivation factors](flipped-classroom-raises-autonomous-learning-motivation.md) — related
 - [Condition had a significant direct effect on learning performance, with no significant indirect effect through autonomous motivation or self-efficacy](no-mediation-autonomous-motivation-self-efficacy-learning-gain.md) — related

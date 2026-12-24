@@ -39,8 +39,8 @@ Sternberg proposes that intellectual style concerns how people use their intelli
 ### Claims
 
 - [Intellectual style is a way of directing intelligence, not a level of it](../claims/style-distinct-from-intelligence-level.md) [+W]
-- [Intellectual styles are partly socialized and therefore modifiable to some degree](../claims/styles-socialized-and-modifiable.md) [+W]
-- [Schools overwhelmingly reward executive styles and confuse style with level of intellect](../claims/schools-reward-executive-styles.md) [+W]
+- [Sternberg argues that intellectual styles are probably partly socialized and, if so, modifiable to some degree](../claims/styles-socialized-and-modifiable.md) [+W]
+- [Sternberg argues that schools mostly reward executive styles and confuse style with level of intellect](../claims/schools-reward-executive-styles.md) [+W]
 
 ## Related Theories
 

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s40593-013-0004-6"
     title: "Sabourin, J. L., Shores, L. R., Mott, B. W., & Lester, J. C. (2013). Understanding and Predicting Student Self-Regulated Learning Strategies in Game-Based Learning Environments. International Journal of Artificial Intelligence in Education, 23, 94–114. https://doi.org/10.1007/s40593-013-0004-6"
     author: "Sabourin, J. L., Shores, L. R., Mott, B. W., & Lester, J. C."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Percentage of students solving the mystery does not differ significantly by SRL group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The percentage of students who solved the mystery did not differ significantly based on SRL group. [→ Sabourin 2013](#sabourin-2013)
+`q2 i?` The percentage of students who solved the mystery did not differ significantly based on SRL group. [→ Sabourin 2013](#sabourin-2013)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Sabourin, J. L., Shores, L. R., Mott, B. W., & Lester, J. C. (2013). Understanding and Predicting Student Self-Regulated Learning Strategies in Game-Based Learning Environments. International Journal of Artificial Intelligence in Education, 23, 94–114. https://doi.org/10.1007/s40593-013-0004-6
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Chi-squared analysis of mystery completion rates across SRL groups. "the percentage of students who solved the mystery did not differ significantly based on SRL group"; descriptive rates were 38% High, 38% Medium, 25% Low.
+Chi-squared analysis of mystery completion rates across three self-regulated learning (SRL) groups, formed by splitting students into thirds on how reflective their in-game status statements were. "the percentage of students who solved the mystery did not differ significantly based on SRL group"; descriptive rates were 38% High, 38% Medium, 25% Low.
 
 > "A chi-squared analysis indicated that the percentage of students who solved the mystery did not differ significantly based on SRL group (χ2 (2, N=260) = 4.72, p=0.094) though on average, 38 % of High, 38 % of Medium and 25 % of Low SRL students completed the mystery."
 

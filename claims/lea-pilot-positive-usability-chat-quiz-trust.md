@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In an exploratory pilot (n=8), students rated LEA's usability, Chat Mode, Quiz Mode, learning outcomes, and trust mostly positively, with Chat Mode the strongest performer"
-description: "In an exploratory pilot (n=8), students rated LEA's usability, Chat Mode, Quiz Mode, learning outcomes, and trust mostly positively, with Chat Mode the strongest performer"
+title: "In an exploratory pilot (n=8), students rated an AI tutor's course-grounded Chat Mode and Quiz Mode more favourably than its Socratic Tutor Mode"
+description: "In an exploratory pilot (n=8), students rated an AI tutor's course-grounded Chat Mode and Quiz Mode more favourably than its Socratic Tutor Mode"
 id: lea-pilot-positive-usability-chat-quiz-trust
 status: review
 generated:
@@ -29,15 +29,15 @@ sources:
     rigour: 2
 ---
 
-# In an exploratory pilot (n=8), students rated LEA's usability, Chat Mode, Quiz Mode, learning outcomes, and trust mostly positively, with Chat Mode the strongest performer
+# In an exploratory pilot (n=8), students rated an AI tutor's course-grounded Chat Mode and Quiz Mode more favourably than its Socratic Tutor Mode
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Pilot participants gave full agreement (8/8) on four of six usability items (7/8 on the Command Center item and on recommending LEA to peers) and on Chat Mode accuracy, comprehensibility, usefulness, and lecture complementarity. [→ Rumble 2026](#rumble-2026)
-`q2 i?` 8/8 agreed LEA helped understanding, confidence, and gap identification, and 8/8 trusted its accuracy, but other items were more mixed: 5/8 reported higher engagement, 3/8 endorsed the reversed additionality item, and 3/8 endorsed the reversed Chat Mode item "did not trust information". [→ Rumble 2026 (2)](#rumble-2026-2)
+`q2 i?` Pilot participants gave full agreement (8/8) on four of six usability items (7/8 on the Command Center item and on recommending LEA to peers) and on Chat Mode accuracy, comprehensibility, usefulness, and lecture complementarity; Tutor Mode drew the most divided ratings, from 3/8 to 7/8 agreement. [→ Rumble 2026](#rumble-2026)
+`q2 i?` In self-reports, with no learning tested, 8/8 said LEA helped their understanding, confidence, and gap identification, and 8/8 trusted its accuracy, but other items were more mixed: 5/8 reported higher engagement, 3/8 endorsed the reversed additionality item, and 3/8 endorsed the reversed Chat Mode item "did not trust information". [→ Rumble 2026 (2)](#rumble-2026-2)
 
 ## Evidence
 

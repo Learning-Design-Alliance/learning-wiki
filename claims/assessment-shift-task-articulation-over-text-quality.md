@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Assessment shifts from the quality of AI-generated text to articulating tasks, justifying prompt choices, and reflexively evaluating AI behaviour
-description: Assessment shifts from the quality of AI-generated text to articulating tasks, justifying prompt choices, and reflexively evaluating AI behaviour
+title: "A proposed task-based approach to AI literacy in journalism education assesses how students articulate tasks, justify prompts and evaluate AI behaviour, not the quality of AI-generated text"
+description: "A proposed task-based approach to AI literacy in journalism education assesses how students articulate tasks, justify prompts and evaluate AI behaviour, not the quality of AI-generated text"
 id: assessment-shift-task-articulation-over-text-quality
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Assessment shifts from the quality of AI-generated text to articulating tasks, justifying prompt choices, and reflexively evaluating AI behaviour
+# A proposed task-based approach to AI literacy in journalism education assesses how students articulate tasks, justify prompts and evaluate AI behaviour, not the quality of AI-generated text
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
@@ -46,6 +46,6 @@ Authors' design recommendation in the classroom-practice section, where students
 
 
 ## Related Claims
-- [Progressive scaffold fading moved teachers from guided participation toward independent justification, generalization, and task design](ai-scaffold-fading-independent-justification.md) — related
+- [Teachers described AI-guided modules that gave explicit guidance early and later asked them to justify and generalize without hints as like a coach fading away](ai-scaffold-fading-independent-justification.md) — related
 - [Teachers report ChatGPT-generated math questions misalign with grade level and topic, are unreliable or unanswerable, and cost time](chatgpt-brainstorming-concerns-misalignment-reliability.md) — related
 - [Judgement is theorized as the evaluative locus of educational integrity within GenAI-augmented authorship](judgement-locus-of-educational-integrity.md) — a broader claim this one bears on

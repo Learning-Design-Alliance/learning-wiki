@@ -385,7 +385,7 @@ actions:
         - class-or-school
     next_observation: Record the number of clusters and whether the test was corrected at the level assigned.
   report-minimum-detectable-effect:
-    status: evidence-supported
+    status: untested
     roles:
     - informational
     - evidential
@@ -411,15 +411,6 @@ actions:
     source:
       anchor: Default design, while the relationship is untested
       quote: Read a non-significant result against the smallest effect the study could detect.
-    evidence:
-    - claim: cluster-randomized-quasi-experiment-powered-for-large-effects
-      marker: +M
-      anchor: Default design, while the relationship is untested
-      contrast: causal
-      scope:
-        slot: significance
-        in:
-        - non-significant
     next_observation: Compare the minimum detectable effect size with the effect that would matter.
   interpret-against-reference-class:
     status: untested
@@ -613,7 +604,7 @@ briefs:
     name-comparison-and-horizon: untested-default
     report-measure-separately: evidence-supported-in-scope
     correct-for-clustering: excluded
-    report-minimum-detectable-effect: evidence-supported-in-scope
+    report-minimum-detectable-effect: untested-default
     interpret-against-reference-class: untested-default
     translate-effect: untested-default
     discount-adaptive-effect: excluded

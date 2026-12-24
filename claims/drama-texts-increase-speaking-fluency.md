@@ -48,7 +48,7 @@ True-experimental pretest–posttest study with 18 students per group at Hormozg
 - [Drama-based instruction did not significantly change students' speaking accuracy](drama-texts-no-accuracy-gain.md) — related
 - [Fluency and accuracy moved in opposite directions under drama-based instruction](fluency-accuracy-tradeoff-drama.md) — related
 - [The control group showed no significant change in speaking fluency from pre-test to post-test](control-group-no-fluency-change.md) — related
-- [Cooperative Learning activities improve EFL university students' oral fluency of speaking compared with conventional instruction](cooperative-learning-activities-improve-efl-oral-fluency.md) — related
+- [EFL university students taught through cooperative learning activities for a month scored higher on oral fluency than a control group](cooperative-learning-activities-improve-efl-oral-fluency.md) — related
 - [Lexical chunks instruction significantly improved the speaking fluency of Iranian EFL intermediate learners compared with a control group](lexical-chunks-instruction-improves-efl-speaking-fluency.md) — related
 - [Speaking fluency scores rose significantly from pre-test to post-test among intermediate Saudi EFL learners given explicit lexical chunk instruction, a gain the author does not attribute securely to the instruction](lexical-chunk-instruction-prepost-fluency-gain.md) — related
 - [Post-test speaking fluency was reported as not significantly different between the lexical-chunk group and the control group, although the printed means and SDs do not fit that result](no-significant-posttest-fluency-difference.md) — reports the opposite

@@ -17,7 +17,7 @@ sources:
 # Gamification activity set combining individual and group work with badges for teaching curriculum elements
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's gamification-supported teaching process combined five activities spanning both formats: 'Five different gamification activities were arranged to include both individual and group-based approaches for five basic learning outcomes.' Group activities (Curriculum Elements Poster, Content Organization Digital Poster, Evaluation Detectives) earned badges such as Design Expert, while individual competitions ran on Kahoot and Google Form, with reflective journal writing after each session aligned with flexible learning principles.

@@ -48,6 +48,6 @@ Qualitative interviews with the three highest- and three lowest-performing parti
 - [Depicting training led participants to generate more ideas in their descriptive writings than outlining training](depicting-generates-more-ideas-than-outlining.md) — related
 - [For topics describing locations, depicting yielded more generated ideas than outlining](depicting-locations-topic-more-ideas.md) — related
 - [Outlining training led to higher organization-of-ideas scores than depicting training](outlining-improves-organization-more-than-depicting.md) — related
-- [Skilled EFL writers apply procedural planning strategies of brainstorming, organizing, and outlining before writing, and revising strategies of pause-to-think, reviewing, and local plus global revision.](skilled-writers-planning-revising-strategies.md) — related
+- [Skilled EFL writers report brainstorming, organizing, and outlining before writing, and pausing, rereading, and revising for logic as well as grammar afterwards](skilled-writers-planning-revising-strategies.md) — related
 - [Intervention students poorly utilized brainstorming and need more training in it, while underlining the main idea was a planning technique they found helpful](poor-brainstorming-use-underlining-planning-efl-writers.md) — related
 - Students expressed intentions to reuse ChatGPT-mediated mind mapping for organizing thoughts, summarizing, study guides, and group projects — related

@@ -17,7 +17,7 @@ sources:
 # Use randomized MCQ sequencing as a fairness-oriented assessment strategy under typical classroom conditions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (2 for, 3 mixed) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The strategy is to randomize MCQ item order across test versions to balance academic integrity with assessment equity. The article's findings "provide cautious support for the use of randomized MCQ sequencing as a fairness-oriented assessment practice under typical classroom conditions," because performance was similar across forward and randomized formats while randomization deters cheating. It is grounded in the study's crossover repeated-measures design with GPA controlled.
@@ -42,7 +42,6 @@ The strategy is to randomize MCQ item order across test versions to balance acad
 - [No significant main effect of testing phase or question order, and no significant sequencing × phase interaction in repeated-measures ANOVA](../claims/no-sequence-by-phase-interaction-mcq.md) [+W]
 - [Descriptive trends show slightly higher performance under forward sequencing, suggesting possible small or context-dependent sequencing effects](../claims/descriptive-forward-sequencing-trend-undergraduate-mcq.md) [~W]
 - [GPA does not moderate the sequencing–performance relationship, but GPA has a significant main effect on MCQ performance](../claims/gpa-main-effect-no-moderation-mcq-sequencing.md) [~W]
-- [Smaller local LLMs show a minor position bias toward option ordering and partially guessing-like error variation, but accuracy remains relatively stable across permutations and repeated sampling runs](../claims/minor-position-bias-and-partial-guessing-in-small-llms.md) [~W]
 
 ## Related Strategies
 - 

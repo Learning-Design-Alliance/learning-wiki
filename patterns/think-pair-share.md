@@ -15,7 +15,7 @@ grain_size: lesson
 # Think-Pair-Share
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (12 for, 13 mixed) · 42 studies (17 causal, 11 review, 6 quant-synthesis, 2 associational, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 8 of 42 report an effect size · 15 claims rest on one study
+> **Evidence** · 24 claims (11 for, 13 mixed) · 41 studies (16 causal, 11 review, 6 quant-synthesis, 2 associational, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 7 of 41 report an effect size · 14 claims rest on one study
 
 ## Description and scope
 
@@ -102,10 +102,9 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — not settled: the text available could not confirm the entries (abstract)
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M] — not settled: the text available could not confirm the entries (abstract)
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [~S] — not settled: the text available could not confirm the entries (abstract)
-- [Nursing students taught with Think-Pair-Show gained significantly more critical thinking over a 17-week course than students taught without it](../claims/tps-greater-ct-gain-nursing-students.md) [+W] — attached 2026-11-01 from Mahmoud Kaddoura (2013), which proposed "Educators should incorporate active cooperative strategies such as TPS to foster learners' critical thinking"; tests this page's relationship.
-- [TPS students scored significantly higher than Non-TPS students on posttest CT subscale scores](../claims/tps-posttest-subscale-significant.md) [+W] — attached 2026-11-01 from Mahmoud Kaddoura (2013), which proposed "Educators should incorporate active cooperative strategies such as TPS to foster learners' critical thinking"; tests this page's relationship.
-- [Think–Pair–Share instruction produces a large statistically significant achievement advantage over traditional teaching in third-grade science](../claims/tps-large-achievement-advantage-third-grade-science.md) [+W] — attached 2026-11-01 from Dr. Ribhi Khaleel Ahmad Hamdan (2017), which proposed "Think–Pair–Share three-step discussion pattern: individual thinking, pair discussion, whole-class sharing".
-- [Collaboration TPS Learning Model with Android-based m-Learning yields higher understanding of trigonometry concepts than conventional expository teaching](../claims/tps-android-mlearning-trigonometry-understanding.md) [+W] — attached 2026-12-02 from Jelatu et al. (2019), which proposed "Think Pair Share three-stage structure integrated with mobile media".
+- [Nursing students taught with Think-Pair-Share gained significantly more on a critical thinking test over a 17-week course than students taught without it](../claims/tps-greater-ct-gain-nursing-students.md) [+W] — attached 2026-11-01 from Mahmoud Kaddoura (2013), which proposed "Educators should incorporate active cooperative strategies such as TPS to foster learners' critical thinking"; tests this page's relationship.
+- [Nursing students in a class section taught with think-pair-share scored higher at posttest than a comparison section on four of five critical thinking subscales](../claims/tps-posttest-subscale-significant.md) [+W] — attached 2026-11-01 from Mahmoud Kaddoura (2013), which proposed "Educators should incorporate active cooperative strategies such as TPS to foster learners' critical thinking"; tests this page's relationship.
+- [Pre-service mathematics teachers taught with Think-Pair-Share and Android-based m-learning scored higher on a trigonometry concepts test than those taught by conventional expository teaching](../claims/tps-android-mlearning-trigonometry-understanding.md) [+W] — attached 2026-12-02 from Jelatu et al. (2019), which proposed "Think Pair Share three-stage structure integrated with mobile media".
 - [Think Pair Share cooperative learning produced significantly higher speaking-skill scores than conventional learning among first-year university students](../claims/tps-higher-speaking-skill-than-conventional.md) [+W] — attached 2026-12-11 from Hidayati et al. (2023), which proposed "Implement the TPS cooperative learning model to help students with low speaking ability"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
@@ -126,7 +125,7 @@ This pattern is scoped to a short routine embedded in a larger lesson. It is not
 - [Fine-grained matching by ability level is reported to be optimal except in pairs where both students are at the very low ability level](../claims/fine-matching-optimal-except-very-low-pairs.md) [~W]
 - [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](../claims/tps-roundtable-cooperative-learning-critical-thinking-gains.md) [+W]
 - [An individual preparation phase before collaborative concept mapping yields significantly more clarification and positioning statements and less non-task talk in the epistemic dimension](../claims/wip-more-clarification-positioning-epistemic.md) [+W]
-- [Wait time increased student participation in classroom discussion](../claims/wait-time-increases-participation.md) [+W]
+- [In one 4th-grade class, more students raised their hands when teacher candidates allowed wait time than when they did not](../claims/wait-time-increases-participation.md) [+W]
 - [Free-text comments raised fairness concerns about pairing with a weaker partner and technical and organizational issues with the digital format](../claims/whisper-exam-fairness-and-digital-format-criticisms.md) [~W]
 
 ## Related Patterns

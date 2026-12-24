@@ -45,7 +45,7 @@ Prospective nonrandomized comparative study of 67 medical students across three 
 
 
 ## Related Claims
-- [Evaluating patient learning is the weakest patient-education competency and the one most responsive to simulation training](evaluating-patient-learning-weakest-simulation-responsive.md) — related
+- [Checking what the patient has learned was the weakest patient-education skill among medical students, and simulation-trained students scored far higher on it than the other groups](evaluating-patient-learning-weakest-simulation-responsive.md) — related
 - [VR simulation training produces higher DOPS procedural skill scores than real-patient or mannequin training for ECG lead placement](vr-training-higher-dops-ecg-lead-placement.md) — related
 - [Patient-in-classroom teaching was rated higher in overall teaching quality than traditional lectures, with a large effect size](patient-in-classroom-higher-teaching-quality.md) — related
 - [Evidence of transfer from AI-VP training to real clinical practice is scarce, and one cohort study found lower field assessment scores after AI-VP training](ai-vp-transfer-to-practice-scarce.md) — related

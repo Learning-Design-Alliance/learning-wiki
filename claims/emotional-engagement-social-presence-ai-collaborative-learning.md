@@ -56,7 +56,7 @@ The review's synthesis of affective-factor studies (narrative review attributing
 - [A 2024 vendor white paper cites research that avatars provide social presence and that realistic avatars in intelligent tutoring systems can increase student-tutor engagement](avatar-social-presence-increases-tutor-engagement.md) — related
 - [Excessive dependence on AI may reduce human interaction and dehumanize adult education](over-reliance-ai-reduces-human-interaction.md) — reports the opposite
 - [AI use also carries negative outcomes: technical instability, negative emotional impacts, over-reliance, and contextual contingency](ai-wtc-negative-outcomes-challenges.md) — related
-- [Social presence influences how social interaction unfolds in online group learning, which in turn affects learning outcomes](social-presence-shapes-online-group-interaction-and-outcomes.md) — related
+- [Social presence is held to shape how social interaction unfolds in online group learning, and through it learning outcomes](social-presence-shapes-online-group-interaction-and-outcomes.md) — related
 - [Challenging study demands combined with resources boost emotional engagement, though interaction effects on cognitive and behavioral engagement were mainly nonsignificant](boost-hypothesis-study-demands-resources.md) — related
 - [Emotional engagement positively influences active learning and mediates the effects of interactions and social presence](emotional-engagement-mediation-active-learning.md) — related
 - [AI-based learning tools demonstrate strong effectiveness in enhancing learning outcomes, personalizing instruction, and boosting student engagement in higher education (systematic review synthesis)](ai-lt-enhance-outcomes-engagement-review.md) — related

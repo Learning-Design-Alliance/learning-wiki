@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The type of CT measure employed (standardized vs. non-standardized; item format) influences evaluation of intervention effectiveness
-description: The type of CT measure employed (standardized vs.
+title: "Studies of critical thinking instruction reported significant gains more often when they used researcher-made tests than when they used standardized tests"
+description: "Studies of critical thinking instruction reported significant gains more often when they used researcher-made tests than when they used standardized tests"
 id: ct-measure-type-influences-effectiveness-evaluation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# The type of CT measure employed (standardized vs. non-standardized; item format) influences evaluation of intervention effectiveness
+# Studies of critical thinking instruction reported significant gains more often when they used researcher-made tests than when they used standardized tests
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 93% of studies employing non-standardized CT measures reported significant improvement, versus 55% of studies employing standardized measures. [→ Dawit T. Tiruneh 2014](#dawit-t-tiruneh-2014)
+`q2 i?` 93% of studies employing non-standardized CT measures reported significant improvement, versus 55% of studies employing standardized measures; the review's appendix table counts 8 of 9 and 12 of 24 studies. [→ Dawit T. Tiruneh 2014](#dawit-t-tiruneh-2014)
 
 ## Evidence
 
@@ -37,11 +37,12 @@ Dawit T. Tiruneh, An Verburgh & Jan Elen. (2014). Effectiveness of Critical Thin
 
 `q2 · i?` · `review · r3`
 
-The review's comparison of CT outcomes across its 33 studies (Appendix D) reports non-standardized researcher-made measures were associated with significant improvement more frequently (93%) than standardized measures (55%). Items plausibly related to instruction tasks may explain the difference.
+The review's comparison of CT outcomes across its 33 studies (Appendix D) reports non-standardized researcher-made measures were associated with significant improvement more frequently (93%) than standardized measures (55%). The counts in Appendix D are 8 of 9 studies and 12 of 24 studies. The authors suggest that researcher-made tests probably contained items close to the tasks used in instruction, and that essay items showed gains more often than multiple-choice items.
 
 > "Studies which employed th e non-standardized CT meas ures reported significant improvement on the posttest or between the experimental and control conditions more frequently (93% of the studies) than the standardized CT measures (55% of th e studies)."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The text gives 93% and 55%, but Appendix D counts 8 of 9 (89%) and 12 of 24 (50%); the printed percentages equal unweighted averages of the percentages for each instructional approach.
 
 ## Related Claims
 

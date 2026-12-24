@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` There was no statistically significant difference between the modified section's final exam scores and those of the prior two years, so flexible homework did not degrade exam performance. [→ Jeffrey A. Phillips 2016](#jeffrey-a-phillips-2016)
+`q2 i?` There was no statistically significant difference between the modified section's final exam scores and those of the prior two years, in which weekly problem sets were required. The section was small (24 students), so a real difference could have been missed. [→ Jeffrey A. Phillips 2016](#jeffrey-a-phillips-2016)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Jeffrey A. Phillips. (2016). Student self-assessment and reflection in a learner
 
 `q2 · i?` · `design · r2`
 
-Null comparison on the unchanged final exam between the modified section and the prior two years' sections, reported in the Conclusions. The article reports only the absence of a statistically significant difference; equivalence was not tested, and no effect size is printed.
+Null comparison on the unchanged final exam between the modified section (24 students) and the prior two years' sections, reported in the Conclusions. The article reports only the absence of a statistically significant difference; equivalence was not tested, and no effect size is printed.
 
 > "There was no statistically signiﬁcant difference between the exam scores of this section and those of prior two years, in which there were required weekly problem sets."
 

@@ -47,7 +47,6 @@ Theoretical argument in the article: definitions of fairness in employment/admis
 ## Related Claims
 - [Item or test bias probably depends on latent variables irrelevant to the test constructor's primary goal](test-bias-depends-on-irrelevant-latent-variables.md) — related
 - [MicroDYN measurement of CPS shows strong factorial invariance across grade levels ages 11 to 17](cps-measurement-invariance-grades.md) — related
-- [The motivational measures show strict longitudinal measurement invariance across the two time points](strict-measurement-invariance-motivation-two-waves.md) — related
 - [TEDDICS shows strict measurement invariance across gender and main subject groups](teddics-strict-invariance-gender-subject.md) — related
-- [Multigroup CFA supports configural and loading invariance across gender groups, but scalar and strict invariance could not be evaluated conclusively](multigroup-cfa-gender-invariance-partial.md) — related
+- [The Teachers' Generative AI Professional Competence Scale has the same factor structure and loadings for men and women, but whether their mean scores can be compared was not established](multigroup-cfa-gender-invariance-partial.md) — related
 - [The tripartite structure of phonological processing is evident in both typical learners and children with reading disorder (factorial invariance)](tripartite-structure-factorial-invariance-rd.md) — related

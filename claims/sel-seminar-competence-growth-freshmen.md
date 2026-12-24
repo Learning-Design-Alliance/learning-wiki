@@ -50,7 +50,7 @@ Quasi-experimental comparison of the growth in social and emotional competence o
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Students exposed to the social and emotional learning curriculum had higher grades than other students across the four semesters following the completion of the seminar](sel-seminar-higher-gpa-four-semesters.md) — related
+- [Students who chose freshman seminars with a social and emotional learning curriculum had higher grades than students in other freshman seminars across the four semesters after the seminar](sel-seminar-higher-gpa-four-semesters.md) — related
 - [The authors posit a potential relationship between social and emotional competence and academic success](sel-competence-academic-success-potential-relationship.md) — related
 - [Educator social-emotional competency and wellbeing contribute to warm student-teacher relationships and to trusted adults who model stress management for students](educator-wellbeing-supports-student-relationships.md) — related
-- [A simulation-based group showed stronger emotional and clinical preparedness and knowledge-to-practice conversion than a seminar-based comparison group](sble-group-stronger-than-seminar-eol-preparedness.md) — related
+- [In interviews after clinical placement, nursing students trained by simulation came across as better prepared for end-of-life care than students trained by seminar](sble-group-stronger-than-seminar-eol-preparedness.md) — related

@@ -45,5 +45,5 @@ Regression models predicting posttest CCEM subscale scores (willingness to help,
 
 
 ## Related Claims
-- [Interdependent cooperative-learning modules did not raise weekly quiz achievement once between-classroom variance was controlled](interdependent-cooperative-learning-no-quiz-gain.md) — related
+- [Undergraduates in interdependent cooperative-learning lab sections did not score higher on weekly quizzes than those in unstructured sections, once between-classroom variance was controlled](interdependent-cooperative-learning-no-quiz-gain.md) — related
 - [Cognitive Maturity disposition scores significantly declined during the WISE Agent intervention, interpreted as de-centering of naive optimism](wise-agent-cognitive-maturity-decline.md) — related

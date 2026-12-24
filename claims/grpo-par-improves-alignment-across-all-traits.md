@@ -47,7 +47,7 @@ RL refinement of SFT-initialized policies with GRPO and the AES-derived PAR rewa
 
 
 ## Related Claims
-- [Data scarcity and long-form generation remain bottlenecks: on Prompt 8 prompting outperforms SFT and GRPO](data-scarcity-and-length-bottleneck-prompt-8.md) — reports the opposite
+- [On the essay prompt with the least training data and longest essays, the best prompted model outperformed fine-tuned and GRPO-trained models at matching target proficiency](data-scarcity-and-length-bottleneck-prompt-8.md) — reports the opposite
 - [Supervised fine-tuning on real score–essay pairs substantially outperforms prompting for proficiency-conditioned writing simulation](sft-improves-proficiency-alignment-over-prompting.md) — related
 - [GRPO-with-PAR gains over SFT transfer to independent evaluators never used during policy optimization](par-gains-transfer-to-independent-evaluators.md) — related
 - [SFT and GRPO alignment gains reflect learned proficiency-conditioned generation rather than memorization or output collapse](no-memorization-or-generation-collapse-in-trained-simulators.md) — related

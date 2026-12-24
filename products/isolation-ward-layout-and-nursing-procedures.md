@@ -22,7 +22,7 @@ A study-developed Unreal Engine 5 nonimmersive VR simulation created by Zhang et
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Nurses trained with NIVR simulation completed the six OSCE tasks significantly faster than conventionally trained nurses](../claims/nivr-training-faster-total-task-completion.md) [+M]
+- [Nurses trained with NIVR simulation completed six OSCE tasks in less total time than conventionally trained nurses, with significant gains on two of the six tasks and no difference in scores](../claims/nivr-training-faster-total-task-completion.md) [+M]
 - [Nonimmersive VR simulation training produced no significant difference in theoretical test scores compared with conventional training](../claims/nivr-isolation-training-no-theoretical-score-difference.md) [+M]
 
 ## Related Products and Programmes

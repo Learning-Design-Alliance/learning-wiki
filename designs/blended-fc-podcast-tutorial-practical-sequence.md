@@ -17,7 +17,7 @@ sources:
 # Blended flipped-classroom course structure: pre-class podcasts, mandatory consolidative tutorials, then hands-on practicals
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The course was storyboarded by theme and restructured so online pre-class material preceded timetabled face-to-face events: "Mandatory consolidative tutorials and hands-on practical sessions were timetabled after the lecture slides and podcasts had been made available." Tutorials, held just before practicals, allowed the lecturer to adapt teaching to learning demands, emphasise key points and enable student-led discussion, with sporadic OMBEA quizzes. The design was mapped to Honey and Mumford's four learning styles and to Bloom's taxonomy, with online lectures imparting knowledge and practicals progressing to application and analysis.
@@ -40,7 +40,7 @@ The course was storyboarded by theme and restructured so online pre-class materi
 
 ### Claims
 
-- [Fc Transition Positive Scef Feedback Dental Materials](../claims/fc-transition-positive-scef-feedback-dental-materials.md) [+M]
+- [Fc Transition Positive Scef Feedback Dental Materials](../claims/fc-transition-positive-scef-feedback-dental-materials.md) [+W]
 - [More Scef Comments And High Agreement After Fc](../claims/more-scef-comments-and-high-agreement-after-fc.md) [+M]
 - [Pre-prepared flipped course material enabled uninterrupted online delivery of the dental materials course during the COVID-19 pandemic](../claims/fc-material-enabled-covid-online-delivery.md) [+W]
 

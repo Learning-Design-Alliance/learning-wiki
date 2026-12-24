@@ -64,6 +64,6 @@ Same interview study: most students attributed improvement to getting used to th
 
 
 ## Related Claims
-- [Teachers' initially negative attitudes toward pre-school cooperative group work changed positively after implementation](teacher-attitudes-toward-cooperative-learning-improve-after-implementation.md) — a broader claim this one bears on
+- [Two pre-school teachers who had doubted group work for young children spoke positively of it after an eight-week cooperative learning programme](teacher-attitudes-toward-cooperative-learning-improve-after-implementation.md) — a broader claim this one bears on
 - [Interviewed physiotherapists were initially sceptical of online training but found iBeST acceptable, reporting external and internal barriers and facilitators](interviews-scepticism-to-acceptability-barriers.md) — a broader claim this one bears on
 - [Preschool teachers with no coding background shifted from initial CS-related resistance to voluntary ownership of coding instruction after brief PD and curriculum implementation](teachers-shifted-resistance-to-ownership.md) — a broader claim this one bears on

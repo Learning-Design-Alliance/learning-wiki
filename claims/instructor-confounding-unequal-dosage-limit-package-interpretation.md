@@ -45,10 +45,8 @@ Authors' interpretation in the Limitations section: Instructor A delivered the e
 
 
 ## Related Claims
-- [A head-to-head teaching contest between a primarily visual method and a combined method produced nearly identical averages (22.9 vs 23.0) and could not decide between the methods because of uncontrolled confounds](uncontrolled-teacher-contest-inconclusive.md) — a broader claim this one bears on
-- [Observed group differences likely reflect the combined influence of modality, self-directed structure, feedback format, and instructor involvement, not VR technology alone](vr-acupuncture-confounded-comparison.md) — a broader claim this one bears on
+- [The advantage of VR acupuncture training over instructor-led teaching cannot be credited to VR alone, because self-direction, feedback and instructor involvement also differed](vr-acupuncture-confounded-comparison.md) — a broader claim this one bears on
 - [The study cannot attribute the observed gains to any single component of the combined intervention, and its evidence is limited by small sample, short duration and possible assessor bias](combined-intervention-confounding-limitations-ultrasound-study.md) — a broader claim this one bears on
 - [The instructor-led-first cohort showed greater first-phase changes than the VR-first cohort in self-perceived spill-kit knowledge and PPE donning ability, but modality was confounded with cohort](instructor-led-first-greater-first-phase-changes-q1-q3.md) — related
-- [Online FMA-LE training is limited by unverifiable engagement and unequal lecture-review access, and results do not generalize beyond video-based scoring](online-fma-training-limitations-video-only.md) — related
 - [Highest learning gains occurred in classes with small-group collaboration, but implementation factors confound modality comparisons](small-group-and-prior-instruction-moderate-lt-gains.md) — a broader claim this one bears on
 - [The authors attribute the observed learning gains to the integrated teaching package and acknowledge the intervention group's structured study and mandatory peer-discussion time as a confounding factor](integrated-package-attribution-and-engagement-time-confound.md) — related

@@ -46,7 +46,7 @@ In the moderated mediation model, the direct effect of condition on enjoyment wa
 
 ## Related Claims
 - [IVR presentation did not outperform desktop VR on semantic knowledge acquisition in a randomized experiment with a virtual Sistine Chapel environment](ivr-no-advantage-semantic-knowledge.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [The indirect advantage of IVR over desktop VR on semantic knowledge through self-location and enjoyment depends on learners' visuospatial imagery level](moderated-mediation-imagery-semantic.md) — related
 - [Immediate factual knowledge gains are media-equivalent across immersive VR, desktop VR, and control conditions](immediate-factual-learning-media-equivalent.md) — related
 - [The effect of media presentation on self-location is moderated by visuospatial imagery, with IVR advantages diminishing as imagery increases](imagery-moderates-condition-self-location.md) — related

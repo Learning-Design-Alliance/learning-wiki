@@ -50,12 +50,12 @@ This is the article's own summary of its case study of three students (Beverly, 
 - [Domain Context](../learner-variables/domain-context.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Disciplinary identity shapes the nature of students' real-world physics connections, with concurrent life-science coursework enabling cross-disciplinary connections](disciplinary-identity-shapes-physics-connections.md) — related
+- [In a case study, one student's real-world physics connections were shaped by her identity as a microbiologist and emerged when a concurrent biology course used physics ideas](disciplinary-identity-shapes-physics-connections.md) — related
 - [Two-category distinctions between describing the real world and caring about everyday physics are insufficient for life-science students' connections](two-category-distinction-insufficient.md) — a broader claim this one bears on
 - [Students may make real-world physics connections without valuing or labeling them as physics, adding complexity to interpreting attitude measures](connections-without-labeling-as-physics.md) — related
 - [A peer network, especially an engineering friend, supported a life-science student in making physics connections in social and everyday settings](peer-network-supports-everyday-physics-connections.md) — related
 - [Unfavorable survey responses about real-world connection can reflect judgments about the practical necessity of using physics rather than a failure to value or perceive relevance](unfavorable-responses-reflect-judgments-not-disengagement.md) — related
-- [Concurrent enrollment in a disciplinary course alongside physics amplified a life-science major's sense of physics relevance through mesosystem connections](mesosystem-cross-course-connections-amplify-relevance-maria.md) — related
+- [A microbiology major taking physiology alongside physics described the overlap between the two courses as helping her see physics as relevant](mesosystem-cross-course-connections-amplify-relevance-maria.md) — related
 - [A wound-healing classroom activity that intersected a student's lived experience became a recurring, self-reported touchpoint for physics relevance](wound-healing-activity-lived-experience-relevance.md) — related
 - [In one case study, a life-science student who began with high physics anxiety later reported using physics to reason through everyday phenomena, in contrast to the common deterioration of relevance beliefs](contrasting-case-student-finds-physics-relevant-in-daily-life.md) — a narrower finding that bears on this claim
 - [Students valued the open-ended generative task for connecting physics to real contexts but reported unfamiliarity with making assumptions](student-perceptions-of-generative-task.md) — related

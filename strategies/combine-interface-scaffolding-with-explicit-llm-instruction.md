@@ -39,7 +39,7 @@ Based on the finding that structured-interface prompting behaviors did not trans
 
 ## Claims
 
-- [Higher proportion of student-generated text in prompts is marginally associated with learning gains, and the structured interface increased self-written input only while in use](../claims/self-generated-prompt-input-marginal-learning-association.md) [+W]
+- [Students who wrote more of their prompts themselves tended to gain more, but not significantly, and a structured interface increased self-written input only while in use](../claims/self-generated-prompt-input-marginal-learning-association.md) [+W]
 - [The structured interface increased clear development prompts while in use, but the behavior did not transfer to free ChatGPT use](../claims/structured-interface-clear-development-prompts-no-transfer.md) [+W]
 - [A structured prompting interface produced no significant differences in learning or performance compared with free ChatGPT use in graduate robotics labs](../claims/structured-prompting-interface-no-learning-performance-difference.md) [~W]
 - [Understanding-focused prompts predict higher learning gains, and clarity amplifies the benefits of development and understanding prompts](../claims/understanding-clarity-prompts-predict-learning-gains.md) [+W]

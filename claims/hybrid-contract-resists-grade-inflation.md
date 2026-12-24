@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The hybrid grading contract helps resist grade inflation by reserving grades above B for exceptionally high quality
-description: The hybrid grading contract helps resist grade inflation by reserving grades above B for exceptionally high quality
+title: "Two writing teachers argue that a hybrid grading contract helps resist grade inflation by reserving grades above B for exceptionally high quality"
+description: "Two writing teachers argue that a hybrid grading contract helps resist grade inflation by reserving grades above B for exceptionally high quality"
 id: hybrid-contract-resists-grade-inflation
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The hybrid grading contract helps resist grade inflation by reserving grades above B for exceptionally high quality
+# Two writing teachers argue that a hybrid grading contract helps resist grade inflation by reserving grades above B for exceptionally high quality
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` Making the process of earning grades higher than B special and quality-focused maintains an aura of excellence, and disqualifying students who do not meet contract terms cuts down on grade inflation. [→ Danielewicz 2009](#danielewicz-2009)
+`q1 i?` The authors argue that making grades higher than B special and quality-focused helps maintain an aura of excellence, and that disqualifying students who do not meet the contract terms cuts down on grade inflation. [→ Danielewicz 2009](#danielewicz-2009)
 
 ## Evidence
 

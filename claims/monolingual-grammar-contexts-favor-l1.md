@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Monolingual classes and grammar lessons provide more opportunities for L1 use than multilingual classes and speaking lessons
-description: Monolingual classes and grammar lessons provide more opportunities for L1 use than multilingual classes and speaking lessons
+title: "Qualitative studies suggest that monolingual classes and grammar lessons give more opportunities for L1 use than multilingual classes and speaking lessons"
+description: "Qualitative studies suggest that monolingual classes and grammar lessons give more opportunities for L1 use than multilingual classes and speaking lessons"
 id: monolingual-grammar-contexts-favor-l1
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Monolingual classes and grammar lessons provide more opportunities for L1 use than multilingual classes and speaking lessons
+# Qualitative studies suggest that monolingual classes and grammar lessons give more opportunities for L1 use than multilingual classes and speaking lessons
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -37,7 +37,7 @@ Yıldız, M. (2021). Language choices of language teachers and learners: Meta-sy
 
 `q2 · i?` · `review · r2`
 
-Synthesis finding on language context and content factors. The article quotes a teacher in Bilgin (2016): "I use Turkish most while teaching grammar". In multilingual contexts where students do not share the same native language, the article states it seems obligatory to use the target language. Qualitative evidence; no effect size.
+Synthesis finding on language context and content factors. The language-context factor was coded in two of the 34 studies and the content factor in one, Bilgin (2016), where a student teacher says: "I use Turkish most while teaching grammar". In multilingual contexts where students do not share the same native language, the article states it seems obligatory to use the target language. Qualitative evidence; no effect size.
 
 > "Similarly, monolingual classes, compared to multilingual classes, and grammar lessons also provide more opportunities for the use of L1."
 

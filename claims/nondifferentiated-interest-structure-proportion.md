@@ -48,4 +48,4 @@ Descriptive proportions from the latent profile analysis of 358 Grade 9 students
 ## Related Claims
 - [Differentiated and nondifferentiated interest structures were examined for associations with educational track choices and career image specificity](interest-structure-track-choice-associations.md) — related
 - [Having a nondifferentiated interest structure does not necessarily mean students are more uncertain about their educational or career choice](nondifferentiation-not-more-uncertainty.md) — related
-- [Latent profile analysis of RIASEC interests in Dutch Grade 9 students reveals seven distinct vocational interest profiles](seven-vocational-interest-profiles-grade-9.md) — related
+- [In a sample of 358 Dutch Grade 9 students, vocational interests fell into seven profiles, and about four in ten students had no dominant interest area](seven-vocational-interest-profiles-grade-9.md) — related

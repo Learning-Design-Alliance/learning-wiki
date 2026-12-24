@@ -47,4 +47,4 @@ Comparison of chapter test accuracy between the 2020 and 2021 stomatology cohort
 ## Related Claims
 - [Overall course grades showed no significant difference between the flipped-design 2021 cohort and the 2020 cohort, despite a slight improvement](dt-flipped-overall-course-grades-no-significant-difference.md) — related
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — related
-- [Iterative redesign between flipped sessions, informed by questionnaire feedback, shifted student perceptions toward a more supportive teacher role and higher participation](dt-iteration-between-sessions-improved-student-feedback.md) — related
+- [After a flipped session was redesigned from questionnaire feedback, students described a more supportive teacher role and more involvement in informal discussion](dt-iteration-between-sessions-improved-student-feedback.md) — related

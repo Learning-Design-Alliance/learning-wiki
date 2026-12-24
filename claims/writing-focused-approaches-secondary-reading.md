@@ -46,7 +46,7 @@ Meta-analytic synthesis of three studies of two writing-focused programs (Pathwa
 
 ## Related Claims
 - [Content-focused, strategy-focused, personalization, and group/personalization rotation approaches each show small positive effects on secondary reading](content-strategy-personalization-rotation-small-effects.md) — related
-- [One-to-one and small-group tutoring programs improve reading outcomes for secondary struggling readers](secondary-tutoring-reading-programs-effective.md) — related
+- [Tutoring programs improve reading outcomes for secondary struggling readers on average, with a significant effect for one-to-one tutoring but not for small-group tutoring](secondary-tutoring-reading-programs-effective.md) — related
 - [Cooperative learning programs improve secondary reading outcomes](cooperative-learning-secondary-reading-effective.md) — related
 - [Whole-school approaches with organizational elements improve reading outcomes; those without do not](whole-school-organizational-elements-reading.md) — related
 - [Additional daily reading periods show no benefit for secondary reading outcomes](extra-reading-periods-no-benefit.md) — related

@@ -49,9 +49,9 @@ Interaction analysis in Model 4 of the RCT divides students into low, middle, an
 - [Self-Regulation](../learner-variables/self-regulation.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [A cooperative feedback treatment combining peer discussions with teacher feedback during Socrative polling significantly improves secondary students' metacognitive skills](cooperative-polling-feedback-improves-metacognition.md) — a broader claim this one bears on
+- [Peer discussion combined with teacher feedback during Socrative polling raises secondary students' self-reported metacognitive skills](cooperative-polling-feedback-improves-metacognition.md) — a broader claim this one bears on
 - [Girls using the individual teacher-feedback treatment significantly increase metacognitive skills and motivation more than boys](girls-benefit-more-individual-treatment.md) — related
-- [The cooperative polling feedback treatment significantly improves secondary students' motivation to learn physics](cooperative-polling-feedback-improves-motivation.md) — related
+- [Peer discussion combined with teacher feedback during Socrative polling raises secondary students' self-reported motivation to learn physics](cooperative-polling-feedback-improves-motivation.md) — related
 - [Cooperative learning showed a significant cross-level interaction with pretest computation competence at posttest, with higher-pretest students benefiting more from CL than control peers](cl-pretest-cross-level-interaction-posttest.md) — related
 - [Motivation partially mediates the effect of the cooperative treatment on metacognitive skills](motivation-partially-mediatates-cooperative-metacognition.md) — related
 - [The cross-level interaction favoring cooperative learning for higher-pretest students was not found at follow-up, indicating no long-term impact](cl-interaction-not-persistent-follow-up.md) — related

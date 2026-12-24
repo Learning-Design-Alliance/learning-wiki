@@ -45,6 +45,6 @@ Between-context comparison within the experimental group in the study of 120 chi
 
 
 ## Related Claims
-- [An outdoor education program produced higher post-test environmental attitudes, uses and concern than traditional lecturing among pre-service classroom teachers](outdoor-education-posttest-advantage-attitudes-uses-concern.md) — related
+- [Pre-service classroom teachers in an outdoor environmental education course reported stronger environmental attitudes, uses and concern afterward than those in a lecture course on another campus](outdoor-education-posttest-advantage-attitudes-uses-concern.md) — related
 - [Experimental-group students improved on all four measured prosocial-tolerance qualities, with the largest gain in courage in upholding position (~20%) and the smallest in independence (~10%)](eg-gains-four-tolerance-qualities.md) — related
 - [Environmental responsibility increased by 29% in the experimental group and family support for sustainable practices increased by 21%](esd-environmental-responsibility-gains.md) — related

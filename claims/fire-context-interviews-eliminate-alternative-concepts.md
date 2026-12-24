@@ -45,7 +45,7 @@ Semi-structured interviews with 10 experiment group students before and after in
 
 
 ## Related Claims
-- [Instruction with the explanation assisted REACT strategy significantly eliminated some alternative conceptions about impulse, momentum and collisions](react-explanation-eliminates-some-conceptions.md) — related
+- [Some alternative conceptions about impulse, momentum and collisions became less frequent after explanation-assisted REACT instruction, while others appeared or grew](react-explanation-eliminates-some-conceptions.md) — related
 - [Conceptual change about condensation after PDEODE teaching was retained at delayed post-test for most alternative conceptions, but not for SAC #4 and #6](pdeode-condensation-retention-delayed-posttest.md) — related
 - [Interviewed students at below-average, average, and above-average levels showed improved understanding of condensation after the intervention](pdeode-interviews-improved-understanding-three-levels.md) — related
 - [Interviewed experimental students reported feeling themselves in thinking friendly classrooms and generally scientifically accurate understanding, with misconceptions persisting in Work, Simple Machines, and Frictional Force topics](interview-students-thinking-friendly-classroom-persistent-misconceptions.md) — related

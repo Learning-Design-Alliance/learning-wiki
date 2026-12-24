@@ -42,7 +42,7 @@ The article recommends methodological moves for treating nulls as informative ra
 ## Claims
 
 - [Null Flanker effects under ecologically realistic exercise constrain claims of broad, generalized enhancement of executive control](../claims/null-flanker-effects-constrain-generalized-enhancement.md) [+W]
-- [The immediate advantage of deep-processing prompts does not persist at a 5-month follow-up, with a Bayesian test confirming the null](../claims/deep-prompt-advantage-fades-at-follow-up.md) [+W]
+- [A marginal exam advantage for deep-processing over shallow-processing prompts was gone at a 5-month follow-up](../claims/deep-prompt-advantage-fades-at-follow-up.md) [+W]
 - [Media comparison studies produce uninterpretable "no significant difference" findings.](../claims/media-comparison-studies-produce-uninterpretable-results.md) [+M]
 - [No significant effect of order of phases on procedural knowledge in the Bayesian-reasoning replication](../claims/ps-i-no-effect-procedural-bayesian.md) [+W]
 

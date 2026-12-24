@@ -17,7 +17,7 @@ sources:
 # Deliberative Democracy and the Deliberative Mini-Public framework
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Deliberative Democracy emerged around 1990 as a "deliberative turn" in democratic theory, responding to a crisis of confidence in how typical democratic systems engage citizens. It operates by convening a Deliberative Mini-Public (DMP) with three core features: "Influence", "Inclusion", and "Deliberation", the latter providing "open dialogue, access to information, respect, space to understand and reframe issues, and movement to toward consensus". Random or stratified selection delivers the mini-public aspect; neutral facilitation, balanced expert witnesses, and senior-leadership sanction are further key features. The article applies DD as an organisational consultation on AI ethics in higher education.
@@ -43,7 +43,7 @@ Deliberative Democracy emerged around 1990 as a "deliberative turn" in democrati
 - deliberative decision-making and consensus skills
 
 ### Claims
-- [Dd Co Production Situated Knowledge](../claims/dd-co-production-situated-knowledge.md) [+M]
+- [Dd Co Production Situated Knowledge](../claims/dd-co-production-situated-knowledge.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

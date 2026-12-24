@@ -15,7 +15,7 @@ sources:
     resource: "https://digitalpromise.dspacedirect.org/items/5364ec3a-0d6d-4252-8885-4484e657fde7"
     title: "Gadgil, S., & Louw, M. (2016). Rapid Cycle Pilots: Improving Ed-Tech Products through Feedback. Learning Media Design Center, Carnegie Mellon University. Report to Digital Promise. https://digitalpromise.dspacedirect.org/items/5364ec3a-0d6d-4252-8885-4484e657fde7"
     author: "Gadgil, S., & Louw, M."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -24,12 +24,12 @@ sources:
 # In eSpark quests requiring three post-quiz attempts, students reached the 80 percent mastery criterion only 14 percent of the time
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2016 · checked against its sources 2026-10-17 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` In over 50 percent of completed eSpark quests students needed all three post-quiz attempts, and among three-attempt quests students scored 80 percent or more only 14 percent of the time, being promoted after making a video instead. [→ Gadgil 2016](#gadgil-2016)
+`q1 i?` In over 50 percent of completed eSpark quests students needed all three post-quiz attempts, and among three-attempt quests students scored 80 percent or more only 14 percent of the time, being promoted after making a video instead. [→ Gadgil 2016](#gadgil-2016)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Gadgil, S., & Louw, M. (2016). Rapid Cycle Pilots: Improving Ed-Tech Products through Feedback. Learning Media Design Center, Carnegie Mellon University. Report to Digital Promise. https://digitalpromise.dspacedirect.org/items/5364ec3a-0d6d-4252-8885-4484e657fde7
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Analysis of eSpark log data on 2078 completed quests from September 10 to May 6. The report found "students scored a mastery level of 80 percent or more only 14 percent of the times" on three-attempt quests; the rest were promoted after making a video.
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Training reviewers and using rubrics reduces inconsistent evaluation and bias in CBA/HA
-description: Training reviewers and using rubrics reduces inconsistent evaluation and bias in CBA/HA
+title: "Health professions programmes use reviewer training, explicit instructions and rubrics to counter inconsistent and biased admissions review, though the review reports no measured effect on bias"
+description: "Health professions programmes use reviewer training, explicit instructions and rubrics to counter inconsistent and biased admissions review, though the review reports no measured effect on bias"
 id: reviewer-training-rubrics-reduce-bias
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Training reviewers and using rubrics reduces inconsistent evaluation and bias in CBA/HA
+# Health professions programmes use reviewer training, explicit instructions and rubrics to counter inconsistent and biased admissions review, though the review reports no measured effect on bias
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Rigorous reviewer training, explicit instructions, and rubrics address inconsistent evaluation and implicit bias in admissions decisions. [→ Jernigan 2025](#jernigan-2025)
+`q2 i?` Many programmes use rigorous reviewer training, explicit instructions, and rubrics to counter inconsistent evaluation and to avoid implicit bias in admissions decisions. [→ Jernigan 2025](#jernigan-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Jernigan, M. A., & Carbonneau, K. J. (2025). Advancing health professions educat
 
 `q2 · i?` · `review · r2`
 
-Review found "Lack of consistency in reviewing has been seen as a challenge of CBA and HA, which many programs have solved by implementing a rigorous training program and explicit instructions for reviewing applicants, as well as constructing rubrics".
+Review found "Lack of consistency in reviewing has been seen as a challenge of CBA and HA, which many programs have solved by implementing a rigorous training program and explicit instructions for reviewing applicants, as well as constructing rubrics". It adds that training and rubrics have been used to avoid implicit bias, but gives no figures on whether bias or inconsistency fell.
 
 > "Lack of consistency in reviewing has been seen as a challenge of CBA and HA, which many programs have solved by implementing a rigorous training program and explicit instructions for reviewing applicants, as well as constructing rubrics for different methods of evaluation"
 

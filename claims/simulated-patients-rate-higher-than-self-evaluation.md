@@ -46,4 +46,4 @@ Self-evaluation and simulated patient scores for the preparation and application
 
 ## Related Claims
 - [Self Evaluation Scores Nonsignificant Increase](self-evaluation-scores-nonsignificant-increase.md)
-- [Simulated-patient-rated communication performance increases significantly from pre- to postinstruction encounters](simulated-patient-competence-scores-increase-postlecture.md) — related
+- [Simulated patients rated eight medical physics trainees' communication higher after a short training than before it](simulated-patient-competence-scores-increase-postlecture.md) — related

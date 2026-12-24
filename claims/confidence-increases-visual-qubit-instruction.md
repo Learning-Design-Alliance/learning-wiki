@@ -47,6 +47,6 @@ Mixed ANOVA with repeated measures on response confidence across pretest, Postte
 ## Related Claims
 - [Type of visual qubit representation (Bloch sphere vs. Quantum Bead) has no significant effect on post-test conceptual learning outcomes in secondary students](qubit-representation-no-posttest-outcome-effect.md) — related
 - [Students' self-reported interest in exploring quantum computing increased slightly after playing Qubit Touchdown (favorable shift 10.4%, p<0.05), in one uncontrolled pre-post study](qubit-touchdown-interest-increase.md) — related
-- [Playing Qubit Touchdown and learning its quantum-computing connections significantly increased high school students' self-confidence in their ability to learn quantum computing](qubit-touchdown-self-confidence-gains.md) — related
+- [High school students reported more confidence in their ability to learn quantum computing after playing Qubit Touchdown, and more again after learning how the game connects to the subject](qubit-touchdown-self-confidence-gains.md) — related
 - [During supplemental instruction, student self-ratings of understanding dropped after a pretest, rose after practice, and dropped slightly after a posttest](si-self-rating-metacognition-shifts.md) — related
 - [Individual interest remained stable from pretest to posttest across the semester](individual-interest-stable-pre-to-post.md) — related

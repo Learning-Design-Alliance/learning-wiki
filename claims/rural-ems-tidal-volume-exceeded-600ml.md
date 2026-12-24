@@ -46,7 +46,7 @@ Manikin assessment of ventilations during 2x2 min of BLS; the measured mean tida
 
 
 ## Related Claims
-- [Real-time feedback training does not improve ventilation quality; both groups fail the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — related
+- [Ventilation quality did not differ between medical students with and without real-time CPR feedback, and both groups fell well short of the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — related
 - [Ventilation outcomes after PBL with high-fidelity simulation are mixed: lower ventilation rate and tidal volume, with both groups below ERC recommendations](pbl-simulation-ventilation-quality-mixed.md) — related
 - [After BLS training, students fail to meet AHA ventilation guidelines: fewer than half of ventilations deliver adequate tidal volume and missed ventilations average 2.2 per cycle](bls-training-ventilation-inadequate.md) — related
 - [Chest compression depth was adequate in a majority (55% in 40–50 mm) while compression rate exceeded the guideline maximum in half of providers](rural-ems-compression-depth-rate.md) — related

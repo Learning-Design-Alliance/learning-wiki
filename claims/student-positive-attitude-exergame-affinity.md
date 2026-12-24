@@ -66,7 +66,7 @@ Teacher interviews in the same natural experiment attributed the exergame's moti
 ## Related Claims
 - [Teachers judged the intervention applicable because it was compatible with conventional didactic methods and the school curriculum](intervention-compatible-with-curriculum.md) — related
 - [Students rated the game positively, most often citing fun/interactive features, visuals, and new information learned](losing-the-lake-positive-student-feedback.md) — related
-- [Blended instruction produced more positive attitudes toward music learning than face-to-face instruction](blended-music-course-more-positive-attitudes-than-ftf.md) — related
+- [Students in a blended university music course reported more positive attitudes toward music learning than students taught face to face](blended-music-course-more-positive-attitudes-than-ftf.md) — related
 - [Before the application, students held moderately positive attitudes to music lessons, with lowest points on items about teacher instrument use and technology](pretest-moderate-attitudes-teacher-instrument-technology-items-low.md) — related
 - [Teachers' attitudes toward the gamified exergaming intervention were very positive after initial skepticism, but expectations of future use were inconclusive](teacher-attitudes-positive-future-use-inconclusive.md) — related
 - [Qualitative interviews indicated the gamified group reported more positive attitudes towards English class after the intervention](amonglish-positive-emotions-qualitative.md) — related

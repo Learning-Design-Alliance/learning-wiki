@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In one uncontrolled pre-post study, after open-ended VBA-based learning, 31.43% of students created new ideas without following examples and 20% made animation-based props, compared with 8.69% and 60.86% before learning"
-description: "In one uncontrolled pre-post study, after open-ended VBA-based learning, 31.43% of students created new ideas without following examples and 20% made animation-based props, compared with 8.69% and 60.86% before learning"
+title: "After open-ended learning with VBA for Excel, 31.43% of prospective teachers created maths media with new ideas of their own; before it, 60.86% had followed the example picture"
+description: "After open-ended learning with VBA for Excel, 31.43% of prospective teachers created maths media with new ideas of their own; before it, 60.86% had followed the example picture"
 id: post-learning-creation-gains-vba-open-ended
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# In one uncontrolled pre-post study, after open-ended VBA-based learning, 31.43% of students created new ideas without following examples and 20% made animation-based props, compared with 8.69% and 60.86% before learning
+# After open-ended learning with VBA for Excel, 31.43% of prospective teachers created maths media with new ideas of their own; before it, 60.86% had followed the example picture
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Descriptive post-learning results show 31.43% of students could create new ideas without following the example and 20% made interactive animation, compared with an initial 8.69% creating independently and 60.86% depending on the example picture. [→ Rohaeti 2019](#rohaeti-2019)
+`q2 i?` After learning, 31.43% of students could create new ideas without following the example and 20% made interactive animation; at the start, 60.86% had followed the example picture or not created on their own. [→ Rohaeti 2019](#rohaeti-2019)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Rohaeti, E.E., Bernard, M., & Primandhika, R.B. (2019). Developing interactive l
 
 `q2 · i?` · `causal · r1`
 
-Descriptive analysis of the 68 students' media products before and after the ICT Application course. The article reports "the gain of creativity of their creat ion" from an initial 8.69% independent creation and 60.86% example-dependence to 31.43% new-idea creation and 20% animation-based props after learning.
+Descriptive analysis of prospective teachers' work before and after an ICT Application course, with no test of the change; the two sets of percentages describe different things and are not a measured gain on one scale. Separately, the media made by the open-ended class (35 students) scored higher for creativity than those of a class taught by exposition (33 students), t(60) = 3.941, p < .001; the article does not say how students were placed in the classes.
 
 > "There were also found the gain of creativity of their creat ion that initially 8.69% and 60.86% of students still depending on example picture and the making of VBA for Excel means 39.14% still depending on the example of VBA for Excel"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article uses the 8.69% figure in two ways: first as students who showed mastery beyond arithmetic, later as the starting level of creativity. The starting percentages (73.91, 60.86, 8.69) fit a group of 23 students, not the 68 the text names.
 
 ## Related Claims
 - [On an essential mathematical concept mastery test, 73.91% of the 68 students understood arithmetical operations while 60.86% followed the example picture rather than creating their own](baseline-mastery-test-arithmetic-73-91-percent.md) — related

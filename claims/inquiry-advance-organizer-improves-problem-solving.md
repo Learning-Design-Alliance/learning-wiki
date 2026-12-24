@@ -67,7 +67,7 @@ Cohen's test on the N-gain score using the R-stat Effect Size Calculator printed
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The combined model's advantage appears at every problem-solving stage, with the largest gains for focusing the problem, planning, and implementing the plan](stage-level-n-gain-inquiry-ao.md) — a narrower finding that bears on this claim
+- [A class taught by inquiry with an advance organizer gained more than an inquiry-only class at every problem-solving stage, with the widest gap in evaluating solutions](stage-level-n-gain-inquiry-ao.md) — a narrower finding that bears on this claim
 - [Physics students taught with the Inquiry Training model based on JITT show higher problem-solving ability than students taught with cooperative learning in General Physics II](it-jitt-higher-problem-solving-than-cooperative.md) — related
 - [Children taught advance organizer lessons perform significantly better than controls on hierarchical classification and quantification-of-inclusion posttests](ao-facilitates-classification-posttest-lawton-1977.md) — related
 - [After an inquiry-based tutorial on the method of images, upper-level physics students did better than after lecture alone on some questions, but gains differed between classes](pretest-posttest-gains-moi-tutorial.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A blended learning program did not differ in effectiveness from face-to-face lessons for nurses' fever management learning, but produced higher satisfaction"
-description: "A blended learning program did not differ in effectiveness from face-to-face lessons for nurses' fever management learning, but produced higher satisfaction"
+title: "In one quasi-experimental study of 59 paediatric nurses, a blended fever-management programme was as effective as face-to-face lessons, and nurses were more satisfied with it"
+description: "In one quasi-experimental study of 59 paediatric nurses, a blended fever-management programme was as effective as face-to-face lessons, and nurses were more satisfied with it"
 id: blended-vs-face-to-face-fever-education-no-effectiveness-difference
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# A blended learning program did not differ in effectiveness from face-to-face lessons for nurses' fever management learning, but produced higher satisfaction
+# In one quasi-experimental study of 59 paediatric nurses, a blended fever-management programme was as effective as face-to-face lessons, and nurses were more satisfied with it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q2`
@@ -37,7 +37,7 @@ Vicens-Blanes, F., Miró-Bonet, R., & Molina-Mula, J. (2021). Analysis of Nurses
 
 `q2 · i?` · `quant-synthesis · r1`
 
-One of the quasi-experimental educational-program studies included in the review: a Korean hospital study with 59 nurses comparing a "blended learning program" (traditional classes combined with online learning) to "face-to-face lessons" using pre-test and post-test with an experimental and control group. No effect size is printed for this contrast.
+One of the quasi-experimental educational-program studies included in the review: a Korean hospital study with 59 nurses comparing a "blended learning program" (traditional classes combined with online learning) to "face-to-face lessons" using pre-test and post-test with an experimental and control group. In both groups, questionnaire scores for knowledge, attitudes and intentions to use antipyretics improved from pre-test to post-test. No effect size is printed for this contrast.
 
 > "Based on the findings, there was no difference in effectiveness between the two methods, but the intervention group had higher satisfaction in both methodologies through pre-test and post-test"
 

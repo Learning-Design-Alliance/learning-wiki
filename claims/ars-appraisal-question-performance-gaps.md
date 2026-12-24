@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students showed uneven critical-appraisal skills on ARS questions, with only 2% correctly identifying the EBM article's main purpose"
-description: "Students showed uneven critical-appraisal skills on ARS questions, with only 2% correctly identifying the EBM article's main purpose"
+title: "After reading a meta-analysis, only 2% of second-year medical students correctly identified its main purpose, though 96% identified the comparison group and 86% the funding source"
+description: "After reading a meta-analysis, only 2% of second-year medical students correctly identified its main purpose, though 96% identified the comparison group and 86% the funding source"
 id: ars-appraisal-question-performance-gaps
 status: review
 generated:
@@ -16,20 +16,20 @@ sources:
     resource: "https://doi.org/10.15766/mep_2374-8265.10426"
     title: "Pasarica Magdalena, Harris David M., Simms-Cendan Judith, Gorman A. Laurel. (2016). Collaborative Learning Activity Utilizing Evidence-Based Medicine to Improve Medical Student Learning of the Lifestyle Management of Obesity. MedEdPORTAL. https://doi.org/10.15766/mep_2374-8265.10426"
     author: Pasarica Magdalena, Harris David M., Simms-Cendan Judith, Gorman A. Laurel
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Students showed uneven critical-appraisal skills on ARS questions, with only 2% correctly identifying the EBM article's main purpose
+# After reading a meta-analysis, only 2% of second-year medical students correctly identified its main purpose, though 96% identified the comparison group and 86% the funding source
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2021**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Only 2% of students correctly answered the question on the article's main purpose, while 96% correctly identified the comparison group and 86% the funding source. [→ Pasarica Magdalena 2016](#pasarica-magdalena-2016)
+`q1 i?` Only 2% of students correctly answered the question on the article's main purpose, while 96% correctly identified the comparison group and 86% the funding source. [→ Pasarica Magdalena 2016](#pasarica-magdalena-2016)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Pasarica Magdalena, Harris David M., Simms-Cendan Judith, Gorman A. Laurel. (2016). Collaborative Learning Activity Utilizing Evidence-Based Medicine to Improve Medical Student Learning of the Lifestyle Management of Obesity. MedEdPORTAL. https://doi.org/10.15766/mep_2374-8265.10426
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-During part 1 of the session, 112 second-year medical students individually answered five EBM multiple-choice questions via audience response system. Only 2% answered the purpose question correctly; 96% identified the comparison group and 86% the funding source. Percentages are descriptive; no effect size is reported.
+During part 1 of the session, 112 second-year medical students individually answered five EBM multiple-choice questions via audience response system. Only 2% answered the purpose question correctly; 96% identified the comparison group and 86% the funding source. Most students said the study compared health benefits, when it compared weight loss and harms. Another 71% correctly gave the weight-loss difference between the best program and the comparison. Percentages are descriptive, each from a single question; no effect size is reported.
 
 > "The first question regarded the main purpose of the EBM article. Only 2% of students answered it correctly (the study compared harms of the programs, in addition to efficacy for weight loss)."
 

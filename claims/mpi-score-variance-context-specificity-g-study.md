@@ -48,4 +48,4 @@ The article reports the generalizability (G) study by Hanson et al. (2016) quant
 ## Related Claims
 - [A D study indicates eight MPI stations would raise inter-interview reliability from 0.56 to above 0.70, within accepted limits](eight-station-mpi-reliability-above-0-70.md) — related
 - [Low between-station correlations (r = 0.06–0.27) suggest the MPI's four stations insufficiently sample assessed constructs and do not overcome context specificity](mpi-between-station-correlations-insufficient-sampling.md) — related
-- [High within-station correlations (r = 0.70–0.86) among the four MPI Likert ratings at all four stations support the presence of halo error](mpi-within-station-correlations-halo-error.md) — related
+- [High within-station correlations (r = 0.70–0.86) among the four MPI Likert ratings at all four stations are consistent with halo error](mpi-within-station-correlations-halo-error.md) — related

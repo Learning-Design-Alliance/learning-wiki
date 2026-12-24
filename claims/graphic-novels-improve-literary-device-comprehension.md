@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Graphic novel instruction significantly improved EFL students' understanding of literary devices in Macbeth compared to plain text instruction"
-description: "Graphic novel instruction significantly improved EFL students' understanding of literary devices in Macbeth compared to plain text instruction"
+title: "An EFL class that read Macbeth as a graphic novel scored higher on symbol, setting and foreshadowing questions than a class that read the plain text"
+description: "An EFL class that read Macbeth as a graphic novel scored higher on symbol, setting and foreshadowing questions than a class that read the plain text"
 id: graphic-novels-improve-literary-device-comprehension
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Graphic novel instruction significantly improved EFL students' understanding of literary devices in Macbeth compared to plain text instruction
+# An EFL class that read Macbeth as a graphic novel scored higher on symbol, setting and foreshadowing questions than a class that read the plain text
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,13 +37,13 @@ sources:
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental study with 56 10th-grade IB students in Turkey; experimental group (n=26) read the graphic novel Macbeth while control group (n=30) read the plain text over five weeks. The authors report that "the students that used the graphic novel could easily recognize the foreshadowing, symbolic language, comment on the setting and infer deeper meaning."
+Post-test-only study with 56 10th-grade IB students in Turkey; one intact class (n=26) read the graphic novel Macbeth while another (n=30) read the plain text over five weeks. With one class per condition and no pre-test, the difference cannot be separated from differences between the classes. Comprehension questions, quotations, and compare-contrast or cause-effect questions showed no significant difference. The authors report that "the students that used the graphic novel could easily recognize the foreshadowing, symbolic language, comment on the setting and infer deeper meaning."
 
 > "The students that used the graphic novel could easily recognize the foreshadowing, symbolic language, comment on the setting and infer deeper meaning."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree with each other: for setting, M 8.04 (SD .92, n 26) against 5.47 (SD .97, n 30) gives t near 10, not 6.194; vocabulary t is 5.227 in the text and 6.255 in Table 4; critical thinking means are identical for both groups in the text (23.54) but differ in Table 5 with a significant t. Directions are consistent throughout.
 
 ## Related Claims
-- [Graphic novel instruction significantly improved EFL students' vocabulary learning compared to plain text instruction](graphic-novels-improve-vocabulary-learning.md) — related
+- [An EFL class that read Macbeth as a graphic novel scored higher on a vocabulary question than a class that read the plain text](graphic-novels-improve-vocabulary-learning.md) — related
 - [Explicit teaching of literary heuristics improves novices' literary analytic skills](explicit-literary-heuristics-improve-novice-analysis.md) — a broader claim this one bears on

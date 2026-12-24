@@ -64,7 +64,7 @@ Control analysis restricted to first blocks of sessions, where no within-block f
 
 
 ## Related Claims
-- [Halving practice-period duration from 10 s to 5 s leaves micro-offline gains unchanged, arguing against recovery from motor fatigue](micro-offline-gains-independent-of-practice-duration.md) — reports the opposite
+- [Micro-offline gains were equivalent with 5 s and 10 s practice periods, which argues against recovery from motor fatigue as their source](micro-offline-gains-independent-of-practice-duration.md) — reports the opposite
 - [Performance improvements during early motor skill learning occur predominantly during short rest periods (micro-offline gains), replicated in a large crowdsourced sample and in a laboratory study](micro-offline-gains-replicated-crowdsourced.md) — related
 - [Efficiency in the work curve is conditioned by factors beyond fatigue proper: practice, adaptation, preparedness, warming up, spurts, voluntary effort, ennui, and diurnal rhythms (Offner)](work-curve-factors-beyond-fatigue.md) — a broader claim this one bears on
 - [Micro-offline gains are inconsistent with a dominant contribution of latent motor slowing, supporting consolidation as their driver](micro-offline-gains-support-consolidation-not-fatigue-recovery.md) — reports the opposite

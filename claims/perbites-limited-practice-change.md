@@ -50,4 +50,4 @@ Reader survey results shown in Figure 3 on teaching and research goals; "only 7 
 - [Many faculty who try research-based instructional strategies discontinue use after a single attempt due to lack of success and support](rbis-discontinuance-lack-of-support.md) — related
 - [Teachers who tried ReadWorks features reported high intent to assign more and higher-level articles (89% and 82%)](readworks-features-raise-teacher-assignment-ambitions.md) — related
 - [After focus-group professional learning, all nine teacher partners committed to trying Mathspace and reported broader, more integrated uses of Equatio](professional-learning-expanded-equatio-use.md) — related
-- [ECHO case-based sessions led most responding physicians to report new learning and many case presenters to change patient care plans](echo-case-learning-care-plan-changes.md) — related
+- [In post-session surveys, 85% of responses from physicians in ECHO case-based sessions on opioid use disorder reported new learning, and 77% of responses about a presented case reported a changed care plan](echo-case-learning-care-plan-changes.md) — related

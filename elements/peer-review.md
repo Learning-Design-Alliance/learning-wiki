@@ -62,10 +62,10 @@ Peer review is the element in which learners examine and respond to one another'
 - [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](../claims/peer-feedback-accuracy-depends-on-expertise.md) [+M]
 - [Revising the feedback prompt toward essay-grounded guidance was associated with more specific feedback in an observational before–after comparison](../claims/prompt-revision-increased-feedback-specificity.md) [+W]
 - [A peer assessment-based game development approach promotes elementary students' learning achievement, learning motivation and problem-solving skills more than conventional game development](../claims/peer-assessment-game-development-improves-achievement-motivation-problem-solving.md) [~W] — attached 2026-10-15 from Hwang et al. (2014), which proposed "Peer assessment-based game development approach for elementary science".
-- [Peer Feedback Improves Writing](../claims/peer-feedback-improves-writing.md) [+M]
+- [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](../claims/peer-feedback-improves-writing.md) [+M]
 - [Giving feedback that identifies problems in peers' work is a significant predictor of assessors' own project performance](../claims/giving-problem-identification-feedback-predicts-assessor-performance.md) [+W]
 - [Peer grading behaviors do not significantly predict project performance for assessors or assessees](../claims/peer-grading-not-significant-predictor.md) [-W]
-- [Peer review helped students notice their own mistakes through reviewing others' work](../claims/peer-review-reveals-own-mistakes.md) [+W]
+- [One student reported that reviewing other groups' work showed how groups miss mistakes in their own work that they notice in others'](../claims/peer-review-reveals-own-mistakes.md) [+W]
 - [Facebook-based peer comments outperform paper-and-pen peer comments on post-test writing quality](../claims/facebook-peer-comments-outperform-paper-pen.md) [~W] — attached 2026-11-01 from Ho et al. (2020), which proposed "Facebook group as a platform for asynchronous peer e-comments on writing drafts".
 - [Facebook-based peer comment activities significantly improve students' writing quality over a semester](../claims/facebook-peer-comments-improve-writing-quality.md) [+W] — attached 2026-11-01 from Ho et al. (2020), which proposed "Facebook group as a platform for asynchronous peer e-comments on writing drafts"; tests this page's relationship.
 - [Both Moodle and Facebook e-peer feedback significantly improved students' writing accuracy](../claims/e-peer-feedback-improves-writing-accuracy-both-platforms.md) [+W] — attached 2026-12-11 from Tran et al. (2023), which proposed "Moodle and Facebook as two e-peer feedback platforms for paragraph writing"; tests this page's relationship.
@@ -121,7 +121,7 @@ Peer feedback/peer review is the element in which learners evaluate one another'
 
 ### Claims
 <!- - Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] - ->
-- [Peer Feedback Improves Writing](../claims/peer-feedback-improves-writing.md) [+M]
+- [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](../claims/peer-feedback-improves-writing.md) [+M]
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](../claims/peer-assessment-improves-performance.md) [+M]
 - [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](../claims/peer-assessment-benefits-assessor.md) [+M]
 

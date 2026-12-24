@@ -46,6 +46,6 @@ Unstructured classroom observation of the control classes by the teacher-researc
 
 
 ## Related Claims
-- [Leadership moves are distributed among members of children's collaborative learning groups rather than concentrated in a single leader](leadership-moves-distributed-among-group-members.md) — related
+- [Leadership moves are spread across members in most of children's collaborative learning groups, though many groups have one main leader](leadership-moves-distributed-among-group-members.md) — related
 - [In one experiment with undergraduate business majors in asynchronous online small groups, reward interdependence raised agreement that group work was beneficial and generated better ideas](reward-interdependence-benefit-attitudes.md) — related
 - [A class taught with a biosignal board and gamified missions answers more questions correctly on a short knowledge test than two traditionally taught classes](gamified-biosignal-stem-class-scores-higher-on-short-knowledge-test.md) — related

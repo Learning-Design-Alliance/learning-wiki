@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Free choice of book motivated students to read more and gain more enjoyment
-description: Free choice of book motivated students to read more and gain more enjoyment
+title: "Students said that choosing their own book motivated them to read more and enjoy it more"
+description: "Students said that choosing their own book motivated them to read more and enjoy it more"
 id: rsa-free-book-choice-motivates
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.58837/chula.pasaa.47.1.7"
     title: "Charumanee, N. (2014). IDEA SHARING: THE USE OF READ-SHARE-ACT TO PROMOTE EXTENSIVE READING. PASAA, 47. https://eric.ed.gov/?id=EJ1077997. [doi:10.58837/chula.pasaa.47.1.7](https://doi.org/10.58837/chula.pasaa.47.1.7)"
     author: Charumanee, N.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Free choice of book motivated students to read more and gain more enjoyment
+# Students said that choosing their own book motivated them to read more and enjoy it more
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students reported that choosing a book matching their interest and language level motivated them to read more, gain enjoyment, and learn more. [→ Charumanee 2014](#charumanee-2014)
+`q1 i?` Students reported that choosing a book matching their interest and language level motivated them to read more, gain enjoyment, and learn more. [→ Charumanee 2014](#charumanee-2014)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Charumanee, N. (2014). IDEA SHARING: THE USE OF READ-SHARE-ACT TO PROMOTE EXTENSIVE READING. PASAA, 47. https://eric.ed.gov/?id=EJ1077997. [doi:10.58837/chula.pasaa.47.1.7](https://doi.org/10.58837/chula.pasaa.47.1.7)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Summary of students' open-ended comments on the R (Read) stage, illustrated by student quotations such as choosing "my own type" of book that was easy and enjoyable.
+Summary of open-ended questionnaire comments on the R (Read) stage from 24 grade-10 girls in an English Gifted Program in Thailand, with no comparison group, illustrated by student quotations such as choosing "my own type" of book that was easy and enjoyable.
 
 > "The free choice of book gave the students a chance to pursue the story that matched their interest and language level. It was stated that the right choice of book could motivate them to read more, to gain more enjoyment, and to learn more."
 

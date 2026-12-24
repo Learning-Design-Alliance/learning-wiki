@@ -49,7 +49,7 @@ Online CCTDI-CV survey administered 1 week after each training phase to the same
 
 ## Related Claims
 - [NAs reported higher teaching satisfaction after DBSS than after traditional teaching](dbss-higher-teaching-satisfaction-than-tt.md) — related
-- [In practicing nurse anesthetists, core anesthesia nursing skill scores rose from after traditional teaching to after DBSS training in a one-group before–after study](dbss-improves-na-core-skill-scores.md) — related
+- [In one group of 43 practicing nurse anesthetists, core anesthesia nursing skill scores were higher after defect-based scenario simulation than after the traditional teaching that preceded it](dbss-improves-na-core-skill-scores.md) — related
 - [All critical thinking subscales except inquisitiveness improved after DBSS; inquisitiveness showed no significant change](dbss-cctdi-subscales-except-inquisitiveness-improve.md) — a narrower finding that bears on this claim
 - [CCTDI subscale improvements favour non-traditional methods on six of seven dispositions, with maturity not reaching significance](cctdi-subscales-favour-non-traditional-methods.md) — related
 - [Structured PEARLS debriefing is associated with higher critical thinking disposition across all seven CTDI-CV dimensions](debriefing-higher-critical-thinking-disposition.md) — related
@@ -57,7 +57,6 @@ Online CCTDI-CV survey administered 1 week after each training phase to the same
 - [AI-enabled personalized teaching improved several CTDI-CV subdimensions but not critical thinking self-confidence or cognitive maturity](ctdi-cv-subdimension-effects-mixed.md) — related
 - [AI-enabled personalized teaching raised overall critical thinking disposition (CTDI-CV total score) above the positive-disposition threshold](ai-teaching-ctdi-cv-total-score-higher.md) — related
 - [Critical thinking skills scores rose from pretest to posttest after simulation-based training among Vietnamese nursing students in a single-group pre-post study; the change was not statistically significant](simulation-training-no-critical-thinking-change-vietnam.md) — related
-- [Overall critical thinking disposition of clinical nursing students rose from neutral to positive inclination after mind mapping training, in one uncontrolled pre-post study](mind-mapping-improves-critical-thinking-disposition-nursing.md) — related
 - [Critical thinking skills, measured by CTDI-CV, showed no statistically significant improvement after the flipped classroom](ctdi-cv-no-critical-thinking-improvement.md) — related
 - [Third-year medical students at Peking University showed a positive average critical thinking disposition (mean CTDI-CV 297.72)](positive-ct-disposition-medical-students.md) — related
 - [Critical thinking disposition rises from weak to positive on its scale in one group taking an ARCS-designed nursing course, with no comparison group](arcs-nursing-course-critical-thinking-disposition-rises-pre-to-post.md) — related

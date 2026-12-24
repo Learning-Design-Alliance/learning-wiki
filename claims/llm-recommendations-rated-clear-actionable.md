@@ -48,4 +48,4 @@ Validator scoring by three independent raters (academia, nursing, data analytics
 ## Related Claims
 - [Alignment of LLM recommendations with individual student data showed more variability than clarity or actionability ratings](llm-recommendation-alignment-variable.md) — related
 - [Students rate LLM-generated response-level feedback favourably, with clarity and perceived accuracy highest and actionability and usefulness lowest](llm-response-feedback-clarity-accuracy-highest-actionability-usefulness-lowest.md) — related
-- [Students rated faculty-reviewed AI-generated pharmacology feedback favourably, with median scores of 4 out of 5 across clarity, actionability, confidence and usefulness](students-rate-moderated-ai-feedback-median-4-of-5.md) — related
+- [Students rated faculty-reviewed AI-generated pharmacology feedback 4 out of 5, but 8 of 20 AI feedback files needed faculty amendment before release](students-rate-moderated-ai-feedback-median-4-of-5.md) — related

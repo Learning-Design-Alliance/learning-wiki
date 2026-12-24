@@ -46,6 +46,6 @@ Acoustic analyses of both groups' pre- and post-training speeches compared proso
 
 ## Related Claims
 - [High-school students perceived VR public-speaking training as more useful and beneficial for their future oral presentations than classroom rehearsal](students-rate-vr-training-more-useful.md) — related
-- [Repeated simulator attempts improve VRS performance, with expert groups showing no further improvement](vrs-simulator-performance-curves-improve.md) — related
+- [Novices' and residents' scores on vitreoretinal surgery simulators rose over repeated attempts, while experienced surgeons' scores did not improve in two small studies](vrs-simulator-performance-curves-improve.md) — related
 - [CAPT software shows promising results for segmental pronunciation, while prosodic features and fluency still require further research and development](capt-strong-segmentals-weak-prosody.md) — related
-- [Native-speaker raters of Arabic-accented English speech focused more on prosodic elements (stress, rhythm, intonation, speech rate, sentence melody) than on individual sounds](ns-raters-focus-on-prosodic-elements.md) — related
+- [Researchers concluded from a small pilot that native speakers rating Saudi learners' English attend mainly to stress, rhythm, intonation, and speech rate](ns-raters-focus-on-prosodic-elements.md) — related

@@ -45,4 +45,4 @@ Qualitative field notes and observations gathered daily during the study, plus i
 
 
 ## Related Claims
-- [Treated students showed high fidelity to the cognitive process of values affirmation, while student engagement varied regardless of condition assignment](high-fidelity-to-treatment-student-engagement-varies.md) — related
+- [Students given values-affirmation exercises showed high fidelity to the affirmation process, but student and teacher engagement had declined notably by the fourth exercise](high-fidelity-to-treatment-student-engagement-varies.md) — related

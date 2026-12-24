@@ -44,7 +44,7 @@ Quasi-experimental study of 100 nurses at a Taiwanese medical center, assigned 1
 > "The average SDMA score for the experimental group was 17.78 (SD = 3.58), which was slightly higher than that of the control group (17.62 ± 3.51), although this difference was not statistically significant (p = .82; Table 2)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract concludes the simulations 'would be effective' although no between-group difference was significant; the control nurses were older and more senior (p = .016, p = .020).
 
 ## Related Claims
 - [The examiner-rated SDMA scale scores are significantly and positively correlated with SDMA global, SPS, and SPS global scores](sdma-sps-scales-positive-correlations.md) — related

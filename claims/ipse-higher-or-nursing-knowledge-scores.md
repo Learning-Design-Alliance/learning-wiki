@@ -45,5 +45,5 @@ Independent-samples t-test comparing post-course 20-item OR nursing knowledge qu
 
 
 ## Related Claims
-- [HFS/curriculum-integrated sessions produce significantly higher total knowledge scores than traditional curriculum in third-year nursing students](hfs-curriculum-integration-higher-total-knowledge.md) — related
+- [Third-year nursing students who attended integrated high-fidelity simulation sessions had higher total knowledge scores than a non-randomised group taught the traditional curriculum](hfs-curriculum-integration-higher-total-knowledge.md) — related
 - [Nursing students in an interprofessional simulation-based education program had more positive self-reported attitudes toward interprofessional learning on four of nineteen RIPLS items from pre-test to post-test within the IPSE group](ipse-improved-ripls-attitudes-four-items.md) — related

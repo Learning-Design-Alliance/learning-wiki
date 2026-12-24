@@ -48,7 +48,7 @@ Correlational analysis of norming-sample test events after listwise deletion (st
 
 ## Related Claims
 - [Spanish Math and Reading scores show high marginal reliability and moderate-to-strong test-retest stability, lowest for fall–spring and kindergarten](spanish-reliability-marginal-test-retest.md) — related
-- [MAP Reading Fluency SWCPM scores correlate highly with Amira Reading Mastery scores (r = 0.90–0.96) across grades 1–5 in fall and winter](swcpm-arm-high-correlation-grades-1-5.md) — related
+- [MAP Reading Fluency SWCPM scores correlate highly with Amira Reading Mastery scores (r = 0.90–0.96) across grades 1–5, in a linking sample that partly paired different students matched on score percentile and background](swcpm-arm-high-correlation-grades-1-5.md) — related
 - [True-score-model correlations among fall, winter, and spring scores exceed 0.90 for almost all course-specific tests, indicating strongly correlated administrations across terms.](true-score-correlations-above-090.md) — reports the opposite
 - [Cross-term Foundational Skills scores were moderately correlated, with correlations ranging from 0.48 to 0.82 depending on domain and grade](foundational-skills-cross-term-moderate-correlations.md) — related
 - [Foundational Skills test scores generally increased across terms and grades, with less growth observed at higher grades](foundational-skills-scores-increase-across-terms-and-grades.md) — related
@@ -56,5 +56,5 @@ Correlational analysis of norming-sample test events after listwise deletion (st
 - [CCM-estimated skill profiles showed minor positive correlations with external pre- and post-test scores, ranging from .018 to .495](ccm-external-validation-correlations-pre-post-tests.md) — related
 - [The SYMP Test shows satisfactory test-retest reliability, with overall-score correlations between .72 and .86 across Grades 1–6](symp-test-reliable-test-retest-overall-scores.md) — related
 - [MAP Growth reliability coefficients average about 0.95, with lower values in Science and early grades and stronger test-retest reliability over shorter intervals](map-growth-reliability-095-subject-and-interval-variation.md) — related
-- [Students' relative rank order in reading remained stable across fourth grade on most measures, with GMRT reading comprehension the exception (r = .16)](rank-order-stability-reading-measures-fourth-grade.md) — related
+- [Among fourth graders with very low reading comprehension, relative rank order stayed stable from fall to spring on most reading measures, but not on GMRT reading comprehension (r = .16)](rank-order-stability-reading-measures-fourth-grade.md) — related
 - [School VA language scores show only moderate stability over two years (r = .37)](va-language-school-scores-moderate-two-year-stability.md) — related

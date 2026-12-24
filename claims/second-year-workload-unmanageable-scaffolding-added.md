@@ -45,5 +45,5 @@ Staff-student liaison co-creation finding contrasting year-group perceptions: se
 
 
 ## Related Claims
-- [Computational activities added stress that students perceived as uncalled for, prompting some to disengage by copying others' solutions](computation-uncalled-stress-disengagement.md) — related
+- [In one high school physics class, students described computational activities as uncalled-for stress, and one coped by copying others' solutions](computation-uncalled-stress-disengagement.md) — related
 - [Teachers' limited skills in facilitating conversations and managing classrooms was the second most salient implementation barrier](skill-barriers-conversation-facilitation-classroom-management.md) — related

@@ -45,5 +45,5 @@ The review's synthesis of challenges across the 13 articles lists "the risk of t
 
 
 ## Related Claims
-- [Included research studies suggest TES with land-based and experiential pedagogies deepens student engagement in post-secondary education](tes-land-based-experiential-engagement.md) — related
+- [A review of a few mostly qualitative studies reports that Two-Eyed Seeing taught with experiential and land-based learning deepened student engagement](tes-land-based-experiential-engagement.md) — related
 - [Peer-reviewed literature on Two-Eyed Seeing in P-20 education is concentrated in Canada and published between 2009 and 2021](tes-p20-literature-canadian-concentration.md) — related

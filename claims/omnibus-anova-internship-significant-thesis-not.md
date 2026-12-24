@@ -46,5 +46,5 @@ Omnibus one-way ANOVA across the three groups (n=163 completing all stages) on i
 
 ## Related Claims
 - [Nursing students who received narrative medicine education combining theory with clinical practice showed higher empathic ability than students receiving regular courses](narrative-medicine-theory-practice-higher-empathy.md) — reports the opposite
-- [Group 3 scored higher on graduation theses than Group 1, but no difference was found between Group 1 and Group 2 thesis scores](thesis-gain-only-with-practice-component.md) — related
+- [Nursing students given narrative medicine theory plus practice had higher graduation thesis scores than controls in a pairwise test, but the overall difference among the three groups was not significant](thesis-gain-only-with-practice-component.md) — related
 - [Group 3 students’ empathic ability increased significantly after the two-term intervention and remained higher than their pre-intervention baseline at every subsequent time point](group3-empathy-increase-after-two-term-intervention.md) — related

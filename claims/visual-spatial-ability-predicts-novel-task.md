@@ -51,6 +51,6 @@ Stepwise regression on the novel NIS task (passing a curved suture through six f
 - [On testing of pre-practiced tasks, viewing mode and assembly manual dexterity — not psychological variables — best predict performance](assembly-dexterity-predicts-test-score.md) — related
 - [On a novel laparoscopic task, participants tested in 3D complete it significantly faster than those tested in 2D, regardless of training mode](novel-task-3d-testing-faster-regardless-of-training.md) — related
 - [During laparoscopic skills training, psychological flexibility, perceived task demands, and bimanual manual dexterity predict training repetitions beyond viewing mode](psych-flexibility-predicts-training-repetitions.md) — related
-- [Test performance in laparoscopic tasks is dictated by the viewing mode used during testing, not the mode used during training](test-performance-dictated-by-test-viewing-mode.md) — related
+- [In basic laparoscopic tasks, novices' test performance depended on the viewing mode used during testing, with no significant difference by training mode](test-performance-dictated-by-test-viewing-mode.md) — related
 - [Baseline visuospatial ability independently predicted final camera navigation and hand–eye coordination performance](baseline-visuospatial-ability-predicts-laparoscopic-performance.md) — related
 - [Higher psychological flexibility and bimanual dexterity predict lower (better) total training scores, while higher perceived demands predict higher (worse) scores](psych-flexibility-predicts-training-score.md) — related

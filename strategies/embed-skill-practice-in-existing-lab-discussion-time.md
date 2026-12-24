@@ -42,7 +42,7 @@ The authors designed their assignments "to require little additional class time 
 
 ## Claims
 
-- [Students taught with the deliberate practice assignments were 1.56 times more likely to answer phylogenetic final-exam questions correctly than comparison students, while nonphylogenetic performance did not differ significantly](../claims/deliberate-practice-phylogenetics-exam-odds.md) [+M]
+- [Students in the years that used deliberate practice assignments had 1.56 times the odds of answering phylogenetic final-exam questions correctly compared with students in earlier years, while nonphylogenetic performance did not differ significantly](../claims/deliberate-practice-phylogenetics-exam-odds.md) [+M]
 - [Intervention students scored 57.8% full credit and 93.3% at or above 75% on a challenging high-stakes tree-construction exam item](../claims/high-stakes-tree-construction-performance.md) [+M]
 - [Intervention students improved significantly on five of ten pre/post concept-assessment items, with an overall normalized change of 0.139, but showed a significant decrease in placing an extinct common ancestor](../claims/pre-post-concept-assessment-gains.md) [+M]
 - [Most intervention students cited the new exercises as their most effective preparation for the phylogenetics lab, while 13% wanted more between-tree comparison practice](../claims/student-feedback-preparation-survey.md) [+W]

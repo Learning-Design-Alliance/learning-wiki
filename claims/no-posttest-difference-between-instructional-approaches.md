@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` One-way ANOVA on post-test scores found no statistically significant differences among the experiment and control groups, so no approach was superior for achievement. [→ Korkmaz Toklucu 2016](#korkmaz-toklucu-2016)
+`q3 i?` One-way ANOVA on post-test scores found no statistically significant differences among the experiment and control groups, so no approach was shown to be superior on the immediate post-test. [→ Korkmaz Toklucu 2016](#korkmaz-toklucu-2016)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Korkmaz Toklucu, S., & Tay, B. (2016). The effect of cooperative learning method
 
 `q3 · i?` · `causal · r2`
 
-One-way ANOVA comparing post-test achievement scores across the four groups (N=110). The article reports "no significant difference between the post -test achievement scores of the groups," with F(3-106)=1.994, p>0.05.
+One-way ANOVA comparing post-test achievement scores across the four groups (N=110). The article reports "no significant difference between the post -test achievement scores of the groups," with F(3-106)=1.994, p>0.05. Each condition was one intact fourth-grade class, except the constructivist condition, which had two. On the retention test four weeks later the groups did differ: the cooperative and systematic classes scored higher than one of the two constructivist classes.
 
 > "According to Table 4 there is no significant difference between the post -test achievement scores of the groups [F (3-106)= 1.994; p>0.05]."
 

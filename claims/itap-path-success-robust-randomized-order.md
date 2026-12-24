@@ -49,5 +49,4 @@ Advanced robustness test using the same 15-student dataset with states fully ran
 - [ITAP generated a full token-edit hint chain to a correct solution for 98.3% of semantically incorrect student states in submission order](itap-hint-chain-success-98-percent.md) — related
 - [ITAP's average hint chain length (5.62 token edits) is shorter than the token length of the teacher solution (8.27), suggesting personalized paths](itap-hint-chains-shorter-than-teacher-solution.md) — related
 - [ITAP's hint generation improves as solution data accumulates over time, supporting its self-improving design](itap-self-improves-with-accumulated-data.md) — related
-- [Smaller local LLMs show a minor position bias toward option ordering and partially guessing-like error variation, but accuracy remains relatively stable across permutations and repeated sampling runs](minor-position-bias-and-partial-guessing-in-small-llms.md) — related
 - [Canonical states shorten hint chains on average (6.00 vs 7.61 edits), though abstract chains were longer for some problems](canonical-states-shorten-hint-chains.md) — related

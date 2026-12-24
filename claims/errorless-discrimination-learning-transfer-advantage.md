@@ -47,7 +47,7 @@ The paper reports Terrace's errorless-learning demonstrations with pigeons on re
 
 
 ## Related Claims
-- [Aiding-based transfer differs by trainee experience: first-semester trainees showed no aided-to-unaided transfer on Task One and initial negative then positive transfer on Task Two](trainee-experience-moderates-aiding-transfer.md) — related
+- [First-semester maintenance trainees showed no transfer from computer-aided to unaided simple fault diagnosis, unlike fourth-semester trainees in a separate experiment, but aided practice later sped their work on a more complex task](trainee-experience-moderates-aiding-transfer.md) — related
 - [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](pretraining-improves-transfer.md) — related
 - [Both errorful learning methods (self- and other-generated invalid designs) improve near transfer of experimental design principles more than errorless practice, and self-generated deliberate errors yield the best near transfer](deliberate-erring-improves-near-transfer-experimental-design.md) — related
 - [Deliberately designing and correcting one's own invalid experiments improves far transfer to a structurally more complex factorial design, whereas spotting and correcting others' errors does not outperform errorless practice on far transfer](derring-far-transfer-facorial-design-advantage.md) — reports the opposite

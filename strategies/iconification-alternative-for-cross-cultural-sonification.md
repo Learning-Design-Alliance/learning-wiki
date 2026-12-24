@@ -38,7 +38,7 @@ As one approach to transcending musical cultures, the article suggests avoiding 
 
 ## Claims
 
-- [Musical culture shapes whether an educational sonification feels relatable and understandable to its audience](../claims/musical-culture-shapes-sonification-relatability.md) [+W]
+- [An educational sonification that works for Western audiences may not feel relatable or understandable to audiences from other musical cultures, the authors of a design case study argue](../claims/musical-culture-shapes-sonification-relatability.md) [+W]
 
 ## Related Strategies
 

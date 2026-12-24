@@ -45,5 +45,5 @@ The review reports, attributing to Bennett et al. (2017), that the findings "sug
 
 
 ## Related Claims
-- [A qualitative study of 30 university teachers reported three design practices that are incremental and iterative](three-incremental-iterative-design-practices-university-teachers.md) — possibly the same claim (merge candidate)
+- [University teachers in an interview study designed units from broad to specific and revised them before, during and after teaching, in no fixed order of steps](three-incremental-iterative-design-practices-university-teachers.md) — possibly the same claim (merge candidate)
 - [Bennett et al.'s qualitative study found university instructors' design process is top-down, breadth-first, iterative, responsive, and reflective](university-instructor-design-process-characteristics.md) — related

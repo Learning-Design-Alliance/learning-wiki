@@ -46,8 +46,8 @@ Fixed-effects meta-analysis of four randomized controlled trials measuring learn
 
 ## Related Claims
 - [VR instruction shows no statistically significant advantage for nursing students' critical thinking (SMD = 0.79, p = 0.07)](vr-no-significant-critical-thinking-gain.md) — related
-- [VR instruction shows a statistically significant difference in nursing students' practical skills versus traditional methods, though the pooled estimate is small (SMD = 0.15)](vr-practical-skills-pooled-effect.md) — related
-- [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
+- [Pooled trials do not show a clear advantage of VR over traditional teaching for nursing students' practical skills (SMD = 0.15, 95% CI -0.21 to 0.51)](vr-practical-skills-pooled-effect.md) — related
+- [A review of 117 K-12 STEM articles found VR/AR benefits reported most often for academic achievement, then motivation, though AR did not always beat conventional technologies such as digital video](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
 - [Digital clinical skills teaching produces higher student satisfaction and engagement across multiple modalities, despite mixed efficacy for skills](digital-clinical-skills-teaching-satisfaction-engagement.md) — related
 - [VR instruction improves nursing students' theoretical knowledge more than traditional teaching methods (SMD = 0.97)](vr-improves-nursing-theoretical-knowledge.md) — related
 - [Students report greater satisfaction with VR-based anatomy learning than with conventional or 2D methods](vr-anatomy-satisfaction-advantage.md) — possibly the same claim (merge candidate)

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Analogical bridges were the most frequently used mechanism of interest integration, with illustrative examples and contextualizing scenarios also employed
-description: Analogical bridges were the most frequently used mechanism of interest integration, with illustrative examples and contextualizing scenarios also employed
+title: "Tutors asked to teach through a student's interest used analogies most often (38 of 71 instances), then illustrative examples (23) and scenarios (10)"
+description: "Tutors asked to teach through a student's interest used analogies most often (38 of 71 instances), then illustrative examples (23) and scenarios (10)"
 id: interest-integration-mechanisms-frequency
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1109/icalt68022.2026.00015"
     title: "Abhishek Kulkarni and Sharon Lynn Chu. (2026). Designing AI Tutors for Interest-Based Learning: Insights from Human Instructors. [doi:10.1109/icalt68022.2026.00015](https://doi.org/10.1109/icalt68022.2026.00015)"
     author: Abhishek Kulkarni and Sharon Lynn Chu
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1109/icalt68022.2026.00015"
     title: "Abhishek Kulkarni and Sharon Lynn Chu. (2026). Designing AI Tutors for Interest-Based Learning: Insights from Human Instructors. [doi:10.1109/icalt68022.2026.00015](https://doi.org/10.1109/icalt68022.2026.00015)"
     author: Abhishek Kulkarni and Sharon Lynn Chu
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -31,22 +31,22 @@ sources:
     resource: "https://doi.org/10.1109/icalt68022.2026.00015"
     title: "Abhishek Kulkarni and Sharon Lynn Chu. (2026). Designing AI Tutors for Interest-Based Learning: Insights from Human Instructors. [doi:10.1109/icalt68022.2026.00015](https://doi.org/10.1109/icalt68022.2026.00015)"
     author: Abhishek Kulkarni and Sharon Lynn Chu
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Analogical bridges were the most frequently used mechanism of interest integration, with illustrative examples and contextualizing scenarios also employed
+# Tutors asked to teach through a student's interest used analogies most often (38 of 71 instances), then illustrative examples (23) and scenarios (10)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · qualitative `r3` · `q2`
+> **Evidence** · 1 study (3 entries) · qualitative `r3` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Analogy-based integration was the most frequently used mechanism, enabling connection even when there was no obvious organic overlap between topic and interest. [→ Abhishek Kulkarni and Sharon Lynn Chu 2026](#abhishek-kulkarni-and-sharon-lynn-chu-2026)
-`q2 i?` Illustrative examples accounted for 23 of 71 interest integration instances, used when topic-interest overlap was more direct. [→ Abhishek Kulkarni and Sharon Lynn Chu 2026 (2)](#abhishek-kulkarni-and-sharon-lynn-chu-2026-2)
-`q2 i?` Contextualizing scenarios accounted for 10 of 71 interest integration instances, created to prompt reasoning or reflection. [→ Abhishek Kulkarni and Sharon Lynn Chu 2026 (3)](#abhishek-kulkarni-and-sharon-lynn-chu-2026-3)
+`q1 i?` Analogy-based integration was the most frequently used mechanism (38 of 71 instances), enabling connection even when there was no obvious organic overlap between topic and interest. [→ Abhishek Kulkarni and Sharon Lynn Chu 2026](#abhishek-kulkarni-and-sharon-lynn-chu-2026)
+`q1 i?` Illustrative examples accounted for 23 of 71 interest integration instances, used when topic-interest overlap was more direct. [→ Abhishek Kulkarni and Sharon Lynn Chu 2026 (2)](#abhishek-kulkarni-and-sharon-lynn-chu-2026-2)
+`q1 i?` Contextualizing scenarios accounted for 10 of 71 interest integration instances, created to prompt reasoning or reflection. [→ Abhishek Kulkarni and Sharon Lynn Chu 2026 (3)](#abhishek-kulkarni-and-sharon-lynn-chu-2026-3)
 
 ## Evidence
 
@@ -54,9 +54,9 @@ sources:
 
 Abhishek Kulkarni and Sharon Lynn Chu. (2026). Designing AI Tutors for Interest-Based Learning: Insights from Human Instructors. [doi:10.1109/icalt68022.2026.00015](https://doi.org/10.1109/icalt68022.2026.00015)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Utterance-by-utterance coding of tutoring transcripts identified four integration mechanisms; the paper reports that "analogy-based integration was the most frequently used mechanism", used when direct connections were tenuous.
+Utterance-by-utterance coding of transcripts from 14 one-to-one online tutoring sessions, in which tutors were asked to use the student's interest, identified four integration mechanisms; the paper reports that "analogy-based integration was the most frequently used mechanism", used when direct connections were tenuous.
 
 > "Despite this challenge, analogy-based integration was the most frequently used mechanism, largely as it enabled connection even when there was no obvious"
 
@@ -64,7 +64,7 @@ Utterance-by-utterance coding of tutoring transcripts identified four integratio
 
 Abhishek Kulkarni and Sharon Lynn Chu. (2026). Designing AI Tutors for Interest-Based Learning: Insights from Human Instructors. [doi:10.1109/icalt68022.2026.00015](https://doi.org/10.1109/icalt68022.2026.00015)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Transcript coding of interest-integration instances in the 14 sessions counted illustrative examples at "23 of 71 interest integration instances", introduced mid-explanation to solidify understanding.
 
@@ -74,7 +74,7 @@ Transcript coding of interest-integration instances in the 14 sessions counted i
 
 Abhishek Kulkarni and Sharon Lynn Chu. (2026). Designing AI Tutors for Interest-Based Learning: Insights from Human Instructors. [doi:10.1109/icalt68022.2026.00015](https://doi.org/10.1109/icalt68022.2026.00015)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Transcript coding counted contextualizing scenarios at "10 of 71 interest integration instances"; tutors created interest-grounded scenarios, often as open-ended questions, to prompt reasoning or reflection.
 

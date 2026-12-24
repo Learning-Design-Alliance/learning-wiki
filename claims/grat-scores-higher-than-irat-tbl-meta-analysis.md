@@ -45,7 +45,7 @@ Meta-analysis pooling GRAT–IRAT differences from 11 studies of healthcare-prof
 
 
 ## Related Claims
-- [Nursing-only TBL subgroups show a larger GRAT–IRAT difference (SMD = 2.368) than other health-professions subgroups, though the subgroup test is not significant](nursing-only-subgroup-larger-grat-irat-difference.md) — a narrower finding that bears on this claim
+- [The gain from individual to group readiness test scores in TBL did not differ significantly between nursing-only and other health-professions students (SMD 2.37 vs 1.92, p = 0.1)](nursing-only-subgroup-larger-grat-irat-difference.md) — a narrower finding that bears on this claim
 - [In TBL ethics courses, teams scored higher on group readiness assurance tests than individuals did on individual readiness assurance tests](tbl-grat-outperforms-irat.md) — possibly the same claim (merge candidate)
 - [In both TBL formats, tRAT and iSAT scores significantly improve over preceding iRAT scores](tbl-trat-isat-improve-over-irat.md) — related
 - [Students' IRAT scores were consistently poorer than their TRAT scores, suggesting team collaboration benefits team test performance](trat-scores-exceed-irat-scores.md) — possibly the same claim (merge candidate)

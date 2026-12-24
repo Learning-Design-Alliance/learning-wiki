@@ -49,4 +49,4 @@ Log-file analysis of Ask-Elle usage in a second-year university class at Utrecht
 
 - [Compiler errors accounted for over half of diagnosis interactions in the log analysis](ask-elle-compiler-errors-majority-of-interactions.md) — related
 - [Strategy-based assessment statically determines which solution strategy a student used and guarantees correctness of recognised programs](strategy-based-assessment-static-benefits.md) — related
-- [Students rated the tutor 3.4 out of 5 overall and particularly liked the worked-out solution feedback](ask-elle-student-satisfaction-3-4-of-5.md)
+- [Students using a Haskell programming tutor rated seeing the complete solution as its most useful feature and the size of its steps lowest](ask-elle-student-satisfaction-3-4-of-5.md)

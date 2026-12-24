@@ -50,7 +50,7 @@ Between-subjects ANOVA on intrinsic motivation. The study found "African-America
 ## Related Claims
 - [Dominican children report higher school belonging than all other ethnic groups, and all ethnic-minority groups report higher centrality than European Americans](ethnic-differences-school-belonging-centrality.md) — related
 - [Ethnic-minority elementary-age children report higher awareness of ethnicity-based stigma than European-American children](ethnic-minority-children-higher-stigma-awareness-middle-childhood.md) — related
-- [School belonging mediates the higher intrinsic motivation of Dominican children relative to European-American peers](school-belonging-mediation-dominican-intrinsic-motivation.md) — a narrower finding that bears on this claim
+- [Higher school belonging statistically accounts for about a quarter of Dominican children's higher intrinsic motivation relative to European-American peers](school-belonging-mediation-dominican-intrinsic-motivation.md) — a narrower finding that bears on this claim
 - [Stigma awareness is associated with higher academic anxiety and lower intrinsic motivation among elementary-age children](stigma-awareness-academic-anxiety-intrinsic-motivation-children.md) — related
 - [School belonging and centrality are associated with higher intrinsic motivation, but neither buffers the associations between stigma awareness and academic attitudes](school-belonging-centrality-compensation-no-buffering.md) — related
 - [Perceived group status mediates the ethnic differences in academic anxiety for African-American, Chinese, and Dominican children but not Russians](group-status-mediation-ethnic-academic-anxiety.md) — related

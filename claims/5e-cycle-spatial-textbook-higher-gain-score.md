@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The 5E learning cycle assisted with a spatial-based population geography textbook produced a significantly higher gain score than traditional instruction in a university population geography course
-description: The 5E learning cycle assisted with a spatial-based population geography textbook produced a significantly higher gain score than traditional instruction in a university population geography course
+title: "A university class taught population geography with the 5E learning cycle and a spatial-based textbook gained more from pretest to posttest than a class taught traditionally, though it started from a lower pretest score"
+description: "A university class taught population geography with the 5E learning cycle and a spatial-based textbook gained more from pretest to posttest than a class taught traditionally, though it started from a lower pretest score"
 id: 5e-cycle-spatial-textbook-higher-gain-score
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# The 5E learning cycle assisted with a spatial-based population geography textbook produced a significantly higher gain score than traditional instruction in a university population geography course
+# A university class taught population geography with the 5E learning cycle and a spatial-based textbook gained more from pretest to posttest than a class taught traditionally, though it started from a lower pretest score
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -38,12 +38,12 @@ Suwito, Budijanto, Handoyo, B., & Susilo, S. (2020). The Effects of 5E Learning 
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experiment with nonequivalent control group design: two classes of geography education students (forty each) at State University of Malang over four weeks on population mobility. The experimental group "showed a significantly higher gain score than the control group" (t = 4.53, p = .00).
+Quasi-experiment with nonequivalent control group design: two classes of geography education students (forty each) at State University of Malang over four weeks on population mobility. The experimental group "showed a significantly higher gain score than the control group" (t = 4.53, p = .00). It also started lower (pretest means 31.43 and 39.11) and finished higher (71.43 and 66.25), so part of the difference in gain reflects the unequal start.
 
 > "The experimental group gained 40.00 ± 10.80 on average. At the same time, the control group's gain score averaged 27.14 ± 10.40. The experimental group showed a significantly higher gain score than the control group, even the value of p was near zero (t = 4.53, p = .00)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Pretest means differ by 7.7 points with SDs of 4.88 and 5.94, yet the groups are called equivalent on Levene's test, which compares variances. The printed gain means, SDs and t = 4.53 fit about 28 students per class, not the stated 40.
 
 ## Related Claims
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — related

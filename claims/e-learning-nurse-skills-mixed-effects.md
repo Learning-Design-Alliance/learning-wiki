@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "E-learning improves nurses' skills in continuing education, but effects are mixed, with worse defibrillation performance under long-distance learning and lower first-attempt cannulation success with computer-based simulation"
-description: "E-learning improves nurses' skills in continuing education, but effects are mixed, with worse defibrillation performance under long-distance learning and lower first-attempt cannulation success with computer-based sim..."
+title: "Reviews of e-learning for practising nurses report mixed effects on skills: nine of 22 found gains, two found worse performance and two found no effect"
+description: "Reviews of e-learning for practising nurses report mixed effects on skills: nine of 22 found gains, two found worse performance and two found no effect"
 id: e-learning-nurse-skills-mixed-effects
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 3
 ---
 
-# E-learning improves nurses' skills in continuing education, but effects are mixed, with worse defibrillation performance under long-distance learning and lower first-attempt cannulation success with computer-based simulation
+# Reviews of e-learning for practising nurses report mixed effects on skills: nine of 22 found gains, two found worse performance and two found no effect
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Positive skill outcomes were documented in 9 of 22 SRs, including better performance versus no intervention and a significant meta-analytic effect favoring computer-based simulation for medication administration and preparation. [→ Rouleau G 2019](#rouleau-g-2019)
+`q2 i?` Positive skill outcomes were documented in 9 of 22 SRs, including better performance versus no intervention and a significant meta-analytic effect favoring computer-based simulation over other learning strategies for medication administration and preparation; some of the gains were self-assessed. [→ Rouleau G 2019](#rouleau-g-2019)
 `q2 i?` Negative skill outcomes were reported in 2 of 22 SRs: worse CPR-defibrillation performance with long-distance learning and lower first-attempt cannulation success with force-feedback computer-based simulation. [→ Rouleau G 2019 (2)](#rouleau-g-2019-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Rouleau G, Gagnon MP, Côté J, Payne-Gagnon J, Hudson E, Dubois CA, Bouix-Picas
 
 `q2 · i?` · `quant-synthesis · r2`
 
-Narrative synthesis of level 2 skills outcomes. The review reports positive skill outcomes in "9 SRs out of 22 (41%)", including better performance compared to no intervention and a meta-analytic effect favoring e-learning for medication administration and preparation.
+Narrative synthesis of level 2 skills outcomes. The review reports positive skill outcomes in "9 SRs out of 22 (41%)", including better performance compared to no intervention and a meta-analytic effect favoring e-learning for medication administration and preparation. Some of these outcomes were nurses' own ratings, such as perceived motivational interviewing skill and critical appraisal competence. Two further SRs reported no effect on skills.
 
 > "In 9 SRs out of 22 (41%) [3,4,36,37,42-44,46,47], positives outcomes were documented related to the increase of skills following nurses' participation in e-learning. Nurses had better performance outcomes with e-learning compared to no intervention [42,43]."
 

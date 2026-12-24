@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulated-patient-rated communication performance increases significantly from pre- to postinstruction encounters
-description: Simulated-patient-rated communication performance increases significantly from pre- to postinstruction encounters
+title: "Simulated patients rated eight medical physics trainees' communication higher after a short training than before it"
+description: "Simulated patients rated eight medical physics trainees' communication higher after a short training than before it"
 id: simulated-patient-competence-scores-increase-postlecture
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1002/acm2.13449"
     title: "Padilla L, Meleski WB, Dominick C, Athing C, Jones CL, Burns D, Cathers LA, Fields EC. (2022). Introductory patient communication training for medical physics graduate students: Pilot experience. Journal of Applied Clinical Medical Physics. https://doi.org/10.1002/acm2.13449"
     author: Padilla L, Meleski WB, Dominick C, Athing C, Jones CL, Burns D, Cathers LA, Fields EC
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Simulated-patient-rated communication performance increases significantly from pre- to postinstruction encounters
+# Simulated patients rated eight medical physics trainees' communication higher after a short training than before it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Rubric-based performance scores assigned by simulated patient actors rose significantly between the preparation and application encounters. [→ Padilla L 2022](#padilla-l-2022)
+`q1 i?` Rubric-based performance scores assigned by simulated patient actors rose significantly between the encounter before the lecture and the one after it, in one group of eight trainees. [→ Padilla L 2022](#padilla-l-2022)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Padilla L, Meleski WB, Dominick C, Athing C, Jones CL, Burns D, Cathers LA, Fields EC. (2022). Introductory patient communication training for medical physics graduate students: Pilot experience. Journal of Applied Clinical Medical Physics. https://doi.org/10.1002/acm2.13449
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-In the pilot, rubric answers for each participant's simulated patient encounters were combined into a single percentage per encounter, and preparation and application encounter results were paired for analysis. Simulated patient scores showed a statistically significant increase ("meanpre = 77%, meanpost = 91%, p = 0.022").
+In this single-group pilot with eight participants, rubric answers for each participant's simulated patient encounters were combined into a single percentage per encounter, and preparation and application encounter results were paired for analysis. Simulated patient scores showed a statistically significant increase ("meanpre = 77%, meanpost = 91%, p = 0.022"), while participants' ratings of themselves did not change significantly (62% to 68%, p = 0.184).
 
 > "Performance scores assigned by the simulated patients showed a statistically significant increase (meanpre = 77%, meanpost = 91%, p = 0.022) between the preparation and application encounters (pre‐ and postinstruction)."
 

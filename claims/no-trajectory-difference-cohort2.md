@@ -49,7 +49,7 @@ This is a secondary analysis of cohort 2 term-specific GPA data testing whether 
 
 ## Related Claims
 - [The article found no evidence that theorized moderators of self-affirmation effects (implementation, individual, or social-context differences) explained the difference between cohorts.](moderators-cannot-explain-difference.md) — related
-- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](self-affirmation-improves-outcomes.md) — related
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — related
 - [Retention rates for Black/African American and Hispanic/Latino students dropped more steeply between the second and third semesters than for White and Asian students in both cohorts](eo1110-retention-gaps-widen-by-ethnicity.md) — related
 - [Self-affirmation interventions improve academic performance, with GPA gains of 0.24-0.34 points and achievement-gap reductions of 45-50% in positive studies](affirmation-gpa-gains-gap-reductions.md) — reports the opposite
 - [Self-affirmation effects are mixed in some contexts: Dee (2015) found positive outcomes for Hispanic 8th graders but negative effects for female 8th graders, and four studies found no attendance improvement](affirmation-mixed-null-subgroup-effects.md) — related

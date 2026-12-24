@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simultaneous use of multiple platforms produced a fragmented lesson experience that confused students and teachers
-description: Simultaneous use of multiple platforms produced a fragmented lesson experience that confused students and teachers
+title: "Switching among several digital platforms in one physics unit was reported as confusing for students and teachers and as fragmenting the lesson"
+description: "Switching among several digital platforms in one physics unit was reported as confusing for students and teachers and as fragmenting the lesson"
 id: multi-platform-use-fragmented-lesson-experience
 status: review
 generated:
@@ -12,32 +12,32 @@ newest_evidence: 2025
 sources:
   - id: marina-babayeva-2025
     resource: "https://doi.org/10.48550/arXiv.2506.16193"
-    title: "Marina Babayeva. (2025). Enhancing Physics Hand-on Lab through Online Educational Tools. Originally published 2023. [doi:10.48550/arXiv.2506.16193](https://doi.org/10.48550/arXiv.2506.16193)"
+    title: "Marina Babayeva. (2025). Enhancing Physics Hand-on Lab through Online Educational Tools. [doi:10.48550/arXiv.2506.16193](https://doi.org/10.48550/arXiv.2506.16193)"
     author: Marina Babayeva
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Simultaneous use of multiple platforms produced a fragmented lesson experience that confused students and teachers
+# Switching among several digital platforms in one physics unit was reported as confusing for students and teachers and as fragmenting the lesson
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Using Miro, Wizer.me, and Formative.com simultaneously in the pilot resulted in tool switching that was confusing for students and teachers and reduced the effectiveness of the digital lesson flow. [→ Marina Babayeva 2025](#marina-babayeva-2025)
+`q1 i?` In a pilot that used Miro, Wizer.me and Formative.com together, along with PhET and Google Classroom, switching between tools was reported as confusing for students and teachers and as reducing the effectiveness of the digital lesson flow. [→ Marina Babayeva 2025](#marina-babayeva-2025)
 
 ## Evidence
 
 ### Marina Babayeva 2025
 
-Marina Babayeva. (2025). Enhancing Physics Hand-on Lab through Online Educational Tools. Originally published 2023. [doi:10.48550/arXiv.2506.16193](https://doi.org/10.48550/arXiv.2506.16193)
+Marina Babayeva. (2025). Enhancing Physics Hand-on Lab through Online Educational Tools. [doi:10.48550/arXiv.2506.16193](https://doi.org/10.48550/arXiv.2506.16193)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Observation from the pilot study of two ninth-grade classes using five tools concurrently: the article reports that switching between Miro, Wizer.me, Formative.com, PhET, and Google Classroom "was found to be confusing for both students and teachers". The discussion attributes fragmentation to cognitive overload, particularly in younger learners.
+Pilot study of two ninth-grade classes (50 students) using five tools concurrently, with feedback gathered through an interview and written survey of the teacher; learning outcomes were not measured: the article reports that switching between Miro, Wizer.me, Formative.com, PhET, and Google Classroom "was found to be confusing for both students and teachers". The discussion attributes fragmentation to cognitive overload, particularly in younger learners.
 
 > "The switching between tools was found to be confusing for both students and teachers and reduced the overall effectiveness of the digital lesson flow."
 

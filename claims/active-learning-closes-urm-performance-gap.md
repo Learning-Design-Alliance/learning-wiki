@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Active learning eliminates the performance gap between URM and non-URM students in course grades and knowledge-assessment gains
-description: Active learning eliminates the performance gap between URM and non-URM students in course grades and knowledge-assessment gains
+title: "The gap between URM and non-URM students in course grades and knowledge gains, present in a lecture semester, was absent the next year when the course was taught with active learning"
+description: "The gap between URM and non-URM students in course grades and knowledge gains, present in a lecture semester, was absent the next year when the course was taught with active learning"
 id: active-learning-closes-urm-performance-gap
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Active learning eliminates the performance gap between URM and non-URM students in course grades and knowledge-assessment gains
+# The gap between URM and non-URM students in course grades and knowledge gains, present in a lecture semester, was absent the next year when the course was taught with active learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -37,7 +37,7 @@ Ballen C. J., Wieman C., Salehi S., Searle J. B., Zamudio K. R. (2017). Enhancin
 
 `q2 · i?` · `causal · r2`
 
-Cohort comparison of a large introductory biology course across two semesters (traditional 2014, active 2015), using course grades and a pre–post knowledge assessment instrument (KAI) with general linear models controlling for incoming preparation. The article reports the pairwise gap "p < 0.0001" in 2014 and its disappearance in 2015.
+Cohort comparison of a large introductory biology course across two semesters (traditional 2014, active 2015), using course grades and a pre–post knowledge assessment instrument (KAI) with general linear models controlling for incoming preparation. The article reports the pairwise gap "p < 0.0001" in 2014 and its disappearance in 2015. Uncorrected mean grades of URM students were 80.02 in 2014 and 86.35 in 2015, against 88.33 and 87.94 for non-URM students. Students were not randomly assigned, and grading also changed: exams counted for 60% of the grade in 2014 and 42% in 2015.
 
 > "In 2014, non-URM students had significantly higher grades and KAI scores than URM students (Bonferroni post hoc pairwise comparison for both, p < 0.0001). This difference in performance disappeared in 2015 (course grades, p = 0.938; KAI gains, p = 0.882; Figure 1 and Supplemental Table S1)."
 

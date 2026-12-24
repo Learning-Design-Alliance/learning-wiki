@@ -46,7 +46,7 @@ In-depth microgenetic case studies of students using ViMAP interwoven with SURGE
 
 ## Related Claims
 - [In a physical modeling activity integrated with SURGE NextG, students encountered the mangle of practice while constructing mathematical measures of speed](material-modeling-mangle-of-practice.md) — related
-- [Persistence of inscriptions in the VMT environment supported students explaining postings and establishing collaborative activity](persistence-affordance-supports-collaborative-explanation.md) — related
+- [In a case study of one small group, the persistence of text and drawings in the VMT environment helped students explain postings and establish collaborative activity](persistence-affordance-supports-collaborative-explanation.md) — related
 - [Analog artefacts such as the nautical paper chart serve as public inscriptions and arenas for reasoning about rule following, making students' intentions assessable to instructors and teammates](paper-chart-inscription-assessment-arena.md) — related
 - [Young children collaboratively develop their own gestures to represent and explain challenging science concepts in a mixed-reality environment](young-children-collaborative-gestures-mr-science.md) — related
 - [Students derived the formula Total Distance = Number of Steps x Approximate Step Size and used it predictively, as illustrated by Angelo's reasoning about winning a bet and verifying his ViMAP model](total-distance-formula-predictive-reasoning.md) — related

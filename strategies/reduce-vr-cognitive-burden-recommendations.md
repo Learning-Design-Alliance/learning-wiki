@@ -44,7 +44,7 @@ Based on the finding that VR referencing increased cognitive processing demands,
 - [Participants depicted the depth of anatomical structures better when drawing using prosection compared with VR, and layout better with a 2D image than VR](../claims/vr-reduced-depth-depiction.md) [+M]
 - [In a crossover drawing study, illustrations produced while referencing a 2D cadaveric image or a prosection scored higher than those created using a VR model](../claims/vr-reference-lower-illustration-scores.md) [+M]
 - [Participants rated the VR learning experience positively with minimal cybersickness, yet most did not prefer VR over prosection as a drawing reference](../claims/vr-satisfaction-but-not-preferred-reference.md) [+M]
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](../claims/immersion-principle-no-vr-benefit.md) [+W]
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](../claims/immersion-principle-no-vr-benefit.md) [+W]
 - [Prior single-exposure IVR studies show mixed cognitive outcomes: affective gains without cognitive benefits (Parong & Mayer) and short-lived retention gains (Christopoulos)](../claims/ivr-single-exposure-mixed-cognitive-outcomes.md) [+M]
 
 ## Related Strategies

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An AI algorithm shows almost perfect agreement with expert evaluators in pass/fail assessment of peg transfer laparoscopic simulation videos
-description: An AI algorithm shows almost perfect agreement with expert evaluators in pass/fail assessment of peg transfer laparoscopic simulation videos
+title: "An AI algorithm shows almost perfect agreement with expert evaluators in time-based pass/fail assessment of peg transfer laparoscopic simulation videos"
+description: "An AI algorithm shows almost perfect agreement with expert evaluators in time-based pass/fail assessment of peg transfer laparoscopic simulation videos"
 id: ai-almost-perfect-agreement-peg-transfer-assessment
 status: review
 generated:
@@ -22,7 +22,7 @@ sources:
     rigour: 2
 ---
 
-# An AI algorithm shows almost perfect agreement with expert evaluators in pass/fail assessment of peg transfer laparoscopic simulation videos
+# An AI algorithm shows almost perfect agreement with expert evaluators in time-based pass/fail assessment of peg transfer laparoscopic simulation videos
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -39,7 +39,7 @@ Belmar Francisca, Gaete María Inés, Escalona Gabriel, Carnier Martín, Durán 
 
 `q2 · i?` · `design · r2`
 
-Agreement analysis of the AI algorithm against expert evaluators from the LAPP digital platform on 43 randomly selected peg transfer test videos not used in training, using Cohen's Kappa on pass/fail judgments. The study reports "a 93.02% of agreement" and kappa 0.86.
+Agreement analysis of the AI algorithm against expert evaluators from the LAPP digital platform on 43 randomly selected peg transfer test videos not used in training, using Cohen's Kappa on pass/fail judgments. Pass or fail rested on completion time only (under 55 seconds); dropped objects were not counted. The study reports "a 93.02% of agreement" and kappa 0.86.
 
 > "A high level of agreement was observed between the AI algorithm and expert evaluators for the peg transfer exercise, with a 93.02% of agreement. The observed Cohen’s Kappa coefficient was 0.86 showing an almost perfect agreement"
 
@@ -47,7 +47,7 @@ Agreement analysis of the AI algorithm against expert evaluators from the LAPP d
 
 
 ## Related Claims
-- [AI agreement with expert evaluators is moderate for the bean drop exercise, lower than for peg transfer](ai-moderate-agreement-bean-drop-assessment.md) — related
+- [AI agreement with expert evaluators on time-based pass/fail is moderate for the bean drop exercise, lower than for peg transfer](ai-moderate-agreement-bean-drop-assessment.md) — related
 - [Inter-rater agreement between the two senior surgeon assessors on stage-one pass-or-fail decisions reached 100%](stals-tablt-inter-rater-agreement-100-percent.md) — related
 - [A fine-tuned BERT model achieves almost perfect agreement with human coders when classifying student self-affirmation essays, matching human-human reliability](fine-tuned-bert-matches-human-coders-self-affirmation-essays.md) — a broader claim this one bears on
 - [Flashcard G-coefficient indicated almost perfect agreement (91%) in the quiz group but only moderate agreement (47%) in the study-quiz group](flashcard-g-coefficient-agreement.md) — related

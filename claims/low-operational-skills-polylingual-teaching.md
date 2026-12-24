@@ -47,6 +47,6 @@ Study of the state of formation of the operational criterion via observation, wr
 
 ## Related Claims
 - [Future teachers show low motivation for polylingual subject teaching, with 73.2% saying it is unnecessary and 87.2% not self-learning subjects in a second language](low-future-teacher-motivation-polylingual-teaching.md) — related
-- [Future teachers' knowledge of the polylingual approach is superficial, with only 27% recognizing its essence and 13% knowing CLIL methodology and technologies](superficial-polylingual-knowledge-future-teachers.md) — related
+- [At two universities in Kazakhstan, only 27% of future teachers recognized the essence of the polylingual approach and 13% knew CLIL methodology and technologies](superficial-polylingual-knowledge-future-teachers.md) — related
 - [Initial formation levels are predominantly low and medium in both experimental and control groups, with the high level absent in the experimental group](predominantly-low-medium-initial-formation-levels.md) — related
 - 86.4% of experimental students reached medium or high levels of operational research skills during modeling tasks — related

@@ -43,7 +43,7 @@ The article closes with a concrete recommendation for future teaching activities
 
 - [Flipped classroom teaching alone shows enhanced class-related interbrain synchrony in left DLPFC, STG, and S1](../claims/ft-enhanced-ibs-dlpfc-stg-s1.md) [+W]
 - [Perceived quantity of teacher-student interaction does not predict learning improvements](../claims/interaction-quantity-does-not-predict-learning.md) [+W]
-- [Flipped classroom teaching with structured interaction improves learning outcomes more than lecture-based teaching and a video-lecture control](../claims/structured-interaction-flipped-classroom-improves-learning.md) [+W]
+- [In one-to-one laboratory sessions, flipped teaching with structured interaction led to higher post-test scores than lecture-based teaching or a video lecture with spontaneous interaction](../claims/structured-interaction-flipped-classroom-improves-learning.md) [+W]
 - [Structured teacher-student interaction yields higher interbrain synchrony in left DLPFC than spontaneous interaction](../claims/structured-interaction-increases-left-dlpfc-ibs.md) [+W]
 
 ## Related Strategies

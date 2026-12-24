@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students
-description: Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students
+title: "Students taught through short stories scored higher on speaking and writing posttests than an untreated class that had also started lower"
+description: "Students taught through short stories scored higher on speaking and writing posttests than an untreated class that had also started lower"
 id: short-stories-posttest-mean-difference
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students
+# Students taught through short stories scored higher on speaking and writing posttests than an untreated class that had also started lower
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -39,19 +39,19 @@ Jaya Nur IMAN. (2017). A QUASI-EXPERIMENTAL STUDY ON USING SHORT STORIES: STATIS
 
 `q2 · i?` · `causal · r1`
 
-Independent sample t-test comparing posttest scores of the 20-student experimental and 20-student control groups in a nonequivalent-groups pretest-posttest design. Both p values (0.000) were less than 0.05; no effect size is printed.
+Independent sample t-test comparing posttest scores of the 20-student experimental and 20-student control groups in a nonequivalent-groups pretest-posttest design. The control class had no treatment and had lower pretest means (11.12 versus 12.80 in speaking, 12.87 versus 14.60 in writing), and the test did not adjust for this. Both p values (0.000) were less than 0.05; no effect size is printed.
 
 > "the mean difference speaking post-test between the experimental and control group was 4.350 and the t-obtained was 4.533 (p<0.000). While, the mean difference  writing post-test between the experimental and control group was 3.675 and the t-obtained was 3.504 (p<0.000)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives the experimental speaking post-test mean as 17.22; Table 3 and the overall table give 17.77, which fits the printed gain of 4.975.
 
 ## Related Claims
 - [The control group also made statistically significant pretest-to-posttest gains in speaking and writing, so improvement was not exclusive to the short-stories treatment](control-group-also-improved-significantly.md) — related
 - [Descriptively, the experimental group reached a good achievement category in speaking and writing while the control group reached only average](descriptive-achievement-levels-groups.md) — related
 - [Experimental-group students taught through short stories made statistically significant gains in both speaking and writing achievement from pretest to posttest](short-stories-improve-speaking-writing-within-group.md) — related
 - [Students taught with WSDC debate significantly outperformed control students on both critical thinking and speaking posttests](debate-outperforms-control-ct-and-speaking.md) — related
-- [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
+- [EFL student teachers taught a course with YouTube videos, discussion and slides scored higher on a content test than a group taught by lecture](youtube-integration-higher-efl-posttest-scores.md) — related
 - [ESP university students taught with the 6+1 trait writing model had a higher critical thinking post-test mean than control-group peers, with no between-group test reported](six-plus-one-trait-model-critical-thinking-posttest-advantage.md) — related
 - [Story-mapping instruction produced higher short story writing post-test scores than traditional instruction in tenth-grade EFL students](story-mapping-improves-short-story-writing-posttest.md) — related
 - [Experimental and control groups were equivalent in short story writing before the treatment](story-mapping-groups-equivalent-pretest.md) — related

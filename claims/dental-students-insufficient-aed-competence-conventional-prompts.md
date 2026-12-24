@@ -47,7 +47,7 @@ Simulation-based assessment of 42 final-year dental students using conventional 
 
 
 ## Related Claims
-- [Feedback and debriefing are the most important educational components of simulation-based learning in cardiac arrest education](feedback-debriefing-most-important-simulation-components.md) — related
+- [Feedback from people or devices improves performance in cardiac arrest simulation training](feedback-debriefing-most-important-simulation-components.md) — related
 - [All feedback, whether human or device-based, improves performance in cardiac arrest simulation education](all-feedback-improves-cardiac-arrest-simulation-performance.md) — related
 - [Objective, device-based feedback is preferred in cardiac arrest simulation education](device-based-feedback-preferred.md) — related
 - [The simulation session increased intern self-reported confidence in managing post-ROSC patients and communicating handoffs](post-rosc-simulation-increased-confidence.md) — related

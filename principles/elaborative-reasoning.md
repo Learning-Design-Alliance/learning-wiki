@@ -36,7 +36,7 @@ sources:
 # Elaborative Reasoning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 43 claims (22 for, 17 mixed, 4 against) · 38 studies (22 causal, 7 quant-synthesis, 4 review, 3 associational, 2 qualitative), `q2`–`q4` · 15 of 38 report an effect size · 37 claims rest on one study
+> **Evidence** · 43 claims (22 for, 17 mixed, 4 against) · 38 studies (22 causal, 7 quant-synthesis, 4 review, 3 associational, 2 qualitative), `q2`–`q4` · 16 of 38 report an effect size · 37 claims rest on one study
 
 ## Conditional relationship
 
@@ -144,7 +144,7 @@ Learners, materials and outcomes differ across these (grade 6 and 7 science fact
 
 - *Does answering "why is this true?" about each statement improve memory and understanding of it over reading it, and when does it not?* [Elaborative Interrogation Improves Learning](../claims/elaborative-interrogation-improves-learning.md) [+M]
 - *Does having learners generate their own elaborations improve learning, compared with no elaboration or with elaborations supplied to them?* [Elaborative Encoding Improves Retention](../claims/generative-processing-improves-learning.md) [+M]
-- *Does knowing more about the material beforehand mean learning more from it?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [~M] (its table counts 3 distinct studies before this page's additions; a meta-analysis there finds prior knowledge strongly predicts later knowledge but barely predicts normalised gains)
+- *Does knowing more about the material beforehand mean learning more from it?* [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](../claims/prior-knowledge-determines-new-learning.md) [~M] (its table counts 3 distinct studies before this page's additions)
 
 ## Further evidence, not yet read against this model
 
@@ -176,8 +176,8 @@ Immediate recall, delayed recall, explanation and transfer are separate claims; 
 - [Anticipatory self-explanation prompts led to larger gains in diagnostic strategy description scores than retrospective prompts for apprentices with higher prior knowledge](../claims/prior-knowledge-moderates-prompt-direction-strategy-description.md) [~W]
 - [Elaboration during the problem-based discussion had no significant main effect on immediate or delayed recall](../claims/no-main-effect-of-elaboration-on-recall.md) [-W]
 - [Prompted and control groups show no significant differences in separative elaborations within domains or in additions](../claims/no-prompt-effect-within-domain-elaborations-additions.md) [-W]
-- [Quality of self-generated examples correlated with knowledge transfer and perceived learning control but not with knowledge retention](../claims/example-quality-correlates-transfer-control.md) [~W]
-- [Accumulation and cross-text elaboration are uncorrelated and show opposite-sign correlations with intertextual comprehension](../claims/strategy-dimensions-uncorrelated-opposite-correlations.md) [~W]
+- [The quality of student teachers' self-generated examples correlated with knowledge transfer and perceived learning control, but not significantly with knowledge retention](../claims/example-quality-correlates-transfer-control.md) [~W]
+- [Self-reported accumulation and cross-text elaboration are uncorrelated and show opposite-sign correlations with intertextual comprehension](../claims/strategy-dimensions-uncorrelated-opposite-correlations.md) [~W]
 - [Self-explanation-based and inquiry learning elicit more elaborative processes than hypermedia and observational learning, fully for hypothesis testing and integrating and partly for giving explanations](../claims/generation-approaches-elicit-more-elaborative-processes.md) [+W]
 - [Correctness of generated and classified examples during learning correlates selectively with posttest task performance](../claims/example-correctness-correlations-posttest.md) [~W]
 - [Midwifery students perceived that generating learning materials deepened and made more lasting their knowledge of course topics](../claims/sglm-perceived-knowledge-increase-retention.md) [+W]

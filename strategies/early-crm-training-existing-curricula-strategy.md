@@ -39,7 +39,7 @@ The authors recommend integrating basic CRM training early into existing EM educ
 ## Claims
 
 - [A simulation-based CRM course improved teams' overall and category CRM skills from pretest to posttest, with large effect sizes (|r| = 0.581–0.601) that did not reach statistical significance after Bonferroni correction](../claims/crm-course-large-effect-sizes-nonsignificant.md) [+W]
-- [Observational learning during simulation scenarios was associated with gradual improvement in CRM skills across successive teams in the course](../claims/observational-learning-crm-gradual-improvement.md) [+W]
+- [In a small crisis resource management course, teams that had watched earlier teams tended to score higher in successive simulation scenarios, though this trend was not tested statistically](../claims/observational-learning-crm-gradual-improvement.md) [+W]
 
 ## Related Strategies
 

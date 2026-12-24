@@ -52,4 +52,4 @@ This is the authors' summary statement in the Discussion section. No specific le
 - [Pre-training educational video review improved simulator scores and shortened the learning curve but temporarily increased completion time](video-review-improves-scores-plateau-earlier.md) — related
 - [Simulation-based training can significantly shorten learning curves for technical skills compared to traditional clinical training alone](simulation-shortens-learning-curves.md) — a broader claim this one bears on
 - [VR simulation training improves orthopaedic trainees' technical proficiency and shortens operative times](vr-simulation-improves-ortho-technical-proficiency.md) — related
-- [Virtual haptic drilling training achieved outcomes similar to conventional practice in less time in restorative dentistry](ir-shortens-dental-training-duration.md) — related
+- [In one restorative dentistry trial, practice on a haptic virtual simulator took less drilling time than practice on plastic teeth, with similar outcomes reported](ir-shortens-dental-training-duration.md) — related

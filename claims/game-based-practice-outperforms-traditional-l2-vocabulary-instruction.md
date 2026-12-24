@@ -34,7 +34,7 @@ paper's note on articles is an implementation detail, not a finding: no article 
 
 ## Subclaims
 
-`q2 i3` Over four weeks, vocabulary size counted on the MacArthur–Bates Communicative Development Inventory (a word checklist, normally completed by caregivers; the paper does not say who completed it here) went from 40.29 to 171.91 words in a game-based group against 40.54 to 139.29 in a traditionally taught group, F(1,46) = 219.215, p < .05; the paper says the sample "was divided into two groups" and does not report whether assignment was random. [→ Frolli et al. 2023](#frolli-et-al-2023)
+`q2 i3` Over four weeks, vocabulary size counted on the MacArthur–Bates Communicative Development Inventory (a word checklist, normally completed by caregivers; the paper does not say who completed it here) went from 40.29 to 171.91 words in a game-based group against 40.54 to 139.29 in a traditionally taught group (time × group F(1,46) = 376.601, p < .001); the paper says the sample "was divided into two groups" and does not report whether assignment was random. [→ Frolli et al. 2023](#frolli-et-al-2023)
 
 `q2 i?` The authors report Italian articles as an instructional accommodation: Russian was used only in cases of extreme necessity or for complex grammatical topics absent from Russian and Ukrainian grammar, and articles are their example of a topic that needed occasional explanation in Russian; no outcome was measured for articles, so this is an implementation note, not a finding. [→ Frolli et al. 2023](#frolli-et-al-2023)
 <!-- deprecated (2026-09-30; the paper measured no article outcome, see observations/frolli-2023.yaml): `q2 i?` Italian articles were disproportionately hard for this group, which the authors attribute to articles being absent from Russian and Ukrainian grammar — a category the first language does not contain rather than a rule the learner has not yet met. [→ Frolli et al. 2023](#frolli-et-al-2023) -->
@@ -45,11 +45,12 @@ paper's note on articles is an implementation detail, not a finding: no article 
 
 Frolli, A., Cerciello, F., Esposito, C., Russo, M., & Bisogni, F. (2023). Learning Italian as a second language in a sample of Ukrainian children: A game-based learning approach. *Pediatric Reports, 15*(3), 502–511. [doi:10.3390/pediatric15030046](https://doi.org/10.3390/pediatric15030046)
 
-`q2 · two-group controlled classroom comparison over four weeks` · `i3 · large effect, partial η² = .891 (time × group) and .827 (group), as printed; 171.91 vs 139.29 words, F(1,46) = 219.215` · `n=48` · `causal · r1`
+`q2 · two-group controlled classroom comparison over four weeks` · `i3 · large effect, partial η² = .891 (time × group) and .827 (group), as printed; 171.91 vs 139.29 words; time × group F(1,46) = 376.601, group F(1,46) = 219.215` · `n=48` · `causal · r1`
 
 48 Ukrainian children aged 6–7 (mean 6.5), about one month resident in Italy, were taught basic Italian vocabulary for four weeks in two conditions: game-based (Kahoot! and outdoor games) or traditional instruction. Vocabulary size was counted before and after with the MacArthur–Bates CDI, a word checklist rather than a direct test, and the paper says only that the sample "was divided into two groups", not that assignment was random. Both groups started near 40 words. The authors attribute the difference to motivation and attention, noting that incentive systems fuelled the students' motivation to win. They separately note that Russian was used only in cases of extreme necessity or for complex grammatical topics absent from Russian and Ukrainian, giving articles as their example; no article-specific outcome was measured.
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The article's text and Table 2 give F(1,46) = 219.215 for the time by group interaction, but Table 3 gives 376.601 for it, and 219.215 is the between-group F in Table 4. The CDI versions described are for children of 8 to 30 months, used here with 6 to 7 year olds learning a second language.
 
 **The headline result is the weaker half.** Six- and seven-year-olds in an immersion setting one
 month after arrival are an unusual population on every axis, four weeks is a short comparison, and

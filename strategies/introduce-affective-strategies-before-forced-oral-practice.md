@@ -48,8 +48,8 @@ The article's pedagogical implication is that instead of forcing EFL learners to
 - [The experimental group's anxiety control changed significantly from pre- to post-treatment while the control group's did not](../claims/anxiety-control-change-within-groups.md) [+W]
 - [The two groups were homogeneous in anxiety control at the start of the study, differing only at the end](../claims/groups-homogeneous-anxiety-control-baseline.md) [+W]
 - [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, supporting the Affective Foundation Pathway](../claims/ai-reduces-fl-anxiety-private-practice.md) [+M]
-- [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](../claims/flca-linked-with-oral-performance-japanese-efl.md) [+W]
-- [Speaking practice opportunities and teacher support reduced classroom anxiety and increased self-efficacy for one learner](../claims/speaking-practice-reduced-flca-increased-self-efficacy.md) [+W]
+- [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](../claims/flca-linked-with-oral-performance-japanese-efl.md) [+W]
+- [One Japanese learner's account linked years in an English speaking club and a teacher's encouragement to less classroom anxiety and more confidence](../claims/speaking-practice-reduced-flca-increased-self-efficacy.md) [+W]
 
 ## Related Strategies
 

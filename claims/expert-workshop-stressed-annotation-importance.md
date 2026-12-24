@@ -46,5 +46,5 @@ Expert appraisal workshop (n = 20 international multimedia and instructional des
 
 ## Related Claims
 - [Five semi-structured expert interviews validated the prototype framework, yielding 28 text fragments that drove its finalization](expert-interview-validation-mbpa-framework.md) — related
-- [Formative assessment with validated analytic rubrics in the Viewbrics tool produced higher oral presentation performance than conventional rating-scale rubrics in Dutch secondary education](analytic-rubrics-outperform-conventional-rubrics-oral-presentation.md) — related
+- [Dutch secondary classes using validated analytic rubrics in the Viewbrics tool scored higher on oral presentations than classes using conventional rating-scale rubrics, but only the conventional-rubric classes improved significantly between presentations](analytic-rubrics-outperform-conventional-rubrics-oral-presentation.md) — related
 - [Video-based peer feedback and expert coaching were valued features of the digital training prototypes, with privacy safeguards and expert involvement recommended](video-peer-feedback-and-expert-coaching-valued.md) — related

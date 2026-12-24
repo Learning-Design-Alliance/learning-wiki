@@ -46,6 +46,6 @@ Peer-learning challenges section of the literature synthesis, citing Sinaga et a
 
 ## Related Claims
 - [Peer cooperation follows social hierarchy, with friendship eliminating rank-based differences in sent tokens](hierarchy-cooperation-friendship-moderator.md) — related
-- [Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
+- [District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
 - [Participants reported that the trust-building collaborative environment enabled open and vulnerable sharing](trust-climate-enabled-open-sharing.md) — related
 - [Architecture studio students face distinct cognitive challenges in self-learning, including limited metacognitive skills and cognitive traps such as romanticizing precedents](studio-self-learning-metacognitive-challenges.md) — related

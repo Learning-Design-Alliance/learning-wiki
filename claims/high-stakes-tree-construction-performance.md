@@ -46,7 +46,7 @@ Descriptive performance analysis of a new tree-construction item on the second l
 
 
 ## Related Claims
-- [Students taught with the deliberate practice assignments were 1.56 times more likely to answer phylogenetic final-exam questions correctly than comparison students, while nonphylogenetic performance did not differ significantly](deliberate-practice-phylogenetics-exam-odds.md) — related
+- [Students in the years that used deliberate practice assignments had 1.56 times the odds of answering phylogenetic final-exam questions correctly compared with students in earlier years, while nonphylogenetic performance did not differ significantly](deliberate-practice-phylogenetics-exam-odds.md) — related
 - [Only three of seven phylogenetic final-exam questions showed significantly better performance in the intervention group, all requiring analysis or application of within-tree relationship interpretation](three-of-seven-phylo-questions-significant.md) — related
 - [Most intervention students cited the new exercises as their most effective preparation for the phylogenetics lab, while 13% wanted more between-tree comparison practice](student-feedback-preparation-survey.md) — related
 - [Business-as-usual students who completed the phylogenetics laboratory gained only on some tree-thinking skills, with no increase on polytomy, inference, or subsets of the ToL](lab-only-gains-restricted-to-few-skills.md) — related

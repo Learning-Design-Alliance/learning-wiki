@@ -83,7 +83,7 @@ Thematic analysis of open-ended greatest-challenge responses found motivation, m
 - [The intervention increased student engagement with remote activities and motivation to return to in-person classes](nudges-increase-engagement-motivation.md) — related
 - [The COVID-19 pandemic pushed institutions globally to abruptly shift instruction digital](covid-19-abrupt-digital-shift-instruction.md) — related
 - [Lack of interpersonal engagement, interaction and collaboration, plus reduced social contact and isolation (45%), negatively impacted many students' online learning experience](lost-interaction-community-lockdown.md) — related
-- [Asynchronous video communication and feedback enhance social presence and helped sustain engagement and connections between socially isolated faculty and students during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — related
+- [Asynchronous video is reported to enhance social presence and to have helped keep isolated faculty and students connected during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — related
 - [Most countries adopted remote education combining digital platforms with television, radio, take-home packages, home visits, text messaging and phone calls, citing Dreesen et al. (2020)](remote-education-frugal-technology-mix-127-countries.md) — related
 - [Students report mixed social perceptions of DPBL, with some feeling isolated and others valuing the focused learning environment](dpbl-mixed-social-perceptions-isolation-focus.md) — related
 - [Peers have an essential role in promoting SDL through collaboration, motivation and support, though effects are mixed](peers-promote-sdl-collaboration-motivation.md) — related
@@ -92,7 +92,7 @@ Thematic analysis of open-ended greatest-challenge responses found motivation, m
 - [Students most often cite learning-focused activities, peer work, and access to instructional support as helpful, and content/IA problems, poor environments, and modality as unhelpful](helpful-unhelpful-section-themes.md) — related
 - [Students in in-person sections report more helpful and fewer unhelpful aspects than students in remote sections](in-person-more-helpful-perceptions.md) — related
 - [Peer instructors dominate simulator-based training for students while physicians most often name physicians as instructors, with few external instructors reported](peer-instructors-dominate-student-sbt.md) — related
-- [Social isolation was a recurring experience for hybrid students attending live-streamed lectures, including unawareness of remote students by some lecturers](hybrid-student-social-isolation.md) — related
+- [Some hybrid students felt isolated in live-streamed lectures when lecturers seemed unaware that they were attending online](hybrid-student-social-isolation.md) — related
 - [Students' main challenges with asynchronous online skills training were lack of direct supervision, formal feedback, and 2-D to 3-D translation difficulties](asynchronous-skills-training-lacks-supervision-feedback.md) — related
 - [Odds of avoiding interaction during online lectures are higher with unsatisfactory platform atmosphere, slow instructor response, not feeling safe, opposite-sex students, poor internet, and fear of negative comments](adjusted-predictors-of-interaction-avoidance-online-lectures.md) — related
 - [Some students remained passive in pandemic e-learning, giving up and taking no effective action to support their learning](passive-surrender-elearning-challenges.md) — related

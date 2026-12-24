@@ -65,7 +65,7 @@ From the same teacher interviews: teachers expressed they could have lack of cla
 
 
 ## Related Claims
-- [Kindergarten students taught English vocabulary through authentic childhood games achieve significantly higher post-test scores than students taught through traditional methods](authentic-childhood-games-improve-english-vocabulary-success.md) — related
+- [Kindergarten students taught English vocabulary through authentic childhood games scored significantly higher on the post-test than students taught through traditional methods](authentic-childhood-games-improve-english-vocabulary-success.md) — related
 - [The authors concluded transfer of motivational engagement from entertainment gaming to educational contexts was unlikely](gaming-engagement-transfer-to-classroom-unlikely.md) — related
 - [Entertainment value of simulation games did not moderate learning relative to comparison instruction](entertainment-value-does-not-moderate-simulation-game-learning.md) — reports the opposite
 - [Students showed strong interest and full participation during marble-game lessons, per the authors' observations](marble-game-student-interest-participation.md) — related

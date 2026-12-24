@@ -39,7 +39,7 @@ Participants proposed implementable practices to counter isolation in hybrid del
 ## Claims
 
 - [Most students in a hybrid PA programme agreed that live online classes, questions, and breakout rooms encouraged engagement, but only half felt connected to other class members](../claims/hybrid-pa-survey-connection-engagement.md) [+W]
-- [Social isolation was a recurring experience for hybrid students attending live-streamed lectures, including unawareness of remote students by some lecturers](../claims/hybrid-student-social-isolation.md) [+W]
+- [Some hybrid students felt isolated in live-streamed lectures when lecturers seemed unaware that they were attending online](../claims/hybrid-student-social-isolation.md) [+W]
 - [Lecturers found engaging synchronous online students difficult during hybrid teaching, citing delay in student responses and loss of teaching time](../claims/lecturer-difficulty-engaging-online-students.md) [+W]
 - [Peer-to-peer meetings between hybrid and on-campus students and twice-monthly on-campus days fostered students' sense of integration and inclusion](../claims/peer-to-peer-meetings-foster-integration.md) [+W]
 

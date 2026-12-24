@@ -47,7 +47,7 @@ The review reports this single comparison study of 46 first-year students in Mac
 ## Related Claims
 - [Corpus-based collocation instruction on lexical collocations improved collocational knowledge more than learning individual words](collocation-chunks-beat-individual-words.md) — related
 - [The corpus-tool production advantage is bounded: findings are limited to verb-noun collocations in one Turkish ELT setting](corpus-tool-collocation-findings-scope-limits.md) — related
-- [Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction](corpus-based-activities-improve-verb-noun-collocation-learning.md) — related
+- [EFL students taught verb-noun collocations with COCA concordance lines scored higher on a collocation recognition test than students taught with dictionary meanings and coursebook exercises](corpus-based-activities-improve-verb-noun-collocation-learning.md) — related
 - [Corpus-tool instruction produces no statistically significant advantage over traditional instruction on EFL student teachers' verb-noun collocation knowledge](corpus-tools-no-significant-collocation-knowledge-gain.md) — reports the opposite
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](corpus-tools-improve-collocation-production-writing.md) — related
 - [DDL effects are consistent under specific conditions: limited native-speaker instructors, higher-level learners, both computer- and paper-based concordancing, and vocabulary/lexicogrammar uses](ddl-effective-conditions.md) — related

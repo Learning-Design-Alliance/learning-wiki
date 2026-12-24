@@ -65,8 +65,8 @@ Consequence exploration of the established pass/fail score in the same 36-partic
 
 
 ## Related Claims
-- [A contrasting-groups pass/fail score of 71 points on the OSCE produced no false positives or false negatives](osce-tus-pass-fail-71-no-false-classifications.md) — related
+- [A contrasting-groups pass/fail score of 71 points on a thoracic ultrasound OSCE misclassified none of 4 novices and 13 experienced operators](osce-tus-pass-fail-71-no-false-classifications.md) — related
 - [A contrasting-groups discriminatory standard of 6.15 points yields one false positive and one false negative](contrasting-groups-standard-615-consequences.md) — related
 - [A Contrasting Groups' Method pass/fail standard of 34.0 points completely discriminated between novices and experienced surgeons, with no false positives or false negatives](cgm-cut-score-34-complete-discrimination-drf.md) — related
 - [The pass/fail standard produced false positives and a false negative, possibly because the simulator recognizes a specific fixed pathway](foi-test-false-positives-fixed-pathway-limitation.md) — related
-- [Contrasting-groups pass/fail standards were established for both simulator tests with overlapping-score consequences of one misclassified participant each](contrasting-groups-pass-fail-standards-colonoscopy.md) — related
+- [Pass/fail standards set by the contrasting-groups method separated novice from experienced colonoscopists on two simulator tests, with few participants misclassified](contrasting-groups-pass-fail-standards-colonoscopy.md) — related

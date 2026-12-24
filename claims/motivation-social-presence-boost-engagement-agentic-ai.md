@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Learning motivation (β = 0.533) and perceived social presence (β = 0.493) both increased learner engagement in the structural model. [→ Dhanya Pramod and Kanchan Pranay Patil 2026](#dhanya-pramod-and-kanchan-pranay-patil-2026)
+`q2 i?` Self-reported learning motivation (β = 0.533) and perceived social presence (β = 0.493) were both positively associated with self-reported learner engagement in the structural model. [→ Dhanya Pramod and Kanchan Pranay Patil 2026](#dhanya-pramod-and-kanchan-pranay-patil-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Dhanya Pramod and Kanchan Pranay Patil. (2026). Agentic AI in educational enviro
 
 `q2 · i?` · `associational · r2`
 
-PLS-SEM analysis of the 398-respondent survey; the article reports that learning motivation and perceived social presence "greatly increased learner engagement", with the printed coefficients and confidence intervals.
+PLS-SEM analysis of a cross-sectional survey of 398 business students in India who had used agentic AI tools; the article reports that learning motivation and perceived social presence "greatly increased learner engagement", with the printed coefficients and confidence intervals.
 
 > "Learning motivation (β = 0.533, 95% CI: 0.467–0.598) and perceived social presence (β = 0.493, 95% CI: 0.427–0.558) greatly increased learner engagement, which, in turn, greatly affected perceived learner performance (β = 0.671, 95% CI: 0.615–0.725)."
 
@@ -53,7 +53,7 @@ PLS-SEM analysis of the 398-respondent survey; the article reports that learning
 - [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](human-embodiment-video-presence-effects.md) — related
 - [Agent realism, particularly behavioral realism, should be a crucial predictor of social presence in immersive agent-centered learning environments](agent-realism-predicts-social-presence-xr.md) — related
 - [A 2025 systematic review reports that AI tools raising social presence and emotional engagement may improve AI-supported collaborative learning outcomes](emotional-engagement-social-presence-ai-collaborative-learning.md) — a broader claim this one bears on
-- [Social presence influences how social interaction unfolds in online group learning, which in turn affects learning outcomes](social-presence-shapes-online-group-interaction-and-outcomes.md) — related
+- [Social presence is held to shape how social interaction unfolds in online group learning, and through it learning outcomes](social-presence-shapes-online-group-interaction-and-outcomes.md) — related
 - [Measures of presence, enjoyment, entitativity, and realism increased over a 10-week networked-VR course, suggesting XRCL advantages may grow as participants adapt](xrcl-advantages-increase-with-adaptation.md) — related
 - [Invested effort and perceived value positively predicted social presence across all topics](perceived-value-predicts-social-presence.md) — related
 - [Emotional engagement positively influences active learning and mediates the effects of interactions and social presence](emotional-engagement-mediation-active-learning.md) — related

@@ -50,11 +50,11 @@ The review reports meta-analyses of SRL training programmes (citing de Boer et a
 ## Related Claims
 - [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — related
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — related
-- [Extended SRL training programs enhance university students' academic performance, SRL strategies, and motivation (overall g = .38)](srl-training-university-students-overall-g38.md) — related
+- [Extended SRL training programs enhance university students' academic performance, self-reported SRL strategies, and motivation (overall g = .38)](srl-training-university-students-overall-g38.md) — related
 - [Guiding analytics for learners can improve mathematics achievement, retention, learning strategies, and reduce math anxiety](guiding-analytics-improves-achievement-and-strategies.md) — related
 - [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — related
 - [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — related
 - [Self-regulated learning is associated with increased academic achievement and improved learning outcomes for students](srl-associated-with-achievement.md) — a broader claim this one bears on
-- [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](flca-linked-with-oral-performance-japanese-efl.md) — related
+- [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](flca-linked-with-oral-performance-japanese-efl.md) — related
 - [Review evidence: students' SRL improves from cognitive-approach PD interventions only when students themselves participate, not when only their teachers are trained](student-srl-improves-only-with-direct-student-intervention.md) — related
-- [Feedback in course design predicts larger SRL training effects for metacognitive strategies, resource management strategies, and motivation](feedback-moderates-srl-training-effects.md) — a narrower finding that bears on this claim
+- [Teacher feedback in SRL training programs predicts larger effects on self-reported metacognitive strategies, resource management strategies, and motivation](feedback-moderates-srl-training-effects.md) — a narrower finding that bears on this claim

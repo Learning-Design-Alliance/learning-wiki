@@ -48,15 +48,15 @@ This is a two-case ethnographic study (n=2 intensive focal cases) selected from 
 
 ## Related Claims
 - (none yet linked)
-- [External conceptual resources support teachers' pedagogical judgment by affording richer representations and more productive problem frames](external-resources-support-pedagogical-judgment-alignment.md) — related
+- [In two mathematics teacher debrief conversations, ideas brought from a previous school and from workshops supported teachers' pedagogical judgment by giving richer representations of teaching and more productive problem frames](external-resources-support-pedagogical-judgment-alignment.md) — related
 - [Subtle teacher guidance, not imposition, enables interdisciplinary integration in small-group deliberation](subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration.md) — related
 - [ePortfolio outcomes were reported as stronger where faculty and staff had extended intensive professional development than where they had brief training or none](intensive-professional-development-stronger-epportfolio-outcomes.md) — related
-- [Learning in multiple contexts and generalizing across them makes knowledge both specific and general, addressing why transfer is difficult](multiple-contexts-generalization-transfer.md) — related
+- [Collins argues that teaching in multiple contexts and generalizing across them makes knowledge both specific and general, and so easier to transfer](multiple-contexts-generalization-transfer.md) — related
 - [The sense-making and interpretation steps of teacher inquiry models proved confusing for teachers](sense-making-interpretation-steps-confusing-for-teachers.md) — related
 - [Selecting a few focal Standards for Mathematical Practice at a time was more productive for teacher PD than studying all SMPs simultaneously](focal-smps-deep-study-more-productive.md) — related
 - [Lasting pedagogical change is more likely when teachers try out strategies, receive feedback, and iteratively improve across multiple workshops](iterative-follow-up-supports-lasting-change.md) — related
 - [Middle school math teachers are more likely to make productive than nonproductive adaptations to curricula](teachers-more-productive-than-nonproductive-adaptations.md) — related
-- [Contrasting workshop practices (random vs. purposeful grouping) framed the problem of labeling students around local context and teacher agency](grouping-practices-framed-labeling-problem.md) — related
+- [In one middle school debrief, comparing random with purposeful grouping led teachers to treat the labeling of students as a problem of their school that they could act on](grouping-practices-framed-labeling-problem.md) — related
 - [The pandemic disruption promoted teacher adaptation and may have prompted lasting new practices, per the authors](pandemic-promoted-teacher-adaptation-lasting-practices.md) — related
 - [Teachers implemented interactive instruction principles more faithfully than strategic or linguistic/metalinguistic principles in their first year of SIWI professional development](siwi-fidelity-interactive-first.md) — related
 - [A two-day professional development training prepared in-service physics teachers to implement PBL with real-life wave problems](two-day-pbl-teacher-training-waves.md) — related

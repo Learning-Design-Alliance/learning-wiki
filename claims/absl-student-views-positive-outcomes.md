@@ -84,7 +84,7 @@ Interview question on effects on success in social studies; permanent learning w
 
 ## Related Claims
 - [Interviewed students named competing theories, news and concept cartoons as their favourite argumentation activities, giving reasons that differed by activity, chiefly easier argument creation and better expression of ideas](absl-favorite-activities-ranking.md) — related
-- [Students reported difficulties with the ABSL implementation, most commonly problems in the discussion process and difficulties creating arguments in concept cartoon and migration story activities](absl-student-views-difficulties.md) — related
+- [In interviews, students taught with argumentation-based science learning (ABSL) most often reported problems in the discussion process and difficulty creating arguments, mainly in concept cartoon activities](absl-student-views-difficulties.md) — related
 - [Students most often attributed OrCheTaboo's contribution to retention in learning, followed by fun learning, association between concepts, and increased motivation](orchetaboo-perceived-contribution-categories.md) — a narrower finding that bears on this claim
 - [Students reported cognitive benefits of case-based learning, with CBL2 frequencies higher but time-management problems reported](cbl-cognitive-impact-student-opinions.md) — related
 - [Students in the situated learning environment reported mostly positive perceptions, including improved communication, pronunciation, learning, and motivation](positive-student-perceptions-situated-learning-vocational-english.md) — related

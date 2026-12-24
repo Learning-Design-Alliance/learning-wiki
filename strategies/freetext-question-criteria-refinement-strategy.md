@@ -17,7 +17,7 @@ sources:
 # Iteratively refine question text against grading criteria by simulating a naive student
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q1`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 FreeText can use assessment criteria to improve question text: one LLM instantiation answers the question while oblivious to the criteria, and a second instantiation evaluates that answer against the criteria to detect whether students would be unfairly penalized by unclear question wording. The paper explains that "the question is updated to better encompass the requirements of the grading criteria." Updates should nudge toward the right material without giving new information.

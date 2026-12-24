@@ -180,7 +180,7 @@ actions:
       quote: Stop and redesign the task, or add an explicit objectives table and syllabus statement before starting
     evidence:
     - claim: syllabus-service-content-connection-strongest-pedagogical-relationship
-      marker: +M
+      marker: +W
       anchor: Fitting the design to a situation
       contrast: descriptive
       scope:
@@ -204,7 +204,7 @@ actions:
       quote: Together they support writing the link into the syllabus and the planning table.
     evidence:
     - claim: syllabus-service-content-connection-strongest-pedagogical-relationship
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: descriptive
       scope:

@@ -72,7 +72,7 @@ Reflection deepens learning by engaging learners in self-explanation and self-mo
 - [Reflective methods carry inherent dangers of overanalysis and of becoming ends rather than means, and can go wrong](../claims/reflective-methods-overanalysis-limits.md) [-W]
 - [Equity-oriented leadership preparation through applied and reflective learning can deepen aspiring principals' understanding of bias and equitable practices](../claims/equity-oriented-principal-preparation.md) [+W]
 - [Discussion boards are perceived as deepening thinking, facilitating reflection, and enabling learning from multiple perspectives](../claims/discussion-boards-perceived-deepening-thinking-reflection.md) [+W]
-- [Reflection deepens over time as students move from describing observations to intuitive evaluation](../claims/reflection-deepens-over-time-schmidt-brown.md) [~W]
+- [In one nursing education study, students' written reflections gained depth over time as they came to merge observation with evaluation](../claims/reflection-deepens-over-time-schmidt-brown.md) [~W]
 
 ## The evidence by question
 - *Does reflecting on a performance improve later learning over no reflection or ordinary instruction?* [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](../claims/reflective-practice-evidence-mixed-in-professional-education.md) [+M]

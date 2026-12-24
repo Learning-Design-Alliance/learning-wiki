@@ -40,7 +40,7 @@ The authors recommend continued investigation of how to augment learning and ret
 
 - [Interspersed short answer questions or logic puzzles during video viewing produced no significant difference in immediate knowledge gain compared with uninterrupted viewing among pediatric residents](../claims/no-between-group-difference-immediate-knowledge-gain-video-elearning.md) [~W]
 - [At 6 months, the full video and short answer questions groups retained knowledge significantly while the logic puzzles group did not, with no significant between-group difference in retention](../claims/six-month-retention-full-video-and-short-answer-but-not-logic-puzzles.md) [~W]
-- [All three learning groups' knowledge scores rose significantly from pre-test to post-test after watching the online video, with change measured within each group](../claims/significant-within-group-knowledge-gain-all-three-video-groups.md) [+W]
+- [Residents' knowledge scores rose from pre-test to post-test after an online video, and the gain was similar whether the video was uninterrupted or broken up by logic puzzles or short answer questions](../claims/significant-within-group-knowledge-gain-all-three-video-groups.md) [+W]
 - [Segmenting Improves Multimedia Learning](../claims/segmenting-improves-multimedia-learning.md) [+M]
 
 ## Related Strategies

@@ -38,12 +38,12 @@ Marcin Jukiewicz. (2025). A systematic comparison of Large Language Models for a
 
 `q2 · i?` · `associational · r2`
 
-Descriptive analysis of grade distributions (0, 0.5, 1) across 18 LLMs grading 6,081 programming submissions, shown in Figure 1 and Table 3. The study reports that "Models such as gpt-4o, its mini variant, and claude-haiku-3.5 exhibited a relatively high proportion of maximum scores (1.0)" while deepseek-reasoner and gpt-4.1-nano were dominated by failing grades.
+Descriptive analysis of grade distributions (0, 0.5, 1) across 18 LLMs grading 6,081 programming submissions, shown in Figure 1 and Table 3. The study reports that "Models such as gpt-4o, its mini variant, and claude-haiku-3.5 exhibited a relatively high proportion of maximum scores (1.0)" while deepseek-reasoner and gpt-4.1-nano were dominated by failing grades. Table 3 does not bear this out for gpt-4o-mini, which used the 0.5 grade most (3,096 answers) and gave 1.0 to 1,581. Every model's mean grade (0.290 to 0.608) was below the teachers' mean of 0.726.
 
 > "Models such as gpt-4o, its mini variant, and claude-haiku-3.5 exhibited a relatively high proportion of maximum scores (1.0), suggesting a more liberal grading approach and a tendency to recognize solutions as correct more frequently."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself: the text calls gpt-4o-mini a high scorer and the clustering section says the gpt-5 and Gemini models mainly give 1.0 with few zeros, but Table 3 shows 0 as the most frequent grade for the gpt-5 models and most Gemini models.
 
 ## Related Claims
 - [LLM grading patterns cluster into six groups aligned with vendor families, with highest correlations within same-vendor model families](llm-grading-vendor-specific-six-clusters.md) — related

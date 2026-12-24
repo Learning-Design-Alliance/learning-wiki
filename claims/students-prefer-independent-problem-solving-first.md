@@ -46,7 +46,7 @@ Pre-experiment questionnaire of the main study's fifteen undergraduate computing
 
 ## Related Claims
 
-- [Undergraduate computing students report help-seeking avoidance and anxiety, with 62.5% sometimes avoiding asking for help even when needed and 75% reporting anxiety when not understanding a topic](students-avoid-help-seeking-despite-need.md) — related
+- [In a survey of 15 undergraduate computing students, most said they sometimes avoid asking for help even when they need it, and most reported anxiety when they do not understand a topic](students-avoid-help-seeking-despite-need.md) — related
 - [GenAI's immediate answers reduce engineering students' teacher-student interactions for generalizable tasks, while teachers remain preferred for complex problem-solving](genai-immediacy-reduces-teacher-interactions.md) — related
 - [A warning message about potential AI mistakes increases seventh-graders' hint requests in a math intelligent tutoring system](ai-fallibility-warning-increases-help-seeking.md) — related
 - [Sequencing independent task engagement before LLM consultation is associated with stronger student outputs](independent-work-before-llm-stronger-outputs.md) — related

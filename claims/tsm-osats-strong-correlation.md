@@ -47,8 +47,8 @@ Spearman's rank correlation analysis across the 30-participant cohort. The artic
 
 ## Related Claims
 - [Experienced participants scored significantly higher than novices on both OSATS and TSMs in simulated crural repair](experienced-outperform-novices-osats-tsm.md) — related
-- [Task-specific metrics show excellent inter-rater reliability for simulated laparoscopic crural repair assessment](tsm-excellent-inter-rater-reliability-crural-repair.md) — related
-- [Robotic simulation training independently associated with higher OSATS and TSM scores after adjustment](robotic-simulation-training-higher-performance.md) — related
+- [Three trained graders agreed well when scoring simulated laparoscopic crural repair with task-specific metrics (ICC = 0.85)](tsm-excellent-inter-rater-reliability-crural-repair.md) — related
+- [Surgeons and residents with robotic simulation training scored higher on a simulated laparoscopic crural repair than those with no simulation training, after adjusting for training level](robotic-simulation-training-higher-performance.md) — related
 - [Virtual simulation performance scores correlate strongly with post-training practical performance (r = 0.73)](vs-score-correlates-practical-performance.md) — related
 - [Simulator-generated analytic scores correlate moderately and significantly with blinded human OSATS assessments of single surgical knot performance](simulator-analytic-scores-correlate-osats.md) — related
 - [OSATS and M-GEARS show very strong concurrent validity and both correlate moderately and inversely with OCHRA error counts in robotic suturing](osats-mgears-concurrent-validity-error-correlation.md) — related

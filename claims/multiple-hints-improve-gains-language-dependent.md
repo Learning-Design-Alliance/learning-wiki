@@ -49,5 +49,5 @@ Small-scale extension (Figure 2) using L→L hints, LLaMA-3.3-70B tutor and Mist
 
 ## Related Claims
 - [GPT-4 generates targeted corrective feedback for 66% of student errors, but 35% of hints are too general, incorrect, or give away the answer](gpt4-feedback-66-percent-targeted-35-percent-flawed.md) — related
-- [Hint-not-solution is the most challenging rubric dimension, with scores ranging from 6% to 81% across models](hint-not-solution-most-challenging-dimension.md) — related
+- [Small language models varied widely in giving hints without giving away the solution, scoring from 6% to 81% across 11 models](hint-not-solution-most-challenging-dimension.md) — related
 - [Students with prior GPT hints solved later GPT-free tasks significantly faster, while solution time did not differ significantly on tasks where hints were enabled](gpt-hints-faster-later-task-completion.md) — related

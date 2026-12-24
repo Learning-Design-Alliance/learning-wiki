@@ -17,7 +17,7 @@ sources:
 # Redesign a brief peer-assessed ultrasound OSCE with fixed or balanced organ allocation, at least five organ-standardised stations, and re-specified plane-related criteria
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 design), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 The article's next-steps recommendations for improving the format: fixed or balanced organ allocation with organ-specific reference values to remove the fairness concern created by random allocation; growth to at least five organ-standardised stations with examiners fully crossed with organs so a generalisability study can separate person, organ and examiner variance; re-specification of the plane-related criteria for the porta hepatis; and examiner calibration focused on weakly discriminating and interpretive items.

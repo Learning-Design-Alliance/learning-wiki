@@ -12,8 +12,8 @@ newest_evidence: 2014
 sources:
   - id: krystal-m-hinerman-2014
     resource: "https://eric.ed.gov/?id=ED562710"
-    title: "Krystal M. Hinerman, Darrell M. Hull, Darrell M. Hayes, Marvin G. Evans, Maria L. Reyes. (2014). Childhood Resiliency Effects from Schoolwide Treatment: A Cluster Randomized Trial. SREE Fall 2014 Conference. https://eric.ed.gov/?id=ED562710"
-    author: Krystal M. Hinerman, Darrell M. Hull, Darrell M. Hayes, Marvin G. Evans, Maria L. Reyes
+    title: "Krystal M. Hinerman, Darrell M. Hull, DeMarquis Hayes, Marvin G. Powell, Sarah Ferguson, Emma I. Naslund-Hadley. (2014). Childhood Resiliency Effects from Schoolwide Treatment: A Cluster Randomized Trial. SREE Fall 2014 Conference. https://eric.ed.gov/?id=ED562710"
+    author: Krystal M. Hinerman, Darrell M. Hull, DeMarquis Hayes, Marvin G. Powell, Sarah Ferguson, Emma I. Naslund-Hadley
     q: 3
     i: "?"
     kind: causal
@@ -34,7 +34,7 @@ sources:
 
 ### Krystal M. Hinerman 2014
 
-Krystal M. Hinerman, Darrell M. Hull, Darrell M. Hayes, Marvin G. Evans, Maria L. Reyes. (2014). Childhood Resiliency Effects from Schoolwide Treatment: A Cluster Randomized Trial. SREE Fall 2014 Conference. https://eric.ed.gov/?id=ED562710
+Krystal M. Hinerman, Darrell M. Hull, DeMarquis Hayes, Marvin G. Powell, Sarah Ferguson, Emma I. Naslund-Hadley. (2014). Childhood Resiliency Effects from Schoolwide Treatment: A Cluster Randomized Trial. SREE Fall 2014 Conference. https://eric.ed.gov/?id=ED562710
 
 `q3 · i?` · `causal · r2`
 

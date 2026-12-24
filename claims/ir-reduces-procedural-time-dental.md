@@ -46,10 +46,10 @@ In the review's synthesis of procedural-time outcomes, Philip et al.'s pilot stu
 
 
 ## Related Claims
-- [Immersive reality training produced higher knowledge and skill scores than conventional training in dental studies](ir-improves-dental-knowledge-skill-scores.md) — related
+- [In two dental education trials, students trained with virtual simulation scored higher on pulpotomy or periodontal scaling than students trained without it](ir-improves-dental-knowledge-skill-scores.md) — related
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](ir-dental-equivalence-mixed-findings.md) — related
-- [Virtual haptic drilling training achieved outcomes similar to conventional practice in less time in restorative dentistry](ir-shortens-dental-training-duration.md) — related
-- [Virtual reality was particularly effective for procedural skill development and knowledge retention in paediatric undergraduate training](vr-effective-procedural-skills-retention.md) — a broader claim this one bears on
+- [In one restorative dentistry trial, practice on a haptic virtual simulator took less drilling time than practice on plastic teeth, with similar outcomes reported](ir-shortens-dental-training-duration.md) — related
+- [A scoping review reports virtual reality as effective for procedural skill development and knowledge in paediatric undergraduate training, without pooling results](vr-effective-procedural-skills-retention.md) — a broader claim this one bears on
 - [In open-ended responses, all 20 students said radiation became perceptible in VR, and all 20 described operability differences between VR and conventional training](qualitative-themes-visualization-versus-operability.md) — related
 - [AR/VR training shows equal or superior outcomes versus conventional training in dental and OMFS education](arvr-noninferior-or-superior-dental-omfs-training.md) — a broader claim this one bears on
 - [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](haptic-simulator-force-feedback-accuracy-gains.md) — related

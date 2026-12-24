@@ -41,7 +41,7 @@ This implementable puzzle-design recipe structures each weekly escape game aroun
 ## Claims
 
 - [Some medical students experienced the digital escape rooms as overwhelming, with cognitive overload and a few quitting within 20–25 minutes](../claims/escape-rooms-overwhelming-cognitive-overload.md) [~W]
-- [About half of teams (89 of 185) completed the escape room within the time limit, with a mean completion time of 93.4 minutes, and the last puzzle was the hardest](../claims/escape-room-team-performance-completion.md) [~W]
+- [About half of teams (89 of 185) completed the two-hour database escape room, taking 93.4 minutes on average, and the last puzzle, which required writing application code, needed the most hints](../claims/escape-room-team-performance-completion.md) [~W]
 - [Classroom observations showed experimental-group students' tension and urgency during escape-game puzzle-solving was generally accompanied by continued task engagement and group collaboration rather than withdrawal](../claims/eeg-anxiety-with-continued-engagement-observation.md) [+W]
 
 ## Related Strategies

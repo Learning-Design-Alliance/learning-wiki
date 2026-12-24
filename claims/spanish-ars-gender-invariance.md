@@ -46,7 +46,7 @@ Gender-invariance multigroup CFA reported in Table 3 for the three-factor and hi
 
 
 ## Related Claims
-- [Multigroup CFA supports configural and loading invariance across gender groups, but scalar and strict invariance could not be evaluated conclusively](multigroup-cfa-gender-invariance-partial.md) — related
+- [The Teachers' Generative AI Professional Competence Scale has the same factor structure and loadings for men and women, but whether their mean scores can be compared was not established](multigroup-cfa-gender-invariance-partial.md) — related
 - [The SAICS measurement model is consistent across male and female students, with changes in CFI below 0.01 in multiple-group invariance tests](saics-measurement-invariance-gender.md) — related
 - [The GenAI-SRL scale achieves measurement invariance across gender groups at metric and scalar levels](genai-srl-measurement-invariance-gender.md) — related
 - [Measurement invariance across gender is supported, but full structural equivalence is rejected, with differences localized to transformational-leadership paths](measurement-invariance-gender-structural-equivalence-rejected.md) — related

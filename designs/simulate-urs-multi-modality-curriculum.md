@@ -17,7 +17,7 @@ sources:
 # SIMULATE multi-modality URS simulation curriculum
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The SIMULATE URS curriculum is an expert-developed, Delphi-refined multi-modality training programme for novice urology residents. It "begins with didactic lectures" covering ureteric access, guidewires, lasers, and semi-rigid and flexible ureteroscopy, then continues with tasks and cases on the URO-Mentor VR simulator, bench models (Uro-Scopic Trainer, Advanced Scope Trainer) and fresh frozen cadavers where locally available. It was delivered across five international sessions with local board-certified urologist supervision.
@@ -39,7 +39,7 @@ The SIMULATE URS curriculum is an expert-developed, Delphi-refined multi-modalit
 - Semi-rigid and flexible ureterorenoscopy technical skills transferable to the operating room
 
 ### Claims
-- [Simulate Curriculum Osats Improvement Or Transfer](../claims/simulate-curriculum-osats-improvement-or-transfer.md) [+M]
+- [Simulate Curriculum Osats Improvement Or Transfer](../claims/simulate-curriculum-osats-improvement-or-transfer.md) [+W]
 - [Simulate Curriculum High Educational Value Ratings](../claims/simulate-curriculum-high-educational-value-ratings.md) [+M]
 
 ## Sequence

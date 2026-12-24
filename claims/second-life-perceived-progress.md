@@ -50,5 +50,5 @@ Perception survey of the two 75-student groups; the VR group rated progress item
 - [University students were significantly more satisfied with Second Life-based teaching activities than with traditional activities](second-life-higher-satisfaction.md) — related
 - [Across all six dependent variables, Second Life-based teaching was rated higher than traditional teaching, with significance on five of six](second-life-overall-perception-advantage.md) — a broader claim this one bears on
 - [University students reported high motivation in Second Life-based activities, with a statistically significant difference favouring VR over traditional teaching](second-life-higher-motivation.md) — related
-- [VR instruction shows a statistically significant difference in nursing students' practical skills versus traditional methods, though the pooled estimate is small (SMD = 0.15)](vr-practical-skills-pooled-effect.md) — related
+- [Pooled trials do not show a clear advantage of VR over traditional teaching for nursing students' practical skills (SMD = 0.15, 95% CI -0.21 to 0.51)](vr-practical-skills-pooled-effect.md) — related
 - [No significant difference in perceived ubiquity between Second Life-based and traditional teaching](second-life-ubiquity-no-difference.md) — related

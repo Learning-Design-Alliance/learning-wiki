@@ -46,7 +46,7 @@ The review's discussion states that "Proficiency-based training was an effective
 
 ## Related Claims
 - [Learning curves: residents require roughly 45–90 attempts to achieve competency in neuraxial procedures](learning-curve-attempts-neuraxial-competency.md) — related
-- [Simulation-based training enhances outcomes across multiple Kirkpatrick levels in neuraxial space access education](simulation-based-training-enhances-neuraxial-outcomes.md) — related
+- [A scoping review found better outcomes at several Kirkpatrick levels after simulation-based training in neuraxial access, mostly in single-group studies](simulation-based-training-enhances-neuraxial-outcomes.md) — related
 - [Skill retention after neuraxial technical training tends to decline over time](skill-retention-declines-after-neuraxial-training.md) — related
 - [Training fidelity: low-fidelity manikins performed comparably to high-fidelity manikins for epidural skill acquisition](low-fidelity-manikins-comparable-to-high-fidelity-epidural.md) — related
 - [PBP-trained trainees show a lower clinical learning-curve failure rate than simulation-only trainees across their first 10 epidurals](pbp-learning-curve-failure-rate-lower.md) — a narrower finding that bears on this claim

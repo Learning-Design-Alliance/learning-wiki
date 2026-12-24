@@ -375,7 +375,7 @@ actions:
         on the same outcome.
     evidence:
     - claim: active-training-best-for-problem-solving
-      marker: -M
+      marker: -W
       anchor: Choosing configurations from evidence
       contrast: causal
       scope:

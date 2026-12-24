@@ -45,7 +45,7 @@ Moderator analysis comparing studies implemented by researchers (f=41) versus te
 
 
 ## Related Claims
-- [The creative drama method has a large positive effect on students' skill development](creative-drama-large-effect-skills.md) — related
+- [Across 63 experimental studies, students taught with creative drama scored much higher on skill measures than students taught by other methods, with very uneven results between studies](creative-drama-large-effect-skills.md) — related
 - [Effect size of creative drama does not vary significantly by skill type (social, basic language, higher thinking)](creative-drama-skill-type-null-moderator.md) — related
 - [Effect size of creative drama on skills varies significantly with duration of experimental application, with longer applications showing larger effects](creative-drama-duration-moderator.md) — related
 - [Effect of creative drama on skills varies significantly by level of schooling, highest at pre-school and lowest at high school](creative-drama-schooling-level-moderator.md) — related

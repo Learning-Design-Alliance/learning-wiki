@@ -38,7 +38,7 @@ The article proposes that support for university teachers' design work be struct
 
 ## Claims
 
-- [A qualitative study of 30 university teachers reported three design practices that are incremental and iterative](../claims/three-incremental-iterative-design-practices-university-teachers.md) [+W]
+- [University teachers in an interview study designed units from broad to specific and revised them before, during and after teaching, in no fixed order of steps](../claims/three-incremental-iterative-design-practices-university-teachers.md) [+W]
 
 ## Related Strategies
 

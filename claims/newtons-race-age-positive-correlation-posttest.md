@@ -48,7 +48,7 @@ Pearson correlations between age and test scores in the 223-participant museum s
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Embedding the intrinsically integrated game Newton's Race in a lesson produced a large significant learning gain on game-related force and motion questions](embedded-newtons-race-lesson-large-learning-gain.md) — related
+- [Ninth graders scored much higher on game-related force and motion questions after a lesson built around the game Newton's Race than before it](embedded-newtons-race-lesson-large-learning-gain.md) — related
 - [Individual differences produced highly variable vocabulary gains among PàN players, with some participants benefiting far more than others](pan-individual-differences-vocabulary-gains.md) — related
 - [Knowledge scores correlated with game-time and especially with video-lecture points among game players](knowledge-correlates-video-lecture-points.md) — related
 - [Younger adults show higher learning performance than older adults in collaborative concept-map learning of psychological concepts, and older adults show no learning gain](older-adults-no-learning-gain-cscl-concept-maps.md) — reports the opposite

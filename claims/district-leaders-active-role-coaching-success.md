@@ -1,7 +1,7 @@
 ---
 type: claim
-title: District leaders must take an active role in removing barriers and fostering a supportive culture for coaching programs to succeed
-description: District leaders must take an active role in removing barriers and fostering a supportive culture for coaching programs to succeed
+title: "District leaders need to take an active role in removing barriers and fostering a supportive culture to get the most from a coaching program, a Digital Promise brief concludes"
+description: "District leaders need to take an active role in removing barriers and fostering a supportive culture to get the most from a coaching program, a Digital Promise brief concludes"
 id: district-leaders-active-role-coaching-success
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# District leaders must take an active role in removing barriers and fostering a supportive culture for coaching programs to succeed
+# District leaders need to take an active role in removing barriers and fostering a supportive culture to get the most from a coaching program, a Digital Promise brief concludes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Across a three-year study of 32 districts, merely funding a coaching position was found insufficient; district leaders' active role in eliminating barriers and fostering an innovation culture was associated with maximizing the coaching investment. [→ Hardy 2021](#hardy-2021)
+`q2 i?` Drawing on a three-year study of 32 districts, the authors conclude that district leaders need to take an active role in eliminating barriers and fostering a culture of innovation to maximize the coaching investment; citing earlier work, they add that funding a coaching position is not enough. [→ Hardy 2021](#hardy-2021)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Hardy, A., & Bakhshaei, M. (2021). Funding coaching is not enough: The role of t
 
 `q2 · i?` · `qualitative · r?`
 
-A three-year research study of instructional coaching across 32 districts, reported by Digital Promise, found that active district-leader engagement in "eliminating barriers to effective coaching" and encouraging innovation was needed to maximize the return on coaching investment. No effect sizes are reported; the finding is qualitative.
+A practice brief drawing on a three-year study of instructional coaching across 32 districts by Digital Promise concludes that active district-leader engagement in "eliminating barriers to effective coaching" and encouraging innovation is needed to maximize the return on coaching investment. The brief gives no methods, data or effect sizes.
 
 > "To maximize the return on their coaching investment, our three-year study of instructional coaching across 32 districts shows that district leaders need to ensure that they are taking an active role in eliminating barriers to effective coaching and fostering a culture that encourages teachers to innovate their practice"
 

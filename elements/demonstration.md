@@ -26,7 +26,7 @@ sources:
 # Demonstration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 19 claims (13 for, 6 mixed) · 16 studies (11 causal, 2 review, 2 design, 1 theoretical), `q2`–`q3` · 0 of 16 report an effect size · 17 claims rest on one study
+> **Evidence** · 19 claims (13 for, 6 mixed) · 16 studies (11 causal, 2 review, 2 design, 1 theoretical), `q1`–`q3` · 0 of 16 report an effect size · 17 claims rest on one study
 
 ## Description
 A demonstration presents a complete or partial model of a skill, process, or solution so learners can observe expert performance before attempting it themselves. The instructor or system makes thinking visible — articulating what is being done and why — rather than simply showing the end result.
@@ -68,7 +68,7 @@ Demonstrations reduce the cognitive burden of initial skill acquisition by givin
 - [Active verbal cues from experts most often prompt nonverbal action from novices, often preceding explanatory information](../claims/verbal-cues-prompt-nonverbal-action.md) [~W]
 - [Reinforcement learning modeling revealed avoidance of choices made by demonstrators described as Worst, with description affecting copying rather than observational outcome learning](../claims/rl-avoidance-of-worst-demonstrators.md) [~W]
 - [Brain activity was not modulated by demonstrator description, but the copying rate modulated activity in action-observation and decision-making regions for Best demonstrators only](../claims/copying-rate-neural-modulation-best-only.md) [~W]
-- [Interviewed students reported enjoying the demonstration method because of step-by-step explanation and verbal explanation with examples](../claims/students-enjoy-demonstration-method-step-by-step-explanation.md) [+W]
+- [Four interviewed secondary accounting students said they enjoyed the demonstration method because of step-by-step explanation or verbal explanation with examples](../claims/students-enjoy-demonstration-method-step-by-step-explanation.md) [+W]
 - [OSPE scores rose from pre-test to post-test after access to QR-code-linked demonstration videos, in pharmacology students in one uncontrolled pre-post study](../claims/qr-code-linked-videos-improve-ospe-performance.md) [+W] — attached 2026-11-04 from Eldhose Anupa et al. (2026), which proposed "QR-code-linked OSPE demonstration video resource"; tests this page's relationship.
 - [Students reported greater comprehension and confidence in OSPE techniques after using QR-code-linked demonstration videos](../claims/students-report-videos-improve-ospe-comprehension.md) [+W] — attached 2026-11-04 from Eldhose Anupa et al. (2026), which proposed "QR-code-linked OSPE demonstration video resource"; tests this page's relationship.
 - [Preceding worked-example demonstrations increase instructional efficiency in technology-enhanced learning of sectional anatomy](../claims/worked-example-demonstrations-increase-instructional-efficiency.md) [+W]

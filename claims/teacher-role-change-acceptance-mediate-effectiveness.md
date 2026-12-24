@@ -45,6 +45,5 @@ The review's qualitative synthesis identifies teacher acceptance and role change
 
 
 ## Related Claims
-- [Self-directed learning ability and autonomous motivation each significantly and partially mediate the effect of flipped classroom on physical activity.](sdl-and-am-partially-mediate-fc-pa.md) — related
-- [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](fc-questionnaire-high-acceptance-interns.md) — related
+- [Self-directed learning ability and autonomous motivation each statistically accounted for part of the flipped classroom's association with self-reported physical activity](sdl-and-am-partially-mediate-fc-pa.md) — related
 - [Facilitated feedback enhances acceptance of MSF and goal setting, and non-facilitated studies identified a need for facilitation](facilitated-feedback-enhances-msf-acceptance.md) — related

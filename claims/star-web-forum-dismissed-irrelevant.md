@@ -46,5 +46,5 @@ From the interview study's overall evaluation of key STAR components: "the web f
 
 ## Related Claims
 - [Participants judged the research evidence and guidelines, the online communication skills examples, and practice-specific prescribing and resistance data the most influential STAR components](star-most-influential-components-evidence-communication-data.md) — related
-- [Forums were perceived as serial monologues with mandatory participation and were rarely a preferred tool](forums-serial-monologues-mandatory-participation.md) — related
+- [Trainees were divided on course forums: some found them motivating, others took part only because they had to, and few named them as a favourite tool](forums-serial-monologues-mandatory-participation.md) — related
 - [Survey respondents rated top tips (76%), case studies (72%), videos (56%), additional resources (55%), and forums/discussion groups (48%) as extremely useful learning formats](learning-preferences-top-tips-case-studies-videos.md) — related

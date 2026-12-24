@@ -84,7 +84,7 @@ Planned contrasts against the Summative Test Profile group. Table 4 prints for c
 
 ## Related Claims
 - [Immediate reflection feedback imposed the lowest intrinsic cognitive load but was rated least useful, indicating a trade-off between cognitive economy and perceived informativeness](immediate-reflection-low-load-low-usefulness-tradeoff.md) — related
-- [Cognitive load theory explains how clinical reasoning learning manages working memory capacity](cognitive-load-theory-clinical-reasoning-working-memory.md) — a broader claim this one bears on
+- [Cognitive load theory implies that clinical teachers should check students' existing knowledge and limit extraneous load when teaching clinical reasoning (a scoping review's argument, not a test)](cognitive-load-theory-clinical-reasoning-working-memory.md) — a broader claim this one bears on
 - [No significant differences among feedback versions emerged for interest, acceptance, extraneous cognitive load or willingness to improve](no-differences-interest-acceptance-extraneous-willingness.md) — related
 - [Post-test (delayed) task-based feedback raised perceived competence more than immediate feedback and more than performance-based feedback](post-test-feedback-raises-perceived-competence.md) — related
 - [Task-based (formative) feedback was not consistently more effective than performance-based (summative) feedback across motivational, cognitive, perception and benefit outcomes in an online SJT](task-based-feedback-not-consistently-better-than-performance-based-sjt.md) — a broader claim this one bears on

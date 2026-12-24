@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group
-description: The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group
+title: "The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group, so the two groups scored about the same at the delayed test"
+description: "The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group, so the two groups scored about the same at the delayed test"
 id: intentional-group-greater-loss-delayed-retention
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.5539/elt.v5n6p60"
     title: "Zandieh, Z., & Jafarigohar, M. (2012). The Effects of Hypertext Gloss on Comprehension and Vocabulary Retention under Incidental and Intentional Learning Conditions. English Language Teaching, 5(6). https://doi.org/10.5539/elt.v5n6p60"
     author: "Zandieh, Z., & Jafarigohar, M."
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group
+# The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group, so the two groups scored about the same at the delayed test
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The intentional group lost a larger share of its immediate gain (32.57%) than the incidental group (23.66%). [→ Zandieh 2012](#zandieh-2012)
+`q3 i?` The intentional group lost a larger share of its immediate gain (32.57%) than the incidental group (23.66%), and delayed scores did not differ significantly (17.46 and 17.61 out of 38). [→ Zandieh 2012](#zandieh-2012)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Zandieh, Z., & Jafarigohar, M. (2012). The Effects of Hypertext Gloss on Comprehension and Vocabulary Retention under Incidental and Intentional Learning Conditions. English Language Teaching, 5(6). https://doi.org/10.5539/elt.v5n6p60
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Retention-rate analysis in the Summary of the Results section of the same study. The intentional group maintained only 67.43% of its initial vocabulary gain while the incidental group maintained 77%.
+Retention-rate analysis in the Summary of the Results section of the same study. The intentional group maintained only 67.43% of its initial vocabulary gain while the incidental group maintained 77%. Four weeks later the groups did not differ significantly (17.46 and 17.61 out of 38), and the authors say the difference in loss was not statistically significant.
 
 > "the intentional group members maintained only 67.43 % of their initial vocabulary gain wh ile the incidental group members maintained 77%. They lost a total of 32.57 % of their initial gain as opposed to the incidental group’s loss of 23.66 %."
 
@@ -52,4 +52,4 @@ Retention-rate analysis in the Summary of the Results section of the same study.
 - [Intentional condition outperformed incidental condition on immediate vocabulary retention (25.89 vs 22.87 out of 38)](intentional-immediate-retention-advantage-hypertext-gloss.md) — related
 - [Reading comprehension did not differ significantly between incidental and intentional groups](comprehension-no-significant-difference-hypertext-gloss.md) — related
 - [The intentional group accessed 20.6% more glosses than the incidental group without corresponding test gains](gloss-access-advantage-no-test-advantage.md) — related
-- [Intentional learning outperformed incidental learning on durability of initially learned collocations](intentional-learning-durability-collocations.md) — reports the opposite
+- [Students kept more of the collocations they already knew when they studied them for an announced test than when they met them a third time incidentally](intentional-learning-durability-collocations.md) — reports the opposite

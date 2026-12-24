@@ -61,7 +61,7 @@ Narrative synthesis of eight included publications finding "a supportive and ope
 
 ## Related Claims
 - [Participants identified staff turnover as a critical factor threatening sustainability of pilot solutions](turnover-threatens-sustainability-inclusive-innovation.md) — possibly the same claim (merge candidate)
-- [A standing committee structure sustains middle school change despite personnel turnover](committee-structure-sustains-change-despite-turnover.md) — related
+- [Wiles and Bondi argue that a standing committee structure can sustain middle school change despite personnel turnover](committee-structure-sustains-change-despite-turnover.md) — related
 - [Core Teams identified communication challenges, school and district leadership turnover, and teacher burnout as barriers that influenced solution success](inclusive-innovation-implementation-barriers.md) — possibly the same claim (merge candidate)
 - [Principal turnover often has negative effects on student achievement, teacher retention, and school culture unless a much more effective principal replaces the prior one](principal-turnover-negative-effects.md) — related
 - [The article argues the durability of the WSS co-design approach depends on institutionalizing authentic engagement as core practice, not a one-time initiative](wss-sustainability-requires-institutionalization.md) — related

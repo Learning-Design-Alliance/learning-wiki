@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training"
-description: "Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training"
+title: "Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training"
+description: "Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training"
 id: simulation-bls-facilitator-debriefing-quality
 status: review
 generated:
@@ -15,21 +15,21 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09260-1"
     title: "Bhuvaneswari S, Bamini Devi N, Helen Shaji J C, Lakshmi L. (2026). Voices of learners: a qualitative exploration of nursing students’ satisfaction with simulation-based basic life support training. BMC Medical Education, 26(1). https://doi.org/10.1186/s12909-026-09260-1"
     author: Bhuvaneswari S, Bamini Devi N, Helen Shaji J C, Lakshmi L.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training
+# Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Supportive facilitators who provided clear instructions, constructive feedback, and reflective debriefing were highly valued by participants. [→ Bhuvaneswari S 2026](#bhuvaneswari-s-2026)
-`q2 i?` Inconsistent facilitation or limited feedback negatively affected the learning experience. [→ Bhuvaneswari S 2026](#bhuvaneswari-s-2026)
+`q1 i?` Supportive facilitators who provided clear instructions, constructive feedback, and reflective debriefing were highly valued by participants. [→ Bhuvaneswari S 2026](#bhuvaneswari-s-2026)
+`q1 i?` Students said that inconsistent facilitation or limited feedback made the learning experience worse. [→ Bhuvaneswari S 2026](#bhuvaneswari-s-2026)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Bhuvaneswari S, Bamini Devi N, Helen Shaji J C, Lakshmi L. (2026). Voices of learners: a qualitative exploration of nursing students’ satisfaction with simulation-based basic life support training. BMC Medical Education, 26(1). https://doi.org/10.1186/s12909-026-09260-1
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Qualitative thematic finding from focus group discussions with 40 nursing students after simulation-based BLS training. Participants valued supportive facilitation and reflective debriefing, with one stating "The feedback helped me understand what I did right and wrong," while inconsistent facilitation negatively affected learning.
+Qualitative thematic finding from focus group discussions with 40 nursing students after simulation-based BLS training. Participants valued supportive facilitation and reflective debriefing, with one stating "The feedback helped me understand what I did right and wrong," and reported that inconsistent facilitation made the learning experience worse.
 
 > "Supportive facilitators who provided clear instructions, constructive feedback, and reflective debriefing were highly valued. Participants reported that debriefing sessions helped them identify strengths, recognize areas for improvement, and consolidate learning. Conversely, inconsistent facilitation or limited feedback negatively affected the learning experience."
 
@@ -64,8 +64,8 @@ Qualitative thematic finding from focus group discussions with 40 nursing studen
 - [Familiar instructors who knew participants' clinical context were perceived to improve learning outcomes compared with unknown instructors](familiar-instructors-improve-relevance-learning.md) — a narrower finding that bears on this claim
 - [Facilitator role management — psychological safety awareness, structure, and managing dominant voices — conditions whether CBL supports active learning](facilitator-role-management-cbl-active-learning.md) — related
 - [All responding students agreed that reflecting on and discussing the simulation in the debrief enhanced their learning](debrief-enhanced-learning-unanimous.md) — a narrower finding that bears on this claim
-- [Structured debriefing after simulation sessions enhances learning outcomes and improves clinical performance](structured-debriefing-enhances-sbt-outcomes.md) — related
-- [Nursing students valued the reflective DML debriefing over CRM-principles debriefing for euthanasia simulation](dml-debriefing-preferred-euthanasia-simulation.md) — related
+- [A narrative review states that debriefing after simulation sessions improves learning and clinical performance, but the reference it gives there is a study of virtual reality training](structured-debriefing-enhances-sbt-outcomes.md) — related
+- [Nursing students in a euthanasia simulation preferred its reflective DML debriefing to the CRM-based debriefing they were used to](dml-debriefing-preferred-euthanasia-simulation.md) — related
 - [Trainers structure sessions by setting clear goals, forming small groups with clear roles, and using a whiteboard to summarize procedure logic](sbl-session-structuring-practices.md) — related
 - [Students perceive debriefing as meaningful when it is linked to simulation learning objectives and allows comparison of performance with outcomes](debriefing-linked-to-learning-outcomes-meaningful.md) — related
 - [Students report mixed perceptions of whether debriefers focus on errors rather than successes, with about a third perceiving an error focus](error-focus-in-debriefing-mixed-perceptions.md) — related
@@ -75,7 +75,7 @@ Qualitative thematic finding from focus group discussions with 40 nursing studen
 - [Students report that an interprofessional facilitator team providing immediate feedback helped consolidate learning and promote clinical reasoning](interprofessional-facilitator-feedback-consolidates-learning.md) — related
 - [Instructors identified debriefing as critical to training success but felt anxious about their debriefing expertise, especially across hierarchies](instructor-debriefing-anxiety-hierarchy.md) — related
 - [Seven undergraduate nursing students reported improved reasoning competency and understanding of the reasoning flow after using the debriefing protocol](debriefing-protocol-feasibility-focus-groups.md) — related
-- [Five mechanisms supported learning in powerful SBE narratives: verisimilitude; feedback, debriefing and facilitation; observation of self and others; repetition of activities; and role-playing the patient](sbe-learning-mechanism-themes.md) — related
+- [Learners' accounts of powerful simulation experiences credited five mechanisms for learning: verisimilitude; feedback, debriefing and facilitation; observation of self and others; repetition; and role-playing the patient](sbe-learning-mechanism-themes.md) — related
 - [Simulation facilitators carried multiple roles of teaching, promoting reflection and assessing needs, unlike traditional needs assessment facilitators](simulation-facilitator-multiple-roles.md) — related
 - [Students reported very high satisfaction with the standardised patient interactions, valuing realism, SP feedback and debrief sessions](sp-workshop-high-satisfaction.md) — related
 - [The teacher played a vital role in the session's success by providing guidance, expert comments and a supportive environment](teacher-guidance-vital-holistic-feedback-session.md) — related

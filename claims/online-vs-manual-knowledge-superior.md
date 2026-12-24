@@ -48,7 +48,7 @@ Random-effects meta-analysis of three RCTs comparing online training with writte
 ## Related Claims
 
 - [The evidence base on online versus alternative training for licensed health professionals is limited by small samples, high risk of bias, and imprecise effect estimates](online-training-evidence-base-limited-quality.md)
-- [Online training shows no difference from taught lectures for knowledge or practical skills in licensed health professionals, at very low evidence quality](online-vs-lecture-no-difference-hcp.md) — related
+- [Online training and taught lectures showed no significant difference in knowledge or practical skills among licensed health professionals, on very low quality evidence](online-vs-lecture-no-difference-hcp.md) — related
 - [Online training shows no difference from interactive workshops for knowledge, practical skills, clinical behaviour, self-efficacy, or satisfaction in licensed health professionals, at low or very low evidence quality](online-vs-workshop-no-difference-hcp.md) — related
 - [Digital education on clinical practice guidelines improves healthcare professionals' knowledge more than no intervention (pooled SMD 0.85)](digital-education-guidelines-knowledge-vs-no-intervention.md) — related
 - [Digital education on clinical practice guidelines is at least as effective as traditional learning for knowledge (pooled SMD 0.23, non-significant)](digital-education-guidelines-knowledge-vs-traditional.md) — related

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-10782-x"
     title: "Pfeil Severin, Iasevoli Mario, Recker Florian. (2026). A brief peer-assessed OSCE for evaluating undergraduate abdominal ultrasound training: a three-cohort psychometric study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10782-x"
     author: Pfeil Severin, Iasevoli Mario, Recker Florian
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -32,12 +32,12 @@ sources:
 # Aggregated criterion- and organ-level difficulty results from a brief peer-assessed OSCE are highly concordant across three cohorts and can inform iterative review of a student-led course
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2` · `q2`–`q3`
+> **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` The difficulty ranking of the 13 criteria agreed closely across three cohorts (Spearman rho 0.84–0.92; Kendall's W = 0.92; p = 0.001) and could be predicted from any two cohorts. [→ Pfeil Severin 2026](#pfeil-severin-2026)
-`q3 i?` A crossed random-effects model attributed only 7% of score variance to examiners, so the difficulty ranking is unlikely to reflect which tutors examined. [→ Pfeil Severin 2026 (2)](#pfeil-severin-2026-2)
+`q2 i?` The difficulty ranking of the 13 criteria agreed closely across three cohorts (Spearman rho 0.84–0.92; Kendall's W = 0.92; p = 0.001) and could be predicted from any two cohorts. [→ Pfeil Severin 2026](#pfeil-severin-2026)
+`q2 i?` A crossed random-effects model attributed only 7% of score variance to examiners, so the difficulty ranking is unlikely to reflect which tutors examined. [→ Pfeil Severin 2026 (2)](#pfeil-severin-2026-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Pfeil Severin, Iasevoli Mario, Recker Florian. (2026). A brief peer-assessed OSCE for evaluating undergraduate abdominal ultrasound training: a three-cohort psychometric study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10782-x
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Cross-cohort stability analysis of item difficulty in three consecutive cohorts of a student-led abdominal ultrasound course (153 students scored on at least one station). The ranking was "highly concordant across cohorts" and recoverable from any two cohorts; no criterion differed detectably in difficulty between cohorts.
 

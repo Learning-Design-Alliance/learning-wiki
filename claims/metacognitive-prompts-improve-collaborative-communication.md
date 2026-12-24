@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Metacognitive prompts during collaboration improve communication of knowledge and its underlying assumptions
-description: Metacognitive prompts during collaboration improve communication of knowledge and its underlying assumptions
+title: "Metacognitive prompts during collaboration were reported to improve how well people communicate their knowledge and its assumptions (Wiltshire et al., 2014)"
+description: "Metacognitive prompts during collaboration were reported to improve how well people communicate their knowledge and its assumptions (Wiltshire et al., 2014)"
 id: metacognitive-prompts-improve-collaborative-communication
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# Metacognitive prompts during collaboration improve communication of knowledge and its underlying assumptions
+# Metacognitive prompts during collaboration were reported to improve how well people communicate their knowledge and its assumptions (Wiltshire et al., 2014)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Metacognitive prompts during collaboration improved participants' ability to communicate their knowledge and its underlying assumptions, helping overcome coordination problems. [→ Gardiner Paul 2020](#gardiner-paul-2020)
+`q2 i?` Wiltshire et al. (2014) are reported to have found that metacognitive prompts during collaboration improved participants' ability to communicate their knowledge and its underlying assumptions, which the author links to overcoming coordination problems. [→ Gardiner Paul 2020](#gardiner-paul-2020)
 
 ## Evidence
 

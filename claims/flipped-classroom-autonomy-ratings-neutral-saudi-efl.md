@@ -45,6 +45,6 @@ Descriptive questionnaire analysis of the 20 experimental students' Likert respo
 
 
 ## Related Claims
-- [Experimental-group students held positive attitudes toward the flipped classroom and agreed it enhanced communication with teacher and classmates](positive-attitudes-flipped-classroom-efl-communication.md) — reports the opposite
+- [In one Saudi secondary EFL class, students taught with a flipped classroom agreed that it increased communication with their teacher and classmates, but were neutral on whether it increased their autonomy](positive-attitudes-flipped-classroom-efl-communication.md) — reports the opposite
 - [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) — related
 - [Nursing students experienced initial confusion followed by progressive exploration and problem-solving in the in-class flipped classroom](progressive-learning-experience-confusion-to-problem-solving.md) — related

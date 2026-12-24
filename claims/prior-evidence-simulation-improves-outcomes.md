@@ -66,7 +66,7 @@ Problems in the article itself, found on checking this page against it: The samp
 ## Related Claims
 - [All residents in high-fidelity scenarios diagnosed shoulder dystocia and called for assistance within one minute, but key tasks and documentation varied](high-fidelity-scenario-performance-gaps.md) — related
 - [A cluster-randomized PRONTO-based quality improvement package in Kenya and Uganda reduced neonatal mortality and stillbirth among intervention facilities](pronto-cluster-randomized-reduced-neonatal-mortality.md) — related
-- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skills decayed within 4–6 months without maintenance](hbb-simulation-reduced-mortality-skill-decay.md) — related
+- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skill decay was found 4–6 months after training](hbb-simulation-reduced-mortality-skill-decay.md) — related
 - [Frequent brief on-site Helping Babies Breathe simulation training was associated with a significant decrease in 24-hour neonatal mortality in a Tanzanian before–after study](hbb-simulation-training-reduced-24h-neonatal-mortality.md) — related
 - [Residents' theoretical knowledge scores for shoulder dystocia management rose from pre-test to post-test after simulation training, in a single-group pre-post study](simulation-improved-theoretical-knowledge-shoulder-dystocia.md) — related
 - [A train-the-trainer, mono-professional simulation-based obstetric training program did not change the combined maternal and perinatal mortality rate in a low-resource referral hospital](mono-professional-obstetric-simulation-no-combined-mortality-change.md) — related

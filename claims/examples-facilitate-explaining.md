@@ -69,7 +69,7 @@ Narrative review attributing this to Gentner et al. (2003): college students lea
 - [Students who self-explain worked examples learn more effectively than those who do not, and the quality of self-explanations relates to explaining deep structure](self-explanation-effect-worked-examples.md) — a broader claim this one bears on
 - [Static self-explanation prompts in the Geometry Cognitive Tutor produced greater gains on Reason and Not Enough Info test items than problem-solving practice alone](self-explanation-prompts-geometry-tutor-robust-learning.md) — related
 - [Backward fading and principle prompts supported transfer in probability learning](fading-and-principle-prompts-improve-probability-transfer.md) — possibly the same claim (merge candidate)
-- [Students using a worked-example revised probability textbook improved more in probabilistic reasoning than students using the standard textbook](worked-example-textbook-improves-probability-learning.md) — related
+- [A probability textbook revised with worked examples raised probabilistic reasoning more than the standard textbook, mainly for students with weaker proportional reasoning](worked-example-textbook-improves-probability-learning.md) — related
 - [Adding a self-explanation feature to a base game improved transfer performance](self-explanation-feature-improved-game-transfer.md) — related
 - [Comparing two cases yields a marked advantage over studying the same two cases separately for schema abstraction and transfer](comparison-beats-separate-case-study.md) — related
 - [Better schema abstraction is associated with greater transfer of the principle to a novel problem](schema-quality-predicts-transfer.md) — related

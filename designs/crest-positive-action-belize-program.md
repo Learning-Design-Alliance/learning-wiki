@@ -10,7 +10,7 @@ generated:
 sources:
   - id: krystal-m-hinerman-2014
     resource: "https://www.sree.org"
-    title: "Krystal M. Hinerman, Darrell M. Hull, Darrell M. Hayes, Marvin G. Evans, Maria L. Reyes. (2014). Childhood Resiliency Effects from Schoolwide Treatment: A Cluster Randomized Trial. SREE Fall 2014 Conference. https://www.sree.org"
+    title: "Krystal M. Hinerman, Darrell M. Hull, DeMarquis Hayes, Marvin G. Powell, Sarah Ferguson, Emma I. Naslund-Hadley. (2014). Childhood Resiliency Effects from Schoolwide Treatment: A Cluster Randomized Trial. SREE Fall 2014 Conference. https://www.sree.org"
     author: Krystal M. Hinerman, Darrell M. Hull, Darrell M. Hayes, Marvin G. Evans, Maria L. Reyes
 ---
 
@@ -50,4 +50,4 @@ CREST was a one-year comprehensive schoolwide social and character development p
 -
 
 ## Key Sources
-- Krystal M. Hinerman, Darrell M. Hull, Darrell M. Hayes, Marvin G. Evans, Maria L. Reyes. (2014). Childhood Resiliency Effects from Schoolwide Treatment: A Cluster Randomized Trial. SREE Fall 2014 Conference. https://www.sree.org
+- Krystal M. Hinerman, Darrell M. Hull, DeMarquis Hayes, Marvin G. Powell, Sarah Ferguson, Emma I. Naslund-Hadley. (2014). Childhood Resiliency Effects from Schoolwide Treatment: A Cluster Randomized Trial. SREE Fall 2014 Conference. https://www.sree.org

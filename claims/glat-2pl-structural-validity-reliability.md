@@ -75,7 +75,7 @@ The article reports the final 2PL model's fit (M2 = 225.325, RMSEA 0.031, SRMSR 
 - [The two-parameter logistic model showed acceptable to excellent fit for all three course assessments](2pl-model-fit-preclinical-exams.md) — a narrower finding that bears on this claim
 - [IRT shows the scale's items provide overlapping, redundant information concentrated on high communication-skill levels](irt-items-overlapping-high-cs-levels.md) — reports the opposite
 - [Fit parameters and local independence assumptions were satisfied in both scoring conditions](rasch-fit-parameters-optimal-both-conditions.md) — related
-- [The SE-12 is a unidimensional, reliable, and partially valid instrument for assessing clinicians' communication self-efficacy](se-12-reliable-partially-valid-instrument.md) — related
+- [The SE-12 is a unidimensional, reliable and partially valid measure of clinicians' communication self-efficacy, but 9 of its 12 items show a ceiling effect](se-12-reliable-partially-valid-instrument.md) — related
 - [A three-subject Rasch scale model (biology, physics, chemistry) retained its properties in a validation sample better than a unidimensional scale, despite high factor correlations](three-subject-rasch-scales-better-validation.md) — related
 - [The two-parameter logistic IRT model fit best only for the hypotheses-concerning-means bank; the one-parameter model sufficed for the other three banks](irt-model-fit-varies-by-item-bank.md) — related
 - [A 30-item Rasch calibration of the PSCI-ALPHA on a pooled sample of 83 response patterns satisfies the Rasch model, with item 7.1 easiest (β=-1.31) and item 4.4 most difficult (β=1.24), and independent-sample invariance supporting construct validity](psci-alpha-rasch-calibration-83-patterns.md) — related

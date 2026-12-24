@@ -46,4 +46,4 @@ The article reports, citing Srikanth et al. (2016), that "problems in groups eme
 
 ## Related Claims
 - [Groups of high-performing students often fail problem-solving tasks when they do not collaborate, showing why collaborative skills need assessment and feedback](high-performing-groups-fail-without-collaboration.md) — related
-- [Perspective taking increases the creativity of dyadic interactions](perspective-taking-increases-dyad-creativity.md) — related
+- [Perspective taking was reported to increase the creativity of interactions between dyads (Hawlina et al., 2017)](perspective-taking-increases-dyad-creativity.md) — related

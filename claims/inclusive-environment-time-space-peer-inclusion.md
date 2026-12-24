@@ -38,7 +38,7 @@ Genovesi Elisa, Gaches Akhina, McKenzie Judith, Hanlon Charlotte, Hoekstra Rosa 
 
 `q2 · i?` · `review · r3`
 
-Thematic synthesis of qualitative extracts. Teachers "sensitised typically developing learners to maintain low levels of noise", created "safety zones" for learners with autism, established clear routines, introduced "disability issues" in the curriculum, and gave children with DD leadership roles to foster peers' acceptance and self-esteem.
+Thematic synthesis of qualitative extracts. Teachers "sensitised typically developing learners to maintain low levels of noise", created "safety zones" for learners with autism, established clear routines, introduced "disability issues" in the curriculum, and gave children with DD responsibilities and leadership roles to empower them and foster peers' acceptance.
 
 > "Teachers adopted a whole-class approach when promoting an inclusive environment, by organizing time and space and fostering peer inclusion."
 
@@ -49,6 +49,6 @@ Thematic synthesis of qualitative extracts. Teachers "sensitised typically devel
 - [Co-regulation strategies were reported to create a safe, positive classroom climate and to help youth manage emotions](co-regulation-supports-climate-and-youth-emotion-regulation.md) — related
 - [Whole-class inclusive strategies were recommended and common, but some differentiation and extra-support practices created unhelpful divisions](whole-class-approach-unhelpful-divisions.md) — related
 - [Inviting students to share everyday experiences contributed to a safe, inclusive classroom climate in which students willingly shared personal experiences in life skills conversations.](safe-inclusive-climate-supports-sharing-everyday-experiences.md) — related
-- [SEL programs cannot produce meaningful long-term growth in authoritarian, punitive, or exclusionary environments; restorative practices are needed](sel-requires-educative-inclusive-environments.md) — related
+- [A Learning Policy Institute report argues that SEL programs cannot support meaningful long-term growth in authoritarian, punitive or exclusionary schools, and recommends restorative practices](sel-requires-educative-inclusive-environments.md) — related
 - [Fully inclusive classrooms scored higher than less inclusive classrooms on observed peer membership and classroom climate](inclusive-classrooms-higher-membership-and-climate.md) — related
 - [VR environments can offer students with autism safe, predictable and sensory-controllable conditions for practising social interaction, according to earlier work cited in a review](vr-safe-social-practice-asd.md) — related

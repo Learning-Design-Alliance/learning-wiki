@@ -40,7 +40,7 @@ The review recommends that when constructing CBE curricula, educators attend to 
 ## Claims
 
 - [Angoff methods produce significantly higher pass rates than conventional fixed standard-setting methods](../claims/angoff-higher-pass-rates-than-fixed.md) [+W]
-- [Contextual factors (learner level, discipline, format) moderate Angoff outcomes](../claims/angoff-contextual-moderators.md) [~W]
+- [Angoff standards tend to be more lenient for undergraduates and OSCEs, and stricter for postgraduates and in dentistry](../claims/angoff-contextual-moderators.md) [~W]
 - [The Modified Angoff method was acceptable for setting different pass marks for senior and junior residents on the same OSCE](../claims/modified-angoff-different-pass-marks.md) [+W]
 
 ## Related Patterns

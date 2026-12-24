@@ -65,7 +65,7 @@ Six-item evaluation questionnaire filled in by 68 of the 74 feedback recipients 
 
 ## Related Claims
 - [No difference found on the focus dimension between comments perceived as stimulating and not stimulating reflection](feedback-focus-dimension-no-difference.md) — related
-- [Quality of individual contributions in PBL tutorial groups rose from pre-test to post-test only for students with a below-average initial score after midterm peer process feedback combined with goal setting, in one pre-post study with no comparison group](peer-process-feedback-improves-low-pretest-contributors.md) — related
+- [Peer-rated quality of contributions in PBL tutorial groups rose only for students with a low initial rating after midterm peer process feedback combined with goal setting, in one pre-post study with no comparison group](peer-process-feedback-improves-low-pretest-contributors.md) — related
 - [Students report structured self-assessment stimulates self-judgement, learning monitoring, motivation, tutorial performance, and awareness of external feedback in PBL](self-assessment-qualitative-five-themes-pbl.md) — related
 - [Students describe structured reflection and journaling as supporting self-awareness, recognition of behavioral patterns, and reoriented future actions](structured-reflection-self-awareness-growth.md) — related
 - [Interviewed students reported that the SRL intervention elicited self-regulated learning behaviors across goal setting, strategic planning, self-observation, and self-reflection](srl-intervention-elicited-srl-behaviors.md) — related

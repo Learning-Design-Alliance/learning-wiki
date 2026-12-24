@@ -11,16 +11,16 @@ evidence_strength: weak
 newest_evidence: 2017
 sources:
   - id: foorman-2017
-    resource: "http://ies.ed.gov/ncee/edlabs"
-    title: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. http://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED572933"
+    title: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. https://eric.ed.gov/?id=ED572933"
     author: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y."
     q: 3
     i: "?"
     kind: causal
     rigour: 3
   - id: foorman-2017-2
-    resource: "http://ies.ed.gov/ncee/edlabs"
-    title: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. http://ies.ed.gov/ncee/edlabs"
+    resource: "https://eric.ed.gov/?id=ED572933"
+    title: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. https://eric.ed.gov/?id=ED572933"
     author: "Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y."
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Foorman 2017
 
-Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. http://ies.ed.gov/ncee/edlabs
+Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. https://eric.ed.gov/?id=ED572933
 
 `q3 · i?` · `causal · r3`
 
@@ -52,7 +52,7 @@ Descriptive pre-post percentile-rank comparison from table 1 of the two-cohort c
 
 ### Foorman 2017 (2)
 
-Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. http://ies.ed.gov/ncee/edlabs
+Foorman, B., Herrera, S., Dombek, J., Schatschneider, C., & Petscher, Y. (2017). The relative effectiveness of two approaches to early literacy intervention in grades K–2 (REL 2017–251). Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance, Regional Educational Laboratory Southeast. https://eric.ed.gov/?id=ED572933
 
 `q3 · i?` · `causal · r3`
 
@@ -67,7 +67,7 @@ Descriptive finding for FRA Sentence Comprehension in grade 1, an average differ
 - [A standalone tier 2 early literacy intervention did not significantly improve reading or language outcomes relative to an embedded intervention in grades K–2, except for grade 2 spelling](standalone-not-better-than-embedded-tier2-literacy-except-spelling.md) — related
 - [In kindergarten, English learner students benefited more from the embedded intervention in phonological awareness while non–English learner students benefited more from the standalone intervention in word reading](kindergarten-english-learner-status-interactions.md) — related
 - [The grade 2 spelling advantage of the standalone intervention was larger among students with low baseline spelling scores (0.27 standard deviation)](standalone-spelling-advantage-low-baseline-grade2.md) — related
-- [The standalone intervention significantly improved grade 2 FRA Sentence Comprehension only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)](grade2-sentence-comprehension-low-vocabulary-cohort1.md) — related
+- [The standalone early literacy intervention raised grade 2 FRA Sentence Comprehension more than the embedded intervention only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)](grade2-sentence-comprehension-low-vocabulary-cohort1.md) — related
 - [Enhanced Proactive Reading shows no discernible effects on English language development](enhanced-proactive-reading-no-discernible-english-language-development.md) — related
 - [Relative effects of the standalone versus embedded intervention were inconsistent across cohorts and baseline scores, favoring first one intervention and then the other](inconsistent-relative-effects-cohort-baseline.md) — related
 - [Students in both interventions gained on average from at or below the 10th percentile to at least the 20th percentile on FRA reading tasks](k2-at-risk-students-percentile-gains-both-conditions.md) — possibly the same claim (merge candidate)

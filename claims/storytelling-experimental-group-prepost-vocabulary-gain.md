@@ -51,12 +51,12 @@ Matched (paired) t test on the experimental group's pretest and posttest vocabul
 
 ## Related Claims
 - [Control-group learners also improved significantly from pretest to posttest, but less than the storytelling group](control-group-significant-prepost-improvement-outperformed.md) — related
-- [A storytelling approach produced significantly higher vocabulary posttest scores than traditional instruction for young Iranian EFL learners](storytelling-approach-vocabulary-posttest-advantage-young-efl.md) — related
+- [Young Iranian EFL learners taught with a storytelling approach scored higher on a vocabulary posttest than a control group](storytelling-approach-vocabulary-posttest-advantage-young-efl.md) — related
 - [Delayed-posttest retention scores did not significantly differ by digital storytelling, though experimental-group means were higher](digital-storytelling-math-delayed-posttest-no-significant-difference.md) — related
 - [Within the task-based group, technical vocabulary scores rose significantly from pre-test to post-test](tblt-group-prepost-vocabulary-gain.md) — related
 - [English vocabulary test performance rose from pre-test to post-test among five-year-old Iranian kindergarten children in a one-group pre-test post-test study of storytelling instruction](storytelling-improves-kindergarten-english-vocabulary.md) — related
-- [TPR instruction significantly improves EFL young learners' L2 vocabulary knowledge from pretest to posttest](tpr-improves-iranian-efl-childrens-vocabulary.md) — related
-- [The cooperative learning group improved significantly from pretest to posttest](cooperative-group-pretest-posttest-gain.md) — a narrower finding that bears on this claim
+- [Iranian EFL children's vocabulary scores rose from pretest to posttest over 12 weeks of TPR instruction, and by more than under the direct method](tpr-improves-iranian-efl-childrens-vocabulary.md) — related
+- [General science scores rose more from pretest to posttest in a cooperative learning group than in a traditionally taught group](cooperative-group-pretest-posttest-gain.md) — a narrower finding that bears on this claim
 - [Educational digital storytelling significantly improved HIV/AIDS knowledge among English language speaking children in rural Nigeria at post-treatment compared with a no-intervention control group](edsi-improves-hiv-knowledge-rural-children.md) — related
 - [Both the experimental and control groups improved significantly from pretest to posttest on the study's second vocabulary measure, and the experimental group scored significantly higher at posttest](multimodal-vocabulary-posttest-advantage-thai-primary.md) — a broader claim this one bears on
 - Elementary students with English language difficulties taught with digital storytelling had higher adjusted post-test total speaking scores than a non-randomised group taught with printed stories — related

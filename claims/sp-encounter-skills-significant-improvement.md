@@ -47,7 +47,6 @@ Two-way repeated measures ANOVA of dichotomized SP encounter scores (interrater 
 ## Related Claims
 - [No significant difference was found between the OLP-only and OLP+VCI groups in scored SP encounter skills](no-group-difference-olp-versus-olp-vci.md) — related
 - [An independent blinded supplementary rating confirms higher performance in the low-dose high-frequency group](ldhf-als-blinded-supplementary-validation.md) — related
-- [SP ratings and blinded third-party rater consensus show moderate-to-strong agreement](sp-tp-rater-agreement-moderate-strong.md) — related
 - [Case-based learning combined with multidisciplinary team teaching yields superior OSCE clinical skills scores, particularly in treatment planning and doctor-patient communication, but not in physical examination.](cbl-mdt-superior-osce-clinical-skills-treatment-planning-communication.md) — related
 - [A hybrid CBL-SST-simulator model produces significantly higher doctor-patient communication scores than lecture-based learning on the SEGUE Framework](hybrid-cbl-sst-higher-segue-communication-than-lbl.md) — related
 - [AI-SP training was associated with higher simulated clinical interview scores in information collection, communication, and diagnostic reasoning, but not empathy](ai-sp-interview-performance-empathy-null.md) — related

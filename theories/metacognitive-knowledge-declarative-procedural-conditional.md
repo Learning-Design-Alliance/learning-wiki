@@ -17,7 +17,7 @@ sources:
 # Metacognitive knowledge framework: knowledge of cognition divided into declarative, procedural, and conditional knowledge
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article adopts Flavell's and Schraw's framework in which metacognition comprises metacognitive knowledge and regulation of cognition, and knowledge of cognition "can be further divided into three kinds of metacognitive awareness: declarative, procedural and conditional knowledge". Declarative knowledge is knowing what (about oneself as a learner and factors influencing performance), procedural knowledge is knowing how, represented as strategies, and conditional knowledge is knowing why and when strategies are appropriate. The study applies the declarative and procedural components to analyze skilled EFL writers' interviews.
@@ -38,8 +38,8 @@ The article adopts Flavell's and Schraw's framework in which metacognition compr
 
 ### Claims
 
-- [Skilled EFL writers possess audience awareness, keeping readers in mind to judge whether their writing is understandable and coherent.](../claims/skilled-writers-audience-awareness.md) [+M]
-- [Skilled EFL writers apply procedural planning strategies of brainstorming, organizing, and outlining before writing, and revising strategies of pause-to-think, reviewing, and local plus global revision.](../claims/skilled-writers-planning-revising-strategies.md) [+M]
+- [Skilled EFL writers say they keep readers in mind, asking whether their writing can be understood and is coherent](../claims/skilled-writers-audience-awareness.md) [+W]
+- [Skilled EFL writers report brainstorming, organizing, and outlining before writing, and pausing, rereading, and revising for logic as well as grammar afterwards](../claims/skilled-writers-planning-revising-strategies.md) [+W]
 
 ## Related Theories
 

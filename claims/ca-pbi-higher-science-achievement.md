@@ -45,8 +45,8 @@ Independent samples t-test comparison of posttest science achievement between th
 
 
 ## Related Claims
-- [Computer assisted project-based instruction produced significantly higher portfolio assessment scores than traditional project-based instruction](ca-pbi-higher-portfolio-scores.md) — related
+- [Seventh graders in computer assisted project-based instruction received higher portfolio scores than those in traditional project-based instruction, but each group was scored on a different form](ca-pbi-higher-portfolio-scores.md) — related
 - [Computer assisted and traditional project-based instruction did not differ significantly on seventh-grade computer course achievement](no-ca-pbi-computer-achievement-difference.md) — related
 - [PBL produced no statistically significant post-test achievement difference compared with traditional instruction on the structure and properties of matter in seventh grade](pbl-no-significant-achievement-effect-structure-properties-matter.md) — related
-- [Inquiry-based learning yields greater achievement gains than traditional teaching in a 7th-grade science and technology course](inquiry-greater-achievement-gains-than-traditional.md) — related
+- [7th graders in inquiry-based science classes gained more on an achievement test than those in a traditionally taught class, though no test of the difference is printed](inquiry-greater-achievement-gains-than-traditional.md) — related
 - [Seventh-grade students taught through the generative learning model obtained higher posttest total science achievement than students receiving regular instruction under this study's conditions](generative-learning-higher-posttest-achievement-total.md) — related

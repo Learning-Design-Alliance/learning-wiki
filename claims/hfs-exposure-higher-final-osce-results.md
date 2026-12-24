@@ -49,4 +49,4 @@ Final OSCE component of the same quasi‐experimental cohort comparison reported
 - [HFS‐exposed courses recorded overall OSCE means of 90.63 in adult health and 95.30 in critical care nursing](hfs-courses-osce-means-adult-critical-care.md) — related
 - [HFS‐exposed nursing students scored higher combined midterm OSCE results than students without HFS exposure](hfs-exposure-higher-midterm-osce-results.md) — related
 - [Courses without HFS exposure recorded overall OSCE means of 81.80 in child health and 83.54 in maternal health nursing](no-hfs-courses-osce-means-child-maternal.md) — related
-- [HFS/curriculum integration significantly improves OSCE performance in vaginal delivery management (81% vs. 50%)](hfs-integration-vaginal-delivery-osce.md) — related
+- [Nursing students who attended an integrated high-fidelity simulation session scored higher on a vaginal delivery care OSCE than a non-randomised control group (81% vs. 50%)](hfs-integration-vaginal-delivery-osce.md) — related

@@ -48,8 +48,8 @@ A two-way ANOVA on RTCRCT pre-post gain scores showed a significant main effect 
 - [Instructing critical thinking through debate significantly improves EFL learners' critical thinking skills compared to lecturing](debate-improves-efl-critical-thinking-skills.md) — related
 - [Students taught with WSDC debate significantly outperformed control students on both critical thinking and speaking posttests](debate-outperforms-control-ct-and-speaking.md) — related
 - [WSDC debate instruction significantly improved tenth-grade EFL students' critical thinking achievement within the experimental group](wsdc-debate-improves-efl-critical-thinking.md) — related
-- [WSDC debate instruction significantly improved tenth-grade EFL students' speaking skill achievement within the experimental group](wsdc-debate-improves-efl-speaking-skill.md) — related
-- [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
+- [Tenth-grade EFL students taught with WSDC debate had higher rated speaking skill at posttest than a comparison group given no treatment](wsdc-debate-improves-efl-speaking-skill.md) — related
+- [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [Critical discourse-based instruction significantly improves EFL learners' reading comprehension compared with conventional instruction](cda-instruction-improves-efl-reading-comprehension.md) — related
 - [Gender is not a significant factor in EFL learners' reading comprehension gains from debate instruction](gender-no-effect-reading-comprehension-debate.md) — a narrower finding that bears on this claim
 - [Reading comprehension and critical thinking skill gains are positively correlated in EFL learners](reading-comprehension-critical-thinking-correlated.md) — related

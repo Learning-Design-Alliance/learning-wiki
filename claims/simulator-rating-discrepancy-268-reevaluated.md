@@ -47,7 +47,7 @@ Secondary analysis of simulator ratings in the prospective trial: because the si
 
 ## Related Claims
 - [Ultrasound novices correctly obtain more than 95% of fetal echocardiography standard planes after 2 weeks of structured simulation-based training and maintain this rate](fesim2-students-over-95-percent-standard-planes-after-2-weeks.md) — related
-- [After 6 weeks of simulation-based training, ultrasound novices complete the fetal echocardiography standard-plane protocol faster than Ob/Gyn physicians and are no longer significantly slower than experts](fesim2-students-faster-than-physicians-not-slower-than-experts-6-weeks.md) — related
-- [After six weeks of simulator training, novices' speed no longer differs significantly from DEGUM experts for 20 of 23 standard planes, though experts remain faster overall](sim-ut-novices-approach-expert-speed-20-of-23-planes.md) — related
+- [After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than untrained Ob/Gyn physicians and were no longer significantly slower than experts](fesim2-students-faster-than-physicians-not-slower-than-experts-6-weeks.md) — related
+- [After six weeks of ultrasound simulator training, novices' speed on the simulator no longer differed significantly from experts' for 20 of 23 standard planes, though experts remained faster overall](sim-ut-novices-approach-expert-speed-20-of-23-planes.md) — related
 - [The trial was discontinued at interim analysis because the prototype simulator's functionality was insufficient, with authors cautioning a risk of negative learning](prototype-simulator-insufficient-functionality-trial-discontinued.md) — related
 - [The authors report that simulated optical images can be compared against real experimental interferometric images to support learning](simulation-experiment-image-comparison-interferometry.md) — related

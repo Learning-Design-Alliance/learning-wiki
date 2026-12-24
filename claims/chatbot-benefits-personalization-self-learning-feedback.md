@@ -46,7 +46,7 @@ Systematic review of 38 English-language articles on chatbots or natural languag
 
 
 ## Related Claims
-- [AI chatbots provide students detailed feedback, step-by-step homework solutions, and self-quizzing support](chatbot-homework-study-assistance.md) — related
+- [Reviewed papers name detailed feedback, step-by-step homework solutions and self-quizzing as main ways AI chatbots can support students](chatbot-homework-study-assistance.md) — related
 - [AI chatbots support skills development in writing, problem-solving, and group discussion facilitation](chatbot-skills-development.md) — related
 - [Reviewed studies indicate AI-enabled personalization benefits both academic performance and student motivation](ai-personalization-benefits-performance-motivation.md) — related
 - [Reported benefits of asynchronous e-learning include cost-effectiveness, self-paced learning, flexibility, and immediate feedback](asynchronous-elearning-benefits-nurses.md) — related

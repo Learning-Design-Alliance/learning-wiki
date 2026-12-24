@@ -71,6 +71,6 @@ Null comparisons of active workstations versus traditional desks on exam scores;
 - [Classroom physical activity breaks show strong evidence of improving emotional engagement in university students](pa-breaks-emotional-engagement-strong-evidence.md) — related
 - [Classroom physical activity breaks show strong evidence of improving sustained attention in university students](pa-breaks-sustained-attention-university-strong-evidence.md) — related
 - [Evidence on negative academic emotions from classroom physical activity breaks is limited and inconsistent](pa-breaks-negative-emotions-inconsistent.md) — related
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [In most reviewed studies (16 of 20), attention and/or on-task behavior was significantly better after classroom-based physical activity in students aged 7–16](cbpa-improves-attention-on-task-schoolchildren.md) — related
 - [Classroom-based physical activity breaks show favorable associations with cognitive functioning, academic behaviors, and/or academic achievement in eight of nine studies, with 40% of associations positive and none negative](classroom-activity-breaks-favorable-associations.md) — related

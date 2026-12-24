@@ -16,7 +16,7 @@ sources:
     title: "Christian Hartmann, Tamara van Gog, Nikol Rummel. (2021). Preparatory effects of problem solving versus studying examples prior to instruction. Instructional Science. https://doi.org/10.1007/s11251-020-09528-z"
     author: Christian Hartmann, Tamara van Gog, Nikol Rummel
     q: 3
-    i: "?"
+    i: 1
     kind: causal
     rigour: 2
   - id: christian-hartmann-2021-2
@@ -32,11 +32,11 @@ sources:
 # Prior knowledge moderated the VF-process advantage over PF: the benefit of observing the process grew with prior knowledge, while in the PF condition prior knowledge showed only a small, non-significant correlation with post-test performance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i3`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Condition interacted with prior knowledge on conceptual knowledge (F(2, 166) = 3.13, p = 0.047); the moderation coefficient was b 3 = 0.34, p = 0.011. [→ Christian Hartmann 2021](#christian-hartmann-2021)
+`q3 i1` Condition interacted with prior knowledge on conceptual knowledge (F(2, 166) = 3.13, p = 0.047, ηp2 = 0.04); the moderation coefficient was b 3 = 0.34, p = 0.011. [→ Christian Hartmann 2021](#christian-hartmann-2021)
 `q3 i3` Within conditions, prior knowledge correlated strongly with conceptual post-test performance in VF-process (r = 0.53) but not in PF (r = 0.13, non-significant). [→ Christian Hartmann 2021 (2)](#christian-hartmann-2021-2)
 
 ## Evidence
@@ -45,9 +45,9 @@ sources:
 
 Christian Hartmann, Tamara van Gog, Nikol Rummel. (2021). Preparatory effects of problem solving versus studying examples prior to instruction. Instructional Science. https://doi.org/10.1007/s11251-020-09528-z
 
-`q3 · i?` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
-Regression moderation analysis (PROCESS Model 1) following up the significant condition × prior knowledge interaction, F(2, 166) = 3.13, p = 0.047, found "prior knowledge significantly moderated the effect on conceptual knowledge in the PF and the VF-process conditions, b 3 = 0.34, p = 0.011". No standardised effect size was printed for the moderation.
+Regression moderation analysis (PROCESS Model 1) following up the significant condition × prior knowledge interaction, F(2, 166) = 3.13, p = 0.047, found "prior knowledge significantly moderated the effect on conceptual knowledge in the PF and the VF-process conditions, b 3 = 0.34, p = 0.011". The interaction effect size was ηp2 = 0.04, and the VF-process advantage was significant only from a prior knowledge score of 4.52 out of 10.
 
 > "prior knowledge significantly moderated the effect on conceptual knowledge in the PF and the VF-process conditions, b 3 = 0.34, p = 0.011"
 
@@ -76,11 +76,11 @@ Follow-up simple-correlation analyses within conditions: in VF-process prior kno
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
 - [In one physics experiment, the hierarchical-organization advantage was significant for medium-ability but not low-ability subjects; no ability-by-treatment interaction was reported](ability-moderates-hierarchical-organization-benefit.md) — related
 - [Neither the quantity nor the quality of PF students' own solution attempts correlated with their conceptual knowledge acquisition](solution-attempts-not-correlated-with-conceptual-knowledge.md) — related
-- [Vicarious failure with high solution diversity is as effective as engaging in Productive Failure oneself for conceptual knowledge acquisition](vf-high-as-effective-as-pf.md) — related
+- [Conceptual knowledge did not differ significantly between students who observed diverse failed solution attempts and students who made failed attempts themselves before instruction](vf-high-as-effective-as-pf.md) — related
 - [Prior knowledge score did not significantly moderate the sequence effect within either experiment, though each experiment covered a restricted prior-knowledge range](prior-knowledge-not-significant-moderator-within-experiments.md) — reports the opposite
 - [Contrasting cases without explicit guidance on their use showed no significant effect on conceptual understanding or solution-attempt quality](unguided-contrasting-cases-no-learning-effect.md) — related
 - [Improvement in conceptually-laden in-game challenges over gameplay is strongly moderated by prior physics knowledge](challenge-improvement-moderated-by-prior-knowledge.md) — related
-- [Students observing high-diversity vicarious failure (VF-high) significantly outperform students in VF-low and DI conditions on conceptual knowledge](vf-high-outperforms-vf-low-and-di-conceptual.md) — related
+- [Students who observed diverse failed solution attempts before instruction scored higher on conceptual knowledge than students who observed low-diversity attempts or received instruction first](vf-high-outperforms-vf-low-and-di-conceptual.md) — related
 - [Collaborative and individual problem solving in traditional PF do not differ in conceptual knowledge after instruction](pf-collaborative-individual-no-conceptual-knowledge-difference.md) — related
 - [In young elementary students with a comparing-and-contrasting activity in instruction, problem solving prior to instruction (PF) showed no advantage over direct instruction (DI) for conceptual knowledge](pf-no-advantage-young-students-conceptual-knowledge.md) — related
 - [Comparison improved retention of conceptual knowledge only for students who began with at least modest procedural knowledge of estimation](comparison-conceptual-retention-prior-knowledge-moderator.md) — related

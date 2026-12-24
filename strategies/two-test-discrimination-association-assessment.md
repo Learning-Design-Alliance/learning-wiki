@@ -43,7 +43,7 @@ A proposed two-test sequence: a discrimination-only task (spot the odd problem o
 
 - [Interleaving Improves Discrimination](../claims/interleaving-improves-discrimination.md) [+S]
 - [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](../claims/interleaving-improves-inductive-learning.md) [+M]
-- [Interleaved practice yields better category learning than blocked practice, and students who choose interleaved practice outperform those who choose blocked practice on novel materials](../claims/interleaving-effect-category-learning-paintings.md) [+M]
+- [Interleaved practice yields better category learning than blocked practice, and students who chose to interleave new material also scored higher than those who chose to block it](../claims/interleaving-effect-category-learning-paintings.md) [+M]
 - [Interleaved mathematics practice nearly doubled delayed test scores compared with blocked practice in a grade 7 classroom experiment using superficially dissimilar problems](../claims/interleaved-practice-doubled-delayed-test-scores-grade7.md) [+M]
 
 ## Related Strategies

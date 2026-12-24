@@ -51,7 +51,7 @@ Problems in the article itself, found on checking this page against it: abstract
 - [Student tutors refer to end-of-course examinations more frequently than staff tutors to direct student learning](student-tutors-more-assessment-oriented.md) — related
 - [Prior field experiments found no achievement differences between staff- and student-tutored groups](no-achievement-difference-staff-versus-student-tutoring.md) — reports the opposite
 - [No differences between student and staff tutors in focus on cooperation among group members](no-difference-tutor-cooperation-orientation.md) — related
-- [Focus group data indicate student tutors show more cognitive congruency than staff tutors, explaining content more clearly and in student-friendly terms](student-tutors-cognitive-congruency-focus-group.md) — related
+- [In a focus group, students said student tutors show more cognitive congruency than staff tutors and explain content more clearly, but questionnaire ratings did not support this](student-tutors-cognitive-congruency-focus-group.md) — related
 - [Students taught by rigorously selected and well trained student tutors show no significant achievement differences from students taught by staff tutors in first-year PBL courses](student-tutors-no-achievement-difference-pbl.md) — reports the opposite
 - [In one study, scores on a self-directed learning readiness questionnaire rose over a PBL course in groups of three and six and fell in groups of nine](tutorial-group-size-moderates-sdl.md) — related
 - [No achievement difference between staff- and peer-tutored groups in the first curriculum year](no-achievement-difference-year-one-peer-staff.md) — reports the opposite

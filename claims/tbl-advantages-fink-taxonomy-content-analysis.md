@@ -46,6 +46,6 @@ Qualitative content analysis of open-ended questionnaires from all 89 students, 
 
 
 ## Related Claims
-- [Self-assessed clinical reasoning competency rises significantly on all six measured items after team-based learning](self-assessed-clinical-reasoning-competency-improves-tbl.md) — related
+- [Self-assessed clinical reasoning competency was significantly higher on all six measured items after team-based learning, in one uncontrolled pre-post study](self-assessed-clinical-reasoning-competency-improves-tbl.md) — related
 - [TBL students attribute self-efficacy to peer discussion while lecture students attribute it to practice cases and systematic approach](tbl-peer-discussion-vs-lecture-practice-cases-self-efficacy.md) — related
 - [Students most frequently reported active participation, student-teacher interaction, flexibility, repetitive watching, and peer interaction as advantages of the flipped classroom](flipped-classroom-perceived-advantages.md) — related

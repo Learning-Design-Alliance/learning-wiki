@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual simulation is more effective for patient management content than for clinical procedural skills content
-description: Virtual simulation is more effective for patient management content than for clinical procedural skills content
+title: "Virtual simulation raised knowledge scores for both patient management and clinical procedural skills content, and the larger effect for patient management was not significantly different"
+description: "Virtual simulation raised knowledge scores for both patient management and clinical procedural skills content, and the larger effect for patient management was not significantly different"
 id: virtual-simulation-patient-management-content-more-effective
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Virtual simulation is more effective for patient management content than for clinical procedural skills content
+# Virtual simulation raised knowledge scores for both patient management and clinical procedural skills content, and the larger effect for patient management was not significantly different
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Subgroup analysis found greater effects on knowledge scores for patient care management content (d = 0.91) than for clinical procedural skills content (d = 0.48). [→ Sim Jia Jia Marcia 2022](#sim-jia-jia-marcia-2022)
+`q3 i3` Subgroup analysis found effects on knowledge scores of d = 0.91 for patient care management content and d = 0.48 for clinical procedural skills content; the difference between them was not significant (p = .25). [→ Sim Jia Jia Marcia 2022](#sim-jia-jia-marcia-2022)
 
 ## Evidence
 
@@ -45,6 +45,6 @@ Subgroup analysis across eight studies of patient care management content (n = 6
 
 
 ## Related Claims
-- [Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
+- [Trials of nonimmersive 2D virtual simulation showed larger skills effects than trials of immersive 3D environments, but the nonimmersive trials were also the ones with longer sessions](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
 - [AI-powered simulations show short-term gains in communication confidence and structured knowledge in RCTs, with limited or inferior effects for tactile psychomotor skills](ai-simulation-short-term-gains-nursing.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on

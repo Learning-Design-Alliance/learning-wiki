@@ -46,7 +46,7 @@ Results section of the cluster randomised controlled trial of laymen from Swedis
 
 ## Related Claims
 - [Total practical skills scores decreased in both groups between the post-test and the six-month retention test](bls-practical-skills-decay-six-months.md) — related
-- [Laymen who received web-based education on cardiovascular disease before BLS training achieved a significantly higher total score for practical skills six months after training than those receiving BLS training alone](web-cvd-education-higher-bls-retention-score.md) — possibly the same claim (merge candidate)
+- [Laymen who received web-based education on cardiovascular disease before BLS training scored slightly but significantly higher on practical skills six months later than those receiving BLS training alone](web-cvd-education-higher-bls-retention-score.md) — possibly the same claim (merge candidate)
 - [Six months after training, the BLS+WEB group asked for an AED, attached electrode pads correctly, and delivered the first shock faster more often than the BLS group](web-education-better-aed-related-skills.md) — related
 - [BLS+WEB participants more often knew to call 112 in the event of out-of-hospital cardiac arrest, both directly and six months after training, although awareness was low in both groups](web-education-higher-call-112-knowledge-ohca.md) — related
 - [Community health professionals and laymen learned BLS effectively from student-led courses](community-learns-bls-from-student-teachers.md) — related

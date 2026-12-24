@@ -44,5 +44,5 @@ Moderator analysis across five duration categories was significant (Qbetween = 1
 
 ## Related Claims
 - [Interventions lasting one to two months show the largest effect, and effects do not increase consistently with longer duration](ai-effect-duration-one-to-two-months-peak.md) — reports the opposite
-- [Effect sizes are larger when the same instructor teaches both gamified and control groups, and when interventions run one to three months](gamification-moderators-instructor-and-duration.md) — related
+- [Gamification's effect on intrinsic motivation was larger in studies where the same instructor taught gamified and control groups, and in studies lasting one to three months](gamification-moderators-instructor-and-duration.md) — related
 - [Brief gamified interventions produce larger behavioral-change effects than weeks-long or multi-year interventions](brief-gamification-interventions-more-effective-than-years.md) — related

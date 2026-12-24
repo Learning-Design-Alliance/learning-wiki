@@ -45,6 +45,6 @@ Descriptive survey result reported alongside Fig. 1 (barriers to making correct 
 
 
 ## Related Claims
-- [Fear of making mistakes is the most significant cause of foreign language speaking anxiety among Iranian EFL learners (81%)](fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) — related
+- [Iranian EFL learners report fear of making mistakes more often than any other source of speaking anxiety (81%)](fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) — related
 - [Over half of MSK physiotherapists express anxiety about missing a DCM diagnosis](dcm-missed-diagnosis-anxiety-majority.md) — related
 - [Provider awareness of maternal sepsis is low: most respondents had heard of maternal sepsis but few could correctly define it or identify its initial management](low-provider-sepsis-knowledge-baseline.md) — related

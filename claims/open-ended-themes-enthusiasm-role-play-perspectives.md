@@ -64,7 +64,7 @@ Second theme from the same thematic analysis of open-ended answers; "Role-playin
 
 
 ## Related Claims
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Qualitative feedback indicated NSTIS students acquired HIS operational skills and experienced clinical immersion rather than role immersion](nstis-qualitative-his-skills-and-clinical-immersion.md) — related
 - [Qualitative syntheses identify embodied perspective-taking, emotional engagement, disruption of clinical detachment, narrative power, and transfer difficulty as key themes](qualitative-themes-immersive-empathy-training.md) — related
 - [Students described collaborative homework as shared conceptual work, perspective-taking, and manageable coordination costs](collaborative-homework-qualitative-themes.md) — related

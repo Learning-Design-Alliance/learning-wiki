@@ -311,7 +311,7 @@ actions:
         in:
         - online-self-paced
     - claim: just-in-time-video-viewing-assessment-day
-      marker: ~M
+      marker: ~W
       anchor: Fitting the design to a situation
       contrast: causal
       scope:

@@ -46,7 +46,7 @@ The review reports this figure from its synthesis of included sources, attributi
 
 
 ## Related Claims
-- [Frailty education is most effective when it combines practical strategies with online and face-to-face demonstrations or mentoring](blended-practical-frailty-education-effective.md) — related
+- [Frailty education can improve health professionals' knowledge and recognition of frailty, especially when it includes practical strategies and mixes online with face-to-face demonstrations or mentoring](blended-practical-frailty-education-effective.md) — related
 - [Physicians and pharmacists have knowledge gaps in recognizing mental frailty in older adults](knowledge-gaps-mental-frailty-primary-care.md) — related
 - [Pharmacists have limited frailty knowledge, recognizing mainly physical aspects](pharmacists-limited-frailty-knowledge-physical-aspects.md) — related
 - [Terminology and definitions of mental frailty are inconsistent and validated primary-care identification tools are lacking](inconsistent-terminology-mental-frailty-no-validated-tools.md) — related

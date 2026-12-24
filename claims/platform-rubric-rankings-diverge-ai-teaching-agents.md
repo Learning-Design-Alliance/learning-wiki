@@ -68,6 +68,6 @@ Cross-sectional observational analysis of 167 dialogues from 22 students interac
 - [Independent LLM evaluators agreed on agent rankings but differed markedly in leniency, with ceiling effects compressing between-agent discrimination](llm-evaluator-leniency-ceiling-effects.md) — related
 - [LLM-based rubric scores agreed with expert ratings at the total-score level and on cognitive-process dimensions, but agreement was low for more subjective dimensions](ai-expert-agreement-cognitive-versus-subjective-dimensions.md) — related
 - [AI teaching agents differed most on knowledge-related dimensions and least on role-play quality, with adaptive difficulty calibration a shared weakness](agents-differ-knowledge-not-role-performance.md) — related
-- [Strengthening empathy in the family-member agent did not translate into broader knowledge delivery](a8-empathy-revision-lowest-knowledge-coverage.md) — related
+- [A family-member AI teaching agent prompted to be more empathic scored high on role-play quality but lowest of eight agents on knowledge coverage](a8-empathy-revision-lowest-knowledge-coverage.md) — related
 - [Platform scores varied significantly across the 8 AI teaching agents](platform-scores-varied-across-agents.md) — possibly the same claim (merge candidate)
 - [Rubric-based agent quality showed no systematic association with end-of-course chapter examination performance](rubric-quality-examination-no-association.md) — related

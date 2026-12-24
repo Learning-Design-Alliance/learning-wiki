@@ -45,4 +45,4 @@ Theoretical argument in the Discussion, not a tested result. The authors report 
 
 
 ## Related Claims
-- [The impact of AI on learning, motivation, and meaning differs by life stage: AI functions as a supplement for those with established skills but risks bypassing foundational experiences for younger learners](ai-benefits-differ-by-developmental-stage.md) — related
+- [The impact of AI on learning, motivation, and meaning may differ by life stage: the authors argue that AI can supplement those with established skills but risks letting younger learners bypass foundational experiences](ai-benefits-differ-by-developmental-stage.md) — related

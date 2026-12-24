@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students overwhelmingly prefer AI feedback generated from structured prompts, ranking feedback from the prompt combining prompt engineering with effective-feedback principles first and self-crafted-prompt feedback last
-description: Students overwhelmingly prefer AI feedback generated from structured prompts, ranking feedback from the prompt combining prompt engineering with effective-feedback principles first and self-crafted-prompt feedback last
+title: "Physics students ranked AI feedback from a prompt combining prompt engineering with effective-feedback principles as most useful, and feedback from their own prompts as least useful"
+description: "Physics students ranked AI feedback from a prompt combining prompt engineering with effective-feedback principles as most useful, and feedback from their own prompts as least useful"
 id: students-prefer-structured-prompt-feedback
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1103/v3pj-8491"
     title: "Amogh Sirnoorkar and N. Sanjay Rebello. (2026). Feedback That Clicks: Introductory Physics Students’ Valued Features in AI Feedback Generated From Self-Crafted and Engineered Prompts. Originally published 2025. [doi:10.1103/v3pj-8491](https://doi.org/10.1103/v3pj-8491)"
     author: Amogh Sirnoorkar and N. Sanjay Rebello
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1103/v3pj-8491"
     title: "Amogh Sirnoorkar and N. Sanjay Rebello. (2026). Feedback That Clicks: Introductory Physics Students’ Valued Features in AI Feedback Generated From Self-Crafted and Engineered Prompts. Originally published 2025. [doi:10.1103/v3pj-8491](https://doi.org/10.1103/v3pj-8491)"
     author: Amogh Sirnoorkar and N. Sanjay Rebello
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# Students overwhelmingly prefer AI feedback generated from structured prompts, ranking feedback from the prompt combining prompt engineering with effective-feedback principles first and self-crafted-prompt feedback last
+# Physics students ranked AI feedback from a prompt combining prompt engineering with effective-feedback principles as most useful, and feedback from their own prompts as least useful
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q2`
+> **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across 1235 responses, 61.4% ranked Feedback C (structured prompt with effective-feedback principles) most useful, 29.7% Feedback B, and 8.9% Feedback A (self-crafted prompt). [→ Amogh Sirnoorkar and N. Sanjay Rebello 2026](#amogh-sirnoorkar-and-n-sanjay-rebello-2026)
-`q2 i?` Second choices depended on first choice: 95.5% of students who preferred Feedback C selected B second, while 90% of those who preferred B selected A second. [→ Amogh Sirnoorkar and N. Sanjay Rebello 2026 (2)](#amogh-sirnoorkar-and-n-sanjay-rebello-2026-2)
+`q1 i?` Across 1235 responses, 61.4% ranked Feedback C (structured prompt with effective-feedback principles) most useful, 29.7% Feedback B, and 8.9% Feedback A (self-crafted prompt). [→ Amogh Sirnoorkar and N. Sanjay Rebello 2026](#amogh-sirnoorkar-and-n-sanjay-rebello-2026)
+`q1 i?` Second choices depended on first choice: 95.5% of students who preferred Feedback C selected B second, while 90% of those who preferred B selected A second. [→ Amogh Sirnoorkar and N. Sanjay Rebello 2026 (2)](#amogh-sirnoorkar-and-n-sanjay-rebello-2026-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Amogh Sirnoorkar and N. Sanjay Rebello. (2026). Feedback That Clicks: Introductory Physics Students’ Valued Features in AI Feedback Generated From Self-Crafted and Engineered Prompts. Originally published 2025. [doi:10.1103/v3pj-8491](https://doi.org/10.1103/v3pj-8491)
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
-Spreadsheet-based trend analysis of students’ rankings of the three feedback types; the article reports "a substantial section (91.1%) of students preferred feedback generated using structured prompts (combined first choices across B and C)".
+Spreadsheet-based trend analysis of students’ rankings of the three feedback types by perceived usefulness; learning was not measured; the article reports "a substantial section (91.1%) of students preferred feedback generated using structured prompts (combined first choices across B and C)".
 
 > "Across 1235 responses, around 61.4% of students ranked Feedback C as the most useful, followed by B (29.7%) and A (8.9%)."
 
@@ -54,7 +54,7 @@ Spreadsheet-based trend analysis of students’ rankings of the three feedback t
 
 Amogh Sirnoorkar and N. Sanjay Rebello. (2026). Feedback That Clicks: Introductory Physics Students’ Valued Features in AI Feedback Generated From Self-Crafted and Engineered Prompts. Originally published 2025. [doi:10.1103/v3pj-8491](https://doi.org/10.1103/v3pj-8491)
 
-`q2 · i?` · `associational · r2`
+`q1 · i?` · `associational · r2`
 
 Second-choice analysis given first choice (Fig. 5); among students ranking A first, two-thirds chose C next, and among those ranking B first, 90% chose A as second preference.
 

@@ -46,4 +46,4 @@ Multilevel regression analysis (day, student, class levels) of data from 564 Dut
 
 ## Related Claims
 - [Task performance does not affect primary school students' monitoring accuracy awareness](task-performance-no-effect-monitoring-awareness.md) — related
-- [Students feel quite confident about their monitoring and regulation judgments even before self-scoring](students-confident-judgments-before-self-scoring.md) — related
+- [Primary school students feel quite confident that their monitoring and regulation judgments are accurate even before self-scoring](students-confident-judgments-before-self-scoring.md) — related

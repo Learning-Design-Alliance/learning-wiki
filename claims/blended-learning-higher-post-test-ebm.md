@@ -47,9 +47,9 @@ Comparative study; ANCOVA on post-test scores with pre-test as covariate "showed
 ## Related Claims
 - [Blended learning produced higher knowledge gain than traditional lecture in an evidence-based medicine course for medical postgraduates](blended-learning-higher-knowledge-gain-ebm-course.md) — possibly the same claim (merge candidate)
 - [Intervention group achieved significantly higher post-intervention total EBM scores than control group (13.11 vs 10.12)](intervention-group-higher-post-test-total-ebm.md) — related
-- [Blended MOOC-virtual simulation teaching produces higher Structured Clinical Skills Assessment scores than traditional teaching](mooc-virtual-simulation-higher-clinical-skills-assessment-scores.md) — related
+- [Students taught with a blended MOOC-virtual simulation model scored higher on a Structured Clinical Skills Assessment than students taught traditionally, in a non-randomised comparison](mooc-virtual-simulation-higher-clinical-skills-assessment-scores.md) — related
 - [In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class](boppps-higher-overall-course-scores.md) — related
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related
 - [Blended learning produced higher learning satisfaction than traditional lecture in the evidence-based medicine course](blended-learning-higher-satisfaction-ebm.md) — related
-- [Blended learning students scored higher on the statistics knowledge test than on-site students (d = 0.28)](blended-higher-knowledge-test-score.md) — related
+- [Medical students who chose a blended statistics course scored higher on the knowledge test than on-site students (d = 0.28), but not after adjusting for prior grades](blended-higher-knowledge-test-score.md) — related
 - [A clinically integrated e-learning EBM course produces knowledge gains not statistically different from an equivalent lecture-based course among postgraduate trainees](elearning-ebm-knowledge-gain-not-significant-vs-lectures.md) — related

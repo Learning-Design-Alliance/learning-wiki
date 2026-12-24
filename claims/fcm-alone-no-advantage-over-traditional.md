@@ -48,7 +48,7 @@ Null comparison from the four-group quasi-experiment, discussed by the authors a
 - [Students taught with combined FCM and MFCS scored significantly higher on practical assessments, theoretical exams, and overall course scores than FCM-only and traditional-taught students](combined-fcm-mfcs-higher-course-scores.md) — related
 - [The flipped classroom model in live online classes produces no significant immediate learning achievement advantage over traditional teaching](fcm-loc-no-immediate-achievement-difference.md) — related
 - [The flipped classroom model does not significantly enhance student course interaction in live online classes](fcm-loc-no-interaction-difference.md) — related
-- [Objective (O) section SOAP skill scores were significantly higher in the Combined and MFCS groups than in the FCM and traditional groups](mfcs-groups-higher-o-soap-scores.md) — related
+- [Students taught with a multi-camera system, with or without a flipped classroom, rated their mastery of objective-examination (O) skills higher than students in flipped-only or traditional classes](mfcs-groups-higher-o-soap-scores.md) — related
 - [The Combined Group reported significantly higher overall course satisfaction than the FCM-only and traditional groups](combined-fcm-mfcs-higher-satisfaction.md) — related
 - [Flipped classroom advantages appear across outcome measures, with the largest for exam scores and smaller for course grades](flipped-pharmacy-outcome-measure-subgroups.md) — reports the opposite
 - [Students taught with a flipped classroom model in live online classes show significantly higher delayed post-test retention than traditionally taught peers](fcm-loc-higher-delayed-retention.md) — related

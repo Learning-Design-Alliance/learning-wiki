@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-10011-5"
     title: "Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee. (2026). Effectiveness of game-based learning of anesthetic drugs in anesthesiology residents: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10011-5"
     author: Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-10011-5"
     title: "Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee. (2026). Effectiveness of game-based learning of anesthetic drugs in anesthesiology residents: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10011-5"
     author: Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -31,7 +31,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-10011-5"
     title: "Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee. (2026). Effectiveness of game-based learning of anesthetic drugs in anesthesiology residents: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10011-5"
     author: Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -39,7 +39,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-10011-5"
     title: "Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee. (2026). Effectiveness of game-based learning of anesthetic drugs in anesthesiology residents: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10011-5"
     author: Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -47,7 +47,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-10011-5"
     title: "Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee. (2026). Effectiveness of game-based learning of anesthetic drugs in anesthesiology residents: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10011-5"
     author: Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -55,7 +55,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-10011-5"
     title: "Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee. (2026). Effectiveness of game-based learning of anesthetic drugs in anesthesiology residents: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10011-5"
     author: Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -63,7 +63,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-10011-5"
     title: "Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee. (2026). Effectiveness of game-based learning of anesthetic drugs in anesthesiology residents: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10011-5"
     author: Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -72,12 +72,12 @@ sources:
 # Anesthesiology residents' anesthetic-drug knowledge scores rose significantly from pretest to posttest around a card-game session, in a single-group study with no control group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (7 entries) · causal `r1` · `q3`
+> **Evidence** · 1 study (7 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 7 of 7 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Residents' total knowledge scores increased significantly from pretest to posttest after playing the card game. [→ Anchalee Santi 2026](#anchalee-santi-2026)
-`q3 i?` Knowledge scores improved significantly across all three drug categories: induction drugs, volatile anesthetics, and neuromuscular agents. [→ Anchalee Santi 2026 (2)](#anchalee-santi-2026-2)
+`q1 i?` Residents' total knowledge scores were significantly higher immediately after playing the card game (18.91 of 20) than before it (14.26). [→ Anchalee Santi 2026](#anchalee-santi-2026)
+`q1 i?` Knowledge scores rose significantly from pretest to posttest across all three drug categories: induction drugs, volatile anesthetics, and neuromuscular agents. [→ Anchalee Santi 2026 (2)](#anchalee-santi-2026-2)
 
 ## Evidence
 
@@ -85,9 +85,9 @@ sources:
 
 Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee. (2026). Effectiveness of game-based learning of anesthetic drugs in anesthesiology residents: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10011-5
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-In this cross-sectional observational pilot study, 19 anesthesiology residents completed identical pre- and posttests (total score: 20 points) before and after game-based learning. The total score
+In this cross-sectional observational pilot study, 19 anesthesiology residents completed identical pre- and posttests (total score: 20 points) before and immediately after one session of the card game. The mean total score rose by 4.65 points.
 
 > "The total score significantly increased from 14.26 (pretest) to 18.91 (posttest) (p < 0.001)."
 
@@ -95,9 +95,9 @@ In this cross-sectional observational pilot study, 19 anesthesiology residents c
 
 Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee. (2026). Effectiveness of game-based learning of anesthetic drugs in anesthesiology residents: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10011-5
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-The same study reported category-level pre- and posttest comparisons showing
+Scores rose in all three drug categories: induction drugs (out of 8), volatile anesthetics (out of 4) and neuromuscular agents (out of 8).
 
 > "A comparison of the pre- and posttest scores revealed improvements across all categories: 5.00 vs. 7.47 (p < 0.001) for induction drugs, 2.59 vs. 3.92 (p < 0.001) for volatile anesthetics, and 6.67 vs. 7.51 (p < 0.001) for neuromuscular agents."
 
@@ -105,9 +105,9 @@ The same study reported category-level pre- and posttest comparisons showing
 
 Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee. (2026). Effectiveness of game-based learning of anesthetic drugs in anesthesiology residents: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10011-5
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Participant satisfaction was assessed using a five-point Likert scale across six domains. The overall satisfaction level was
+Participant satisfaction was assessed using a five-point Likert scale across six domains, and overall satisfaction was high.
 
 > "The overall satisfaction level was 4.84 (standard deviation = 0.37)."
 
@@ -115,9 +115,9 @@ Participant satisfaction was assessed using a five-point Likert scale across six
 
 Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee. (2026). Effectiveness of game-based learning of anesthetic drugs in anesthesiology residents: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10011-5
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-A subgroup analysis by year of residency found that
+A subgroup analysis by year of residency found gains for first-year (n = 8) and third-year (n = 7) residents but no significant change for the four second-year residents.
 
 > "Subgroup analysis by year of residency revealed that second-year residents showed no significant difference between pre- and posttest scores, whereas first- and third-year residents demonstrated significant improvements."
 
@@ -125,9 +125,9 @@ A subgroup analysis by year of residency found that
 
 Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee. (2026). Effectiveness of game-based learning of anesthetic drugs in anesthesiology residents: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10011-5
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-The authors acknowledge that
+The authors acknowledge that the study had no control group.
 
 > "Additionally, our study lacked a control group for comparison with traditional lecture-based education, which limited our ability to directly compare learning outcomes."
 
@@ -135,9 +135,9 @@ The authors acknowledge that
 
 Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee. (2026). Effectiveness of game-based learning of anesthetic drugs in anesthesiology residents: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10011-5
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-The authors recommend that
+The authors recommend comparing the game with standard teaching and testing long-term retention, which this study did not do.
 
 > "To achieve a more comprehensive evaluation of the educational impact, future research should incorporate other assessment methods, compare serious games with standard educational formats, assess long-term knowledge retention, and further evaluate the validity of assessment tools."
 
@@ -145,9 +145,9 @@ The authors recommend that
 
 Anchalee Santi, Deekiatphaiboon Chanya, Prathep Sumidtra, Jitpakdee Wilasinee. (2026). Effectiveness of game-based learning of anesthetic drugs in anesthesiology residents: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-026-10011-5
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-The card game intervention consisted of
+Players drew and discarded cards to collect the full set of five cards for one drug, and winners shared their set with the others.
 
 > "The deck comprised 55 cards representing 11 anesthetic drugs, each of which detailed the drug's name, dosage, onset and duration, contraindications, side effects, and metabolism or pharmacology."
 
@@ -157,7 +157,7 @@ This was a single-group, cross-sectional observational pilot (19 residents) with
 
 ## Related Claims
 - [Playing Losing the Lake significantly increased seventh graders' objective-test content knowledge relative to a control group viewing an earth science website](losing-the-lake-objective-test-gains.md) — a broader claim this one bears on
-- [Computer game-based instruction produced significantly better nutrition knowledge than multimedia PowerPoint instruction in third graders](game-based-nutrition-knowledge-better-than-powerpoint.md) — a broader claim this one bears on
+- [Third graders taught nutrition with computer games scored higher on a knowledge test than a class taught with PowerPoint](game-based-nutrition-knowledge-better-than-powerpoint.md) — a broader claim this one bears on
 - [Inhibition performance improved significantly from pretest to posttest within the situational training game condition](situational-games-within-group-inhibition-gain.md) — related
 - [Card game responses are equitable across most awarding-gap factors, with mixed POLAR4 findings](card-games-equitable-across-awarding-gap-factors.md) — related
 - [Medical students who played weekly open-access pharmacology games showed significant pretest-to-posttest score improvement, while control students did not](pharmacology-games-significant-posttest-gain.md) — related

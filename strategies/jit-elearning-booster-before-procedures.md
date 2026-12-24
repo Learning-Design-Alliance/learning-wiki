@@ -10,8 +10,8 @@ generated:
 sources:
   - id: spénard-sarah-2022
     resource: "https://doi.org/10.1038/s41372-022-01411-8"
-    title: "Spénard Sarah, Postlow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8"
-    author: Spénard Sarah, Postlow Fabiana, Curran Vernon
+    title: "Spénard Sarah, Postolow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8"
+    author: Spénard Sarah, Postolow Fabiana, Curran Vernon
 ---
 
 # Use just-in-time e-learning booster review immediately before neonatal procedures to support knowledge and especially performance
@@ -49,4 +49,4 @@ The review recommends positioning e-learning booster review immediately before t
 -
 
 ## Key Sources
-- Spénard Sarah, Postlow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8
+- Spénard Sarah, Postolow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8

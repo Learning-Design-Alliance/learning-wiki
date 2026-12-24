@@ -46,6 +46,6 @@ Quasi-experimental comparison of 393 second-year nursing students (207 Cantabria
 
 ## Related Claims
 - [Communication is the highest-scoring satisfaction domain for both MFS and HFS groups](communication-highest-satisfaction-domain-both-groups.md) — related
-- [The relationship-between-theory-and-practice domain is the sole SSHF domain in which the HFS group outscored the MFS group](hfs-higher-theory-practice-domain.md) — related
+- [Nursing students using high-fidelity simulation rated the link between theory and practice higher than students using medium-fidelity simulation at another university, who rated every other satisfaction domain higher](hfs-higher-theory-practice-domain.md) — related
 - [Satisfaction differences between MFS and HFS are non-significant for several individual SSHF items, including cases recreating real situations and communication with the family](null-items-mfs-hfs-satisfaction.md) — related
 - [Simulation type correlates negatively with several SSHF items, most strongly with finding out about the cases' theoretical side (r = −0.401)](simulation-type-item-correlations-sshf.md) — related

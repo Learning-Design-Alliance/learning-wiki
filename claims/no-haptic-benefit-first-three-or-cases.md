@@ -46,6 +46,6 @@ Mixed ANCOVA on NASA-TLXoverall for only the first three live RASG procedures (n
 
 ## Related Claims
 - [Haptic feedback of instrument vibrations during simulation lowers residents' overall NASA-TLX workload in later simulated procedures, driven by a group-by-procedure interaction](haptic-feedback-lowers-simulation-workload.md) — related
-- [Simulation training with haptic feedback lowers residents' overall NASA-TLX workload during subsequent live robot-assisted sleeve gastrectomies performed without haptic feedback](haptic-training-lowers-live-or-workload.md) — reports the opposite
-- [Haptic-feedback simulation training reduces physical demand and improves perceived performance in both simulation and live OR settings, with setting-specific effects on effort and mental demand](haptic-feedback-subscales-physical-demand-performance.md) — related
+- [Residents trained in simulation with haptic feedback reported lower overall NASA-TLX workload than controls across later live robot-assisted sleeve gastrectomies performed without it, though not in their first three cases](haptic-training-lowers-live-or-workload.md) — reports the opposite
+- [Residents given haptic feedback in simulation training reported lower physical demand and better perceived performance than controls in both simulation and the live OR, with setting-specific differences in effort and mental demand](haptic-feedback-subscales-physical-demand-performance.md) — related
 - [Resident workload is predicted by PGY level, sleep, operative time, case number, and pre-procedure anxiety in both simulated and live robotic bariatric surgery](workload-regression-predictors-pgy-sleep-time-stai.md) — related

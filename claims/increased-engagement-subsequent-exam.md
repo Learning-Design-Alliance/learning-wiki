@@ -66,5 +66,5 @@ ANCOVA on combined two-year data for TT2 and TT3 controlling for previous cumula
 - [Reviewing early-term Quizzical questions in the weeks before the final is associated with higher scores on the cumulative portion of the final exam](early-topic-review-cumulative-final.md) — related
 - [Students earning F grades attempted the most Quizzical questions, while A–C students showed similar, regular engagement patterns](grade-category-engagement-patterns.md) — related
 - [Higher Quizzical quiz-participation engagement is associated with higher formal exam performance after controlling for prior GPA](quizzical-participation-exam-performance.md) — a broader claim this one bears on
-- [Requiring students to author multiple-choice questions is associated with higher course performance after controlling for prior academic performance](mcq-authoring-course-performance.md) — related
+- [In a course that required students to write multiple-choice questions, higher levels of question authorship went with higher exam performance after controlling for prior grades](mcq-authoring-course-performance.md) — related
 - [Students whose group scores decreased showed better cumulative-question retention on exam 3, but this pattern was not significant on exam 4](group-score-decrease-retention-exam3-only.md) — related

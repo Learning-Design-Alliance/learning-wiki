@@ -50,5 +50,5 @@ Mediation analysis (Sobel test) in the hierarchical models of the 67-student wit
 ## Related Claims
 - [For metacognitive strategy use, resources competitively mediate the linear effect and cognitive load partially mediates the linear and mediates the quadratic relationship](mediation-metacognitive-strategies-load-resources.md) — related
 - [Task difficulty shows an inverted U-shaped relation with cognitive strategy use and a positive linear relation with metacognitive strategy use, mediated by cognitive load (Seufert et al., 2024)](task-difficulty-inverted-u-strategy-use.md) — related
-- [Perceived task difficulty relates to cognitive strategy use with both a linear and a negative quadratic (inverted U) component, and the quadratic relationship is fully mediated by cognitive load](task-difficulty-inverted-u-cognitive-strategies.md) — related
+- [Students' self-reported use of cognitive strategies has both a linear and a negative quadratic (inverted U) relation to perceived task difficulty, and the quadratic relation is statistically mediated by reported cognitive load](task-difficulty-inverted-u-cognitive-strategies.md) — related
 - [Task difficulty shows a u-shaped relation to regulatory activities, with competing CLT-based and motivational explanations that cannot yet be distinguished](u-shaped-task-difficulty-regulation.md) — related

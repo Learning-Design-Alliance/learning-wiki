@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The association between perceiving science as interesting and emotional engagement is stronger in grades 4, 6, 7, 8, and 12 than in grade 3, with the steepest increase in the grade-6 transition year
-description: The association between perceiving science as interesting and emotional engagement is stronger in grades 4, 6, 7, 8, and 12 than in grade 3, with the steepest increase in the grade-6 transition year
+title: "The association between perceiving science instruction as interesting and emotional engagement is stronger in grades 4, 6, 7, 8, and 12 than in grade 3"
+description: "The association between perceiving science instruction as interesting and emotional engagement is stronger in grades 4, 6, 7, 8, and 12 than in grade 3"
 id: grade-moderates-interesting-instruction-engagement-link
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# The association between perceiving science as interesting and emotional engagement is stronger in grades 4, 6, 7, 8, and 12 than in grade 3, with the steepest increase in the grade-6 transition year
+# The association between perceiving science instruction as interesting and emotional engagement is stronger in grades 4, 6, 7, 8, and 12 than in grade 3
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Grade × interesting-instruction interactions are statistically significant for grades 4, 6, 7, 8, and 12 (e.g., grade 6: b = 0.134, p < 0.01; grade 7: b = 0.163, p < 0.001), indicating stronger associations than in grade 3. [→ Xin Xia 2026](#xin-xia-2026)
-`q2 i?` Grade 6, the elementary-to-middle-school transition year, shows the steepest increase in emotional engagement relative to perceived interestingness of instruction. [→ Xin Xia 2026 (2)](#xin-xia-2026-2)
+`q2 i?` The authors read their plot as showing the steepest increase in grade 6, the elementary-to-middle-school transition year, but the coefficients they print are larger for grade 7 (b = 0.163) than for grade 6 (b = 0.134). [→ Xin Xia 2026 (2)](#xin-xia-2026-2)
 
 ## Evidence
 
@@ -56,12 +56,12 @@ Xin Xia, Robert Tai. (2026). Exploring the association of student perceptions of
 
 `q2 · i?` · `associational · r2`
 
-Authors' interpretation of the plotted significant interactions in Fig. 2, which visualized only statistically significant grade × interesting-instruction interactions. The article suggests transition-year students' emotional engagement is most sensitive to perceived interestingness of science class.
+Authors' interpretation of the plotted significant interactions in Fig. 2, which visualized only statistically significant grade × interesting-instruction interactions. The article suggests transition-year students' emotional engagement is most sensitive to perceived interestingness of science class; its Table 3 does not bear this out, since the grade 7 interaction (0.163) is larger than the grade 6 one (0.134).
 
 > "Grade 6, which is the transition year in the United States for most schools, shows the steepest increase in emotional engagement relative to how interested they feel about science instruction."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself: the text calls grade 6 the steepest slope and grades 4, 7, 8 and 12 flatter than grade 3, while Table 3 prints positive interactions for all of them and the largest for grade 7.
 
 ## Related Claims
 - [Students' perception of science instruction as interesting is positively associated with their emotional engagement in science](interesting-science-instruction-associated-emotional-engagement.md) — a broader claim this one bears on

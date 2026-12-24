@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Dramatization alone produced immediate posttest scores equal to lecture followed by dramatization in first-year medical students
-description: Dramatization alone produced immediate posttest scores equal to lecture followed by dramatization in first-year medical students
+title: "First-year medical students taught by dramatization alone did not differ significantly on the immediate posttest from students taught by lecture followed by dramatization (88% vs 89%)"
+description: "First-year medical students taught by dramatization alone did not differ significantly on the immediate posttest from students taught by lecture followed by dramatization (88% vs 89%)"
 id: dramatization-alone-equals-lecture-plus-dramatization-posttest
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Dramatization alone produced immediate posttest scores equal to lecture followed by dramatization in first-year medical students
+# First-year medical students taught by dramatization alone did not differ significantly on the immediate posttest from students taught by lecture followed by dramatization (88% vs 89%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Group A, taught by dramatization alone, scored equivalently to Group B, taught by lecture plus dramatization, on the immediate posttest (88% vs 89%, p=0.48). [→ Dowlati 2016](#dowlati-2016)
+`q3 i?` Group A, taught by dramatization alone, did not differ significantly from Group B, taught by lecture plus dramatization, on the immediate posttest (88% vs 89%, p=0.48); equivalence was not tested. [→ Dowlati 2016](#dowlati-2016)
 
 ## Evidence
 
@@ -42,10 +42,10 @@ Controlled crossover study of 42 first-year medical students randomly divided in
 > "Both groups scored equally well on the immediate po sttest (88% and 89% resp ectively, p=0.48), even though Group A had been taught the content based on dramatizati on alone."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The p value for the immediate posttest comparison is 0.48 in the abstract but appears as 0.65 in the results section, whose text is badly broken by the PDF extraction.
 
 ## Related Claims
-- [Both groups retained cardiac cycle knowledge equally well at the six-month follow-up assessment](dramatization-six-month-retention-equal-groups.md) — related
+- [Six months after receiving both a lecture and a dramatization on the cardiac cycle, in opposite orders, two groups of medical students showed no significant loss from their immediate posttest scores](dramatization-six-month-retention-equal-groups.md) — related
 - [Self-reported confidence in knowledge increased in both groups after dramatization](dramatization-increases-student-confidence.md) — related
 - [Pretest scores did not differ significantly between the dramatization-first and lecture-first groups](dramatization-pretest-no-group-difference.md) — related
 - [Lectures followed by direct activities worked well, enabling students to try skills immediately after the lecture](lectures-followed-by-activities-worked.md) — related

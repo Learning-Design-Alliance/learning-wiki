@@ -47,6 +47,6 @@ Problems in the article itself, found on checking this page against it: Not retr
 ## Related Claims
 - [Rural secondary students taught with smartphone-based VR report more positive attitudes to STEM and greater engagement than students taught traditionally](smartphone-vr-stem-attitudes-engagement.md) — related
 - [AI-supported instruction has a moderate positive effect on student achievement in STEM education (g = 0.670 under a random effects model)](ai-instruction-stem-moderate-positive-effect.md) — a broader claim this one bears on
-- [Active learning-based education shows a more permanent effect on achievement than traditional methods four weeks after instruction](active-learning-permanence-effect-my-town-unit.md) — a broader claim this one bears on
+- [Fifth graders taught an English unit with active learning still scored higher than a matched class taught by direct instruction four weeks after the post-test](active-learning-permanence-effect-my-town-unit.md) — a broader claim this one bears on
 - [The VR group's four-week retention advantage over traditional instruction was smaller but statistically significant after baseline adjustment](vr-four-week-retention-advantage-fidic.md) — a narrower finding that bears on this claim
 - [Secondary chemistry students scored higher on a critical thinking test after a six-week STEM-integrated AR/VR unit than before it, in one class with no comparison group](stem-arvr-critical-thinking-gain-one-group.md) — related

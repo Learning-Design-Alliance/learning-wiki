@@ -102,7 +102,7 @@ Wald-test planned contrast of indirect effects across conditions (research quest
 
 
 ## Related Claims
-- [Quality of self-generated examples correlated with knowledge transfer and perceived learning control but not with knowledge retention](example-quality-correlates-transfer-control.md) — related
+- [The quality of student teachers' self-generated examples correlated with knowledge transfer and perceived learning control, but not significantly with knowledge retention](example-quality-correlates-transfer-control.md) — related
 - [Instruction followed by either self-generated or provided illustrative examples outperformed instruction only on knowledge retention and transfer in student teachers](examples-after-instruction-beat-instruction-only-retention-transfer.md) — related
 - [Instruction-only students perceived learning control comparably high to example generators, while provided-example students perceived lower control](perceived-control-high-instruction-only-and-generation.md) — related
 - [Generating own examples after instruction produced better retention and transfer than studying provided examples](self-generated-beat-provided-examples-retention-transfer.md) — related

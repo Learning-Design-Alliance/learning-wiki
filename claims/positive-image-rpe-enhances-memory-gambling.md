@@ -46,7 +46,7 @@ Exploratory one-sample t-tests on memory performance for positive image RPE tria
 
 ## Related Claims
 - [Competitive attitudes toward the observed player predict memory strength in experiential but not observational learning](competitiveness-predicts-memory-experiential-only.md) — related
-- [More extreme potential reward values are associated with reduced memory strength across learning conditions and choices](extreme-trial-values-reduce-memory.md) — related
+- [More extreme potential reward values are associated with reduced memory strength when learning conditions and choices are pooled](extreme-trial-values-reduce-memory.md) — related
 - [Feedback-stage reward prediction errors, signed or unsigned, do not modulate memory in either learning condition](feedback-rpe-no-memory-effect.md) — reports the opposite
 - [Choosing to gamble enhances both memory accuracy and memory strength in experiential and observational learning alike](gambling-enhances-memory-both-conditions.md) — related
 - [Recognition accuracy for incidentally encoded images does not significantly differ between experiential and observational learning conditions](recognition-accuracy-no-difference-el-ol.md) — related

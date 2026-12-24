@@ -41,7 +41,7 @@ Before the SLPTS, the seven peer instructors attended a training session one wee
 ## Claims
 
 - [Participation in a student-led procedure training session significantly increased preclinical medical students' self-reported confidence in performing all four trained procedures](../claims/slpts-increases-procedure-confidence.md) [+W]
-- [Focus groups identified three themes about the SLPTS: high level of organization, creation of a comfortable learning environment, and effective peer teaching](../claims/slpts-focus-group-three-themes.md) [+W]
+- [In focus groups, preclinical medical students valued a student-led procedure training session for its organization, its comfortable learning environment and its peer teaching](../claims/slpts-focus-group-three-themes.md) [+W]
 - [Learners reported the peer-led session created a question-friendly, low-intimidation environment compared to faculty-led training](../claims/peer-led-low-intimidation-environment.md) [+W]
 
 ## Related Strategies

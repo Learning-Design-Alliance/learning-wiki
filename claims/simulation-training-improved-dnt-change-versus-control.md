@@ -47,9 +47,9 @@ Nationwide cohort comparison of 17,134 thrombolysed patients from 41 certified C
 ## Related Claims
 - [In 2018, door-to-needle time was shorter in simulation-trained stroke centres (24 min, IQR 18) than in non-trained centres (26 min, IQR 22; p=0.006)](dnt-2018-shorter-in-trained-centres.md) — related
 - [In a sensitivity analysis excluding centres with baseline DNT below 50 min, 2018 DNT remained shorter in simulation-trained centres (25 vs 29 min, p<0.001)](dnt-sensitivity-analysis-excluding-fast-baseline-centres.md) — related
-- [Experienced and inexperienced registrars showed similar DNT improvements after attending team simulation training](similar-simulation-gains-across-experience.md) — related
+- [Door-to-needle times were about 5 minutes shorter for registrars who had attended team simulation training than for those who had not, among both experienced and inexperienced registrars](similar-simulation-gains-across-experience.md) — related
 - [Simulation attendance is associated with a significant reduction in door-to-needle time across experience levels](simulation-attendance-reduces-dnt-21-8-percent.md) — related
-- [Clinical experience does not significantly moderate the benefit of team simulation training on door-to-needle time](no-experience-simulation-interaction-on-dnt.md) — related
+- [The association between team simulation training and shorter door-to-needle time did not differ significantly by registrars' clinical experience](no-experience-simulation-interaction-on-dnt.md) — related
 - [Shortened door-to-needle time after simulation training did not compromise safety: parenchymal haemorrhage occurred in 3.5% of trained-centre patients versus 5.4% in untrained centres (p=0.054)](simulation-training-no-safety-compromise-parenchymal-haemorrhage.md) — related
 - [Treatment times dropped significantly between 2016 and 2017 after introduction of the simulation training](treatment-times-dropped-after-simulation-training.md) — related
 - [Simulation-based training improved ECMO emergency team performance, including shorter oxygenator change and deployment times, though studies were small](ecmo-simulation-team-performance-times.md) — related

@@ -39,7 +39,7 @@ Given the demonstrated L1-L2 transfer of metacognitive regulation, the article r
 
 ## Claims
 
-- [L1 writing metacognitive strategies facilitate L2 writing performance indirectly via L2 writing metacognitive strategies](../claims/cross-language-facilitation-l1-strategies-l2-writing-via-mediation.md) [+W]
+- [L1 writing metacognitive strategies predict L2 writing performance only indirectly, through L2 writing metacognitive strategies](../claims/cross-language-facilitation-l1-strategies-l2-writing-via-mediation.md) [+W]
 - [L1 writing metacognitive strategies transfer to L2 writing, invariant across L2 proficiency and academic major groups](../claims/l1-l2-transfer-of-writing-metacognitive-strategies-invariant.md) [+W]
 
 ## Related Strategies

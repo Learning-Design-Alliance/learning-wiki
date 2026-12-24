@@ -46,7 +46,7 @@ Kesan, C. & Çalıskan, S. (2013). The effect of learning geometry topics of 7th
 
 `q2 · i?` · `causal · r1`
 
-Mann-Whitney U comparisons of male and female students' post-test scores in the experimental group (15 female, 6 male); means were 11.67 and 9.33, with no significant difference. Retention scores likewise showed no significant gender difference.
+Mann-Whitney U comparisons of male and female students' post-test scores in the experimental group (15 female, 6 male); mean ranks were 11.67 and 9.33, with no significant difference. Retention scores likewise showed no significant gender difference.
 
 > "it was found that there was not a significant difference between the scores of male and female students gained from the post-test since p>0,05. So, it can be said that computer-aided geometry teaching with Geometer's Sketchpad did not cause a significant difference between the students' achievement levels in terms of gender."
 
@@ -56,7 +56,7 @@ Kesan, C. & Çalıskan, S. (2013). The effect of learning geometry topics of 7th
 
 `q2 · i?` · `causal · r2`
 
-Mann-Whitney U comparisons in the control group (13 female, 8 male); post-test means were 12.77 (female) and 8.13 (male), not significant at p=0.094. Retention scores also showed no significant gender difference.
+Mann-Whitney U comparisons in the control group (13 female, 8 male); post-test mean ranks were 12.77 (female) and 8.13 (male), not significant at p=0.094. Retention scores also showed no significant gender difference.
 
 > "it was found that there was not a significant difference between the scores of male and female students gained from the post-test since p>0,05. So, it can be said that the traditional teaching method did not cause a significant difference between the students' achievement levels in terms of gender."
 

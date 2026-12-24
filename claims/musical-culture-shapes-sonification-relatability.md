@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Musical culture shapes whether an educational sonification feels relatable and understandable to its audience
-description: Musical culture shapes whether an educational sonification feels relatable and understandable to its audience
+title: "An educational sonification that works for Western audiences may not feel relatable or understandable to audiences from other musical cultures, the authors of a design case study argue"
+description: "An educational sonification that works for Western audiences may not feel relatable or understandable to audiences from other musical cultures, the authors of a design case study argue"
 id: musical-culture-shapes-sonification-relatability
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Musical culture shapes whether an educational sonification feels relatable and understandable to its audience
+# An educational sonification that works for Western audiences may not feel relatable or understandable to audiences from other musical cultures, the authors of a design case study argue
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`

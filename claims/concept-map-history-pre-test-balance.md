@@ -47,5 +47,5 @@ Independent samples t-test on pre-test interest questionnaire scores. Interest a
 ## Related Claims
 - [Concept map teaching significantly raised Form Two students' interest in learning History compared with conventional teaching](concept-maps-raise-interest-in-history.md) — related
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
-- [Concept map teaching significantly raised Form Two students' structured-question History scores compared with conventional teaching](concept-maps-raise-structured-question-history-scores.md) — related
-- [Concept map teaching significantly raised Form Two students' overall History achievement compared with conventional teaching](concept-maps-raise-overall-history-achievement.md) — related
+- [Form Two students taught History with concept maps scored higher on structured questions than students taught conventionally at another school](concept-maps-raise-structured-question-history-scores.md) — related
+- [Form Two students taught History with concept maps scored higher overall than students taught conventionally at another school](concept-maps-raise-overall-history-achievement.md) — related

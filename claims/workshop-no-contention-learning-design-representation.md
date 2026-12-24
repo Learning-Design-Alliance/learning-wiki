@@ -45,5 +45,5 @@ Workshop 2 with clinical teachers (n = 112) used six facilitated breakout group 
 
 
 ## Related Claims
-- [Contrasting workshop practices (random vs. purposeful grouping) framed the problem of labeling students around local context and teacher agency](grouping-practices-framed-labeling-problem.md) — related
+- [In one middle school debrief, comparing random with purposeful grouping led teachers to treat the labeling of students as a problem of their school that they could act on](grouping-practices-framed-labeling-problem.md) — related
 - [Mixed-disciplinary teacher making supports transdisciplinary epistemic liberation](mixed-disciplinary-teacher-making-supports-transdisciplinary-epistemic-liberation.md) — related

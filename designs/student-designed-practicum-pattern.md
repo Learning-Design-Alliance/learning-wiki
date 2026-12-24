@@ -17,7 +17,7 @@ sources:
 # Practicum design as the critical-thinking activity distinguishing the culture-based 7E cycle from discovery learning
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Within the 7E lessons, students were challenged to design practicums appropriate to local cultural phenomena and the concepts discussed. The article argues that "in designing practicum, the students are challenged to think critically how to solve their problems", citing Reeve (2004) and describing practicum design as an inquiry activity that practices metacognitive skills and wider learning skills including critical thinking. By contrast, the article states the discovery learning comparison did not give students opportunities to design practicum; students conducted practicums following worksheet stages without clearly understanding every stage.

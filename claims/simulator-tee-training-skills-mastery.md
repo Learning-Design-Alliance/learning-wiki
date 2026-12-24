@@ -50,7 +50,7 @@ Skills assessment across both phases, in which faculty examiners judged whether 
 - [Medical students' TEE knowledge scores rose from pre-test to post-test after simulator-based TEE training, in a single-group pre-post study](simulator-tee-training-improves-student-knowledge.md) — related
 - [Simulator-based TEE training is feasible for larger cohorts of early medical students](tee-simulator-training-feasible-large-cohorts.md) — related
 - [Simulator-based TEE training significantly increases medical students' confidence across all measured categories](simulator-tee-training-increases-student-confidence.md) — related
-- [Students with more prior ultrasound experience show larger confidence gains from TEE simulator training](prior-ultrasound-experience-moderates-tee-confidence-gains.md) — related
+- [Fourth-year medical students reported larger confidence gains than second-year students after transesophageal echocardiography simulator training, but the difference was not tested](prior-ultrasound-experience-moderates-tee-confidence-gains.md) — related
 - [In one uncontrolled pre-post study, the frequency of novice students passing the full 16-view simulated TEE examination without major errors rose from Test 1 to Test 2 after TEE simulator training](tee-simulator-training-increases-pass-rate.md) — related
 - [Simulator training substantially shortened the total time novices needed to complete the 16-view simulated TEE examination](tee-simulator-training-shortens-examination-time.md) — related
 - [All participants completed both simulator modules successfully without malfunctions](simulator-feasibility-no-malfunctions.md) — related

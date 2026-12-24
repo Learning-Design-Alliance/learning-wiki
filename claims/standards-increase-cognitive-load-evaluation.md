@@ -65,4 +65,4 @@ Problems in the article itself, found on checking this page against it: One prin
 
 ## Related Claims
 - [Expert example standards increase subjective task difficulty and mental effort during example evaluation](expert-standards-increase-difficulty-effort.md) — related
-- [Invested mental effort and perceived task difficulty are significantly positively correlated at all measurement points except MP2.5, with correlations increasing as material complexity rises](effort-difficulty-positively-correlated-except-mp25.md) — related
+- [Pupils' ratings of mental effort and task difficulty correlated positively at 20 of 21 points in three worked examples, more strongly as the material became more complex](effort-difficulty-positively-correlated-except-mp25.md) — related

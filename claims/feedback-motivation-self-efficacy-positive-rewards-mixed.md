@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Feedback targeting reading self-efficacy had a positive effect on motivation, while error-focused feedback and rewards had mixed effects on long-term interest and engagement
-description: Feedback targeting reading self-efficacy had a positive effect on motivation, while error-focused feedback and rewards had mixed effects on long-term interest and engagement
+title: "In a review that found only four studies of oral reading feedback and motivation, feedback on reading self-efficacy had a positive effect in one study, while error-focused feedback and rewards had mixed effects on long-term interest and engagement"
+description: "In a review that found only four studies of oral reading feedback and motivation, feedback on reading self-efficacy had a positive effect in one study, while error-focused feedback and rewards had mixed effects on long-term interest and engagement"
 id: feedback-motivation-self-efficacy-positive-rewards-mixed
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Feedback targeting reading self-efficacy had a positive effect on motivation, while error-focused feedback and rewards had mixed effects on long-term interest and engagement
+# In a review that found only four studies of oral reading feedback and motivation, feedback on reading self-efficacy had a positive effect in one study, while error-focused feedback and rewards had mixed effects on long-term interest and engagement
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2024 · checked against its sources 2026-10-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Feedback focusing on reading self-efficacy had a positive effect, while negative feedback and rewards had mixed effects on long-term interest and engagement. [→ Grønli 2024](#grnli-2024)
+`q2 i?` Feedback focusing on reading self-efficacy had a positive effect in one study, while negative feedback and rewards had mixed effects on long-term interest and engagement; the authors draw no clear conclusions from the four studies. [→ Grønli 2024](#grnli-2024)
 
 ## Evidence
 

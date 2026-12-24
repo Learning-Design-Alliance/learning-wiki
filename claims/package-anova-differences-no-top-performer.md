@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Across all five samples, whole-child curricular packages differed significantly in math activity quantity and classroom quality, but no package was a consistent top performer
-description: Across all five samples, whole-child curricular packages differed significantly in math activity quantity and classroom quality, but no package was a consistent top performer
+title: "Classroom quality differed across preschool curricula in all five samples, and math activity in the four that measured it, but no package was a consistent top performer"
+description: "Classroom quality differed across preschool curricula in all five samples, and math activity in the four that measured it, but no package was a consistent top performer"
 id: package-anova-differences-no-top-performer
 status: review
 generated:
@@ -36,14 +36,14 @@ sources:
     rigour: 2
 ---
 
-# Across all five samples, whole-child curricular packages differed significantly in math activity quantity and classroom quality, but no package was a consistent top performer
+# Classroom quality differed across preschool curricula in all five samples, and math activity in the four that measured it, but no package was a consistent top performer
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · associational `r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` ANOVA comparisons in all five samples showed significant differences across curricular packages in math activity quantity and overall classroom quality on the ECERS, Arnett, and CLASS scales. [→ Jenkins 2019](#jenkins-2019)
+`q2 i?` ANOVA comparisons showed significant differences across curricular packages in total ECERS classroom quality in all five samples, and in math activity quantity in the four samples that measured it. [→ Jenkins 2019](#jenkins-2019)
 `q2 i?` No curricular package ranked consistently highest across the five datasets. [→ Jenkins 2019 (2)](#jenkins-2019-2)
 `q2 i?` Joint F-tests on regression-adjusted package comparisons rejected no-differences in only 4 of 14 models, giving mixed evidence of unique package contributions to classroom processes. [→ Jenkins 2019 (3)](#jenkins-2019-3)
 
@@ -55,7 +55,7 @@ Jenkins, Jade Marcus; Whitaker, Anamarie Auger; Nguyen, Tutrang; Yu, Winnie. (20
 
 `q2 · i?` · `associational · r2`
 
-Descriptive statistics and ANOVAs by curricular package in each of the five datasets (Table 4), reported in Results. Differences were significant for math activities and quality, but the article prints no effect sizes.
+Descriptive statistics and ANOVAs by curricular package in each of the five datasets (Table 4), reported in Results. Total ECERS scores differed significantly in every dataset and math activities in the four that recorded them (FACES 2003 did not); Arnett and CLASS differences were significant in only some datasets. The article prints no effect sizes.
 
 > "Counter to our hypothesis of no differences between whole-child curricular packages, there were significant differences across curricular packages in both the quantity of math activities and overall classroom quality based on the ECERS, Arnett, and CLASS scales in all five samples."
 

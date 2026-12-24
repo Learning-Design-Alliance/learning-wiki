@@ -13,7 +13,7 @@ generated:
 # Unaided Attempt First
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 6 claims (6 mixed) · 6 studies (3 design, 1 causal, 1 associational, 1 qualitative), `q2` · 1 of 6 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (6 mixed) · 6 studies (3 design, 1 causal, 1 associational, 1 qualitative), `q1`–`q3` · 1 of 6 report an effect size · 6 claims rest on one study
 
 ## Description
 
@@ -61,7 +61,7 @@ The element works as a gate. The interface or facilitator holds back the AI's co
 - [Single-turn tutors disclosed answers pervasively, and challenge scores were near zero across every model and subject](../claims/single-turn-answer-disclosure-challenge-near-zero.md) [~M]. This describes how the evaluated models behaved in single-turn settings. It did not test a gate or an attempt-first sequence, so it only shows the kind of default behaviour a gate might be designed to offset.
 - [Learning-oriented intentions did not significantly predict enacted in-chat behaviour; only selecting final solutions predicted executive and answer-seeking requests](../claims/intent-enactment-gap-genai-help-seeking.md) [~M]. In one 98-student classroom study, stated intentions were a weak guide to behaviour. This is why this page proposes building the attempt into the tool.
 - [Adult learners expect AI to support problem-centered learning and strengthen critical thinking](../claims/ai-supports-problem-centered-critical-thinking.md) [~M]. In interviews, one participant said it is better when AI makes them question their own answer. That presupposes the learner has an answer first, but the claim does not test an attempt-first design.
-- [Students engaged deeply with LLM feedback, with coded reflection, rebuttal and acceptance](../claims/deep-engagement-llm-feedback-reflection-rebuttal-acceptance.md) [~M]. Reflection included comparing the output with the student's own thoughts. The claim does not test whether an earlier unaided attempt produced this.
+- [Students engaged deeply with LLM feedback, with coded reflection, rebuttal and acceptance](../claims/deep-engagement-llm-feedback-reflection-rebuttal-acceptance.md) [~W]. Reflection included comparing the output with the student's own thoughts. The claim does not test whether an earlier unaided attempt produced this.
 - [When GPT hints were unavailable on harder tasks, the experimental group solved correctly less often initially but reached comparable correctness by the seventh attempt](../claims/gpt-hint-removal-initial-performance-drop.md) [~M]. In this one experiment, withholding AI help coincided with weaker early results. It is a caution for planning, not a test of this element.
 - [Students predominantly used iterative formative feedback over more solution-revealing tools, with participation declining across assignment problems](../claims/evaluate-my-work-dominant-formative-usage.md) [~M]. This is usage data from one physics homework platform. It shows what students there chose to use, and it does not show that learners in general will engage with submit-and-get-feedback loops.
 

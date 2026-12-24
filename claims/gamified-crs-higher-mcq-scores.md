@@ -45,7 +45,7 @@ Kruskal–Wallis test of MCQ scores across the three cohorts reported "Kruskal�
 
 
 ## Related Claims
-- [Students using the badge-equipped gamified response system RB-G-SIDRA obtained higher final exam grades than students using the non-gamified SIDRA and the ranking-only R-G-SIDRA.](badges-gamified-crs-higher-final-exam-grades.md) — related
+- [Across three academic-year cohorts, students using the gamified response system with badges (RB-G-SIDRA) obtained higher final exam grades than those using non-gamified SIDRA or the gamified R-G-SIDRA without badges](badges-gamified-crs-higher-final-exam-grades.md) — related
 - [In SIDRA and R-G-SIDRA cohorts, higher in-system MCQ scores (by tertile) predicted higher final exam grades, but in the RB-G-SIDRA cohort the tertile groups did not differ significantly.](mcq-tertiles-predict-final-exam-by-cohort.md) — related
 - [Gamified activities did not significantly change students' perceived engagement in the online course](gamification-no-engagement-change.md) — related
 - [Gamification's exam advantage extended across most percentiles but not the highest, with gender-differentiated lowest and highest scores](gamification-percentile-gender-performance-differences.md) — related

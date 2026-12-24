@@ -13,7 +13,7 @@ generated:
 # Achievement Emotions
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 352 claims (244 show a difference, 75 mixed, 33 no difference) · 225 studies (80 associational, 76 causal, 21 review, 18 qualitative, 16 design, 10 theoretical, 4 quant-synthesis), `q1`–`q4` · 55 of 225 report an effect size · 348 claims rest on one study
+> **Evidence** · 352 claims (244 show a difference, 75 mixed, 33 no difference) · 225 studies (80 associational, 76 causal, 21 review, 18 qualitative, 16 design, 10 theoretical, 4 quant-synthesis), `q1`–`q4` · 56 of 225 report an effect size · 348 claims rest on one study
 
 ## Description
 Achievement emotions are the emotions learners feel about learning activities (enjoyment, boredom, frustration) and about their outcomes (pride, shame, hope, hopelessness). In control-value theory they arise from how much control a learner feels over an activity and how much they value it. Positive activating emotions such as enjoyment go with engagement and achievement, deactivating ones such as boredom with disengagement, and the relationship runs both ways. Anxiety is an achievement emotion with its own page, [academic anxiety](academic-anxiety.md); enjoyment overlaps with [interest](interest.md).
@@ -49,7 +49,7 @@ Achievement emotions are the emotions learners feel about learning activities (e
 - [Conscientiousness exploratorily moderated the effect of ITS condition on subjective difficulty and enjoyment](../claims/conscientiousness-moderates-difficulty-enjoyment-adaptive-its.md) [~M] — instruction changes it
 - [Dental students in a revised low-stress TBL format reported lower stress and frustration than medical students in the original format, in a non-randomised comparison of two cohorts](../claims/low-stress-tbl-lower-stress-frustration.md) [+W] — instruction changes it
 - [Early studies of the relationship between anxiety and achievement produced mixed and confusing results](../claims/early-anxiety-achievement-studies-mixed-results.md) [~W] — learners who differ on it differ in outcomes
-- [Emotion dynamics during problem-solving predict learning outcomes in a manner that depends on scaffolding design](../claims/emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) [~W] — an instructional effect differs with it
+- [How students' displayed emotions during problem-solving correlate with posttest scores depends on the scaffolding design](../claims/emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) [~W] — an instructional effect differs with it
 - [Epistemic network analysis linked the PS-GenAI-PF group to negative emotions and higher-order feedback content associations](../claims/ena-ps-genai-pf-negative-emotions-higher-order-content.md) [+M] — instruction changes it
 - [Extrinsic goals are more strongly associated with cheating than intrinsic enjoyment of learning](../claims/extrinsic-goals-associated-with-cheating.md) [+W] — learners who differ on it differ in outcomes
 - [Faster CPS groups show stronger transitions among curiosity and optimism, while slower groups show stronger transitions among confusion, conflict, and frustration](../claims/faster-slower-groups-affective-transition-differences.md) [+M] — learners who differ on it differ in outcomes
@@ -187,7 +187,7 @@ Achievement emotions are the emotions learners feel about learning activities (e
 - [Lagged over-aspiration effects on achievement emotions are null, while the expectation–aspiration mean predicts next-year anxiety](../claims/parental-overaspiration-lagged-null.md) [~W] — instruction changes it
 - [Parental aspirations show weak, mostly non-significant links to achievement emotions once expectations are controlled](../claims/parental-aspirations-weak-emotion-effects.md) [-W] — instruction changes it
 - [Parental over-aspiration contemporaneously predicts lower positive and higher negative achievement emotions, particularly anxiety and pride](../claims/parental-overaspiration-contemporaneous-emotions.md) [+W] — instruction changes it
-- [The autonomy-supportive physics unit fostered need satisfaction, positive achievement emotions, and learning behaviors, and reduced negative emotions](../claims/autonomy-support-fosters-need-satisfaction-emotions-behaviors.md) [+M] — instruction changes it
+- [Ninth graders taught an autonomy-supportive physics unit reported more need satisfaction, joy, interest and effort, and less boredom and anger, than classes taught in the regular style](../claims/autonomy-support-fosters-need-satisfaction-emotions-behaviors.md) [+M] — instruction changes it
 - [Cyclic sighing weakly buffers boredom accumulation across days but shows no within-day time-locked modulation](../claims/breathwork-weakly-buffers-boredom-accumulation.md) [~M] — instruction changes it
 - [Little evidence of interactions between school enjoyment and sex, social class, maternal education or cognitive ability on GCSE achievement](../claims/no-enjoyment-interactions-gcse.md) [-W] — an instructional effect differs with it
 - [School enjoyment at age 6 is associated with higher GCSE point scores at age 16, remaining significant after adjustment for socioeconomic position and cognitive ability](../claims/school-enjoyment-age6-gcse-points.md) [+W] — learners who differ on it differ in outcomes

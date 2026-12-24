@@ -51,7 +51,7 @@ Pretest-posttest control group study (pre-experimental design) with two intact c
 ## Related Claims
 - [Teaching vocabulary through TMM software produced significantly higher post-test vocabulary scores than conventional instruction in Iranian intermediate EFL learners](tmm-call-outperforms-conventional-vocabulary-instruction.md) — related
 - [Multimedia glosses improve EFL students' immediate vocabulary acquisition relative to reading the same texts without glosses](multimedia-glosses-improve-efl-vocabulary-acquisition.md) — related
-- [Learners did not gain more vocabulary from favored-context (sport) passages than from disfavored-context (geography) passages; the favored-context hypothesis was rejected](favored-context-hypothesis-rejected-sport-vs-geography.md) — related
+- [Learners' vocabulary scores rose after lessons on both a favored topic (sport) and a disfavored topic (geography); the authors reported no advantage for the favored topic, but their printed scores show a larger gain for sport](favored-context-hypothesis-rejected-sport-vs-geography.md) — related
 - [Both strategies produced gains in vocabulary knowledge over the course of the treatment](both-strategies-improved-vocabulary-knowledge.md) — a broader claim this one bears on
 - [Vocabulary gains from the didactic model emerged only at post-test, supported by contextual-clue strategies](didactic-model-vocabulary-delayed-gains.md) — related
 - [Direct vocabulary learning strategies (Structured Reviewing and Using Mechanical Techniques) significantly improve vocabulary acquisition of pre-intermediate EFL learners](direct-strategies-improve-vocabulary-acquisition-pre-intermediate.md) — related

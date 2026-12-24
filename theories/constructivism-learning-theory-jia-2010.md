@@ -38,7 +38,7 @@ The article presents constructivism as a learning theory developed from behavior
 
 ### Claims
 
-- [Learning is an initiative construction of meanings completed by the interaction of learners' old and new knowledge](../claims/learning-is-initiative-construction-old-new-knowledge.md) [+W]
+- [Constructivist theory holds that learners actively build meaning by relating new knowledge to what they already know, so teaching should start from students' prior knowledge](../claims/learning-is-initiative-construction-old-new-knowledge.md) [+W]
 
 ## Related Theories
 

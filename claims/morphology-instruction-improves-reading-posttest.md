@@ -47,7 +47,7 @@ Robust variance estimation meta-analysis of 79 reading effect sizes from 17 stud
 ## Related Claims
 - [Morphology instruction shows no clear effect on reading comprehension outcomes at immediate post-test](morphology-instruction-no-reading-comprehension-effect.md) — related
 - [Effects of morphology instruction are large for directly trained words in both reading and spelling](morphology-instruction-large-effects-trained-words.md) — related
-- [Transfer to untrained words occurs for spelling but not for reading outcomes](morphology-transfer-untrained-words-spelling-not-reading.md) — related
+- [Morphology instruction shows a significant effect on spelling untrained words, but the effect on reading untrained words is not statistically reliable](morphology-transfer-untrained-words-spelling-not-reading.md) — related
 - [Instructional moderators: effects significant against passive controls and for researcher-delivered, high-dose, and experimenter-designed trained-item tasks, but moderator contrasts not significant](morphology-moderators-control-type-dose-instructor-task.md) — related
 - [Benefits of morphology instruction show little evidence of retention at follow-up, though follow-up data were sparse](morphology-followup-retention-limited-evidence.md) — related
 - [No clear differential effects of morphology instruction by child factors: age, reading ability, SES, or linguistic background](morphology-no-child-factor-moderators.md) — related

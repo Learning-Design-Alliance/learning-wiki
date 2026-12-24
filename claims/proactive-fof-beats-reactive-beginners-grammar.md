@@ -50,5 +50,5 @@ Quasi-experimental pretest-posttest nonequivalent-groups study of 42 beginner Ir
 ## Related Claims
 - [Proactive FOF improved grammar more than reactive FOF at both beginner and upper-intermediate proficiency levels](proactive-fof-advantage-both-proficiency-levels.md) — a broader claim this one bears on
 - [Upper-intermediate EFL learners taught with proactive FOF scored significantly higher on a grammar posttest than learners taught with reactive FOF](proactive-fof-beats-reactive-upper-intermediate-grammar.md) — related
-- [Preselection of grammar points in proactive FOF reduced learners' repetition and fossilization of erroneous forms](proactive-fof-reduces-error-fossilization.md) — related
+- [Teaching preselected grammar points may keep learners from picking up each other's errors: in one study the teacher saw fewer repeated peer errors than in classes corrected reactively](proactive-fof-reduces-error-fossilization.md) — related
 - [Reactive FOF is more time-consuming than proactive FOF, reducing opportunities to elaborate on preselected grammar points](reactive-fof-time-cost-fewer-opportunities.md) — related

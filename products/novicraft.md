@@ -25,7 +25,7 @@ Novicraft is a computer-based team simulation game developed by a multidisciplin
 ### Claims
 
 - [Team members' technical aptitude shaped role adoption, with less game-experienced members taking passive roles and power asymmetries limiting exploration](../claims/technical-aptitude-shapes-team-roles.md) [+W]
-- [A computer-based simulation game helped students apply theoretical team-role knowledge to identify team roles in practice and evaluate their own performance in a role](../claims/simulation-game-team-role-self-reflection.md) [+W]
+- [After a computer-based teamwork game, students used team-role theory in their written reflections to identify roles in their team and evaluate their own performance in a role](../claims/simulation-game-team-role-self-reflection.md) [+W]
 - [Team spirit motivated slower teams to persist, and the co-located classroom setting revealed the physical, face-to-face nature of teamwork](../claims/team-spirit-and-face-to-face-benefits.md) [+W]
 - [Team leadership in the game emerged as shared and shifting, distributed to whoever held the needed information or first solved the task](../claims/shared-shifting-team-leadership-game.md) [+W]
 

@@ -72,6 +72,6 @@ ANCOVA on improvement factor in the same two-cohort prospective study, with cova
 - [Supplemental computer-based spaced repetition activities nearly triple long-term vocabulary retention in EFL students compared with conventional instruction alone](spaced-repetition-supplement-triples-vocabulary-retention.md) — related
 - [Spaced recall quizzing improves long-term retention even when immediate feedback is not provided](testing-effect-persists-without-immediate-feedback.md) — related
 - [Pre-test anatomy score correlated strongly and negatively with improvement factor across the combined cohorts](pretest-improvement-negative-correlation-anatomy.md) — related
-- [Self-directed learning and instruction-based learning produce equal knowledge and performance outcomes at the end of year two in physical therapy education](sdl-ibl-equal-study-outcomes-pt.md) — related
+- [Self-directed and instruction-based learning showed no significant difference in knowledge or performance at the end of year two in physical therapy education](sdl-ibl-equal-study-outcomes-pt.md) — related
 - [Age at retrieval is not reliably associated with very long-term retention of course knowledge, with retention and confidence measures failing to load on a factor defined by retention interval and age.](age-at-retrieval-not-associated-retention.md) — reports the opposite
 - [Reported spacing versus massing of study and cramming were not significantly related to college GPA](spacing-not-related-to-gpa.md) — related

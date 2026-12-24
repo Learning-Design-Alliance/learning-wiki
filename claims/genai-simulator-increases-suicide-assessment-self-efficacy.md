@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12888-025-07737-9"
     title: "Elyoseph Zohar, Levi-Belz Yossi, Levkovich Inbar, Haber Yuval, Gramaglia Carla Maria, Castroman Jorge López, Cecile Hanon, Olie Emilie. (2026). The effectiveness of multilingual AI-based simulator for suicide risk assessment training in improving self-efficacy among young psychiatrists: a pilot study across twenty languages. BMC Psychiatry, 26, 98. https://doi.org/10.1186/s12888-025-07737-9"
     author: Elyoseph Zohar, Levi-Belz Yossi, Levkovich Inbar, Haber Yuval, Gramaglia Carla Maria, Castroman Jorge López, Cecile Hanon, Olie Emilie
-    q: 2
+    q: 1
     i: 2
     kind: causal
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # Early-career psychiatrists' self-rated self-efficacy in conducting suicide risk assessments rose significantly from pre- to post-intervention after a 20-minute GenAI simulator session, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
+> **Evidence** · 1 study · causal `r1` · `q1` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Self-efficacy scores rose significantly from pre-intervention (M = 6.7, SD = 1.4) to post-intervention (M = 7.6, SD = 1.2) after simulator training. [→ Elyoseph Zohar 2026](#elyoseph-zohar-2026)
+`q1 i2` Self-efficacy scores rose significantly from pre-intervention (M = 6.7, SD = 1.4) to post-intervention (M = 7.6, SD = 1.2) after simulator training. [→ Elyoseph Zohar 2026](#elyoseph-zohar-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Elyoseph Zohar, Levi-Belz Yossi, Levkovich Inbar, Haber Yuval, Gramaglia Carla Maria, Castroman Jorge López, Cecile Hanon, Olie Emilie. (2026). The effectiveness of multilingual AI-based simulator for suicide risk assessment training in improving self-efficacy among young psychiatrists: a pilot study across twenty languages. BMC Psychiatry, 26, 98. https://doi.org/10.1186/s12888-025-07737-9
 
-`q2 · i2` · `causal · r1`
+`q1 · i2` · `causal · r1`
 
 Paired-sample t-test in a before-after pilot study of 27 psychiatrists using the SEE THE PAIN simulator for a 20-minute virtual-patient risk assessment. The article reports "Hedge's g = 0.62" for the self-efficacy increase; normality of difference scores was met (Shapiro-Wilk p = .069).
 

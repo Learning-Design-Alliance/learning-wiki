@@ -51,7 +51,7 @@ Theoretical reinterpretation in the Achievement and Expectancy section. Expectat
 - [Poor instructional quality increases time needed, and the handicap is a function of ability to understand instruction](instruction-quality-handicap-understanding-ability.md) — a narrower finding that bears on this claim
 - [Perseverance, the time a learner is willing to spend actively learning, limits degree of learning when less than time needed](perseverance-time-willing-to-learn-limits.md) — a narrower finding that bears on this claim
 - [Mandatory summer curricula are not teacher proof: individualizing instruction and quality of teacher-student interactions were associated with larger gains](summer-curricula-not-teacher-proof.md) — related
-- [Mentorship was important to apprentices, but mentor quality and time with mentors varied across programs](rtap-mentorship-value-and-variability.md) — related
+- [Mentorship was important to teacher apprentices of color, but mentor quality and time with mentors varied between apprentices](rtap-mentorship-value-and-variability.md) — related
 - [Overachievers (low SAT, high upper GPA) are disproportionately female (64%) and underachievers disproportionately male (79%)](overachievers-female-underachievers-male.md) — related
 - [Extreme GPAΔ underachievers and overachievers regressed substantially toward genomic prediction (28–45%), with most change occurring by age 9](extreme-gpad-groups-regress-28-45-percent-most-change-by-age-9.md) — related
 - [GPAΔ at age 7 correlates negatively with subsequent achievement slopes, with students regressing on average 38.4% toward genomically predicted levels by age 16](gpad-regression-toward-genomic-prediction-one-third.md) — related

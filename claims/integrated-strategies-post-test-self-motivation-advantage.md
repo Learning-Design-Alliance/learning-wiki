@@ -48,7 +48,7 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [Vocational students rated their self-regulated learning higher after a 20-session metacognitive and social cognitive strategy intervention than before it](integrated-cognitive-strategies-improved-vocational-srl.md) — related
 - [Undergraduates in a blended learning environment achieved significantly higher self-regulated learning post-test scores than students in two traditionally taught control groups](blended-learning-higher-srl-posttest-than-traditional.md) — related
-- [Experimental-group students' self-regulated learning skills scores rose significantly from pre-test to post-test under the flipped classroom strategy](fcrs-pre-post-srls-gain.md) — related
+- [Students in a flipped classroom section rated their self-regulated learning skills higher after the course than before it, and higher than a traditionally taught section](fcrs-pre-post-srls-gain.md) — related
 - [Teaching a ChatGPT agent improves students' self-regulated learning, specifically self-efficacy and use of cognitive strategies](chatgpt-teaching-self-efficacy-cognitive-strategies.md) — related
 - [Within the mind-map planning group, pre-to-post gains are significant on most self-regulation strategies and motivational beliefs, including a significant test-anxiety decrease](mind-map-group-within-group-prepost-gains.md) — related
 - [A 16-week personalized teaching intervention was associated with significantly higher posttest metacognitive strategy use across planning, monitoring, and evaluation among vocational college students.](personalized-teaching-higher-metacognitive-strategy-use.md) — related

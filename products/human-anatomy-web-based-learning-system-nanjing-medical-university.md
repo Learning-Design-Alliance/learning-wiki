@@ -22,7 +22,7 @@ A Nanjing Medical University web-based anatomy learning system providing specime
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Flipped classroom combined with a human anatomy web-based learning system produced higher post-quiz anatomy scores than traditional classroom teaching in medical freshmen](../claims/flipped-classroom-web-system-higher-anatomy-post-quiz.md) [+M]
+- [Medical freshmen in a flipped class that used a web-based anatomy learning system scored higher on end-of-course anatomy exams than a class taught traditionally](../claims/flipped-classroom-web-system-higher-anatomy-post-quiz.md) [+M]
 
 ## Related Products and Programmes
 -

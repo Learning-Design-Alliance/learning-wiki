@@ -46,7 +46,7 @@ A compact training sequence in which learners first view a 15-minute instruction
 - [Higher instructor-rated global rating scale scores on several procedure categories were associated with participants rating the cadaver simulation training as more useful](../claims/grs-scores-linked-to-perceived-usefulness.md) [~W]
 - [Participant outcomes did not differ significantly by which of the four instructors taught the cadaver simulation workshop](../claims/no-instructor-effect-on-training-outcomes.md) [~W]
 - [Participants overwhelmingly rated formalin-embalmed cadaver simulation training as useful preparation for performing ultrasound-guided procedures on patients](../claims/trainees-rate-cadaver-simulation-useful.md) [+W]
-- [High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings](../claims/high-fidelity-simulation-associated-with-superior-acquisition-retention.md) [+W]
+- [In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite](../claims/high-fidelity-simulation-associated-with-superior-acquisition-retention.md) [+W]
 
 ## Related Strategies
 

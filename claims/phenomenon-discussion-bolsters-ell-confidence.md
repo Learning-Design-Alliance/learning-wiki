@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Participating in phenomenon-based discussion appears to bolster ELL students' confidence to contribute despite limited English vocabulary"
-description: "Participating in phenomenon-based discussion appears to bolster ELL students' confidence to contribute despite limited English vocabulary"
+title: "In a single classroom case, a first-grade English learner with limited vocabulary joined a discussion of a shared boat test through speech and gesture, which the authors read as a gain in confidence"
+description: "In a single classroom case, a first-grade English learner with limited vocabulary joined a discussion of a shared boat test through speech and gesture, which the authors read as a gain in confidence"
 id: phenomenon-discussion-bolsters-ell-confidence
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1307.3613"
     title: "Suarez, E. and Otero, V. (2012). Physics as a Mechanism for Including ELLs in Classroom Discourse. [doi:10.48550/arXiv.1307.3613](https://doi.org/10.48550/arXiv.1307.3613)"
     author: Suarez, E. and Otero, V.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Participating in phenomenon-based discussion appears to bolster ELL students' confidence to contribute despite limited English vocabulary
+# In a single classroom case, a first-grade English learner with limited vocabulary joined a discussion of a shared boat test through speech and gesture, which the authors read as a gain in confidence
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The authors report that participating in the boat discussion appears to have bolstered Ellie's confidence to participate despite her limited English vocabulary, with gesturing and speech effective at getting her point across. [→ Suarez 2012](#suarez-2012)
+`q1 i?` The authors report that participating in the boat discussion appears to have bolstered Ellie's confidence to participate despite her limited English vocabulary, with gesturing and speech effective at getting her point across. [→ Suarez 2012](#suarez-2012)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Suarez, E. and Otero, V. (2012). Physics as a Mechanism for Including ELLs in Classroom Discourse. [doi:10.48550/arXiv.1307.3613](https://doi.org/10.48550/arXiv.1307.3613)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Interpretation of the single-session video case of the SEIP first-grade classroom. The authors add that Ellie used a range of communicative strategies, like speech and gesturing, and that the shared experience and setting led to greater participation from this student; no quantitative measure of confidence is reported.
 
@@ -45,4 +45,4 @@ Interpretation of the single-session video case of the SEIP first-grade classroo
 
 
 ## Related Claims
-- [In first-grade ELL classrooms, discussions grounded in shared, tangible phenomena foster spontaneous and substantial student contributions to scientific reasoning](shared-tangible-phenomena-foster-ell-discourse-contributions.md) — a broader claim this one bears on
+- [In one first-grade class of English learners, a student who usually refused to join group discussions offered several evidence-based explanations when the class discussed a boat test they had all just watched](shared-tangible-phenomena-foster-ell-discourse-contributions.md) — a broader claim this one bears on

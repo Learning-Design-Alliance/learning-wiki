@@ -66,4 +66,3 @@ NASA-TLX workload ratings (six descriptors on 10-point scales) collected after e
 ## Related Claims
 - [Among beginners, the dVRK yields higher burst pressures than Flex, suggesting an easier first approach with rigid robotics](dvrk-beats-flex-burst-pressure-beginners.md) — related
 - [Flex requires significantly longer task times than laparoscopy and dVRK, and Masters complete tasks faster across platforms](flex-slower-masters-faster-duration.md) — related
-- [The DCBL platform achieved marginal-to-average usability (mean SUS 62.4) with moderate cognitive workload](dcbl-platform-usability-sus-workload.md) — related

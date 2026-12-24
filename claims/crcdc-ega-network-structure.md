@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Exploratory Graph Analysis identified three distinct communities fully consistent with the theoretical three-factor model, supporting the structural validity and multidimensional nature of the CRCDCS.
-description: Exploratory Graph Analysis identified three distinct communities fully consistent with the theoretical three-factor model, supporting the structural validity and multidimensional nature of the CRCDCS.
+title: "In a survey of Iranian ICU nurses, a scale of critical reflection in delirium care separated into three dimensions: analytical–evaluative, person-centred ethical, and risk-oriented preventive reflection"
+description: "In a survey of Iranian ICU nurses, a scale of critical reflection in delirium care separated into three dimensions: analytical–evaluative, person-centred ethical, and risk-oriented preventive reflection"
 id: crcdc-ega-network-structure
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1002/nop2.70818"
     title: "Magsoodi Fahimeh, Ghaffari Fatemeh (2026). Development and Psychometric Evaluation of the Critical Reflection Competency in Delirium Care Scale (CRCDCS) Among Iranian ICU Nurses. Nursing Open. https://doi.org/10.1002/nop2.70818"
     author: Magsoodi Fahimeh, Ghaffari Fatemeh
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 3
@@ -23,21 +23,21 @@ sources:
     resource: "https://doi.org/10.1002/nop2.70818"
     title: "Magsoodi Fahimeh, Ghaffari Fatemeh (2026). Development and Psychometric Evaluation of the Critical Reflection Competency in Delirium Care Scale (CRCDCS) Among Iranian ICU Nurses. Nursing Open. https://doi.org/10.1002/nop2.70818"
     author: Magsoodi Fahimeh, Ghaffari Fatemeh
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# Exploratory Graph Analysis identified three distinct communities fully consistent with the theoretical three-factor model, supporting the structural validity and multidimensional nature of the CRCDCS.
+# In a survey of Iranian ICU nurses, a scale of critical reflection in delirium care separated into three dimensions: analytical–evaluative, person-centred ethical, and risk-oriented preventive reflection
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r3` · `q3`
+> **Evidence** · 1 study (2 entries) · design `r3` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The Walktrap algorithm identified three distinct communities, with all items associated with each latent factor completely clustered within their corresponding community. [→ Magsoodi Fahimeh 2026](#magsoodi-fahimeh-2026)
-`q3 i?` Examination of dimensionality indicated the data were not unidimensional, supporting the multidimensional nature of the construct. [→ Magsoodi Fahimeh 2026 (2)](#magsoodi-fahimeh-2026-2)
+`q1 i?` The Walktrap algorithm identified three distinct communities, with all items associated with each latent factor completely clustered within their corresponding community. [→ Magsoodi Fahimeh 2026](#magsoodi-fahimeh-2026)
+`q1 i?` Examination of dimensionality indicated the data were not unidimensional, supporting the multidimensional nature of the construct. [→ Magsoodi Fahimeh 2026 (2)](#magsoodi-fahimeh-2026-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Magsoodi Fahimeh, Ghaffari Fatemeh (2026). Development and Psychometric Evaluation of the Critical Reflection Competency in Delirium Care Scale (CRCDCS) Among Iranian ICU Nurses. Nursing Open. https://doi.org/10.1002/nop2.70818
 
-`q3 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
 EGA performed using a Gaussian Graphical Model with graphical LASSO estimation on a polychoric correlation matrix, with Walktrap community detection and Bootstrap EGA for stability. Community structure as printed.
 
@@ -55,7 +55,7 @@ EGA performed using a Gaussian Graphical Model with graphical LASSO estimation o
 
 Magsoodi Fahimeh, Ghaffari Fatemeh (2026). Development and Psychometric Evaluation of the Critical Reflection Competency in Delirium Care Scale (CRCDCS) Among Iranian ICU Nurses. Nursing Open. https://doi.org/10.1002/nop2.70818
 
-`q3 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
 Dimensionality examination within the EGA network analysis. The article also reports 73 significant edges, network density of 0.289, mean edge weight 0.117, and TEFI = −28.37.
 

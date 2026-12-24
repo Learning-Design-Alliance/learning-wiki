@@ -65,7 +65,7 @@ Table 1 entry for Jacob et al. (2019a), a preschooler SRL training study (n = 23
 
 ## Related Claims
 - [EF explains substantial achievement variance (about 20–60% in school children) while SRL shows positive but low-effect-size relations to achievement](ef-achievement-variance-srl-low-effect.md) — related
-- [Training in metacognitive regulation combined with a cognitive learning strategy transfers to better metacognitive regulation of mental effort (far transfer), with small effect sizes](far-transfer-metacognitive-regulation-mental-effort.md) — reports the opposite
+- [Students trained in metacognitive regulation together with a cognitive learning strategy gained more in regulating their mental effort than untrained students in non-randomised control classes, a small difference](far-transfer-metacognitive-regulation-mental-effort.md) — reports the opposite
 - [Task-switching training improves untrained switching and other executive functions in school-aged children, though transfer findings are heterogeneous](task-switching-training-transfer-ef.md) — related
 - [In the Vaughn, Cirino, et al. (2006) trial, no reading measure reached statistical significance, but five of seven effect sizes were substantively important](enhanced-proactive-reading-cirino-substantively-important-nonsignificant.md) — related
 - [Computer-based training reliably improves children's working memory and reasoning, but computerized training has not succeeded in improving 4- to 6-year-olds' inhibitory control](computerized-training-wm-reasoning-not-young-inhibition.md) — related

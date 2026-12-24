@@ -45,6 +45,6 @@ Included study (Vázquez-García et al., Mexico): 69 second-year medical student
 
 
 ## Related Claims
-- [Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
+- [Teams scored higher than individual players on in-class Kahoot® quizzes in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
 - [Findings on team-based learning versus alternatives are mixed in a minority of studies: no score difference for flipped modules in emergency medicine residents and better individual than group quiz performance](tbl-mixed-contradictory-findings.md) — related
-- [Collaborative annotation of whole slide images significantly improves quiz performance over individual annotation for senior medical students, with a large effect size](collaborative-wsi-annotation-superior-senior-students.md) — related
+- [Twelve senior medical students scored higher on quiz items about slides they had annotated collaboratively than about slides they had annotated individually, while 119 junior students showed no difference](collaborative-wsi-annotation-superior-senior-students.md) — related

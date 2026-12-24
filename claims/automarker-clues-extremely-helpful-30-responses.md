@@ -46,4 +46,4 @@ Survey question gauging know-how, asked after five assignments in the teaching s
 
 ## Related Claims
 - [Students surveyed in a DSA course perceived the automarker as a formative instructional strategy that supported experiential learning of programming](automarker-survey-favourable-formative-perceptions.md) — related
-- [Most surveyed students actively engaged in resolving coding errors based on automarker feedback](automarker-feedback-active-error-resolution-37.md) — related
+- [Most surveyed students said they actively worked to fix coding errors using automarker feedback](automarker-feedback-active-error-resolution-37.md) — related

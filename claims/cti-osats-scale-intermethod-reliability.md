@@ -16,7 +16,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-018-1430-9"
     title: "Ober J, Haubruck P, Nickel F, Walker T, Friedrich M, Müller-Stich B-P, Schmidmaier G, Tanner MC. (2018). Development and validation of an objective assessment scale for chest tube insertion under ‘direct’ and ‘indirect’ rating. BMC Medical Education. https://doi.org/10.1186/s12909-018-1430-9"
     author: Ober J, Haubruck P, Nickel F, Walker T, Friedrich M, Müller-Stich B-P, Schmidmaier G, Tanner MC
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -25,11 +25,11 @@ sources:
 # The OSATS-based chest tube insertion scale shows moderate-to-good intermethod reliability between 'direct' on-site and 'indirect' video ratings
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Intermethod agreement between 'direct' and 'indirect' ratings of chest tube insertion was moderate for individual video raters (ICC = 0.735 and 0.722) and good for the averaged indirect rating (ICC = 0.764). [→ Ober J 2018](#ober-j-2018)
+`q1 i?` Intermethod agreement between 'direct' and 'indirect' ratings of chest tube insertion was moderate for individual video raters (ICC = 0.735 and 0.722) and good for the averaged indirect rating (ICC = 0.764). [→ Ober J 2018](#ober-j-2018)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Ober J, Haubruck P, Nickel F, Walker T, Friedrich M, Müller-Stich B-P, Schmidmaier G, Tanner MC. (2018). Development and validation of an objective assessment scale for chest tube insertion under ‘direct’ and ‘indirect’ rating. BMC Medical Education. https://doi.org/10.1186/s12909-018-1430-9
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Intermethod reliability analysis (direct on-site versus indirect video rating; interrater reliability was assessed separately between the two video raters) of 59 medical students' chest tube insertions on a porcine thorax, each rated once on-site and twice via video. The study reports "good conformity between ‘direct’ vs. ‘average indirect’ rating (ICC = 0.764, 95% CI: 0.6–0.86)".
 

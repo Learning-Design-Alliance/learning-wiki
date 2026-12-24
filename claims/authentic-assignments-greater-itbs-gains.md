@@ -79,7 +79,7 @@ Newmann, Bryk, and Nagaoka analyzed about 2,000 assignments and standardized tes
 | [Liang 2026](https://doi.org/10.3389/fneur.2026.1915268) | q2 · qualitative · r3 | i? | [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) (supports) |
 | [van Merriënboer et al. 2006](https://doi.org/10.1002/acp.1250) | q2 · theoretical · r? | i? | [A training-design argument, not tested by any study recorded here, holds that practising w](whole-task-performance-improves-transfer.md) (supports) |
 | Shavelson 1986 | q2 · review · r2 | i? | [Encoding variability across varied example contexts produces decontextualization supportin](encoding-variability-decontextualization-transfer.md) (qualifies) |
-| Collins 1988 | q1 · theoretical · r2 | i? | [Learning in multiple contexts and generalizing across them makes knowledge both specific a](multiple-contexts-generalization-transfer.md) (qualifies) |
+| Collins 1988 | q1 · theoretical · r2 | i? | [Collins argues that teaching in multiple contexts and generalizing across them makes knowledge both specific and general, and so easier to transfer](multiple-contexts-generalization-transfer.md) (qualifies) |
 | [Pollock et al. 2002](<https://doi.org/10.1016/s0959-4752(01)00016-0>) | q3 · causal · r? | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (qualifies) |
 <!-- synthesis:end -->
 

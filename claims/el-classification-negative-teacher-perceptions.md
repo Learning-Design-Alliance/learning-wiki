@@ -45,7 +45,7 @@ The brief reports, citing Umansky & Dumont (2021), a nationally representative s
 
 
 ## Related Claims
-- [ELs who received bilingual education services had higher long-run attendance and academic outcomes than kindergartners who refused bilingual services](bilingual-services-higher-el-outcomes-than-refusal.md) — related
+- [By third grade, ELs who received bilingual education services had slightly higher attendance, grades and test scores than similar ELs whose parents refused services](bilingual-services-higher-el-outcomes-than-refusal.md) — related
 - [GPAs were very similar for students who did and did not enter CPS as ELs, with a reading-grade gap that closed by seventh grade and similar Freshman OnTrack rates](el-gpas-reading-grades-ontrack-similar.md) — related
 - [Students who began kindergarten as English Learners had similar achievement and growth, and higher attendance, compared to students never classified as ELs](began-as-els-similar-achievement-higher-attendance.md) — related
 - [Teaching students in a language they understand benefits both language learning and broader learning](cl-teaching-in-language-students-understand-improves-learning.md) — related

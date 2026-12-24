@@ -40,7 +40,7 @@ The review recommends induction programmes incorporate on-call simulation, parti
 
 ## Claims
 
-- [A blended tutorial-plus-simulation induction outperforms a didactic lecture alone for on-call preparedness](../claims/blended-induction-superior-to-lecture-alone.md) [+W]
+- [In one psychiatry on-call induction, junior doctors' self-rated confidence rose significantly after a virtual simulation that followed a didactic lecture](../claims/blended-induction-superior-to-lecture-alone.md) [+W]
 - [On-call simulation improves self-reported confidence and preparedness for on-call tasks immediately after the activity in medical student and newly qualified doctor cohorts](../claims/on-call-simulation-improves-self-reported-confidence.md) [+W]
 - [Self-reported confidence gains from on-call simulation may not persist: at 6-month follow-up, confidence was lower than immediately after simulation](../claims/confidence-gains-decline-six-months-followup.md) [~W]
 - [On-call simulation shows limited objective evidence of improved performance outcomes, and patient-related outcomes are absent](../claims/on-call-simulation-limited-objective-outcomes.md) [~W]

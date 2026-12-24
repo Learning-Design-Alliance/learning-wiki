@@ -49,6 +49,6 @@ Randomized between-format comparison of immediate post-course Biostatistics gain
 - [On-site and on-line Research Ethics courses both significantly increase knowledge, with similar 3-month gains (17% vs 13%)](ethics-both-formats-knowledge-gain-similar.md) — related
 - [On-line Biostatistics knowledge scores rose from baseline to 3 months (48% to 63%) within the on-line course group](online-biostatistics-knowledge-gain-sustained.md) — related
 - [Among Indian scientists randomized to on-site Biostatistics training, median knowledge scores rose from 49% at baseline to 64% at 3 months in a one-group pre-post comparison](onsite-biostatistics-knowledge-gain-sustained.md) — related
-- [The flipped classroom advantage in EBN knowledge disappears by one month after the course](flipped-classroom-knowledge-advantage-fades-one-month.md) — related
+- [Nurses taught evidence-based nursing in a flipped classroom scored higher on knowledge than a lecture group right after the course, but not one month later](flipped-classroom-knowledge-advantage-fades-one-month.md) — related
 - [On-line Research Ethics participants more often report the course pace was too fast](online-ethics-pace-too-fast.md) — related
 - [Student satisfaction is high for both formats, but on-site courses score higher on instructor interaction and feedback items](onsite-higher-satisfaction-instructor-interaction.md) — related

@@ -45,7 +45,7 @@ The article holds that different courses and teaching styles attract students of
 
 - [Inquiry-based algebra-based students outperform all other introductory classes, including honors, on free-response pre- and post-tests in electricity and magnetism](../claims/inquiry-outperforms-on-free-response-testing.md) [+W]
 - [Calculus-based classes with traditional labs and traditional lecture had the lowest, practically zero, post-test and gain scores on the electrostatics problem](../claims/traditional-labs-lecture-lowest-free-response-scores.md) [-W]
-- [Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies](../claims/student-centred-methods-outperform-teacher-centred.md) [+W]
+- [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](../claims/student-centred-methods-outperform-teacher-centred.md) [+W]
 
 ## Related Strategies
 - 

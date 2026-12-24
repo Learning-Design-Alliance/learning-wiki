@@ -13,7 +13,7 @@ generated:
 # SEE+
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 SEE+ is a computerized whole-class socio-emotional learning programme developed by Mayer and colleagues that uses animated social scenarios, reflection, prediction, and feedback to teach emotion recognition, mental-state inference, perspective taking, and empathy to primary-school pupils.
@@ -23,7 +23,7 @@ SEE+ is a computerized whole-class socio-emotional learning programme developed 
 - **SEE+ computerized whole-class socio-emotional learning activity**: SEE+ (Socio-emotional engagement through observation) is a computerized, classroom-based learning activity in which children observe "four virtual characters' interactions in social scenarios involving social dilemmas or conflict" and infer their mental states. It comprises 30 activities of 12 minutes each, delivered three times weekly over 10 weeks during PSHE lesson time, built from eight archetypical activities derived from developmental paradigms (emotion recognition, Reading the Mind in the Eyes, action observation, Faux Pas, Cyberball, Director, Sandbox, Strange Stories) presented in increasing complexity. Activities have four phases interleaving observation, reflective questions, prediction and feedback animations. (Mayer Sveta et al. (2025))
 
 ### Claims
-- [SEE+ training improves 7- to 10-year-olds' performance on socio-emotional emotion recognition and theory of mind tasks relative to active and teaching-as-usual controls](../claims/see-plus-improves-socio-emotional-task-performance.md) [+M]
+- [SEE+ training slightly improves 7- to 10-year-olds' emotion recognition and theory of mind on tasks using the programme's own cartoon characters, with no strong evidence of transfer to photographs of real children](../claims/see-plus-improves-socio-emotional-task-performance.md) [+M]
 
 ## Related Products and Programmes
 -

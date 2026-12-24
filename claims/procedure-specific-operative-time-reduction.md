@@ -45,6 +45,6 @@ Pre/post comparison across three procedure types. Varicocelectomy and hernia rep
 
 
 ## Related Claims
-- [Among consultant paediatric surgeons, operative time fell significantly from before to after a 12-week porcine-model laparoscopic training programme in one uncontrolled pre-post study](porcine-model-training-reduces-operative-time-consultants.md) — a broader claim this one bears on
+- [Among six consultant paediatric surgeons, operative times for hernia repair and varicocelectomy, but not orchiopexy, were shorter after a 12-week porcine-model laparoscopic training programme than before it, in one uncontrolled study](porcine-model-training-reduces-operative-time-consultants.md) — a broader claim this one bears on
 - [Mean age at surgery for herniorrhaphy was significantly lower in the post-training period](herniorrhaphy-age-reduction-post-training.md) — related
 - [Mean procedure time decreased from 3.45 to 1.53 minutes after training (p < 0.001)](sbml-probing-procedure-time-reduction.md) — related

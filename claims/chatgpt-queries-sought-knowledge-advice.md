@@ -46,7 +46,7 @@ Quantitative content analysis of interaction screenshots (Table 4) in the case s
 
 ## Related Claims
 
-- [Some participants' ChatGPT interactions followed a pattern of inquiry-based learning with iterative prompt refinement](chatgpt-inquiry-based-learning-pattern.md)
+- [Four of eleven pre-service EFL teachers described refining their ChatGPT prompts over time, but most logged questions were single prompts with no follow-up](chatgpt-inquiry-based-learning-pattern.md)
 - [Participants' prompting was often limited, with poorly formulated prompts leading to vague or unhelpful outputs](poorly-formulated-prompts-vague-outputs.md)
 - [Preliminary evidence suggests effective AI help-seeking is itself a skill whose benefits may be unevenly distributed among students, so access to an assistant is not equivalent to effective help-seeking](ai-help-seeking-is-a-skill.md)
 - [Student chatbot queries were overwhelmingly task-oriented initial inquiries, dominated by definition requests and pasted assignment questions rather than iterative critique](initial-inquiry-dominates-chatbot-question-types.md) — related

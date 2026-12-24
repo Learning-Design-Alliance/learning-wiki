@@ -84,7 +84,7 @@ Even with both mediators in the standardized model, "condition had a significant
 
 ## Related Claims
 - [Leaderboard Gamification No Autonomous Motivation Self Efficacy Effect](leaderboard-gamification-no-autonomous-motivation-self-efficacy-effect.md)
-- [Self-directed learning ability and autonomous motivation each significantly and partially mediate the effect of flipped classroom on physical activity.](sdl-and-am-partially-mediate-fc-pa.md) — related
+- [Self-directed learning ability and autonomous motivation each statistically accounted for part of the flipped classroom's association with self-reported physical activity](sdl-and-am-partially-mediate-fc-pa.md) — related
 - [Self-efficacy partially mediates the relationship between autonomous motivation and innovative teaching](self-efficacy-partially-mediates-motivation-innovation.md) — related
-- [A chained indirect effect through self-directed learning ability then autonomous motivation significantly transmits the flipped classroom effect on physical activity.](chained-sdl-then-am-indirect-effect.md) — related
+- [A small part of the flipped classroom's association with self-reported physical activity ran statistically through self-directed learning ability and then autonomous motivation](chained-sdl-then-am-indirect-effect.md) — related
 - [Engagement and motivation partially mediated the instructional-group to achievement relationship](engagement-motivation-partial-mediation-ai-achievement.md) — reports the opposite

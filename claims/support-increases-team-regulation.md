@@ -64,9 +64,9 @@ Bonferroni post hoc analysis following the MANCOVA compared team regulation freq
 
 
 ## Related Claims
-- [Provided support does not influence task regulation between conditions](support-does-not-influence-task-regulation.md) — reports the opposite
+- [Tenth-grade pairs given collaboration instruction or a hypothesis tool did not differ significantly in task regulation from unsupported pairs](support-does-not-influence-task-regulation.md) — reports the opposite
 - [In collaborative inquiry learning, dyads use more team regulation than task regulation in all support conditions](team-regulation-exceeds-task-regulation-collaborative-inquiry.md) — related
-- [Team regulation correlates positively with learning results only in the CHT condition](team-regulation-learning-results-correlation-cht.md) — related
+- [Team regulation correlated positively with learning results only among pairs given both collaboration instruction and a hypothesis tool](team-regulation-learning-results-correlation-cht.md) — related
 - [RIDE instruction shows no direct effect on discovery learning results (SWLE or domain knowledge posttest)](ride-instruction-no-direct-effect-learning-results.md) — related
 - [Support conditions did not differ from control in learning scores within the environment](no-condition-differences-learning-scores-swlep.md) — related
 - [Dyads given the full Process Coordinator used the regulative tool about three times as long and twice as often as dyads with the empty version](full-pc-more-frequent-prolonged-regulative-tool-use.md) — related

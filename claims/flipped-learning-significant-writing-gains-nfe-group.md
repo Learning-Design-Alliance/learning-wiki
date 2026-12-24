@@ -47,7 +47,7 @@ Quasi-experimental pre-test-post-test study of 21 second-year Japanese universit
 ## Related Claims
 - [Students taught by an experienced flipped-learning teacher also showed statistically significant improvements in EFL composition writing proficiency](flipped-learning-significant-writing-gains-fe-group.md) — related
 - [After adjusting for pre-test differences, there was no statistically significant difference in writing improvement between students of experienced and inexperienced flipped-learning teachers](no-teacher-experience-difference-flipped-ancova.md) — related
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [The NFE group had significantly higher composition proficiency than the FE group at pre-test](nfe-higher-pretest-proficiency.md) — related
 - [Female English majors' Advanced Writing achievement scores were significantly higher at post-test than pre-test after flipped learning, in one uncontrolled pre-post study](flipped-learning-significant-gain-advanced-writing.md) — related
 - [Thai EFL learners' essay writing scores were higher at post-test than at pre-test after the 15-week e-Writing instructional design program, in one single-group pre-post study with no comparison group; statistical significance at the 0.001 level](ewriting-program-improved-essay-writing-scores.md) — related

@@ -47,4 +47,4 @@ Interviews with six medical leads found "Medical leads felt that the feedback pr
 ## Related Claims
 - [Independent review showed medical leads' written feedback was granular and specific, correcting clinical reasoning in case-specific ways](medical-lead-written-feedback-granular-specific.md) — related
 - [Staff perceived poster presentations as faster to mark than written assignments and as enabling immediate feedback](staff-perceive-posters-efficient-marking-immediate-feedback.md) — related
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related

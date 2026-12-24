@@ -40,7 +40,7 @@ The article recommends that teachers replace teacher-centred presentation with a
 ## Claims
 
 - [Three mathematics teacher educators all foregrounded engagement-focused teaching-and-learning activities, variously hands-on problem-solving and group work, collaboration, and student demonstrations with class discussion](../claims/teacher-educators-foreground-engagement-tlas.md) [+W]
-- [Active training improved problem-solving performance, while traditional and heuristic methods did not differ from each other](../claims/active-training-best-for-problem-solving.md) [+W]
+- [Students taught with a hands-on active method scored higher on problem solving than classes taught with traditional or heuristic methods, which did not differ from each other, in a three-class quasi-experiment](../claims/active-training-best-for-problem-solving.md) [+W]
 
 ## Related Strategies
 

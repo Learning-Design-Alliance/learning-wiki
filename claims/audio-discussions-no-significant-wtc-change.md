@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Participation in interpersonal audio discussions produced no statistically significant changes in overall willingness to communicate, though most students reported unchanged or increased WTC
-description: Participation in interpersonal audio discussions produced no statistically significant changes in overall willingness to communicate, though most students reported unchanged or increased WTC
+title: "Introductory French students' overall willingness to communicate did not change significantly over three interpersonal audio discussions, and most reported it unchanged or increased"
+description: "Introductory French students' overall willingness to communicate did not change significantly over three interpersonal audio discussions, and most reported it unchanged or increased"
 id: audio-discussions-no-significant-wtc-change
 status: review
 generated:
@@ -12,45 +12,44 @@ newest_evidence: 2014
 source_checked: 2026-11-05
 sources:
   - id: lepore-2014
-    resource: "http://www.voicethread.com"
-    title: "Lepore, C. E. (2014). Influencing Students' Pronunciation and Willingness to Communicate through Interpersonal Audio Discussions. Dimension 2014. http://www.voicethread.com"
+    resource: "https://eric.ed.gov/?id=EJ1080228"
+    title: "Lepore, C. E. (2014). Influencing Students' Pronunciation and Willingness to Communicate through Interpersonal Audio Discussions. Dimension 2014. https://eric.ed.gov/?id=EJ1080228"
     author: Lepore, C. E.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Participation in interpersonal audio discussions produced no statistically significant changes in overall willingness to communicate, though most students reported unchanged or increased WTC
+# Introductory French students' overall willingness to communicate did not change significantly over three interpersonal audio discussions, and most reported it unchanged or increased
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 5 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Wilcoxon signed-rank tests on cumulative WTC scores across the three activities revealed no significant changes in WTC levels; e.g., from VT1 to VT3, 28% increased, 25% decreased, and 47% reported no change. [→ Lepore 2014](#lepore-2014)
+`q1 i?` Wilcoxon signed-rank tests on cumulative WTC scores across the three activities revealed no significant changes in WTC levels; e.g., from VT1 to VT3, 28% increased, 25% decreased, and 47% reported no change. [→ Lepore 2014](#lepore-2014)
 
 ## Evidence
 
 ### Lepore 2014
 
-Lepore, C. E. (2014). Influencing Students' Pronunciation and Willingness to Communicate through Interpersonal Audio Discussions. Dimension 2014. http://www.voicethread.com
+Lepore, C. E. (2014). Influencing Students' Pronunciation and Willingness to Communicate through Interpersonal Audio Discussions. Dimension 2014. https://eric.ed.gov/?id=EJ1080228
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Repeated-measures Wilcoxon signed-rank analysis of Part 2 self-assessment WTC scores (n = 36) across three VoiceThread activities, reported in Table 1. The article reports no significant changes, with VT1 to VT3 percentages of 28% increase, 25% decrease, and 47% no change.
 
 > "Although the Wilcoxon signed-rank test did not produce any results indicating significant changes in WTC levels, these figures demonstrated that over the course of the semester, the majority of participants did not experience any negative effects in WTC"
 
 ## Discussion
-
 ## Related Claims
 
 - [Studies directly measuring WTC consistently report positive effects of AI on EFL learners' WTC across tool types, contexts, and age groups](ai-directly-enhances-efl-wtc.md) — the general claim this finding bears on, with the studies behind it
-- [Interpersonal audio discussions with feedback and self-assessment elicit a statistically significant increase in introductory L2 learners' perceived pronunciation ability](audio-discussions-increase-perceived-pronunciation-ability.md) — related
+- [Introductory French students rated their pronunciation higher relative to peers after a semester of interpersonal audio discussions with feedback and self-assessment](audio-discussions-increase-perceived-pronunciation-ability.md) — related
 - [Students reported significantly less difficulty with comprehensibility and accuracy of pronunciation between the first and final audio discussion activity](decreased-perceived-pronunciation-difficulty.md) — related
-- [WTC decreases as class size increases on both talk-time and turns of talk](wtc-decreases-as-class-size-increases.md) — related
+- [In three EFL classes observed for six weeks, students in the class of 5 talked longer and took more turns than students in the classes of 10 and 15](wtc-decreases-as-class-size-increases.md) — related
 - [Gameplay increased participants' willingness to communicate in English](gameplay-increased-willingness-to-communicate.md) — reports the opposite
 - [Motivation correlates positively and significantly with L2 willingness to communicate among Turkish EFL preparatory students](motivation-correlates-with-l2-wtc-turkish-efl.md) — related
 - [English pronunciation self-efficacy is strongly and positively associated with willingness to communicate in English among Chinese EFL learners](pronunciation-self-efficacy-associated-with-wtc.md) — related

@@ -65,7 +65,7 @@ Final-test comparison of vodcast versus live-stream in the RCT showed only "a tr
 
 ## Related Claims
 - [All four teaching methods (live, live-stream, podcast, vodcast) produced statistically significant learning gains from baseline to final test](significant-learning-gains-all-four-teaching-methods.md) — related
-- [Live teaching produced the highest levels of concentration, anticipation, liking and desire to reuse compared with Live-stream, Vodcast and Podcast](live-teaching-highest-promoting-factors.md) — related
+- [Students taught live were the most likely to report high concentration, belief that they had learned, liking and desire to reuse the method, compared with Live-stream, Vodcast and Podcast groups](live-teaching-highest-promoting-factors.md) — related
 - [Within teaching-modality groups, concentration was significantly related to better scores only in the Podcast group, and anticipation only in the Vodcast long-term test](modality-specific-promoting-factor-effects.md) — related
 - [Liking and desire to reuse the teaching method were not associated with test scores in either short-term or long-term tests](liking-desire-reuse-not-associated-scores.md) — related
 - [First-person–view live streaming produces pre-to-post DOPS score gains comparable to face-to-face teaching of simple wound suturing in surgical clerkship students](ls-comparable-dops-gain-suturing.md) — related

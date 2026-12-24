@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI
-description: Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI
+title: "In interviews, a few of ten AI-trained primary teachers raised concerns about infrastructure, reliability, age appropriateness, teacher competence, and students' over-reliance on AI"
+description: "In interviews, a few of ten AI-trained primary teachers raised concerns about infrastructure, reliability, age appropriateness, teacher competence, and students' over-reliance on AI"
 id: teacher-constraints-responsible-ai-integration
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.3389/fpsyg.2026.1741116"
     title: "Ciğerci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116"
     author: Ciğerci FM and Uygun N
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI
+# In interviews, a few of ten AI-trained primary teachers raised concerns about infrastructure, reliability, age appropriateness, teacher competence, and students' over-reliance on AI
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers expressed reservations about accuracy and reliability of AI applications, infrastructure and accessibility barriers, age appropriateness for primary students, insufficient teacher competencies, and students' possible over-reliance on ready-made responses. [→ Ciğerci FM and Uygun N 2026](#cigerci-fm-and-uygun-n-2026)
+`q1 i?` Among ten interviewed teachers, one to three raised each of these concerns: accuracy and reliability of AI applications, infrastructure and accessibility barriers, age appropriateness for primary students, insufficient teacher competencies, and students' possible over-reliance on ready-made information. [→ Ciğerci FM and Uygun N 2026](#cigerci-fm-and-uygun-n-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Ciğerci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Negative-perceptions sub-theme from thematic analysis of interviews with 10 trained teachers. Codes included infrastructure and accessibility issues, accuracy–reliability concerns, age appropriateness, and insufficient teacher competencies.
+Thematic analysis of interviews with 10 trained teachers, mainly the negative-perceptions sub-theme. Codes included infrastructure and accessibility issues, accuracy–reliability concerns, age appropriateness, and insufficient teacher competencies, each mentioned once or twice. Reliance on ready-made information was coded twice under a separate theme on disadvantages for students.
 
 > "Concerns were raised about the accuracy and reliability of AI applications, with calls for caution when tools have not been rigorously validated (P2, P9)."
 

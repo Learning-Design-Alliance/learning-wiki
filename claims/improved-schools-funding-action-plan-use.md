@@ -45,7 +45,7 @@ Timar and Chyu (2010) conducted a descriptive study of 15 California High Priori
 
 
 ## Related Claims
-- [High-stakes testing without investment did not improve achievement and narrowed instruction](high-stakes-testing-without-investment-failed.md) — related
+- [New Mexico's 8th-grade score progress stalled while the state relied on high-stakes testing without investment, and instruction narrowed toward the tests](high-stakes-testing-without-investment-failed.md) — related
 - [Texas's current funding system is progressive for several need factors, but the additional spending may not be enough for equal opportunity](progressive-but-insufficient-funding.md) — related
 - [In 2023–24, 44 states provided unique funding for at-risk students, with all 44 classifying low-income students as at-risk and 22 providing concentration-based funding](44-states-provide-at-risk-funding-2023-24.md) — related
 - [Differentiating special education funding by disability, disability category, or student need can lead to improved outcomes for students with disabilities, and IEP-progress metrics offer a new adequacy-study measure](differentiated-special-education-funding-improves-outcomes.md) — related

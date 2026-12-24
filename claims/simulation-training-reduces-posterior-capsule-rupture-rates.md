@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Simulation-based training reduces posterior capsule rupture rates by 70.7% among trainee cataract surgeons"
-description: "Simulation-based training reduces posterior capsule rupture rates by 70.7% among trainee cataract surgeons"
+title: "Simulation-based training lowers the posterior capsule rupture rate that trainee cataract surgeons report over their first year, from 26.6% to 7.8% of operations"
+description: "Simulation-based training lowers the posterior capsule rupture rate that trainee cataract surgeons report over their first year, from 26.6% to 7.8% of operations"
 id: simulation-training-reduces-posterior-capsule-rupture-rates
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Simulation-based training reduces posterior capsule rupture rates by 70.7% among trainee cataract surgeons
+# Simulation-based training lowers the posterior capsule rupture rate that trainee cataract surgeons report over their first year, from 26.6% to 7.8% of operations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q4` · `i3` large
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q4 i3` Posterior capsule rupture rates were 7.8% for intervention trainees versus 26.6% for controls during the first year, and logistic regression showed intervention participants had higher odds of no PCR (odds ratio, 4.27). [→ Dean William H. 2021](#dean-william-h-2021)
+`q4 i3` Self-reported posterior capsule rupture rates were 7.8% for intervention trainees versus 26.6% for controls during the first year, and logistic regression showed intervention participants had higher odds of no PCR (odds ratio, 4.27). [→ Dean William H. 2021](#dean-william-h-2021)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Dean William H., Gichuhi Stephen, Buchan John C., Makupa William, Mukome Agrippa
 
 `q4 · i3` · `causal · r3`
 
-Patient-specific outcomes for all surgical procedures performed during the 12-month period, analyzed using linear regression and logistic regression with surgery as the unit. The article prints the effect size "odds ratio, 4.27; 95% CI, 2.74-6.65; P < .001" for intervention participants having a higher chance of no PCR.
+Patient-specific outcomes for all surgical procedures performed during the 12-month period, self-reported by the trainees in a summary report after 12 months and analyzed using linear regression and logistic regression with surgery as the unit. The article prints the effect size "odds ratio, 4.27; 95% CI, 2.74-6.65; P < .001" for intervention participants having a higher chance of no PCR.
 
 > "Posterior capsule rupture rates (an important complication) were 7.8% (42 of 537) for the intervention group and 26.6% (54 of 203) for the control group (difference, 18.8%; 95% CI, 12.3%-25.3%; P < .001)."
 
@@ -46,7 +46,7 @@ Patient-specific outcomes for all surgical procedures performed during the 12-mo
 
 ## Related Claims
 - [Simulation-trained cataract surgery trainees perform 2.5 times as many live surgical procedures as conventionally trained controls in the first year](simulation-training-increases-live-cataract-surgery-output.md) — related
-- [An intensive 5-day cataract surgery simulation program lowered posterior capsule rupture rates versus standard training, with competency gains normalizing by 15 months](cataract-simulation-lower-rupture-competency-normalizes.md) — possibly the same claim (merge candidate)
+- [Adding an intensive 5-day cataract surgery simulation program to standard training lowered posterior capsule rupture rates versus standard training alone, with the difference in competency scores gone by 15 months](cataract-simulation-lower-rupture-competency-normalizes.md) — possibly the same claim (merge candidate)
 - [Prior VR simulator training is associated with lower PCR rates in live cataract surgery (2.2% vs 4.8%, p = 0.032), as reported by a cited study](vr-simulation-training-lower-pcr-rates-cited.md) — related
 - [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](vrs-safer-than-supervised-cataract-training.md) — a broader claim this one bears on
 - [Posterior capsule rupture and vitreous loss fall from 14.3% to 6.9% after wet-laboratory training in resident-performed MSICS](wet-lab-training-reduces-pc-rupture-vitreous-loss.md) — related

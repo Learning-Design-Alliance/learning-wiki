@@ -49,5 +49,5 @@ Within-group paired comparison in the randomized Train-HMD-VR group (n = 35): mo
 - [Motor skills acquired on a computer screen not only transfer to but improve in HMD-VR](screen-trained-skill-improves-in-hmd-vr-transfer.md) — reports the opposite
 - [Average motor skill transfer differs by training environment: transfer to screen is lower than transfer to HMD-VR](group-transfer-difference-hmd-vr-versus-screen.md) — related
 - [Motor skill acquisition on the SVIPT occurs at a similar rate in HMD-VR and conventional screen environments](svipt-acquisition-similar-rate-hmd-vr-screen.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [HMD VR and 3D desktop VR assessments show no significant difference in concurrent validity for predicting training transfer](hmd-vs-desktop-vr-transfer-validity-null.md) — related

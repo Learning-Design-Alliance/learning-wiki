@@ -43,7 +43,7 @@ OFST is a structured, team-based, task-driven online teaching model adapted from
 
 ### Claims
 - [Ofst Quiz Fundamental Correct Rate Increase](../claims/ofst-quiz-fundamental-correct-rate-increase.md) [+M]
-- [Ofst Quiz Practical Application Correct Rate Increase](../claims/ofst-quiz-practical-application-correct-rate-increase.md) [+M]
+- [Ofst Quiz Practical Application Correct Rate Increase](../claims/ofst-quiz-practical-application-correct-rate-increase.md) [+W]
 - [Ofst Student Perceptions Of Steps](../claims/ofst-student-perceptions-of-steps.md) [+M]
 
 ## Sequence

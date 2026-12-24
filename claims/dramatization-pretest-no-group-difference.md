@@ -46,4 +46,4 @@ Baseline comparison on the 13-item knowledge pretest using the Wilcoxon rank sum
 
 ## Related Claims
 - [Experimental and control groups did not differ significantly in listening comprehension achievement before the intervention](iwb-study-pretest-equivalence.md) — a broader claim this one bears on
-- [Dramatization alone produced immediate posttest scores equal to lecture followed by dramatization in first-year medical students](dramatization-alone-equals-lecture-plus-dramatization-posttest.md) — related
+- [First-year medical students taught by dramatization alone did not differ significantly on the immediate posttest from students taught by lecture followed by dramatization (88% vs 89%)](dramatization-alone-equals-lecture-plus-dramatization-posttest.md) — related

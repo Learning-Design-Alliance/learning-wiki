@@ -46,7 +46,7 @@ Narrative review attribution: the article reports, citing Tanner-Smith et al. (2
 
 ## Related Claims
 - [Students in universal school-based SEL programs had significantly better social-emotional and related outcomes than non-participants, per two comprehensive meta-analyses that included non-randomised studies](sel-meta-analyses-significant-positive-effects.md) — related
-- [SEL interventions improve attitudes, self-regulation, behaviour, and academic performance across reported effect-size ranges](sel-interventions-improve-school-outcomes.md) — related
+- [A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large](sel-interventions-improve-school-outcomes.md) — related
 - [Schoolwide SEL programs are associated with long-term achievement gains, with multiple meta-analyses estimating an 11-percentile-point gain on average for participating students](schoolwide-sel-meta-analytic-11-percentile-achievement-gain.md) — related
 - [SEL programs implemented well show positive impacts on targeted skills and academic outcomes, including meta-analytic support](sel-programs-academic-outcomes.md) — related
 - [Universal school-based mental health promotion programs show varied positive outcomes in 27 of 29 reviewed studies](school-mental-health-promotion-varied-positive-outcomes.md) — a narrower finding that bears on this claim

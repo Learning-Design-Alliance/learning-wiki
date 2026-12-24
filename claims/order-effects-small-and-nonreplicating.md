@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Task-order carryover effects on accuracy and strategy were small, fleeting, and did not replicate across experiments
-description: Task-order carryover effects on accuracy and strategy were small, fleeting, and did not replicate across experiments
+title: "Task-order effects on category-learning accuracy were small and short-lived, and neither they nor order differences in strategy replicated in a second experiment"
+description: "Task-order effects on category-learning accuracy were small and short-lived, and neither they nor order differences in strategy replicated in a second experiment"
 id: order-effects-small-and-nonreplicating
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Task-order carryover effects on accuracy and strategy were small, fleeting, and did not replicate across experiments
+# Task-order effects on category-learning accuracy were small and short-lived, and neither they nor order differences in strategy replicated in a second experiment
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,7 +37,7 @@ Casey L. Roark and Bharath Chandrasekaran. (2023). Stable, flexible, common, and
 
 `q3 · i?` · `causal · r2`
 
-Order comparison of first-50-trial accuracy in Experiment 1 (within-subjects, sessions separated by at least a week): performing second yielded an increase of 6.43% in the II task (d = 0.55) and 4.33% in the RB task (d = 0.41); after around 100 trials differences vanished and Experiment 2 showed no significant differences.
+Order comparison of first-50-trial accuracy in Experiment 1 (within-subjects, sessions separated by at least a week): performing second yielded an increase of 6.43% in the II task (d = 0.55) and 4.33% in the RB task (d = 0.41, not significant, p = 0.063); after around 100 trials differences vanished and Experiment 2 showed no significant differences. In Experiment 1 strategies also differed by task order in the RB task only, which did not replicate.
 
 > "there was an early slight bene ﬁtt o performing a task second compared to ﬁrst with an average accuracy increase of 4.33% in the RB task ( t(81.5) = 1.89, p = 0.063, d = 0.41) and 6.43% in the II task ( t(78.4) = 2.55, p = 0.013, d = 0.55). However, this effect was short-lived"
 

@@ -47,6 +47,6 @@ In the four-condition experiment (N=64 right-handed undergraduates), a 4 (Condit
 ## Related Claims
 - [During training, real stimulation at either PMd yields superior performance on almost all blocks, and RP-sham reduces total time faster than IP-sham](condition-block-interaction-training-blocks.md) — related
 - [Anodal tDCS at left PMd, but not right PMd, during repetitive practice produces sleep-related offline gain similar to interleaved practice](left-pmd-tdcs-sleep-related-offline-gain.md) — related
-- [Stimulation at PMd during repetitive practice fails to induce the early (6-h) time-dependent consolidation typical of interleaved practice](pmd-tdcs-no-early-6h-consolidation.md) — related
+- [Stimulation at PMd during repetitive practice of motor sequences did not produce the 6-hour improvement seen after interleaved practice](pmd-tdcs-no-early-6h-consolidation.md) — related
 - [Repetitive practice yields faster online acquisition than interleaved practice for motor sequence learning](rp-better-acquisition-than-ip.md) — related
-- [Forgetting after repetitive practice is extremely rapid, appearing within roughly 3–5 minutes after training ends](rapid-forgetting-after-repetitive-practice.md) — related
+- [After repetitive practice of motor sequences, performance slowed within about 3–5 minutes of training ending, which the authors read as very rapid forgetting](rapid-forgetting-after-repetitive-practice.md) — related

@@ -46,9 +46,9 @@ Preference questionnaire of 50 general students across diverse majors after game
 
 ## Related Claims
 
-- [In a prior comparative evaluation, gamified phishing-detection modules produced better learning effects than Mimecast training](gamified-modules-beat-mimecast-phishing.md) — related
+- [In a small comparison, college participants trained with gamified phishing modules averaged higher on a phishing quiz (93.33) than those trained with Mimecast (85.33), with no significance test reported](gamified-modules-beat-mimecast-phishing.md) — related
 - [After gamified security training, female students gave more positive confidence and format-preference ratings than male students (descriptive survey percentages, no inferential test)](gender-differences-gamified-security-training.md) — related
-- [Playing the gamified security modules raised students' self-reported confidence and understanding of online security](gamified-security-games-confidence-understanding.md) — related
+- [After playing gamified security modules, most students said they felt more confident about avoiding security risks (90%) and better understood how to stay secure online (78%)](gamified-security-games-confidence-understanding.md) — related
 - [Most surveyed power-and-energy respondents would use a power-specific hands-on AI tutorial, and few rate generic image-based AI examples as very relevant](demand-for-power-specific-hands-on-ai-examples.md) — related
 - [mLearning students prefer video-based materials with each video under 5 minutes](mlearning-students-prefer-short-videos-under-5-minutes.md) — related
 - [General security training produced no statistically significant difference in students' propensity to use built-in device features for protection](no-training-effect-device-features.md)

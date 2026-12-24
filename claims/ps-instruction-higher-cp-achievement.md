@@ -48,7 +48,7 @@ Quasi-experimental posttest-only study with control group; 18 sections cluster-r
 ## Related Claims
 - [Academic achievement in the CP course did not correlate with problem-solving perceptions](achievement-uncorrelated-with-psi.md) — related
 - [Well-structured PS instruction improved learners' PS perceptions on PSI total, Problem Solving Confidence and Approach-Avoidance Style, but not Personal Control](ps-instruction-improved-psi-perceptions.md) — related
-- [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — a broader claim this one bears on
+- [Undergraduates taught with tablets and mobile access to course materials scored higher on a course achievement test than those taught by lectures with computer access to the materials](mobile-learning-improves-achievement-quasi-experiment.md) — a broader claim this one bears on
 - [Online algorithm visualization treatment produced higher achievement-test scores than traditional instruction in an introduction to programming course](oav-higher-achievement-than-traditional.md) — related
 - [Problem solving performance of Grade 10 learners rose significantly from pre-test to post-test after CBPSI, in one uncontrolled pre-post study](cbpsi-improves-problem-solving-performance-grade-10.md) — related
 - [Undergraduates taught with a scenario-based, Polya-integrated Go approach did not score significantly higher on a problem-solving posttest than those given conventional instruction](sbl-polya-go-posttest-control-difference-not-significant.md) — reports the opposite

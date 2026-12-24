@@ -13,7 +13,7 @@ generated:
 # Flexible Grouping
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 19 claims (10 for, 8 mixed, 1 against) · 14 studies (5 causal, 3 qualitative, 3 design, 1 quant-synthesis, 1 review, 1 associational), `q2`–`q3` · 2 of 14 report an effect size · 19 claims rest on one study
+> **Evidence** · 19 claims (10 for, 8 mixed, 1 against) · 14 studies (5 causal, 3 qualitative, 3 design, 1 quant-synthesis, 1 review, 1 associational), `q1`–`q3` · 1 of 14 report an effect size · 19 claims rest on one study
 
 ## Description
 
@@ -37,7 +37,7 @@ The element has two parts: a decision rule and a mechanism. The decision rule sa
 
 - Readiness-based groups that stay homogeneous can backfire. A narrative synthesis warns that [homogeneous readiness grouping may lower self-efficacy and teacher expectations](../claims/homogeneous-grouping-readiness-problematic.md) [-M]. This is a reason to keep groups temporary and to vary the grouping basis.
 - In a meta-analysis of small-group learning in engineering and technology education, [ability-based placement showed a nonsignificant effect, while self-selected and random groups showed larger effects](../claims/group-formation-and-size-moderate-small-group-effects.md) [~M]. No claim in this wiki tests this finding for regrouping in response to formative evidence.
-- Purposeful grouping can read as labelling. In a teacher workshop, [contrasting random and purposeful grouping brought up the risk of labelling students under unofficial tracking](../claims/grouping-practices-framed-labeling-problem.md) [~M]. Make group membership provisional and avoid public labels.
+- Purposeful grouping can read as labelling. In a teacher workshop, [contrasting random and purposeful grouping brought up the risk of labelling students under unofficial tracking](../claims/grouping-practices-framed-labeling-problem.md) [~W]. Make group membership provisional and avoid public labels.
 - A single score can hide readiness. In one module, [a student with an outlier course score had outer-fringe readiness comparable to groupmates with much higher scores](../claims/outlier-score-student-similar-module-readiness.md) [~M]. Regrouping on one aggregate number may misplace some students.
 - Algorithmic grouping does not always change outcomes. [Group summary scores did not differ significantly between algorithm-formed and random groups](../claims/group-summary-scores-no-significant-difference.md) [~M]. Heterogeneous groups built from a learning-style questionnaire [differed from random groups only on maturity](../claims/chaea-mecg-groups-differ-random-only-maturity.md) [~M].
 

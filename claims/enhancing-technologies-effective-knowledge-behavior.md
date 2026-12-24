@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Since 2017, enhancing technologies such as simulation/VR, scenario-based learning, and gamification were effective for knowledge and behavior-related outcomes
-description: Since 2017, enhancing technologies such as simulation/VR, scenario-based learning, and gamification were effective for knowledge and behavior-related outcomes
+title: "A scoping review of asynchronous e-learning for nurses reports that simulation or virtual reality, scenario-based learning and gamification improved knowledge and behaviour-related outcomes in the few studies that used them since 2017"
+description: "A scoping review of asynchronous e-learning for nurses reports that simulation or virtual reality, scenario-based learning and gamification improved knowledge and behaviour-related outcomes in the few studies that used them since 2017"
 id: enhancing-technologies-effective-knowledge-behavior
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Since 2017, enhancing technologies such as simulation/VR, scenario-based learning, and gamification were effective for knowledge and behavior-related outcomes
+# A scoping review of asynchronous e-learning for nurses reports that simulation or virtual reality, scenario-based learning and gamification improved knowledge and behaviour-related outcomes in the few studies that used them since 2017
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Among enhancing technologies used since 2017, computer simulation or virtual reality, scenario-based learning, and gamification were effective in improving knowledge acquisition and behavior-related outcomes such as skills, behavior, performance, and attitude. [→ Kimura Rika 2023](#kimura-rika-2023)
+`q2 i?` In a scoping review of 60 articles on asynchronous e-learning for nurses, the authors cite six articles to conclude that, among enhancing technologies used since 2017, computer simulation or virtual reality, scenario-based learning, and gamification were effective in improving knowledge acquisition and behavior-related outcomes such as skills, behavior, performance, and attitude. [→ Kimura Rika 2023](#kimura-rika-2023)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Kimura Rika, Matsunaga Mayumi, Barroga Edward, Hayashi Naoko. (2023). Asynchrono
 
 `q2 · i?` · `review · r2`
 
-The review's synthesis of outcome patterns across included studies using enhancing technologies since 2017. It reports these technologies "were effective in improving knowledge acquisition and actual behavior-related outcomes", without pooled effect sizes; the review did not appraise study quality.
+A scoping review of 60 articles on asynchronous e-learning in nurses' continuing education; this conclusion about enhancing technologies used since 2017 cites six of them. It reports these technologies "were effective in improving knowledge acquisition and actual behavior-related outcomes", without pooled effect sizes; the review did not appraise study quality.
 
 > "among the enhancing technologies that have been used since 2017, those using computer simulation or virtual reality, scenario-based learning, and gamification were effective in improving knowledge acquisition and actual behavior-related outcomes such as skills, behavior, performance, and attitude"
 
@@ -48,6 +48,6 @@ The review's synthesis of outcome patterns across included studies using enhanci
 ## Related Claims
 - [Immersive technologies are rarely adopted in robotics GBL/gamification but studies using them report heightened engagement, improved spatial reasoning, and enhanced perceived realism](immersive-tech-underused-positive-outcomes-robotics.md) — related
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](conventional-training-higher-realism-immersion.md) — related
-- [Virtual reality was particularly effective for procedural skill development and knowledge retention in paediatric undergraduate training](vr-effective-procedural-skills-retention.md) — a narrower finding that bears on this claim
+- [A scoping review reports virtual reality as effective for procedural skill development and knowledge in paediatric undergraduate training, without pooling results](vr-effective-procedural-skills-retention.md) — a narrower finding that bears on this claim
 - [High-fidelity manikins and virtual reality were the most common paediatric SBE modalities across the reviewed studies](high-fidelity-manikins-vr-most-common-modalities.md) — related
 - [Technology-enhanced simulation improves knowledge, procedural skills, teamwork behaviors, and transfer to practice](simulation-improves-knowledge-skills-teamwork-transfer.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: OIF group outperformed EF group on writing accuracy in revised compositions (uptake)
-description: OIF group outperformed EF group on writing accuracy in revised compositions (uptake)
+title: "EFL learners given oral interactive feedback made fewer errors in their revised compositions than learners given explicit correction"
+description: "EFL learners given oral interactive feedback made fewer errors in their revised compositions than learners given explicit correction"
 id: oif-outperformed-ef-accuracy-uptake
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     title: "Akbarzadeh, R., Saeidi, M., & Chehreh, M. (2014). The effect of oral interactive feedback on the accuracy and complexity of EFL learners’ writing performance: Uptake and retention. Iranian Journal of Language Teaching Research, 2(2), 105-126. https://www.urmia.ac.ir/ijltr"
     author: "Akbarzadeh, R., Saeidi, M., & Chehreh, M."
     q: 2
-    i: 2
+    i: 3
     kind: causal
     rigour: 2
 ---
 
-# OIF group outperformed EF group on writing accuracy in revised compositions (uptake)
+# EFL learners given oral interactive feedback made fewer errors in their revised compositions than learners given explicit correction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Akbarzadeh 2014: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
 
 ## Subclaims
-`q2 i2` The OIF group produced significantly fewer errors per T-Unit than the EF group in revised compositions, with partial eta squared = .63. [→ Akbarzadeh 2014](#akbarzadeh-2014)
+`q2 i3` The oral interactive feedback (OIF) group produced significantly fewer errors per T-Unit than the explicit feedback (EF) group in revised compositions, with partial eta squared = .63. [→ Akbarzadeh 2014](#akbarzadeh-2014)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Akbarzadeh, R., Saeidi, M., & Chehreh, M. (2014). The effect of oral interactive feedback on the accuracy and complexity of EFL learners’ writing performance: Uptake and retention. Iranian Journal of Language Teaching Research, 2(2), 105-126. https://www.urmia.ac.ir/ijltr
 
-`q2 · i2` · `causal · r2`
+`q2 · i3` · `causal · r2`
 
 ANCOVA on revised compositions (uptake) with pre-test as covariate, comparing the OIF group (M = .26) and EF group (M = 1.08) errors per T-Unit; "F = 80.67, p <.05". The article reports the effect size as .63 (partial eta squared).
 
@@ -46,4 +46,4 @@ ANCOVA on revised compositions (uptake) with pre-test as covariate, comparing th
 
 
 ## Related Claims
-- [Revision after chatbot feedback predominantly results in successful uptake, indicating effective error correction](penny-feedback-successful-uptake.md) — related
+- [When EFL learners revised their writing after chatbot feedback, the revision repaired at least one error about 69% of the time](penny-feedback-successful-uptake.md) — related

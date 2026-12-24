@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-07022-z"
     title: "George SS, Bonnevier A, Stenfors T, Kenne E. (2025). Learning to teach by teaching your peers: exploring students’ needs for training in the undergraduate medical education curriculum. BMC Medical Education 25(1):414. https://doi.org/10.1186/s12909-025-07022-z"
     author: George SS, Bonnevier A, Stenfors T, Kenne E.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-07022-z"
     title: "George SS, Bonnevier A, Stenfors T, Kenne E. (2025). Learning to teach by teaching your peers: exploring students’ needs for training in the undergraduate medical education curriculum. BMC Medical Education 25(1):414. https://doi.org/10.1186/s12909-025-07022-z"
     author: George SS, Bonnevier A, Stenfors T, Kenne E.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -32,12 +32,12 @@ sources:
 # Students want peer-teacher training to include evidence-based educational theory and contextualized practical teaching experience with feedback
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r3` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Both peer teachers and peer learners wanted to learn evidence-based teaching methods and/or learning theories, plus skills such as presentation, communication and handling difficult questions. [→ George SS 2025](#george-ss-2025)
-`q2 i?` Students considered practical elements with feedback from supervisors or teachers, set in realistic contexts, very important for a training program. [→ George SS 2025 (2)](#george-ss-2025-2)
+`q1 i?` Both peer teachers and peer learners wanted to learn evidence-based teaching methods and/or learning theories, plus skills such as presentation, communication and handling difficult questions. [→ George SS 2025](#george-ss-2025)
+`q1 i?` Students considered practical elements with feedback from supervisors or teachers, set in realistic contexts, very important for a training program. [→ George SS 2025 (2)](#george-ss-2025-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 George SS, Bonnevier A, Stenfors T, Kenne E. (2025). Learning to teach by teaching your peers: exploring students’ needs for training in the undergraduate medical education curriculum. BMC Medical Education 25(1):414. https://doi.org/10.1186/s12909-025-07022-z
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Results section on desired content and modalities: students wanted "evidence-based teaching methods and/or learning theories" along with presentation, communication and adapting-to-needs content.
 
@@ -55,7 +55,7 @@ Results section on desired content and modalities: students wanted "evidence-bas
 
 George SS, Bonnevier A, Stenfors T, Kenne E. (2025). Learning to teach by teaching your peers: exploring students’ needs for training in the undergraduate medical education curriculum. BMC Medical Education 25(1):414. https://doi.org/10.1186/s12909-025-07022-z
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Results section: practical exercises should be set in realistic contexts such as supervising junior students in clinical semesters; mentioned modalities included role play, shadowing, interactive small group teaching and short lectures on educational theory.
 

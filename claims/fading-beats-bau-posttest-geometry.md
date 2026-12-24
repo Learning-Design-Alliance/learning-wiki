@@ -46,4 +46,4 @@ Pooled linear regression on the randomized homework study (N = 114 assigned, n =
 
 ## Related Claims
 - [Worked examples with self-explanation prompts did not significantly outperform business-as-usual problem solving on posttest scores](we-self-explanation-no-advantage-over-bau.md) — related
-- [Within-condition pre-to-post gains were largest for fading (g = 1.08), followed by fading with self-explanation (g = .93), worked example (g = .32), and BAU (g = .24)](fading-largest-prepost-gain-g108.md) — related
+- [Pretest-to-posttest gains were largest for fading (g = 1.08); the gain for fading with self-explanation (g = .93) was not significant, and gains for worked examples (g = .32) and ordinary problem solving (g = .24) were small](fading-largest-prepost-gain-g108.md) — related

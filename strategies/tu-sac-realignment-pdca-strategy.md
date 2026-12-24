@@ -41,7 +41,7 @@ The article prescribes concrete re-alignment actions triggered by indicator disc
 
 ## Claims
 
-- [ISAC-to-ITU ratios indicate delivered assessments align with delivered teaching across all CLOs and PLOs](../claims/isac-itu-ratios-confirm-tu-sac-alignment.md) [+W]
+- [In a worked example from one course, dividing each learning outcome's share of assessment by its share of teaching showed all outcomes within a 0.85-1.15 alignment band](../claims/isac-itu-ratios-confirm-tu-sac-alignment.md) [+W]
 - [Student-performance analysis shows five of six CLOs meet the 80% achievement threshold, with CLO4 at 78% flagged for adjustment](../claims/isp-clo-clo4-below-80-percent-threshold.md) [+W]
 - [ITU-CLO analysis of delivered teaching units identifies CLO4 as underemphasized relative to its intended weight](../claims/itu-clo-clo4-underemphasis.md) [+W]
 - [ITU-PLO indicators show adequate alignment between intended and delivered emphasis across all six PLOs](../claims/itu-plo-adequate-alignment-all-plos.md) [+W]

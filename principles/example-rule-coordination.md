@@ -87,7 +87,7 @@ A proposal. The claims compare orders and combinations; none tests how many exam
 
 ## Claims
 
-- [The solved example mainly helps students invoke the correct principles (especially conservation of momentum), but invoking principles is not enough—students still fail to apply them correctly across connected sub-problems](../claims/invoking-versus-applying-principles.md) [+M]
+- [The solved example mainly helps students invoke the correct principles (especially conservation of momentum), but invoking principles is not enough—students still fail to apply them correctly across connected sub-problems](../claims/invoking-versus-applying-principles.md) [+W]
 
 ## Examples
 

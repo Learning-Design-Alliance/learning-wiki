@@ -41,7 +41,7 @@ The article recommends having students create mind maps linking the concepts of 
 
 - [Chi-square and Cramér's V analyses indicate notetaking-section scores concentrated in higher grade bins (V = 0.367) while no-notetaking scores were near uniform (V = 0.180)](../claims/cramers-v-notetaking-score-distribution.md) [+W]
 - [Allowing students to prepare and use handwritten notes in exams more than triples the share earning an A and cuts the failure rate from 14.3% to 4.6% in introductory physics midterms](../claims/handwritten-notes-exam-use-improves-physics-letter-grades.md) [+W]
-- [Notetaking sections showed a roughly 10-point higher average midterm score and a lower score spread than no-notetaking sections](../claims/notetaking-higher-average-midterm-score-physics.md) [+W]
+- [Physics sections taught notetaking and allowed to use their handwritten notes in the exam averaged about 10 points higher on a midterm than sections from other semesters without the scheme](../claims/notetaking-higher-average-midterm-score-physics.md) [+W]
 
 ## Related Strategies
 

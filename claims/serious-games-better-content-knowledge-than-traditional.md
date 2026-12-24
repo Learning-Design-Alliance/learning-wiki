@@ -38,7 +38,7 @@ Kelly McNeil, Sharin Jacob, Quinn Burke, and Stefani Pautz Stephenson. (2026). O
 
 `q2 · i?` · `review · r2`
 
-The review reports, citing Wouters et al. (2013) and Clark et al. (2016), that serious games outperform traditional settings on content knowledge, "especially when games were aligned with clear learning objectives and given adequate time." No effect sizes are printed in the review.
+The review reports, citing Wouters et al. (2013) and Clark et al. (2016), that students learning with serious games often do better on content knowledge than those in traditional settings. It adds that Clark et al. (2016) found modest positive effects on overall achievement, "especially when games were aligned with clear learning objectives and given adequate time." No effect sizes are printed in the review.
 
 > "Meta-analyses have found that students who learn with serious games often perform better on content knowledge assessments than those in traditional settings (Wouters et al., 2013; Clark et al., 2016)."
 

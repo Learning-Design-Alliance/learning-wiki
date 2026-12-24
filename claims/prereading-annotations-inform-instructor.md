@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Pre-reading annotations made with VPEN revealed students' prior knowledge and preparation, helping the instructor prepare the lecture in advance"
-description: "Pre-reading annotations made with VPEN revealed students' prior knowledge and preparation, helping the instructor prepare the lecture in advance"
+title: "One instructor reported that students' pre-reading annotations in VPEN showed him their prior knowledge and preparation and helped him plan the lecture"
+description: "One instructor reported that students' pre-reading annotations in VPEN showed him their prior knowledge and preparation and helped him plan the lecture"
 id: prereading-annotations-inform-instructor
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Pre-reading annotations made with VPEN revealed students' prior knowledge and preparation, helping the instructor prepare the lecture in advance
+# One instructor reported that students' pre-reading annotations in VPEN showed him their prior knowledge and preparation and helped him plan the lecture
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
@@ -45,6 +45,6 @@ Single-instructor interview conducted with the participants' online annotations 
 
 
 ## Related Claims
-- [Inquiry-first teaching stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — a broader claim this one bears on
+- [A teacher educator reports from experience that asking about students' existing ideas on language first stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — a broader claim this one bears on
 - [In a five-participant user study, instructors found the emoji heat map saved time and helped identify interesting and difficult reading sections](emoji-heat-map-instructor-user-study.md) — related
 - [Lecturers found EVS lectures difficult to prepare but reported that EVS encouraged student participation and helped identify where students were having difficulty](lecturers-report-evs-preparation-burden-and-participation-benefits.md) — related

@@ -12,8 +12,8 @@ newest_evidence: 2017
 source_checked: 2026-11-05
 sources:
   - id: lord-2017
-    resource: "https://www.isrctn.com/ISRCTN84508118"
-    title: "Lord, P., Rabiasz, A., and Styles, B. (2017). 'Literacy Octopus' Dissemination Trial: Evaluation report and executive summary. Education Endowment Foundation. https://www.isrctn.com/ISRCTN84508118"
+    resource: "https://eric.ed.gov/?id=ED581230"
+    title: "Lord, P., Rabiasz, A., and Styles, B. (2017). 'Literacy Octopus' Dissemination Trial: Evaluation report and executive summary. Education Endowment Foundation. https://eric.ed.gov/?id=ED581230"
     author: Lord, P., Rabiasz, A., and Styles, B.
     q: 4
     i: 0
@@ -34,7 +34,7 @@ sources:
 
 ### Lord 2017
 
-Lord, P., Rabiasz, A., and Styles, B. (2017). 'Literacy Octopus' Dissemination Trial: Evaluation report and executive summary. Education Endowment Foundation. https://www.isrctn.com/ISRCTN84508118
+Lord, P., Rabiasz, A., and Styles, B. (2017). 'Literacy Octopus' Dissemination Trial: Evaluation report and executive summary. Education Endowment Foundation. https://eric.ed.gov/?id=ED581230
 
 `q4 · i0` · `causal · r3`
 

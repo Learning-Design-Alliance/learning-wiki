@@ -48,6 +48,6 @@ Secondary outcome of the randomized trial, assessed via post-dissection question
 - [Neither drilling nor electrode-insertion subscores differed significantly between CI VR-trained and control residents](ci-vr-drilling-insertion-subscores-null.md) — related
 - [Adding cochlear implant VR simulation training to mastoidectomy VR training did not significantly improve cadaver dissection performance](ci-vr-training-no-significant-cadaver-transfer.md) — related
 - [CI VR simulation performance improved during training but the improvement did not reach significance](ci-vr-simulator-performance-improvement-trend.md) — related
-- [Novices trained with VR anatomy materials request less assistance during their first mastoidectomy than novices trained with traditional materials](vr-anatomy-training-less-assistance-first-mastoidectomy.md) — related
+- [Novices trained with VR anatomy materials asked for less assistance during their first mastoidectomy than novices trained with traditional materials, but were no faster and did no better work](vr-anatomy-training-less-assistance-first-mastoidectomy.md) — related
 - [Mastoidectomy VR training findings cannot be directly extrapolated to advanced temporal bone procedures such as CI surgery](mastoidectomy-training-not-extrapolable-to-ci-surgery.md) — a broader claim this one bears on
 - [Variable practice shifts instructor feedback to the beginning of training, with less feedback needed during transfer](variable-practice-feedback-timing-massed-at-start.md) — related

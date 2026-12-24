@@ -1,7 +1,7 @@
 ---
 type: claim
-title: DIF analysis finds mostly negligible or slight-to-moderate differential item functioning, with only one item showing moderate-to-large DIF favoring Asian over White participants
-description: DIF analysis finds mostly negligible or slight-to-moderate differential item functioning, with only one item showing moderate-to-large DIF favoring Asian over White participants
+title: "In a survey of students' computing career intentions, only one of 32 items worked very differently across demographic groups, though several groups were too small to be sure"
+description: "In a survey of students' computing career intentions, only one of 32 items worked very differently across demographic groups, though several groups were too small to be sure"
 id: dif-one-item-moderate-large-rest-negligible
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# DIF analysis finds mostly negligible or slight-to-moderate differential item functioning, with only one item showing moderate-to-large DIF favoring Asian over White participants
+# In a survey of students' computing career intentions, only one of 32 items worked very differently across demographic groups, though several groups were too small to be sure
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2026: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Across seven demographic group comparisons, only the item "I follow coders on social media" exhibited moderate to large DIF (C+), indicating Asian participants were more likely to endorse it than White participants with similar coding career intentions. [→ Kao 2023](#kao-2023)
+`q2 i?` Across seven demographic group comparisons, only the item "I follow coders on social media" exhibited moderate to large DIF (C+), indicating Asian participants were more likely to endorse it than White participants with similar coding career intentions; several other items showed slight to moderate differences. [→ Kao 2023](#kao-2023)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Kao, Y., Murphy, D., Hubbard Cheuoua, A., Kannan, P., Tsan, J., Jennings, K. E.,
 
 `q2 · i?` · `design · r3`
 
-DIF analyses using the standardization method with ETS classification compared seven reference/focal demographic groups in the field-test sample. The article reports one C+ item and several B-category items; no effect size is printed.
+DIF analyses using the standardization method with ETS classification compared seven reference/focal demographic groups in the field-test sample. The article reports one C+ item and several B-category items. The White, Black, Hispanic, high school, and rural groups had fewer than the recommended 200 respondents, so comparisons involving them may have missed differences.
 
 > "Although several items show slight to moderate DIF (i.e., B+/−), the item “I follow coders on social media” was the only one to exhibit moderate to large DIF (i.e., C+). The C+ ETS categorization indicates that Asian participants were more likely to follow coders on social media than were their White counterparts with similar coding career intentions."
 

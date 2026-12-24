@@ -47,4 +47,4 @@ Experiment 3 (initial rubric, rationale-first evaluation) inserted a rubric-grou
 ## Related Claims
 - [Combining the revised rubric with rationale-first evaluation yields the highest human–machine alignment, with dimension-specific gains](combined-rubric-rationale-highest-alignment.md) — related
 - [Under the initial rubric with direct evaluation, machine raters systematically underestimate openness while relevance and clarity align near-perfectly](initial-rubric-openness-systematic-underestimation.md) — related
-- [Revising the rubric to operationalize pedagogical constructs raises human–machine agreement for openness and depth](rubric-revision-improves-machine-alignment.md) — related
+- [Human–machine agreement on openness and depth was higher under a rubric revised to operationalize pedagogical constructs](rubric-revision-improves-machine-alignment.md) — related

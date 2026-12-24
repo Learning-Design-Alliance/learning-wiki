@@ -48,4 +48,4 @@ The article states this as motivation in its introduction without reporting any 
 - [Students want curriculum connected to real life, careers, and life skills, and report that the majority of the high school curriculum lacks real-world application](students-want-curricular-relevance-and-life-skills.md) — related
 - [Learning AI is argued to motivate students in STEM subjects by letting them meaningfully explore real-world applications of what they study](ai-learning-motivates-stem-students.md) — related
 - [The authors report that games enabled self-motivated physics learning to continue outside the classroom](games-enable-self-motivated-out-of-class-learning.md) — related
-- [A substantial fraction of students reported increased interest in physics and ability to connect physics to their life science majors and careers](life-science-examples-increase-interest-and-relevance.md) — related
+- [After a physics course built around life science examples, 9 of 15 interviewed students could give specific, physically correct examples linking physics to their interests](life-science-examples-increase-interest-and-relevance.md) — related

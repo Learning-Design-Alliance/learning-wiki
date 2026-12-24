@@ -45,8 +45,8 @@ Narrative review by the article reporting that a 2003 IARE review of 29 studies 
 
 
 ## Related Claims
-- [Graphic organizer strategy instruction improved vocabulary building scores of Jordanian university EFL students compared with traditional instruction](go-strategy-improved-efl-vocabulary-building.md) — a narrower finding that bears on this claim
-- [Graphic organizer strategy produced greater incremental growth in vocabulary building over time than traditional instruction](go-strategy-incremental-vocabulary-growth.md) — a narrower finding that bears on this claim
+- [A class of Jordanian university EFL students taught vocabulary with graphic organizers scored higher on a vocabulary test than a class taught traditionally](go-strategy-improved-efl-vocabulary-building.md) — a narrower finding that bears on this claim
+- [More students in a class taught with graphic organizers made large vocabulary test gains over a semester than in a class taught traditionally](go-strategy-incremental-vocabulary-growth.md) — a narrower finding that bears on this claim
 - [The GOs advantage on the VKS is mixed across self-report levels: significant on Stages 2, 3 and 4 but not on Stage 1](gos-vks-advantage-mixed-across-stages.md) — related
 - [Graphic-organizer instruction produces higher productive word knowledge (VKS Stage 4) than the C(2)QU contextual process](gos-instruction-higher-vks-stage-4-word-knowledge.md) — related
 - [Graphic-organizer vocabulary instruction raises positive achievement emotions (enjoyment, hope, pride) more than the C(2)QU contextual process in fourth-grade social studies](gos-instruction-raises-positive-achievement-emotions.md) — related

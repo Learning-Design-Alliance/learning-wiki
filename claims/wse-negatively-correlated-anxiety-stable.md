@@ -46,7 +46,7 @@ Pearson correlations in the same quasi-experimental nursing cohort using the STA
 
 
 ## Related Claims
-- [No differences between ESL and non-ESL students, or between more and less experienced writers, in grades, WSE, anxiety, or grammar/APA knowledge](no-esl-or-writing-experience-differences.md) — related
+- [In one cohort of nursing students, ESL and non-ESL students, and more and less experienced writers, did not differ significantly in grades, writing self-efficacy, anxiety, or grammar/APA knowledge](no-esl-or-writing-experience-differences.md) — related
 - [Writing self-efficacy correlates with paper and final grades only when measured proximal to performance (T3), not at earlier time points](wse-grades-correlate-only-proximal-t3.md) — related
 - [Writing self-efficacy improves from pre- to post-course in first-year nursing students taking a discipline-specific scholarly writing course, but remains stable during a time-control period](wse-improves-pre-post-discipline-specific-writing-course.md) — related
 - [Writing apprehension and anxiety show strong negative correlations with writing self-efficacy in postsecondary students](writing-apprehension-negative-correlation-self-efficacy.md) — a broader claim this one bears on

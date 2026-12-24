@@ -55,7 +55,7 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [Instructors and students agree that personal gain is the primary value of experiential learning, with beauty and social good seen as important but of lesser significance](soka-experiential-learning-gain-primary-value.md) — related
 - [A descriptive report defines peer assisted learning and asserts, without a tested result, that it promotes knowledge construction, collaboration ability and interpersonal interaction](peer-assisted-learning-improves-learning-outcomes.md) — related
 - [Both groups see societal benefit in experiential learning, but instructors weight societal good more heavily than students, whose reflections center on personal fulfillment](societal-good-instructor-student-contrast.md) — related
-- [Microblogging and mobile blogging promote target-language interaction, cultural understanding, and a sense of community among language learners](microblogging-promotes-interaction-community-language-learners.md) — related
+- [Studies summarised in a review report that microblogging and mobile blogging encouraged interaction and a sense of community among language learners](microblogging-promotes-interaction-community-language-learners.md) — related
 - [Virtual and in-person parent-to-parent forums deepened caregivers' sense of community and support](parent-to-parent-forums-community-support.md) — related
 - [Students at Oakland International High School report a strong sense of community, close relationships, and happiness at school](oakland-international-students-report-sense-of-community.md) — related
 - [Gateway math faculty and students see social engagement as building confidence and deepening understanding, dependent on faculty fostering a supportive learning environment](social-engagement-builds-confidence-gateway-math.md) — related
@@ -65,7 +65,7 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [Children exhibited creative and communicative ways of thinking and working in collaborative tasks](preschoolers-creative-communicative-collaborative-tasks.md) — related
 - [Evaluations of parent education initiatives using experiential methods found positive results for parents](parent-education-experiential-evaluations-positive.md) — related
 - [Students perceive that applying knowledge gained through new meaningful experiences creates lasting personal growth (gain)](students-lasting-personal-growth-experiences.md) — related
-- [Included research studies suggest TES with land-based and experiential pedagogies deepens student engagement in post-secondary education](tes-land-based-experiential-engagement.md) — related
+- [A review of a few mostly qualitative studies reports that Two-Eyed Seeing taught with experiential and land-based learning deepened student engagement](tes-land-based-experiential-engagement.md) — related
 - [Review reports exposure abroad alone does not guarantee gains in social-change competencies, calling the learning mechanism a black box](social-change-exposure-black-box.md) — related
 - [Students enact agency toward groups by fostering relational awareness, building interpersonal relationships, holding dialogue, and seeing from other perspectives](agency-toward-groups-actions.md) — related
 - [Drama and theatre-based work forms in teacher education are associated with equity-related outcomes including empathy, perspective-taking, collaboration, attitude shifts, and advocacy](drama-work-forms-equity-outcomes-empathy-advocacy.md) — related
@@ -104,7 +104,7 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [Students reported majority-positive experiences with the peer review process and perceived experiential learning in the video project](positive-peer-review-experience-experiential-learning.md) — a narrower finding that bears on this claim
 - [High-stakes examinations have limited capacity to foster authentic skills such as listening and communication](exams-limited-authentic-skills-listening-communication.md) — related
 - [HMD-based VR training can foster empathy and increase surgical self-confidence](hmd-attitude-empathy-self-confidence.md) — related
-- [Formal empathy teaching, role models, and encouragement can each either enhance or diminish medical student empathy depending on their quality](bidirectional-empathy-influences.md) — related
+- [Medical students report that formal empathy teaching, role models and encouragement can each strengthen or weaken their empathy, depending on their quality](bidirectional-empathy-influences.md) — related
 - [IVE applications during COVID-19 promoted intercultural awareness, communication, and knowledge across ten reviewed articles](ive-promotes-intercultural-awareness-covid-era.md) — related
 - [Students perceive metacognitive questioning as fostering collaboration and deepened understanding in the biology course](student-perceptions-collaboration-understanding-themes.md) — related
 - [Preservice teachers reported that close reading improved respect for differences, critical thinking, self-awareness, and leading new ideas](close-reading-qualitative-life-skills-innovativeness-gains.md) — related

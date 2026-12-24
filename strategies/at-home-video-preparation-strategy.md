@@ -17,7 +17,7 @@ sources:
 # Offer instructional videos as advance preparation for skills-lab learning stations, with students watching at home and practising hands-on at the station
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 4 studies (2 causal, 1 associational, 1 design), `q2`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 4 studies (2 causal, 1 associational, 1 design), `q1`–`q2` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The article supports a blended preparation strategy in which students watch short instructional videos at home on tablets or laptops before attending a skills-lab learning station for hands-on practice. The authors state that "The approach of most skills labs to offer instructional videos as preparation for the learning stations [30] is well-founded" and recommend production "should be continued in order to make high-quality educational material available".

@@ -65,6 +65,6 @@ One-year geometry retention: classes scoring 89.1 and 85.2 in 1984 scored "96.3%
 
 ## Related Claims
 - [Across exponent and geometry tasks, example-learning groups scored as well as or better than controls and learned in less time](example-learning-exponent-geometry-less-time-equal-or-better.md) — related
-- [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
+- [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — related
 - [Example-based factoring instruction outperformed lecture instruction in one replication school but not in another](example-based-factoring-beats-lecture-school-a-not-school-b.md) — related
 - [A Beijing class completed the 3-year algebra and geometry curriculum in 2 years with slightly higher test scores than regular classes](three-year-chinese-curriculum-completed-in-two-years.md) — related

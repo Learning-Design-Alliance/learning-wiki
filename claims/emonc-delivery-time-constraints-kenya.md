@@ -67,5 +67,4 @@ Thematic analysis narrative on delivery approaches. Colleges delivered EmONC eit
 - [Inadequate comprehensive EmONC hospitals and limited hands-on participation constrained clinical placement learning](inadequate-clinical-placement-support-emonc.md) — related
 - [Collaboration between colleges and hospital staff promoted effective training and learning](school-hospital-collaboration-emonc-training.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
-- [Tertiary institutions face substantial ICT infrastructure constraints, with 54.2% of colleges lacking well-equipped computer laboratories and only 46% ICT usage reported](ict-infrastructure-constraints-tertiary-colleges.md) — related
 - [Skills lab infrastructure gaps and restricted student access limited simulation-based EmONC skills practice](skills-lab-infrastructure-access-barriers-emonc.md) — related

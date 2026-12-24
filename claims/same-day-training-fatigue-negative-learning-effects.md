@@ -45,5 +45,5 @@ Authors' observation from the study's non-standardized training frequency, in wh
 
 
 ## Related Claims
-- [Knowledge gains from a one-day simulation curriculum persist at three months among pre-health students who completed follow-up.](simulation-knowledge-retention-three-months.md) — related
+- [Pre-health students' knowledge test scores were still higher three months after a one-day lecture and simulation course than before it, in a study with no comparison group](simulation-knowledge-retention-three-months.md) — related
 - [In adults with ADHD, acute cardio exercise does not improve sustained attention but enhances mood and motivation](acute-exercise-adults-adhd-attention-null-mood-gain.md) — related

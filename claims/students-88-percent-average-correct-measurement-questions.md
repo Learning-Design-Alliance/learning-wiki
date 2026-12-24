@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Singaporean secondary students using the real-and-virtual measurement lesson scored an average of 88% correct on seven formative measurement questions"
-description: "Singaporean secondary students using the real-and-virtual measurement lesson scored an average of 88% correct on seven formative measurement questions"
+title: "After a real-and-virtual measurement lesson, students answered fewer questions correctly when the instrument had a zero error (77–84%) than on simple readings (90–97%)"
+description: "After a real-and-virtual measurement lesson, students answered fewer questions correctly when the instrument had a zero error (77–84%) than on simple readings (90–97%)"
 id: students-88-percent-average-correct-measurement-questions
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1088/0031-9120/49/5/493"
     title: "Wee, Loo Kang, & Ning, Hwee Tiang. (2014). Vernier caliper and micrometer computer models using Easy Java Simulation and its pedagogical design features—ideas for augmenting learning with real instruments. Physics Education, 49(5), 493. [doi:10.1088/0031-9120/49/5/493](https://doi.org/10.1088/0031-9120/49/5/493)"
     author: "Wee, Loo Kang, & Ning, Hwee Tiang"
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Singaporean secondary students using the real-and-virtual measurement lesson scored an average of 88% correct on seven formative measurement questions
+# After a real-and-virtual measurement lesson, students answered fewer questions correctly when the instrument had a zero error (77–84%) than on simple readings (90–97%)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2014 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After lessons using the EJS vernier caliper and micrometer models with real instruments, 70 students averaged 88% correct on seven multiple-choice questions on a Google Site. [→ Wee 2014](#wee-2014)
+`q1 i?` After lessons using the EJS vernier caliper and micrometer models with real instruments, 90–97% of 70 students were correct on each of the four simple reading questions, and 77–84% on each of the three questions with a zero error. [→ Wee 2014](#wee-2014)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Wee, Loo Kang, & Ning, Hwee Tiang. (2014). Vernier caliper and micrometer computer models using Easy Java Simulation and its pedagogical design features—ideas for augmenting learning with real instruments. Physics Education, 49(5), 493. [doi:10.1088/0031-9120/49/5/493](https://doi.org/10.1088/0031-9120/49/5/493)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Classroom pilot study of 70 students answering seven multiple-choice questions on a Google Site after real-plus-virtual measurement lessons; the table reports "The average correct score was 88%" with correct options italicized.
 

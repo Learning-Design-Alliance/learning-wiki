@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Tutors and trainee researchers most value supportive attitude, mastery of the research field, and accessibility in a research project supervisor
-description: Tutors and trainee researchers most value supportive attitude, mastery of the research field, and accessibility in a research project supervisor
+title: "Tutors and trainee researchers most often name a supportive attitude, mastery of the research field, being directive, and accessibility as desirable in a research project supervisor"
+description: "Tutors and trainee researchers most often name a supportive attitude, mastery of the research field, being directive, and accessibility as desirable in a research project supervisor"
 id: supervisor-desirable-characteristics-survey
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Tutors and trainee researchers most value supportive attitude, mastery of the research field, and accessibility in a research project supervisor
+# Tutors and trainee researchers most often name a supportive attitude, mastery of the research field, being directive, and accessibility as desirable in a research project supervisor
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In consultations with experienced online supervisors and their former students, the most frequently cited desirable supervisor characteristics were a supportive attitude (61.54% total), mastery of the research field (57.69%), being directive (53.85%), and being accessible, friendly and empathetic (50% total). [→ Darder 2015](#darder-2015)
+`q2 i?` In consultations with experienced online supervisors and their former students, the most frequently cited desirable supervisor characteristics were a supportive attitude (61.54% total), mastery of the research field (57.69%), being directive (53.85%), and being accessible, friendly and empathetic (50% total). Tutors most often named a supportive attitude (71.43%), trainee researchers accessibility, friendliness and empathy (66.67%). [→ Darder 2015](#darder-2015)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Consultation with 14 experienced online supervisors (from 23 invited across 16 P
 
 ## Related Claims
 - [Research project supervision styles can be differentiated by degree of supervisory control and degree of support, yielding five distinct styles](supervision-styles-control-support-axes.md) — related
-- [The student-tutor relationship alone is judged insufficient: peer mixing and virtual communities are needed to counter isolation in online research supervision](virtual-communities-counter-supervision-isolation.md) — related
+- [Relying on the student-tutor relationship alone is judged sufficient but not advisable in online research supervision: students need contact with peers, which virtual communities make easier, to counter loneliness](virtual-communities-counter-supervision-isolation.md) — related
 - [Implementation of the TPI procedure reached only one tutor-trainee pair out of nine potential tutors, though participants assessed it positively](tpi-implementation-low-participation-positive-assessment.md) — related
 - [The reviewed corpus mostly targets introductory learners in short-term studies, with supervision level structurally tied to deployment context](corpus-introductory-short-term-supervision-environment-association.md) — related
 - [External feedback from supervisors, tutors, and peers supports students' completion and accuracy of self-assessment, with high achievers more likely to use tutor feedback](external-feedback-supports-self-assessment-implementation.md) — related

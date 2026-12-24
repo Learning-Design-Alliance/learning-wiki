@@ -47,6 +47,6 @@ The author's interpretive argument (type e) extending cited commentary on ill ef
 ## Related Claims
 - [Socratic teaching can be accomplished virtually via combined video and audio conferencing](socratic-teaching-virtually-zoom.md) — related
 - [Simulation can support COVID-19 infection prevention and control practice and enable socially distanced and remote training](simulation-supports-covid-distanced-training.md) — related
-- [The benefits of social interaction during online classes have limits: more is not always better, quality matters, and some students may find interactive courses burdensome](social-interaction-limits-not-panacea.md) — related
+- [More social interaction in online classes may not always be better: the authors of a survey study caution that quality matters and that some students may find interactive courses burdensome](social-interaction-limits-not-panacea.md) — related
 - [Simulation-based boot camps help maintain emergency ENT training within COVID-19 public health constraints of social distancing](ent-boot-camp-covid-training-continuity.md) — related
 - [COVID-19 learning losses in Dutch primary education were larger for students from disadvantaged backgrounds than for their fellow students](covid-learning-loss-unequally-distributed-disadvantaged.md) — related

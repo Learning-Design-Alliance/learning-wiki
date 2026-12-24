@@ -50,5 +50,5 @@ Survey-based estimate from the discussion section: teachers reported an average 
 
 ## Related Claims
 - [During remote learning, students at all grade levels spent about four hours per day in synchronous online instruction regardless of district requirements](four-hour-synchronous-remote-instruction-threshold.md) — related
-- [Two-thirds of students (65.5%) reported being unable to interact with colleagues and teachers during online sessions](online-sessions-lack-interaction-65-percent.md) — related
+- [About 65% of pre-clinical medical students surveyed in Sindh, Pakistan, reported being unable to interact with colleagues and teachers during online classes in the COVID-19 period](online-sessions-lack-interaction-65-percent.md) — related
 - [Group studying collapsed during emergency remote learning: from about two thirds of students meeting weekly to study before the pandemic to nearly the same fraction studying only alone](remote-learning-shift-to-solo-studying.md) — related

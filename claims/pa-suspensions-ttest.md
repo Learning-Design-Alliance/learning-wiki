@@ -49,4 +49,4 @@ Matched paired t-tests of school-level difference scores at posttest in the clus
 - [Effect sizes for all examined school-level outcomes were moderate to large, with larger effects at one-year post trial](pa-moderate-large-effect-sizes.md) — a broader claim this one bears on
 - [Positive Action schools showed significantly lower absenteeism than control schools at posttest and one-year post trial](pa-school-absenteeism-reduction.md) — related
 - [Growth models indicated significantly reduced retentions (IRR = 0.74) and marginally fewer suspensions in PA schools where matched paired t-tests did not](pa-suspension-retention-mixed-evidence.md) — related
-- [Exclusionary discipline harms students and disproportionately affects students of color, so tracking suspension data can promote positive interventions](exclusionary-discipline-harms-and-disproportionality.md) — related
+- [Students removed from school for discipline are more likely to drop out, and students of color are suspended more often for the same offenses; tracking discipline data by student group can highlight such disparities](exclusionary-discipline-harms-and-disproportionality.md) — related

@@ -45,8 +45,8 @@ At 12-month follow-up after RR-OHE, dentist-led and peer-led groups showed signi
 
 
 ## Related Claims
-- [Repeated and reinforced oral health education produced significantly larger and more sustained gains in oral health knowledge than one-time OHE](rr-ohe-sustained-knowledge-gains.md) — related
-- [Repeated and reinforced OHE produced sustained improvements in oral health behavior and oral hygiene status across all educator strategies](rr-ohe-behavior-hygiene-gains.md) — related
+- [After monthly reinforced oral health education, the same pupils scored much higher on oral health knowledge than after a single session, though part of the gain had faded a year later](rr-ohe-sustained-knowledge-gains.md) — related
+- [After monthly reinforced oral health education, the same pupils reported better oral health behavior and had better oral hygiene than after a single session, whether dentists, teachers or peers led it](rr-ohe-behavior-hygiene-gains.md) — related
 - [One-time OHE produced significant but limited improvements: knowledge and gingivitis-prevention behavior improved but oral cancer prevention behavior and oral hygiene status did not](one-time-ohe-limited-effects.md) — related
 - [One-time teacher-led OHE was ineffective in improving adolescents' oral health knowledge and behavior](one-time-teacher-led-ohe-ineffective.md) — related
 - [Oral health behavior and attitude rose from baseline to 6 months and fell by 18 months in both groups; within-group changes were not statistically significant](behavior-attitude-gains-not-sustained.md) — related

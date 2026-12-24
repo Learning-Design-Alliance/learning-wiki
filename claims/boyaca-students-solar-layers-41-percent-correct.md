@@ -53,4 +53,4 @@ Question 7 of the exploratory questionnaire asked which option listed regions of
 - [67% of Boyacá secondary students correctly identify the lunar phases, the strongest-performing astronomy topic assessed](boyaca-students-lunar-phases-67-percent-correct.md) — related
 - [Only 26% of Boyacá secondary students correctly link Earth's translation to the seasons and the months of solstices and equinoxes in the southern hemisphere](boyaca-students-seasons-solstices-26-percent-correct.md) — related
 - [Many preservice teachers explain the seasons with the proximity theory](proximity-theory-seasons-preservice-teachers.md) — related
-- [A non-negligible share of the general public holds misconceptions about the seasons, the poles, and the Sun's zenith position](general-public-astronomy-misconceptions-kahoot-2020.md) — related
+- [Among about 40 viewers who joined a live astronomy quiz, 23% thought summer comes from the Sun being closer and 25% put the polar day and night down to Earth's rotation](general-public-astronomy-misconceptions-kahoot-2020.md) — related

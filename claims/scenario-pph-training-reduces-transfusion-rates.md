@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12884-017-1478-2"
     title: "Egenberg, S., Masenga, G., Bru, L. E., Eggebø, T. M., Mushi, C., Massay, D., & Øian, P. (2017). Impact of multi-professional, scenario-based training on postpartum hemorrhage in Tanzania: a quasi-experimental, pre- vs. post-intervention study. BMC Pregnancy and Childbirth. https://doi.org/10.1186/s12884-017-1478-2"
     author: "Egenberg, S., Masenga, G., Bru, L. E., Eggebø, T. M., Mushi, C., Massay, D., & Øian, P."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1186/s12884-017-1478-2"
     title: "Egenberg, S., Masenga, G., Bru, L. E., Eggebø, T. M., Mushi, C., Massay, D., & Øian, P. (2017). Impact of multi-professional, scenario-based training on postpartum hemorrhage in Tanzania: a quasi-experimental, pre- vs. post-intervention study. BMC Pregnancy and Childbirth. https://doi.org/10.1186/s12884-017-1478-2"
     author: "Egenberg, S., Masenga, G., Bru, L. E., Eggebø, T. M., Mushi, C., Massay, D., & Øian, P."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -31,11 +31,11 @@ sources:
 # In one uncontrolled pre-post study, post-birth whole blood transfusion rates fell from 3.2% to 1.7% after multi-professional, scenario-based PPH training (47% reduction)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After multi-professional scenario-based PPH training, the proportion of mothers receiving whole blood transfusions fell from 3.2% to 1.7%, a statistically significant 47% reduction. [→ Egenberg 2017](#egenberg-2017)
+`q2 i?` After multi-professional scenario-based PPH training, the proportion of mothers receiving whole blood transfusions fell from 3.2% to 1.7%, a statistically significant 47% reduction. [→ Egenberg 2017](#egenberg-2017)
 
 ## Evidence
 
@@ -43,7 +43,7 @@ sources:
 
 Egenberg, S., Masenga, G., Bru, L. E., Eggebø, T. M., Mushi, C., Massay, D., & Øian, P. (2017). Impact of multi-professional, scenario-based training on postpartum hemorrhage in Tanzania: a quasi-experimental, pre- vs. post-intervention study. BMC Pregnancy and Childbirth. https://doi.org/10.1186/s12884-017-1478-2
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
 Random-sample file review at KCMC comparing 1667 pre-training and 1641 post-training patient records; "The 47% reduction in number of mothers who were transfused, was statistically significant (p < 0.01)" — 53 vs 28 mothers transfused (3.2% vs 1.7%).
 
@@ -53,7 +53,7 @@ Random-sample file review at KCMC comparing 1667 pre-training and 1641 post-trai
 
 Egenberg, S., Masenga, G., Bru, L. E., Eggebø, T. M., Mushi, C., Massay, D., & Øian, P. (2017). Impact of multi-professional, scenario-based training on postpartum hemorrhage in Tanzania: a quasi-experimental, pre- vs. post-intervention study. BMC Pregnancy and Childbirth. https://doi.org/10.1186/s12884-017-1478-2
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
 Authors' check on the post-training year: transfusions were spread evenly across the year, so they judged an attention-effect (Hawthorne) explanation unlikely.
 

@@ -68,5 +68,5 @@ Within-group multivariate linear regression (Table 6). The article reports antic
 - [High anticipation is associated with better long-term test scores but not short-term scores, regardless of teaching method](anticipation-long-term-test-scores.md) — related
 - [High self-reported concentration is associated with higher test scores regardless of teaching modality, in both short-term and long-term tests](high-concentration-associated-higher-test-scores.md) — related
 - [Liking and desire to reuse the teaching method were not associated with test scores in either short-term or long-term tests](liking-desire-reuse-not-associated-scores.md) — related
-- [Live teaching produced the highest levels of concentration, anticipation, liking and desire to reuse compared with Live-stream, Vodcast and Podcast](live-teaching-highest-promoting-factors.md) — related
+- [Students taught live were the most likely to report high concentration, belief that they had learned, liking and desire to reuse the method, compared with Live-stream, Vodcast and Podcast groups](live-teaching-highest-promoting-factors.md) — related
 - [Vodcast and live classroom teaching produced significantly better final-test learning efficacy than podcast, with only a nonsignificant trend favouring vodcast over live-stream](vodcast-live-outperform-podcast-learning-efficacy.md) — related

@@ -51,5 +51,5 @@ Preliminary variance decomposition of the ESM state data (Table 2; 1409 assessme
 
 ## Related Claims
 - [Most variance in students' epistemic emotions was situational (within-person) fluctuation, with 18–37% due to between-person variability.](within-person-fluctuation-dominates-epistemic-emotions.md) — possibly the same claim (merge candidate)
-- [Most variance in students' momentary classroom emotions lies at the within-person level, yet person-aggregated state measures are fairly reliable (ICC(2) from 0.735 to 0.901)](aggregated-state-emotions-reliable-icc2.md) — possibly the same claim (merge candidate)
+- [Most variance in students' momentary classroom emotions lies within students, yet averaging about 22 reports per student gives a fairly reliable person-level measure (ICC(2) 0.735 to 0.901)](aggregated-state-emotions-reliable-icc2.md) — possibly the same claim (merge candidate)
 - [Lower secondary students' situation-specific engagement varies most strongly between lessons within students, with smaller between-student variation](engagement-varies-most-between-lessons-within-students.md) — related

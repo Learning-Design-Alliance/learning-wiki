@@ -66,7 +66,7 @@ Pretest comparison between groups before intervention in the same crossover stud
 ## Related Claims
 - [Five months after instruction, CBPD-CM showed better long-term retention for the hemolytic anemia topic but not for congestive cardiac failure](cbpd-cm-delayed-retention-topic-specific.md) — related
 - [Scores rose significantly from pretest to immediate posttest after both the case-based panel sessions and the didactic lectures (p < 0.0001)](cbpd-cm-and-dl-pre-post-gains.md) — related
-- [First-year medical students score higher on immediate post-session MCQs after a self-directed learning session than after a didactic lecture on the same clinical anatomy topics](sdl-posttest-scores-exceed-didactic-lecture-clinical-anatomy.md) — related
-- [Knowledge retention measured 4 weeks after instruction is higher for topics learned through self-directed learning than for topics learned through didactic lecture](sdl-four-week-retention-exceeds-didactic-lecture.md) — related
+- [First-year medical students scored higher on an immediate MCQ after self-directed learning than after a lecture on radial nerve injury, with a much smaller difference on median nerve injury](sdl-posttest-scores-exceed-didactic-lecture-clinical-anatomy.md) — related
+- [Four weeks after instruction, medical students taught by self-directed learning scored higher on retention MCQs than students taught by didactic lecture](sdl-four-week-retention-exceeds-didactic-lecture.md) — related
 - [Didactic lectures produced greater knowledge gain than asynchronous computer-based modules for novice learners in an acute care course](didactic-beats-asynchronous-knowledge-gain-novices.md) — reports the opposite
 - [Knowledge scores increased significantly from pretest to immediate posttest in both instruction-order groups](dramatization-pretest-posttest-gain-both-groups.md) — related

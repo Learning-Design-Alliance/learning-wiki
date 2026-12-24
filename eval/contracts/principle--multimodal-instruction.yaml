@@ -296,7 +296,7 @@ actions:
       quote: Keep the text available alongside narration and video rather than removing it as redundant.
     evidence:
     - claim: video-narration-text-improves-immediate-macs-comprehension
-      marker: +M
+      marker: +W
       anchor: Fitting the design to a situation
       contrast: causal
       scope:

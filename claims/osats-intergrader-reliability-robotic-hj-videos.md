@@ -49,6 +49,6 @@ Intergrader reliability analysis on a random SPSS-selected sample of 65 HJ video
 - [An OSATS score above 21 during robotic hepaticojejunostomy is associated with a significantly lower risk of grade B/C bile leak](osats-cutoff-21-lower-bile-leak-rpd.md) — related
 - [Blinded gesture-level annotation of real robotic suturing video achieves strong to very strong inter-rater reliability for OSATS, M-GEARS and OCHRA](ochra-osats-mgears-reliability-real-robotic-video.md) — related
 - [Blinded evaluators showed significant inter-rater correlation on the Task Specific Evaluation but not on the Global Evaluation of Mastoidectomy](inter-rater-reliability-task-specific-significant-global-not.md) — related
-- [Task-specific metrics show excellent inter-rater reliability for simulated laparoscopic crural repair assessment](tsm-excellent-inter-rater-reliability-crural-repair.md) — related
+- [Three trained graders agreed well when scoring simulated laparoscopic crural repair with task-specific metrics (ICC = 0.85)](tsm-excellent-inter-rater-reliability-crural-repair.md) — related
 - [OSATS >21 was the only significant predictive factor for grade B/C bile leak on multivariable analysis](osats-only-significant-multivariable-predictor-bile-leak.md) — related
 - [Cumulative robotic HJ experience significantly influenced OSATS scores, and prior laparoscopic PD experience was associated with an earlier learning curve decline](surgeon-experience-predicts-osats-robotic-hj.md) — related

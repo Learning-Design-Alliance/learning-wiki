@@ -15,7 +15,7 @@ sources:
     resource: "https://eric.ed.gov/?id=ED608115"
     title: "Li, L., Maher, B., Weiser, G., Orenstein, A., Chow, E., & Atienza, S. (2019). Hero Elementary playlist pilot study in after-school programs. San Francisco, CA: WestEd. https://eric.ed.gov/?id=ED608115"
     author: "Li, L., Maher, B., Weiser, G., Orenstein, A., Chow, E., & Atienza, S."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
@@ -24,12 +24,12 @@ sources:
 # Educators rarely facilitated connections between playlist activities or to students' lives; introductions focused on instructions and logistics, and debriefings were often unstructured reviews of the activity
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Li 2019: no comparison group (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` Facilitating connections across activities and playlists was not consistently included in educators' scaffolding, and most educators did not observe students making connections. [→ Li 2019](#li-2019)
+`q1 i?` Facilitating connections across activities and playlists was not consistently included in educators' scaffolding, and most educators did not observe students making connections. [→ Li 2019](#li-2019)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Li, L., Maher, B., Weiser, G., Orenstein, A., Chow, E., & Atienza, S. (2019). Hero Elementary playlist pilot study in after-school programs. San Francisco, CA: WestEd. https://eric.ed.gov/?id=ED608115
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 Observational study of educator support across introductions, in-game assistance, and debriefings, supplemented by educator interviews. Introductions focused on instructions and logistics, in-game help on logistics and troubleshooting, and debriefings were often unstructured reviews of the activity. Most educators reported in interviews that they did not observe students making connections between playlists, between activities, or to their own lives (two recalled a single instance each), and researchers observed none in sessions; observed educators also rarely contextualized e-book content or connected the notebook to other activities.
 
@@ -47,7 +47,7 @@ Observational study of educator support across introductions, in-game assistance
 
 
 ## Related Claims
-- [Educators' adaptations of the modified Hero Elementary resources, including accommodations and modifications, provided students with greater access to the virtual learning content](educator-adaptations-greater-access-virtual-content.md) — related
+- [Educators running a virtual science programme adapted its activities to their students' capacities, which the authors suggest gave students greater access to the content](educator-adaptations-greater-access-virtual-content.md) — related
 - [The Hero Elementary playlist intervention showed no statistically significant effect on K-2 students' science knowledge (effect size 0.10, p ~ 0.38)](hero-elementary-playlists-no-significant-science-knowledge-effect.md) — related
 - [Teachers reported finding Hero Elementary playlist hands-on activities relatively easy to implement, with lesson planning and hands-on materials supplied and prepped.](hero-elementary-hands-on-activities-easy-implementation-prepped-materials.md) — related
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related

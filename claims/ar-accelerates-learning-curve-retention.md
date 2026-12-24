@@ -86,7 +86,7 @@ Parallel RCT (n=40 medical students) tracked across 10 ex vivo cholecystectomy s
 - [AR guidance improves objective technical accuracy in surgical trainees, most strongly in tasks with high visuospatial demands](ar-improves-technical-accuracy-visuospatial-tasks.md) — related
 - [FRAC and combined intervention advantages transferred to a new writing task and were retained after AI support was withdrawn](frac-transfer-retention-after-ai-removal.md) — related
 - [The decisive empirical test of AI-augmented instruction frameworks is whether students retain representational competence when AI support is withdrawn](withdrawal-condition-ai-instruction-frameworks.md) — a broader claim this one bears on
-- [Performance improvements from generative AI assistance diminished once the assistance was removed](genai-performance-gains-diminish-without-assistance.md) — reports the opposite
+- [In one study of undergraduate peer feedback, performance gains from generative AI assistance diminished once the assistance was removed](genai-performance-gains-diminish-without-assistance.md) — reports the opposite
 - [Students given AI assistance in peer feedback tended to rely on the AI-generated feedback and struggled to perform the task when the assistance was removed](ai-assistance-peer-feedback-overreliance.md) — reports the opposite
 - [Gains from a one-week intensive second-language course held at a three-week follow-up with no structured practice afterwards, in a single-group pilot.](l2-fluency-gains-persist-weeks-without-practice.md) — related
 - [Product-outcome studies report GenAI-related gains on product-quality measures but do not assess durable, transferable learning](genai-product-outcome-gains-superficial.md) — related

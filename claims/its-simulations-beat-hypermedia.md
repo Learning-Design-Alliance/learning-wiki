@@ -67,5 +67,5 @@ Moderator analysis of type of digital tool across the 92 studies, comparing six 
 - [Intelligent tutoring systems have been shown to improve upon typical classroom instruction](its-improve-upon-typical-classroom-instruction.md) — related
 - [Intelligent tutoring systems are reported to improve learning outcomes, especially in structured knowledge domains](its-improve-outcomes-structured-domains.md) — related
 - [Adaptive educational hypermedia systems are reported effective at tailoring instruction for heterogeneous groups in higher education and K-12](aeh-effective-tailoring-heterogeneous-groups.md) — related
-- [Static and dynamic graphics produce equivalent learning gains for children learning from a multimedia science lesson](static-dynamic-graphics-equivalent-gains.md) — related
+- [Static and dynamic graphics led to similar gains in children's knowledge of water molecules from a multimedia science lesson](static-dynamic-graphics-equivalent-gains.md) — related
 - [AI tools such as chatbots, intelligent tutoring systems, and early alert systems are identified as having potential to serve marginalized students, contingent on ethical governance and infrastructure](ai-tools-potential-marginalized-students-contingent-safeguards.md) — related

@@ -45,6 +45,6 @@ The review's narrative assertion, citing other work, in its discussion of physic
 
 
 ## Related Claims
-- [Addressing organizational factors is at least equally important as individual-level interventions for sustaining humanistic practice and countering physician burnout.](organizational-change-as-important-as-individual-humanism-interventions.md) — related
+- [Medical faculty describe organizational culture, leadership, time and practice structures as helping or hindering humanistic practice, and the study's authors judge organizational change at least as important as work with individuals](organizational-change-as-important-as-individual-humanism-interventions.md) — related
 - [Innovative andragogical strategies — simulation, narrative medicine, reflective writing — enhance empathy, compassion, and communication skills in medical students](innovative-teaching-practices-soft-skills-medical-students.md) — related
 - [Empathy and compassion training curricula for physicians and physicians-in-training improved empathy or compassion on at least one outcome measure in 75% of included studies](empathy-compassion-training-curricula-effective-75-percent.md) — a narrower finding that bears on this claim

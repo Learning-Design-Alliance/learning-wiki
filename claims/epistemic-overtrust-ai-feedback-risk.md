@@ -49,7 +49,7 @@ The article's risk analysis argues this concern is especially relevant for LLM-b
 - [Fluent, confident AI presentation gives reason to expect trust miscalibration, especially among learners with limited domain knowledge](fluent-authority-trust-miscalibration.md) — possibly the same claim (merge candidate)
 - [GenAI feedback limitations require students to exercise evaluative judgement](genai-limitations-require-evaluative-judgement.md) — related
 - [Pseudo-agency: students may appear engaged without understanding the epistemic purpose of their actions](pseudo-agency-surface-engagement-without-purpose.md) — related
-- [Distributed epistemic agency emerges as learners attribute authority to AI outputs and shift responsibility for knowledge validation, though some engage dialogically](distributed-epistemic-agency-machine-authority.md) — related
+- [In one observed lower secondary class, students tended to treat AI outputs as reliable authority, though some used them as a tool for inquiry](distributed-epistemic-agency-machine-authority.md) — related
 - [Unstructured LLM use risks cognitive offloading that displaces effortful thought and weakens argument construction](unstructured-llm-use-cognitive-offloading.md) — related
 - [Miscalibrated self-assessment in learners risks cognitive bias, clinical reasoning errors, and adverse patient outcomes (theoretical argument)](dunning-kruger-overconfidence-clinical-risk.md) — related
 - [De-biasing strategies are judged insufficient for improving trainees' monitoring of clinical reasoning](de-biasing-insufficient-clinical-reasoning-monitoring.md) — related

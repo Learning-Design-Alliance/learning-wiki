@@ -48,5 +48,5 @@ Structured telephone interviews with managers of Polish medical simulation cente
 ## Related Claims
 - [Transfer of advanced competencies is limited by institutional case exposure, technical platforms, and multidisciplinary maturity rather than training deficiencies](advanced-competency-transfer-limited-by-institutional-resources.md) — related
 - [Among 6,699 LLM-judge deduction flags, visual delivery is the largest deficiency category (39%) and learner adaptation the second (27%), while content problems are rarer (16%)](video-deductions-visual-and-adaptation-dominant.md) — related
-- [Learners value classroom listening practice and prefer video or equal weighting over audio-only materials](learners-prefer-video-over-audio-materials.md) — related
+- [Most of 36 surveyed learners of Spanish had no preference between audio and video for classroom listening practice; those who did chose video more often (31%) than audio (11%)](learners-prefer-video-over-audio-materials.md) — related
 - [Facility layout and simulation scenario familiarity are the most essential knowledge areas for technicians](top-knowledge-simulation-technician-poland.md) — related

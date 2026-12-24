@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s40593-022-00305-2"
     title: "Sandra Schulz · Bruce M. McLaren · Niels Pinkwart. (2023). Towards a Tutoring System to Support Robotics Activities in Classrooms – Two Wizard-of-Oz Studies. International Journal of Artificial Intelligence in Education 33. https://doi.org/10.1007/s40593-022-00305-2"
     author: Sandra Schulz · Bruce M. McLaren · Niels Pinkwart
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1007/s40593-022-00305-2"
     title: "Sandra Schulz · Bruce M. McLaren · Niels Pinkwart. (2023). Towards a Tutoring System to Support Robotics Activities in Classrooms – Two Wizard-of-Oz Studies. International Journal of Artificial Intelligence in Education 33. https://doi.org/10.1007/s40593-022-00305-2"
     author: Sandra Schulz · Bruce M. McLaren · Niels Pinkwart
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -32,12 +32,12 @@ sources:
 # In the hidden-wizard WOZ II study, students' reactions to the wizard's Slack hints were mostly positive, though some hints were read without discussion
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The dominant coded reaction in WOZ II transcripts was using the hint directly after reading it (N = 32). [→ Sandra Schulz · Bruce M. McLaren · Niels Pinkwart 2023](#sandra-schulz-bruce-m-mclaren-niels-pinkwart-2023)
-`q2 i?` Neutral reactions also occurred, including reading but not discussing the message with the partner (N = 11). [→ Sandra Schulz · Bruce M. McLaren · Niels Pinkwart 2023 (2)](#sandra-schulz-bruce-m-mclaren-niels-pinkwart-2023-2)
+`q1 i?` The dominant coded reaction in WOZ II transcripts was using the hint directly after reading it (N = 32). [→ Sandra Schulz · Bruce M. McLaren · Niels Pinkwart 2023](#sandra-schulz-bruce-m-mclaren-niels-pinkwart-2023)
+`q1 i?` Neutral reactions also occurred, including reading but not discussing the message with the partner (N = 11). [→ Sandra Schulz · Bruce M. McLaren · Niels Pinkwart 2023 (2)](#sandra-schulz-bruce-m-mclaren-niels-pinkwart-2023-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Sandra Schulz · Bruce M. McLaren · Niels Pinkwart. (2023). Towards a Tutoring System to Support Robotics Activities in Classrooms – Two Wizard-of-Oz Studies. International Journal of Artificial Intelligence in Education 33. https://doi.org/10.1007/s40593-022-00305-2
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Qualitative transcript analysis of video-recorded WOZ II lab sessions in which 6 students in pairs received hints from a hidden wizard via Slack. Positive reactions were coded when students “read out the message and started directly with the suggestion” (N = 32).
 
@@ -55,9 +55,9 @@ Qualitative transcript analysis of video-recorded WOZ II lab sessions in which 6
 
 Sandra Schulz · Bruce M. McLaren · Niels Pinkwart. (2023). Towards a Tutoring System to Support Robotics Activities in Classrooms – Two Wizard-of-Oz Studies. International Journal of Artificial Intelligence in Education 33. https://doi.org/10.1007/s40593-022-00305-2
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Same WOZ II transcript analysis: the “neutral reactions to the wizard” category includes “reading but not discussing the message” (N = 11), which the authors explain by the students' lack of collaboration skills.
+Same WOZ II transcript analysis: the “neutral reactions to the wizard” category includes “reading but not discussing the message” (N = 11), which the authors explain by the students' lack of collaboration skills; the students still followed these hints. Another 11 messages were not noticed at all, for instance because the notification sound failed.
 
 > "The category of “neutral reactions to the wizard” encompasses, for instance, the subcategory “reading but not discussing the message” ( N = 11 )."
 

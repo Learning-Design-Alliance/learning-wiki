@@ -47,4 +47,4 @@ Authors' interpretation offered in the discussion, not a tested result: they sug
 ## Related Claims
 - [SRL-based activities reduce lack of self-directedness among teacher candidates](lack-of-self-directedness-decreased.md) — related
 - [Learning-styles models (particularly VAK) continue to be believed in by most teachers and persist in teacher training despite evidence of no positive impact on educational outcomes](learning-styles-vak-persist-teacher-training.md) — related
-- [A network of three mutually overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) stabilizes students' initial thinking](network-of-intuitive-ideas-stabilizes-thinking.md) — related
+- [In one group of four physics students, three overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) helped sustain a mistaken first interpretation of motion](network-of-intuitive-ideas-stabilizes-thinking.md) — related

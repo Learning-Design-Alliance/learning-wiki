@@ -17,7 +17,7 @@ sources:
 # For community college practitioners: treat one-semester learning communities as capable of long-term gains but expect only modest short-term credit effects for developmental education students
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Drawing on the six trials, the article offers lessons for community college practitioners considering implementing learning communities. The first lesson is that "One-semester learning communities can have a long-term impact and even boost graduation, as shown in the study of the Kingsborough program." The second tempers expectations: "the combined results all six trials suggest that on average learning communities for developmental education students produce only a modest impact on credits earned in the targeted subject of English or mathematics." Practitioners should therefore weigh short-term credit effects against possible long-term completion benefits.

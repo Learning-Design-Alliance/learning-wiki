@@ -52,6 +52,6 @@ Process-indicator analysis in Results §3.1: 399 technical-assistance calls tota
 - [Field usability testing during development surfaced and corrected coding, navigation, image-upload and display problems](writesim-field-usability-iterations-fixed-software-problems.md) — related
 - [Web-SPs and telesimulation face constraints in technological accessibility, internet stability, user confidence, and digital literacy](web-sp-technical-and-literacy-constraints.md) — related
 - [Fifty-two of 169 entrants exited during camera setup, mostly citing camera connection or stable-view difficulties](camera-setup-exits-52-of-169.md) — related
-- [Digital game loading time caused issues but students had no significant navigation problems once the game loaded.](hero-elementary-game-loading-time-navigation-issues.md) — related
+- [Teachers reported that a science game was slow to load but that second graders navigated it without significant problems once it had loaded](hero-elementary-game-loading-time-navigation-issues.md) — related
 - [Legal and technical issues are described as the main challenges of developing and using virtual patients](vp-challenges-legal-technical.md) — related
 - [Participants experienced technical problems, limited time, and health problems during immersive virtual reality environments](immersive-vr-problems-technical-time-health.md) — related

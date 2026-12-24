@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students
-description: Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students
+title: "Senior secondary students taught organic chemistry naming by discussion gained more on an achievement test than students in lecture classes"
+description: "Senior secondary students taught organic chemistry naming by discussion gained more on an achievement test than students in lecture classes"
 id: discussion-method-beats-lecture-chemistry-achievement
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students
+# Senior secondary students taught organic chemistry naming by discussion gained more on an achievement test than students in lecture classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -43,15 +43,15 @@ Non-equivalent pretest-posttest control quasi-experiment with 118 SSII students 
 > "There was significant difference in students performance when discussion and lecture strategies were used to teach chemistry (F cal = 4.65 > F crit = 3.85 at P < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Prints statistics that cannot be right: Table 2 has a negative sum of squares (-70.54) and mean squares that do not follow from the sums, and the boys' and girls' post-test means in Table 3 (29.98 and 25.58) cannot average to the discussion group's 25.78 in Table 1.
 
 ## Related Claims
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](analogy-strategy-improves-organic-chemistry-achievement.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Descriptive post-test means show the demonstration group (M = 58.57) scored higher than the control group (M = 48.13)](descriptive-posttest-means-demonstration-versus-control.md) — related
 - [SSII students taught trigonometry with concept mapping or cooperative learning achieved significantly higher post-test scores than students taught with conventional methods](concept-mapping-cooperative-learning-beat-conventional-trigonometry.md) — related
-- [Secondary students taught chemistry with computer simulations achieved higher mean scores than students taught with lecture method](computer-simulation-beats-lecture-chemistry-achievement.md) — related
-- [Only the combined condition outperformed the control condition on a test of chemistry knowledge](combined-condition-only-outperformed-control-chemistry.md) — related
+- [Secondary students whose teacher demonstrated computer simulations scored higher in chemistry than students at another school taught by lecture](computer-simulation-beats-lecture-chemistry-achievement.md) — related
+- [Perception activities helped undergraduates learn chemistry only when combined with understanding activities; without them, they lowered scores below the control condition](combined-condition-only-outperformed-control-chemistry.md) — related
 - [Students taught agricultural science with the demonstration method achieved significantly higher post-test scores than students taught with the conventional lecture method](demonstration-method-higher-achievement-than-lecture.md) — related
 - [The article reports, citing Dinan and Frydrychowski (1995), that case studies combined with team learning yielded greater material coverage and higher national exam grades than traditional lecture in organic chemistry](case-study-team-learning-exam-grades-organic-chemistry.md) — related
 - [SS2 chemistry students taught distillation with cultural resources scored higher on chemistry achievement than students taught with conventional methods](cultural-resources-improve-chemistry-achievement.md) — related

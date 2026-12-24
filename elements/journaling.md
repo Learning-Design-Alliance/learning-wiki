@@ -13,7 +13,7 @@ generated:
 # Journaling
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 13 claims (9 for, 3 mixed, 1 against) · 10 studies (3 causal, 2 quant-synthesis, 2 qualitative, 2 design, 1 review), `q2`–`q4` · 3 of 10 report an effect size · 12 claims rest on one study
+> **Evidence** · 13 claims (9 for, 3 mixed, 1 against) · 10 studies (3 causal, 2 quant-synthesis, 2 qualitative, 2 design, 1 review), `q1`–`q4` · 3 of 10 report an effect size · 12 claims rest on one study
 
 ## Description
 Journaling is the element in which learners record reflections, observations, questions, or progress over time in written form. It is useful when learning benefits from continuity, introspection, and visible documentation of change.
@@ -44,12 +44,12 @@ Journaling is the element in which learners record reflections, observations, qu
 - [An example-based built-in course in a mobile chatbot journaling system increases students' intrinsic motivation for creating a learning journal](../claims/example-based-course-increases-journaling-intrinsic-motivation.md) [+W] — attached 2026-10-11 from Sven Scheu et al. (2026), which proposed "Mobile chatbot-based learning journaling system with example-based course and LLM journaling assistant".
 - [Both the course and the assistant increase behavioral engagement, measured as characters written per journaling prompt](../claims/course-and-assistant-increase-writing-engagement.md) [+W] — attached 2026-10-11 from Sven Scheu et al. (2026), which proposed "Mobile chatbot-based learning journaling system with example-based course and LLM journaling assistant".
 - [The LLM-based journaling assistant shows no significant effect on students' intrinsic motivation for creating a learning journal](../claims/journaling-assistant-no-intrinsic-motivation-effect.md) [~W] — attached 2026-10-11 from Sven Scheu et al. (2026), which proposed "Mobile chatbot-based learning journaling system with example-based course and LLM journaling assistant".
-- [Using the chatbot-based journaling system improves self-reported SRL strategy use from pre-survey to 12-week follow-up in all groups, including baseline](../claims/journaling-system-improves-srl-all-groups.md) [~W]
+- [Students who used a chatbot-based journaling app for three weeks reported more use of cognitive and metacognitive learning strategies 12 weeks later than before, with no comparison group that did not journal](../claims/journaling-system-improves-srl-all-groups.md) [~W]
 - [Course users create their journal entries earlier relative to the daily notification, while assistant access shows no significant timing effect](../claims/course-users-earlier-journal-entry-timing.md) [+W]
 - [Educators struggled to reliably differentiate student-written from GenAI-generated reflections](../claims/educators-cannot-reliably-detect-genai-reflections.md) [-W]
 - [Minority of undergraduate health science students reported using GenAI for reflective writing, mostly to support rather than replace reflection](../claims/minority-health-students-genai-reflective-writing.md) [~W]
 - [Final-year nursing students' reflective journals about emergency and ICU placements yield four themes and an overall positive learning experience with high emotional burden](../claims/rlj-four-themes-critical-care-placements.md) [+W] — attached 2026-11-08 from González-García María et al. (2020), which proposed "Reflective learning journal (RLJ) as a learning and assessment tool in clinical nursing education".
-- [The Guided Reflection Form elicited at least one narrative, growth, or action statement in nearly all student reflections](../claims/grf-elicits-narrative-growth-action-statements.md) [+W] — attached 2026-11-17 from Dimitri R. Dounas-Frazer et al. (2015), which proposed "Guided Reflection Form (GRF), a weekly online reflection tool with instructor feedback".
+- [Nearly all weekly reflections written with the Guided Reflection Form contained a narrative, growth or action statement, though action statements appeared in only about 40%](../claims/grf-elicits-narrative-growth-action-statements.md) [+W] — attached 2026-11-17 from Dimitri R. Dounas-Frazer et al. (2015), which proposed "Guided Reflection Form (GRF), a weekly online reflection tool with instructor feedback".
 - [Student completion of weekly GRF reflections was high, with an 88% submission rate across both sections](../claims/grf-high-completion-rate-88-percent.md) [+W] — attached 2026-11-17 from Daniel L. Reinholz (2017), which proposed "Guided Reflection Form (GRF)".
 
 ## The evidence by question

@@ -39,7 +39,7 @@ Based on the finding that some students value live in-person lectures, the autho
 ## Claims
 
 - [Blended Learning Improves Outcomes](../claims/blended-learning-improves-outcomes.md) [+M]
-- [A blended/hybrid flipped calculus course with an FC Orientation module improved student learning performance and perceptions significantly over the traditional lecture format](../claims/spencer-2022-hybrid-fc-improved-performance.md) [+W]
+- [Students in a blended/hybrid flipped calculus course with a flipped-classroom orientation module performed better and had more favourable perceptions than in the traditional lecture format](../claims/spencer-2022-hybrid-fc-improved-performance.md) [+W]
 
 ## Related Strategies
 

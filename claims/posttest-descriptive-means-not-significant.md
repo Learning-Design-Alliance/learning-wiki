@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Posttest writing means favored the discussion group descriptively but the difference was not statistically significant
-description: Posttest writing means favored the discussion group descriptively but the difference was not statistically significant
+title: "The group discussion class's higher posttest writing mean was not significant and was no larger than its lead at pretest"
+description: "The group discussion class's higher posttest writing mean was not significant and was no larger than its lead at pretest"
 id: posttest-descriptive-means-not-significant
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Posttest writing means favored the discussion group descriptively but the difference was not statistically significant
+# The group discussion class's higher posttest writing mean was not significant and was no larger than its lead at pretest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Descriptive posttest means were 7.4 (SD 1.5) for the discussion group and 6.6 (SD 1.4) for the control group, which the authors read as not significantly different. [→ Khoshsima et al. 2016](#khoshsima-et-al-2016)
+`q2 i?` Descriptive posttest means were 7.4 (SD 1.5) for the discussion group and 6.6 (SD 1.4) for the control group, which the authors read as not significantly different; the discussion group had already led at pretest, 7.5 to 6.6. [→ Khoshsima et al. 2016](#khoshsima-et-al-2016)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Hooshang Khoshsima, Esmail Zare-Behtash, Mahboobeh Khosravani. (2016). Examining
 
 `q2 · i?` · `causal · r1`
 
-Descriptive statistics from Table 4 of the same 16-session quasi-experiment: posttest means of 7.4 (SD 1.5) for the discussion group and 6.6 (SD 1.4) for the control group. These are descriptive means only; the inferential test appears in Table 5 and no effect size is printed.
+Descriptive statistics from Table 4 of the same 16-session quasi-experiment: posttest means of 7.4 (SD 1.5) for the discussion group and 6.6 (SD 1.4) for the control group. Pretest means were 7.5 and 6.6, so neither group's mean changed much. These are descriptive means only; the inferential test appears in Table 5 and no effect size is printed.
 
 > "As mean score and standard deviation for discussion group are 7.4 and 1.5 and for control group are 6.6 and 1.4, it can be concluded that these groups are not significantly different as also shown in next table."
 
@@ -45,5 +45,5 @@ Descriptive statistics from Table 4 of the same 16-session quasi-experiment: pos
 
 
 ## Related Claims
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Reading and writing gains from the didactic model emerged only at post-test, not at mid-test](didactic-model-reading-writing-delayed-gains.md) — related

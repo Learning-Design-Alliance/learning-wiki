@@ -49,4 +49,4 @@ Across the three planning conditions with 17 intermediate L2 learners, regular p
 - [Irregular past shows little style shifting across planning conditions](irregular-past-little-style-shifting.md) — related
 - [Past copula style shifting occurs only between planned speech and unplanned speech](past-copula-shifting-speech-conditions-only.md) — reports the opposite
 - [L2 learners style-shift in past tense accuracy within narrative discourse according to the amount of planning time available](style-shifting-past-tense-planning-time-narrative.md) — a broader claim this one bears on
-- [Monitoring significantly improves a second language learner's accuracy on learnable rules (subject-verb agreement, regular past tense) in the most monitored style](monitoring-improves-learnable-rule-accuracy.md) — related
+- [One Korean ESL student was significantly more accurate on subject-verb agreement and regular past tense when editing his writing, the most monitored style](monitoring-improves-learnable-rule-accuracy.md) — related

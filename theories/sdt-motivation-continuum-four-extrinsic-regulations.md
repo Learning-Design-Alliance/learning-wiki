@@ -39,7 +39,7 @@ The article describes SDT's motivational continuum ranging from externally regul
 
 ### Claims
 
-- [Retention programs interpreted as meeting all three SDT needs show higher persistence and standing](../claims/retention-programs-meeting-all-three-needs-higher-persistence.md) [+W]
+- [Students who took part in voluntary retention programs that a review judged to meet all three SDT needs persisted at higher rates than non-participants](../claims/retention-programs-meeting-all-three-needs-higher-persistence.md) [+W]
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]
 
 ## Related Theories

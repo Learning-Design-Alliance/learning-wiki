@@ -41,7 +41,7 @@ The program reviewed the NICE classification, used "a published set of still pic
 
 - [Fifty lesions of in vivo practice with self-administered feedback were sufficient to meet the PIVI criteria in this single-endoscopist program](../claims/fifty-lesions-sufficient-pivi.md) [+W]
 - [Performance trends across blocks of 50 lesions in one uncontrolled pre-post study: specificity and NPV rose in both halves, while sensitivity rose only in the first half and accuracy only in the second](../claims/learning-curve-blocks-of-50-lesions.md) [+W]
-- [Most optical diagnosis performance parameters fell significantly from before to after a 6-month non-practice period without a refresher course, with specificity most affected, in one uncontrolled pre-post study](../claims/non-practice-period-drops-od-performance.md) [~W]
+- [After six months without practice, one endoscopist’s accuracy and specificity in optical diagnosis fell and took 150 to 200 further lesions to recover, while sensitivity held](../claims/non-practice-period-drops-od-performance.md) [~W]
 - [Overall accuracy of optical diagnosis was similar in the two halves of the assessment phase, with all parameters equivalent except specificity](../claims/od-performance-equivalent-across-halves.md) [+W]
 - [A self-administered learning program combining still pictures with an in vivo practice phase achieves expert-level optical diagnosis of diminutive colorectal lesions](../claims/self-administered-program-expert-optical-diagnosis.md) [+W]
 

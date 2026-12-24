@@ -17,7 +17,7 @@ sources:
 # Teach a storybook vocabulary lesson in three stages: pre-storytelling, during-storytelling, and post-storytelling
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's instructional procedure organizes storybook teaching into three sequential stages. In the pre-storytelling stage children were motivated to listen and new words were introduced "by the help of some flashcards"; during-storytelling the teacher read the story with pictures and questions; post-storytelling generalized new knowledge to children's real lives through questions about their lives. Each of the first two stages ran three one-hour sessions and the last ran two sessions.

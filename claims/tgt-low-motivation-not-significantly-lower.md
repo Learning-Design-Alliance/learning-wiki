@@ -46,5 +46,5 @@ Tukey comparison for the low-motivation cells: mean 15.1111 (TGT) versus 16.00 (
 
 ## Related Claims
 - [High-motivation students taught with TGT achieve higher physics learning outcomes than high-motivation students taught conventionally](tgt-high-motivation-students-higher-outcomes.md) — related
-- [Students taught with the TGT cooperative learning model achieve higher physics learning outcomes overall than students taught with conventional learning models](tgt-higher-physics-outcomes-than-conventional.md) — related
+- [Students taught with the TGT cooperative learning model scored higher on a physics test overall than students taught conventionally, but only those with high motivation showed the advantage](tgt-higher-physics-outcomes-than-conventional.md) — related
 - [Structured and ill-structured mCSCL teaching methods show similar effects; competitive methods (TGT, STAD) were not significant](mcscl-teaching-method-moderator.md) — related

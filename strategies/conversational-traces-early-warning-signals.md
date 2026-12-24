@@ -17,7 +17,7 @@ sources:
 # Use conversational traces as signals for identifying students who may need additional support
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article suggests that "conversational traces can serve as useful signals for identifying students who may need additional support or different scaffolds." The persistence of associations after controlling for prior performance makes chatbot usage frequency a practical indicator of students at risk, enabling instructors or systems to intervene with additional support.
@@ -38,7 +38,7 @@ The article suggests that "conversational traces can serve as useful signals for
 
 ## Claims
 
-- [Chatbot usage constituted a negative associative pathway to subsequent exam performance, while proof-review usage showed no detectable independent association](../claims/chatbot-usage-negative-pathway-exam.md) [~W]
+- [Students who used an AI chatbot more scored lower on the next exam, while use of a structured proof-review tool showed no significant association](../claims/chatbot-usage-negative-pathway-exam.md) [~W]
 - [Students with lower Midterm 2 scores used both GPTutor tools more frequently during the subsequent interval](../claims/lower-prior-performance-higher-tool-usage.md) [+W]
 
 ## Related Strategies

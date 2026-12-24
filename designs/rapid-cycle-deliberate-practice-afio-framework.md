@@ -17,7 +17,7 @@ sources:
 # Rapid-cycle deliberate practice as a framework for high-acuity, low-occurrence procedural training
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Rapid-cycle deliberate practice is an educational framework using repeated practice cycles with continuous instructor input, in which learners are stopped, redirected, and instructed to restart the procedure whenever a predefined step is not completed to mastery. This optimizes time on challenging steps while minimizing repetition of correctly performed ones. The article applied it with 1:1 supervision on a manikin and bronchoscopy simulator to teach awake fiberoptic intubation, a novel application in emergency medicine.
@@ -38,7 +38,7 @@ Rapid-cycle deliberate practice is an educational framework using repeated pract
 - Awake fiberoptic intubation procedural skill
 
 ### Claims
-- [Rcdp Simulation Improves Afio Grs](../claims/rcdp-simulation-improves-afio-grs.md) [+M]
+- [Rcdp Simulation Improves Afio Grs](../claims/rcdp-simulation-improves-afio-grs.md) [+W]
 - [Rcdp Simulation Decreases Afio Simulator Time](../claims/rcdp-simulation-decreases-afio-simulator-time.md) [+M]
 
 ## Sequence

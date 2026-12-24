@@ -46,6 +46,6 @@ Questionnaire comparison of 418 students on a five-point Likert scale. Teaching 
 
 ## Related Claims
 - [Residents taught with BOPPPS/FC-CBL self-rated teaching satisfaction and self-directed learning higher than lecture-taught residents, with large reported effect sizes but an inconsistently described rating scale](boppps-fc-cbl-large-effect-satisfaction-self-directed-learning.md) — related
-- [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — related
+- [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](blended-boppps-favorable-subjective-outcomes.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [BOPPPS-CBL interns reported significantly higher total teaching satisfaction and higher scores in all five satisfaction subdomains after Bonferroni correction](boppps-cbl-higher-teaching-satisfaction-all-subdomains.md) — related

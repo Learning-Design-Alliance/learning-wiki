@@ -45,5 +45,5 @@ Evaluation of a real-size 3D-printed cloaca model for cysto-vaginoscopy training
 
 
 ## Related Claims
-- [High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — a broader claim this one bears on
+- [In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — a broader claim this one bears on
 - [Weisser et al. 3D-printed pediatric MIS curriculum: expert surgeons outperformed residents on all tasks with high interrater reliability](susiped1-experts-outperform-residents.md) — related

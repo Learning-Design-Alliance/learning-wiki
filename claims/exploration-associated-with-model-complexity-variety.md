@@ -46,7 +46,7 @@ Sungeun An, Jennifer Hammock, Ashok Goel. (2025). How Online Learners Engage in 
 
 `q2 · i?` · `associational · r1`
 
-Association analysis of behavior patterns and model quality across the 822 VERA models. The article reports "fcomplexity = 75. 36" and "fvariety = 26. 80", both p < 0.001, with Type 3 means of 12.5 (complexity) and 3.50 (variety) versus Type 2 means of 6.22 and 2.30.
+Association analysis of behavior patterns and model quality across 789 VERA models (822 less 33 with very short or very long activity sequences); only 69 were of the Exploration type. The article reports "fcomplexity = 75. 36" and "fvariety = 26. 80", both p < 0.001, with Type 3 means of 12.5 (complexity) and 3.50 (variety) versus Type 1 means of 8.52 and 2.90 and Type 2 means of 6.22 and 2.30.
 
 > "there is a statistically significant difference between the types as determined by one-way ANOVA test (p complexity < 0. 001, fcomplexity = 75. 36; pvariety < 0. 001, fvariety = 26. 80)"
 

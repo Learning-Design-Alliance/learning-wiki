@@ -46,6 +46,6 @@ Motivation effect survey administered pre- and post-test to PSTs in the 2017/201
 
 ## Related Claims
 - [For the enjoyment-of-science items, PSTs' anxiety significantly decreased and the motivation effect significantly increased from pre- to post-test](enjoyment-of-science-anxiety-decreased-motivation-increased.md) — related
-- [An online-based formative assessment interface with feedback and adaptive assignments helped increase pre-service teachers' performance in a sustainable and flipped STEM course](formative-assessment-interface-increased-pst-performance.md) — related
+- [Pre-service teachers' mean grade rose from 6.93 to 7.54 of 10 in a flipped STEM course using an online formative assessment interface, with no comparison-group result reported](formative-assessment-interface-increased-pst-performance.md) — related
 - [In one uncontrolled pre-post study, student motivation rose from pre-test to post-test after self-assessment implementation, while cognitive strategies, resource management and total MSLQ scores did not change significantly](self-assessment-increases-motivation-not-total-mslq.md) — related
 - [No post-test differences between the FCM and control groups in anxiety toward science, enjoyment of science, or science in society subscales](fcm-atsi-remaining-subscales-no-difference.md) — related

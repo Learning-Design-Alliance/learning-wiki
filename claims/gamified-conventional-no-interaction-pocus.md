@@ -1,7 +1,7 @@
 ---
 type: claim
-title: No statistically significant interaction between educational approach (gamified vs conventional) and time of testing on theoretical knowledge or practical skills scores in POCUS training
-description: No statistically significant interaction between educational approach (gamified vs conventional) and time of testing on theoretical knowledge or practical skills scores in POCUS training
+title: "Gamified and conventional point-of-care ultrasound courses did not differ significantly in junior doctors' knowledge or practical skills scores"
+description: "Gamified and conventional point-of-care ultrasound courses did not differ significantly in junior doctors' knowledge or practical skills scores"
 id: gamified-conventional-no-interaction-pocus
 status: review
 generated:
@@ -16,19 +16,19 @@ sources:
     title: "Aaron Kuo Huo Lai, Abdul Muhaimin bin Noor Azhar, Aidawati binti Bustam, Xun Ting Tiong, Hiang Chuan Chan, Rashidi bin Ahmad and Keng Sheng Chew. (2020). A comparison between the effectiveness of a gamified approach with the conventional approach in point-of-care ultrasonographic training. BMC Medical Education. https://doi.org/10.1186/s12909-020-02173-7"
     author: Aaron Kuo Huo Lai, Abdul Muhaimin bin Noor Azhar, Aidawati binti Bustam, Xun Ting Tiong, Hiang Chuan Chan, Rashidi bin Ahmad and Keng Sheng Chew
     q: 3
-    i: 2
+    i: "?"
     kind: causal
     rigour: 2
 ---
 
-# No statistically significant interaction between educational approach (gamified vs conventional) and time of testing on theoretical knowledge or practical skills scores in POCUS training
+# Gamified and conventional point-of-care ultrasound courses did not differ significantly in junior doctors' knowledge or practical skills scores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` For theoretical knowledge scores, the interaction between educational approach (conventional vs CRUSH) and time was not statistically significant, F(2, 58) = 3.06, p = 0.06, partial η2 = 0.095. [→ Aaron Kuo Huo Lai 2020](#aaron-kuo-huo-lai-2020)
+`q3 i?` For theoretical knowledge scores, the interaction between educational approach (conventional vs CRUSH) and time was not statistically significant, F(2, 58) = 3.06, p = 0.06, partial η2 = 0.095, and neither was the main effect of approach, F(1, 29) = 0.75, p = 0.40. [→ Aaron Kuo Huo Lai 2020](#aaron-kuo-huo-lai-2020)
 
 ## Evidence
 
@@ -36,14 +36,14 @@ sources:
 
 Aaron Kuo Huo Lai, Abdul Muhaimin bin Noor Azhar, Aidawati binti Bustam, Xun Ting Tiong, Hiang Chuan Chan, Rashidi bin Ahmad and Keng Sheng Chew. (2020). A comparison between the effectiveness of a gamified approach with the conventional approach in point-of-care ultrasonographic training. BMC Medical Education. https://doi.org/10.1186/s12909-020-02173-7
 
-`q3 · i2` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Two-way mixed ANOVA in the randomized trial (n = 31 junior doctors) tested educational approach by time of testing on theoretical knowledge scores; the interaction was not statistically significant, F(2, 58) = 3.06, p = 0.06, with "partial η2 = 0.095".
+Two-way mixed ANOVA in the randomized trial (n = 31 junior doctors) tested educational approach by time of testing on theoretical knowledge scores; the interaction was not statistically significant, F(2, 58) = 3.06, p = 0.06, with "partial η2 = 0.095". The main effect of approach was not significant for knowledge (p = 0.40) or for practical skills (p = 0.134). The article prints the same interaction statistics for practical skills as for knowledge, so one of the two sets may be a copying error.
 
 > "there was no statistically significant interaction between the types of educational approach (conventional and CRUSH) and time (pre-test, post-test, post 2 months post-training) on theoretical knowledge scores, F(2, 58) = 3.06, p = 0.06, partial η2 = 0.095"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article prints identical ANOVA statistics (F = 3.06, F = 39.6, partial eta squared .095 and .421) for knowledge and practical skills, and its abstract gives the knowledge means as the practical skills means and an interaction p < 0.001 as non-significant; one set is probably a copying error.
 
 ## Related Claims
 - [No statistically significant main effect of educational approach on mean theoretical knowledge or practical skills scores irrespective of time measures](no-main-effect-educational-approach-pocus.md) — related

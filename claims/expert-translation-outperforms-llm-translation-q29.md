@@ -46,7 +46,7 @@ Comparison of LLM performance on an LLM-translated versus an expert-translated C
 
 
 ## Related Claims
-- [Mistranslations of technical physics terms changed the physical meaning of specific FI questions, causing incorrect LLM answers despite sound reasoning](technical-term-mistranslations-change-physics-meaning.md) — related
+- [Mistranslated physics terms changed the meaning of some Force Concept Inventory questions, so the LLM gave answers that fitted the altered question but were wrong for the original](technical-term-mistranslations-change-physics-meaning.md) — related
 - [The majority of the 53 translated language versions score 70% or more correct answers, comparable to the original English version](majority-languages-70-percent-comparable.md) — related
 - [GPT-4o scores 75% on LLM-translated FCI versions across 53 languages, 76% on back-translations, and 77% in English, with GPT-o1 reaching 84% in English](fci-gpt4o-translation-overall-accuracy.md) — related
 - [Translation and back-translation subtly shift FCI terminology, with \"speed\" appearing 1,514 times and \"velocity\" 702 times in back-translations](speed-velocity-terminology-shift-back-translation.md) — related

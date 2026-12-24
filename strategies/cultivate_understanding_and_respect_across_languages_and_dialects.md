@@ -13,7 +13,7 @@ generated:
 # Cultivate Understanding and Respect Across Languages and Dialects
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 against) · 19 studies (13 causal, 5 quant-synthesis, 1 review), `q2`–`q4` · 4 of 19 report an effect size
+> **Evidence** · 6 claims (5 for, 1 against) · 19 studies (13 causal, 5 quant-synthesis, 1 review), `q2`–`q4` · 6 of 19 report an effect size
 
 ## Description
 This strategy makes content accessible across linguistic variation while positioning every learner's language repertoire as an asset. Instructors provide translations of key terms, pair language with visuals, gestures, and real-world examples, and explicitly treat dialectal and home-language variation as legitimate rather than deficient. The dual aim is comprehension of academic content and the development of respect for linguistic diversity.

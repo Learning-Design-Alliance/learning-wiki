@@ -65,7 +65,7 @@ Same questionnaire: sense-of-burden scores were 2.85 ± 1.37 (LBL) vs 2.90 ± 1.
 
 
 ## Related Claims
-- [Integrated teaching raises satisfaction with the teaching approach on learning interest, disease comprehension, and clinical reasoning, but not on research awareness or communication](integrated-teaching-approach-survey-mixed.md) — related
+- [Residents taught with integrated clinical pathways and cases rated the teaching higher for learning interest, disease comprehension and clinical reasoning, but not for research awareness or communication](integrated-teaching-approach-survey-mixed.md) — related
 - [The intervention group reported significantly higher perceived learning burden (Cohen's d = 1.90)](boppps-cbl-higher-perceived-learning-burden.md) — reports the opposite
 - [More PBL than LBL students report satisfaction with improved self-study ability (RR = 1.44)](pbl-satisfaction-self-study-ability.md) — related
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](arcs-components-all-higher-ecme.md) — related

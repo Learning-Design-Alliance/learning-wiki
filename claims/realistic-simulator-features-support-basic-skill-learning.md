@@ -46,5 +46,5 @@ Authors' interpretation in the Discussion, not a tested result: they suggest the
 
 ## Related Claims
 - [Clinical performance of basic delivery skills (oxytocin administration, controlled cord traction, uterine massage) increased significantly after simulation-based training](basic-delivery-skills-improved-after-simulation-training.md) — related
-- [Informants valued realistic scenarios and repetitive practice as learning features that changed clinical PPH behaviour](realism-repetition-valued-pph-simulation.md) — related
+- [Informants valued realistic scenarios and repetitive practice, which they said changed how they handled postpartum haemorrhage in the clinic](realism-repetition-valued-pph-simulation.md) — related
 - [House officers attribute the effectiveness of psychiatric emergency simulation to realistic immersive scenarios, equipment practice, and peer learning in a safe environment](qualitative-realism-immersion-peer-learning-feedback.md) — related

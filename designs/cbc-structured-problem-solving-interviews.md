@@ -17,7 +17,7 @@ sources:
 # CBC structured problem-solving interview sequence across consultation stages
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 CBC casework proceeds through "a series of stages comprised of meetings coupled with between-session assessment and intervention supports." The structured interviews are the Needs Identification/Analysis ("Building on Strengths") Interview, the Plan Development and Implementation ("Planning for Success") Interview focused on co-constructing intervention plans, and the Plan Evaluation ("Checking and Reconnecting") Interview evaluating plans and progress. Consultants met with teachers and parents for approximately four sessions over approximately eight weeks, often in small-group format.
@@ -37,7 +37,7 @@ CBC casework proceeds through "a series of stages comprised of meetings coupled 
 - individualized behavioral intervention planning across home and school
 
 ### Claims
-- [Cbc Fidelity High Rural Trial](../claims/cbc-fidelity-high-rural-trial.md) [+M]
+- [Cbc Fidelity High Rural Trial](../claims/cbc-fidelity-high-rural-trial.md) [+W]
 
 ## Patterns Used
 - [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): running the consultation as a staged problem-solving cycle — needs identification (understand the problem), co-constructed plan development and implementation (devise and carry out the plan), and plan evaluation (look back) — adapted from student instruction to teacher-parent behavioral intervention planning

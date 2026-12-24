@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students taught with the structural method of vocabulary teaching scored significantly higher than students taught with the contextual method on the posttest
-description: Students taught with the structural method of vocabulary teaching scored significantly higher than students taught with the contextual method on the posttest
+title: "Average and low achievers scored higher on a vocabulary posttest with the structural method, while high achievers scored higher with the contextual method"
+description: "Average and low achievers scored higher on a vocabulary posttest with the structural method, while high achievers scored higher with the contextual method"
 id: structural-method-outperforms-contextual-posttest-vocabulary
 status: review
 generated:
@@ -12,8 +12,8 @@ newest_evidence: 2011
 source_checked: 2026-11-05
 sources:
   - id: malik-behlol-mohammad-munir-kaini-2011
-    resource: "http://www.ccsenet.org/elt"
-    title: "Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). http://www.ccsenet.org/elt"
+    resource: "https://eric.ed.gov/?id=EJ1080442"
+    title: "Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). https://eric.ed.gov/?id=EJ1080442"
     author: "Malik Behlol & Mohammad Munir Kaini"
     q: 3
     i: "?"
@@ -21,24 +21,24 @@ sources:
     rigour: 1
 ---
 
-# Students taught with the structural method of vocabulary teaching scored significantly higher than students taught with the contextual method on the posttest
+# Average and low achievers scored higher on a vocabulary posttest with the structural method, while high achievers scored higher with the contextual method
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2011 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` On the posttest, the structural method group (M = 66.82) scored significantly higher than the contextual method group (M = 55.75), t(54) = 3.302, p = .002. [→ Malik Behlol & Mohammad Munir Kaini 2011](#malik-behlol-mohammad-munir-kaini-2011)
+`q3 i?` On the posttest, the structural method group (M = 66.82) scored significantly higher than the contextual method group (M = 55.75), t(54) = 3.302, p = .002; this held for average achievers (73.16 vs. 57.16) and low achievers (57.6 vs. 39.8), but high achievers did better with the contextual method (79.5 vs. 69.5, p = .001). [→ Malik Behlol & Mohammad Munir Kaini 2011](#malik-behlol-mohammad-munir-kaini-2011)
 
 ## Evidence
 
 ### Malik Behlol & Mohammad Munir Kaini 2011
 
-Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). http://www.ccsenet.org/elt
+Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). https://eric.ed.gov/?id=EJ1080442
 
 `q3 · i?` · `causal · r1`
 
-Pretest-posttest control group experiment with 56 tenth-grade students in two matched sections; group A was taught with the contextual method and group B with the structural method. The whole-group posttest means were "55.75 and that of group B was 66.82", with p = .002 reported as significant at the 0.05 level.
+Pretest-posttest control group experiment with 56 tenth-grade students in two sections matched on pretest scores, each with its own teacher; group A was taught with the contextual method and group B with the structural method. The whole-group posttest means were "55.75 and that of group B was 66.82", with p = .002 reported as significant at the 0.05 level. The six high achievers in each group showed the opposite pattern, scoring 79.5 with the contextual method and 69.5 with the structural method.
 
 > "The mean of the group A was found 55.75 and that of group B was 66.82"
 

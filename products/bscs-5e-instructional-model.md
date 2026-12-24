@@ -44,7 +44,7 @@ A Biological Science Curriculum Study framework for sequencing instruction throu
 ### Claims
 - [The 5E instructional model shows a large, significant pooled effect on academic achievement versus traditional teaching methods in Turkish studies (2008-2014)](../claims/5e-model-large-effect-academic-achievement.md) [+M]
 - [The 5E model shows a moderate pooled effect on attitude scores versus traditional methods, with the article reporting no statistical significance on its Z-test](../claims/5e-model-moderate-effect-attitude.md) [+M]
-- [The 5E learning model has a large positive effect on students' science process skills compared with traditional teaching](../claims/5e-model-large-effect-science-process-skills.md) [+M]
+- [In a meta-analysis of six Turkish studies, students taught with the 5E learning model scored much higher on science process skills than students taught traditionally](../claims/5e-model-large-effect-science-process-skills.md) [+M]
 - [The 7E model showed larger science effects than the 3E model, but evidence for 7E superiority is limited by few and geographically concentrated studies](../claims/7e-larger-effects-than-3e-science.md) [+M]
 - [The 5E and related instructional models significantly improve pre-K–12 science achievement (g = 0.82)](../claims/5e-model-improves-science-achievement.md) [+M]
 - [5E inquiry learning activities did not change affective attitude toward chemistry relative to lecture-based teaching](../claims/5e-inquiry-no-affective-attitude-difference.md) [~M]
@@ -55,7 +55,7 @@ A Biological Science Curriculum Study framework for sequencing instruction throu
 - [Animation-supported 5E instruction produced significantly higher retention scores than the current programme five weeks after implementation](../claims/animation-5e-higher-retention-scores.md) [+M]
 - [Best-evidence syntheses find inquiry-oriented approaches with teacher professional development most effective in primary science, and professional development, technology and support most effective in secondary science](../claims/best-evidence-synthesis-effective-school-science-programs.md) [+W]
 - [Direct instruction decreases topic interest in high school ELA students, while authentic 5E instruction maintains interest](../claims/direct-instruction-decreases-topic-interest-ela.md) [+M]
-- [The 5E learning cycle assisted with a spatial-based population geography textbook produced a significantly higher gain score than traditional instruction in a university population geography course](../claims/5e-cycle-spatial-textbook-higher-gain-score.md) [+M]
+- [A university class taught population geography with the 5E learning cycle and a spatial-based textbook gained more from pretest to posttest than a class taught traditionally, though it started from a lower pretest score](../claims/5e-cycle-spatial-textbook-higher-gain-score.md) [+M]
 - [The 5E instructional model was followed by significantly higher scores on a six-item Likert instrument for meaningful learning of Science and Technology (Wilcoxon p = 0.008) in a pre-experimental study of 22 Peruvian secondary students](../claims/wilcoxon-p008-5e-meaningful-learning-pasco.md) [+W]
 - [Inquiry-based teaching increased first-year grammar school students' affective relationship to science subjects, with the largest gain of the five subscales (strong effect)](../claims/ibse-increased-affective-relationship-science-subjects.md) [+M]
 

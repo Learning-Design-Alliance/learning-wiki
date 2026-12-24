@@ -17,7 +17,7 @@ sources:
 # AIXTRA digital simulated-person training concept via video conferencing
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A concept developed by the AIXTRA Competence Center for Training and Patient Safety at RWTH Aachen to enable learning of communication skills with simulated persons digitally when classroom teaching was cancelled in the SARS-CoV-2 pandemic. Digital seminars with the methodology of simulated conversations with SP were conducted via video conferencing software for planned 690 students in the anamnesis course (12 seminars), the psychiatry communication course (20 seminars) and the clinical competence course (14 seminars). The study protocol was approved by the Ethics Committee with EC number 185/20.
@@ -37,7 +37,6 @@ A concept developed by the AIXTRA Competence Center for Training and Patient Saf
 - communication skills, history taking, psychiatric conversations, clinical competence
 
 ### Claims
-- [Digital Sp Seminars High Student Acceptance](../claims/digital-sp-seminars-high-student-acceptance.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

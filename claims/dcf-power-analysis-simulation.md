@@ -43,5 +43,4 @@ A simulation study (1,000 repeated runs, Rasch-simulated traits and 50 course di
 
 ## Related Claims
 - [In simulations where the theory of change holds, PWRD aggregation outperforms standard analysis methods, with a 35-50% power increase for medium effect sizes](pwrd-increases-power-when-theory-holds.md) — related
-- [The evaluation used a school-level cluster-randomized quasi-experiment (N = 50) that was powered only to detect large effects (d = 0.81)](cluster-randomized-quasi-experiment-powered-for-large-effects.md) — related
 - [A-grade achievement differences between transfer and non-transfer students are mostly not due to course-specific difficulty: AR differences (17/48) far exceed DCF detections (4/48)](transfer-status-few-dcf-effects.md) — related

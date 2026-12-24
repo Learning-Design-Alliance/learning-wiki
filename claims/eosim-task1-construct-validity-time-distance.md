@@ -48,5 +48,5 @@ Cross-sectional validation study of 104 participants (60 novices, 31 residents, 
 ## Related Claims
 - [Participants rated the eoSim positively on realism, didactic value and usability, supporting face and content validity, with no overall differences between expertise groups](eosim-face-content-validity-ratings.md) — related
 - [The upside-down needle transfer task differentiates expertise groups on time, distance, off-screen percentage and working area](eosim-task2-construct-validity.md) — related
-- [Force-based parameters distinguish novices, intermediates and experts on a robotic suturing task, establishing construct validity](force-parameters-distinguish-robotic-surgery-experience-groups.md) — related
+- [On a robotic suturing task, completion time, mean force, maximum impulse and force volume differed between novices, intermediates and experts, supporting their use in assessing tissue handling](force-parameters-distinguish-robotic-surgery-experience-groups.md) — related
 - [Sensor-based force measurement discriminates skill levels, with experts suturing faster and with lower applied force than novices](force-sensing-discriminates-surgical-skill.md) — related

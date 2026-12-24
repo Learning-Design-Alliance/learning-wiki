@@ -57,7 +57,7 @@ Part-task practice reduces the working-memory burden of complex task performance
 - [For rats, whole and pure part maze learning show no difference in trials, but the whole method saves time and errors](../claims/rats-whole-method-time-errors-advantage.md) [~W]
 - [Practice substantially improves numerical accuracy in rule sums, and in School B this carried over to better numerical accuracy within problem work](../claims/winch-1910-numerical-accuracy-gains-within-domain.md) [+W]
 - [After five days, the drill-only spelling group lost relatively less efficiency than the rules group on a repeated word test](../claims/drill-group-retained-repeated-spelling-words-better.md) [+W]
-- [Virtual haptic drilling training achieved outcomes similar to conventional practice in less time in restorative dentistry](../claims/ir-shortens-dental-training-duration.md) [~W]
+- [In one restorative dentistry trial, practice on a haptic virtual simulator took less drilling time than practice on plastic teeth, with similar outcomes reported](../claims/ir-shortens-dental-training-duration.md) [~W]
 
 ## Related Elements
 - [Practice](practice.md) — the general case; part-task practice is its automation-focused variant

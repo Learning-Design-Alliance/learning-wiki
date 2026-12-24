@@ -45,11 +45,11 @@ Same retrospective comparative study of resident-performed MSICS before and afte
 
 
 ## Related Claims
-- [The improvement after wet-laboratory training is largest among second-year residents, who show significantly lower complications and better PCIOL placement](wet-lab-benefit-largest-second-year-residents.md) — related
+- [The difference between resident cataract surgeries before and after wet-laboratory training began was largest for second-year residents, with fewer complications and more posterior chamber lenses implanted after it](wet-lab-benefit-largest-second-year-residents.md) — related
 - [Resident-performed MSICS after wet-laboratory training has a lower intraoperative complication rate than before its introduction (23.7% vs 15.08%)](wet-lab-training-lower-intraoperative-complications-msics.md) — related
 - [Postoperative complications occur at a statistically significant lower frequency after wet-laboratory training](wet-lab-training-lower-postoperative-complications.md) — related
 - [The article reports that microsurgical wet laboratories have been shown to improve surgical competency and reduce the rate of post-course posterior capsular rupture.](wet-labs-improve-competency-reduce-pcr.md) — a broader claim this one bears on
-- [An intensive 5-day cataract surgery simulation program lowered posterior capsule rupture rates versus standard training, with competency gains normalizing by 15 months](cataract-simulation-lower-rupture-competency-normalizes.md) — related
+- [Adding an intensive 5-day cataract surgery simulation program to standard training lowered posterior capsule rupture rates versus standard training alone, with the difference in competency scores gone by 15 months](cataract-simulation-lower-rupture-competency-normalizes.md) — related
 - [Simulation training strategy showed no significant effect on intraoperative complication rates or total operation time in trainees' first three phacoemulsification surgeries](simulation-no-effect-complications-operation-time.md) — related
 - [Prior VR simulator training is associated with lower PCR rates in live cataract surgery (2.2% vs 4.8%, p = 0.032), as reported by a cited study](vr-simulation-training-lower-pcr-rates-cited.md) — related
-- [Simulation-based training reduces posterior capsule rupture rates by 70.7% among trainee cataract surgeons](simulation-training-reduces-posterior-capsule-rupture-rates.md) — related
+- [Simulation-based training lowers the posterior capsule rupture rate that trainee cataract surgeons report over their first year, from 26.6% to 7.8% of operations](simulation-training-reduces-posterior-capsule-rupture-rates.md) — related

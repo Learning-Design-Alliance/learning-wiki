@@ -49,7 +49,7 @@ Mixed-model ANOVA on the 20-item pressure-injury knowledge test in the randomize
 - [Both high- and medium-fidelity simulation groups showed a significant pretest-to-posttest increase in theoretical knowledge about pressure injuries](simulation-pre-post-knowledge-gain-both-fidelity-groups.md) — related
 - [In an RCT of ICU nurses summarised by a scoping review, the simulation-based education group improved within-group in knowledge, confidence and competence but did not differ from the video-only control at 6 weeks](sbe-icu-within-group-gains-no-between-group.md) — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — a broader claim this one bears on
-- [High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence](hfs-ect-procedural-skills.md) — related
+- [High-fidelity simulation raised psychiatry residents' ECT procedural skills more than traditional training in two small randomised trials, while results for knowledge and confidence were mixed](hfs-ect-procedural-skills.md) — related
 - [Both E-book app and conventional lecture training significantly improved nurses' pressure-injury knowledge, attitudes, and confidence within groups](both-formats-improved-pi-outcomes.md) — related
 - [Both serious-game and traditional-teaching groups similarly expect positive professional impact, with no significant difference between groups](sg-tt-no-professional-impact-difference.md) — related
 - [A significant point-of-measurement by group interaction indicates self-assessed leadership gains occurred only for the IMPACT group](impact-group-time-interaction-leadership.md) — related

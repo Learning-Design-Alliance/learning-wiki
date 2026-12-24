@@ -38,7 +38,7 @@ sources:
 
 ## Subclaims
 `q3 i?` In a logit regression on 241,005 classified tutor messages, treatment tutors used "prompting the student to explain" approximately 10% more than control tutors, and control tutors used generic encouragement approximately 10% more; both differences were robust across specifications and multiple-testing adjustments. [→ Rose E. Wang 2024](#rose-e-wang-2024)
-`q3 i?` In an alternative specification (z-scored log odds, not accounting for repeated pairs), control tutors appeared to rely more on strategies that directly lead students to the solution or provide passive support, such as giving away the answer or providing the solution strategy; in the main specification, reduced answer-giving appeared only among the most experienced treatment tutors. [→ Rose E. Wang 2025 (2)](#rose-e-wang-2025-2)
+`q3 i?` In an alternative specification (z-scored log odds, not accounting for repeated pairs), control tutors appeared to rely more on strategies that directly lead students to the solution or provide passive support, such as giving away the answer or providing the solution strategy; in the main specification, reduced answer-giving appeared only among the highest-rated and the most experienced treatment tutors. [→ Rose E. Wang 2025 (2)](#rose-e-wang-2025-2)
 
 ## Evidence
 
@@ -58,7 +58,7 @@ Rose E. Wang, Ana T. Ribeiro, Carly D. Robinson, Susanna Loeb, and Dora Demszky.
 
 `q3 · i?` · `causal · r3`
 
-Same message-classifier comparison across treatment and control sessions (Figure 3). The article characterizes control tutors' strategies as solution-focused and passive, which help students complete tasks but do less to develop deeper understanding. No effect size is printed for this contrast.
+Alternative analysis of the same classified messages, using z-scored log odds that do not account for repeated student-tutor pairs (Figure 8). In the main regression, giving away the answer and giving the solution strategy did not differ significantly between the groups. The article characterizes control tutors' strategies as solution-focused and passive, which help students complete tasks but do less to develop deeper understanding. No effect size is printed for this contrast.
 
 > "In contrast, control tutors tended to rely on strategies that focus on directly leading students to the solution or providing passive support."
 

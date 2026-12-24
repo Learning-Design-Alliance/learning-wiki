@@ -68,7 +68,7 @@ The review attributes this finding to Zeng et al. (2020), a secondary analysis o
 - [Exclusionary discipline is common across early care settings: between 9.0% and 39.3% of teachers or programs reported using it in the prior year.](ecce-exclusion-common-9-to-39-percent-programs.md) — related
 - [Students of color and students with disabilities are disproportionately suspended and referred to law enforcement relative to their enrollment](disproportionate-discipline-students-of-color-disabilities.md) — a narrower finding that bears on this claim
 - [African American boys received out-of-school suspensions at five times the rate of white/Asian boys in CPS high schools in 2013-14](african-american-boys-oss-disparity-cps.md) — related
-- [Racial differences in suspension rates reflect policies and adult biases, not differences in behavior](suspension-disparities-reflect-policies-and-adult-biases.md) — related
+- [A 2020 guide, citing earlier studies, states that Black and Native girls' higher suspension rates reflect policies and adult biases, not differences in behavior](suspension-disparities-reflect-policies-and-adult-biases.md) — related
 - [AP Computer Science participation is disproportionately low among girls and students of color](ap-cs-participation-gaps-gender-race.md) — related
 - [Children's prior expulsion history is positively associated with expulsion risk, while rated disruptiveness of behavior was not a significant predictor in the one study testing both.](prior-expulsion-history-predicts-expulsion-risk.md) — related
 - [Learning bias in early warning systems over-identifies African American and Hispanic students as at-risk due to biased disciplinary and attendance data](ews-learning-bias-over-identifies-minority-students.md) — related

@@ -46,7 +46,7 @@ Theoretical methodological argument, not a tested comparison: the article lists 
 
 ## Related Claims
 - [After the short online courses, fourteen respondents changed their interpretations of a content-focused teaching video](short-online-training-shifts-interpretations-content-focused-video.md) — related
-- [Short online pedagogy courses shifted university teachers’ interpretations of a learning-focused teaching video from knowledge transmission toward learning facilitation](short-online-training-shifts-interpretations-learning-focused-video.md) — related
+- [After short online pedagogy courses, more university teachers interpreted a learning-focused teaching video as learning facilitation rather than knowledge transmission](short-online-training-shifts-interpretations-learning-focused-video.md) — related
 - [Pre-service teachers reported drawing more on theoretical knowledge when analysing classroom situations after either a case-based or a model-based intervention](both-interventions-increase-theory-based-knowledge-usage.md) — related
 - [Neither intervention changes pre-service teachers' self-reported reliance on experience-based knowledge when analysing classroom situations](experience-based-knowledge-usage-unchanged.md) — related
 - [More than 40% of surveyed faculty reported improved preservice teacher technology knowledge after three semesters of InTime video case use](intime-video-cases-faculty-report-improvement.md) — related

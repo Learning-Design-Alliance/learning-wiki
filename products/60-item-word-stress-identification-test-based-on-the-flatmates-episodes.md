@@ -22,7 +22,7 @@ A 60-item written test developed by Ghorbani to assess Iranian undergraduate EFL
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Explicit phonetic transcription instruction improves Iranian undergraduate EFL students' word stress learning compared with listen-and-repeat exposure](../claims/phonetic-transcription-improves-word-stress-learning.md) [+M]
+- [Iranian undergraduate EFL students in a class taught phonetic transcription scored higher on a word stress test than a class taught by listening and repeating](../claims/phonetic-transcription-improves-word-stress-learning.md) [+M]
 
 ## Related Products and Programmes
 -

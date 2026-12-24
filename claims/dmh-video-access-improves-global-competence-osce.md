@@ -37,7 +37,7 @@ Hibbert Emily J, Lambert Tim, Carter John N, Learoyd Diana L, Twigg Stephen, Cla
 
 `q3 · i?` · `causal · r1`
 
-In the same randomized pilot trial, the diabetes history-taking station showed "83.3% (n = 10/12) of students randomized to the video" rated globally satisfactory versus 20.0% (n = 2/10) of controls, a printed difference of 63.3% (95% CI 30.7-95.9%).
+In the same randomized pilot trial, the diabetes history-taking station showed "83.3% (n = 10/12) of students randomized to the video" rated globally satisfactory versus 20.0% (n = 2/10) of controls, a printed difference of 63.3% (95% CI 30.7-95.9%). Randomization followed the weekday on which students attended their clinical school, and 22 students were assessed.
 
 > "For the DMH, 83.3% (n = 10/12) of students randomized to the video were rated globally as competent at the skill compared with 20% (n = 2/10) of students not randomized to the video (p = 0.007)."
 

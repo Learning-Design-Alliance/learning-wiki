@@ -45,4 +45,4 @@ Comparison of two groups in an 18-week single-case action-research study of 58 s
 
 
 ## Related Claims
-- [HFS/curriculum-integrated sessions produce significantly higher total knowledge scores than traditional curriculum in third-year nursing students](hfs-curriculum-integration-higher-total-knowledge.md) — related
+- [Third-year nursing students who attended integrated high-fidelity simulation sessions had higher total knowledge scores than a non-randomised group taught the traditional curriculum](hfs-curriculum-integration-higher-total-knowledge.md) — related

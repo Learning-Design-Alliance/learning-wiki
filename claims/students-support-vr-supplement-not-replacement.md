@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students overwhelmingly support VR as a supplementary anatomy learning tool but a majority do not see it fully replacing physical labs
-description: Students overwhelmingly support VR as a supplementary anatomy learning tool but a majority do not see it fully replacing physical labs
+title: "In a survey, 93% of medical students supported adding VR anatomy scenarios to the curriculum, while 51% agreed that VR could fully replace physical labs"
+description: "In a survey, 93% of medical students supported adding VR anatomy scenarios to the curriculum, while 51% agreed that VR could fully replace physical labs"
 id: students-support-vr-supplement-not-replacement
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-07402-5"
     title: "Hammouda Sana Ben, Maoua Maher, Bouchahma Majed. (2025). The effectiveness of VR-based human anatomy simulation training for undergraduate medical students. BMC Medical Education. https://doi.org/10.1186/s12909-025-07402-5"
     author: Hammouda Sana Ben, Maoua Maher, Bouchahma Majed
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Students overwhelmingly support VR as a supplementary anatomy learning tool but a majority do not see it fully replacing physical labs
+# In a survey, 93% of medical students supported adding VR anatomy scenarios to the curriculum, while 51% agreed that VR could fully replace physical labs
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 93% of students supported integrating VR scenarios into their curriculum, while only 51% believed VR simulations could fully replace physical lab sessions. [→ Hammouda Sana Ben 2025](#hammouda-sana-ben-2025)
+`q1 i?` 93% of students supported integrating VR scenarios into their curriculum, while 51% believed VR simulations could fully replace physical lab sessions, 20% were somewhat supportive of replacement and 19% completely disagreed with it. [→ Hammouda Sana Ben 2025](#hammouda-sana-ben-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Hammouda Sana Ben, Maoua Maher, Bouchahma Majed. (2025). The effectiveness of VR-based human anatomy simulation training for undergraduate medical students. BMC Medical Education. https://doi.org/10.1186/s12909-025-07402-5
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
 Survey item from the 179-student study contrasting two attitudes: support for VR integration (93%) versus belief in full replacement of physical labs (51%). The article reports these as descriptive percentages with no test statistic.
 

@@ -43,8 +43,5 @@ The article reports its prior LLM-based mentor study (cited as Authors, 2026) in
 > "Although both approaches supported learning, we observed systematic differences in learner interaction patterns and clear tendencies suggesting that different diagnostic strategies benefited from different forms of scaffolding."
 
 ## Discussion
-
-
 ## Related Claims
 - [A KLI-informed hybrid LLM agent that adapts scaffolding to the practiced diagnostic strategy is hypothesized to enable better learning gains than globally applied scaffolding](kli-informed-hybrid-llm-agent-hypothesis.md) — related
-- [A between-groups study with 173 pharmacy technician apprentices comparing structuring, problematizing, and hybrid scaffolding was conducted in January 2026, with results under analysis](pharmasim-between-groups-study-173-apprentices.md) — related

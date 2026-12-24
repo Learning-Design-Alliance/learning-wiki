@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Using the chatbot-based journaling system improves self-reported SRL strategy use from pre-survey to 12-week follow-up in all groups, including baseline
-description: Using the chatbot-based journaling system improves self-reported SRL strategy use from pre-survey to 12-week follow-up in all groups, including baseline
+title: "Students who used a chatbot-based journaling app for three weeks reported more use of cognitive and metacognitive learning strategies 12 weeks later than before, with no comparison group that did not journal"
+description: "Students who used a chatbot-based journaling app for three weeks reported more use of cognitive and metacognitive learning strategies 12 weeks later than before, with no comparison group that did not journal"
 id: journaling-system-improves-srl-all-groups
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1186/s41239-026-00589-7"
     title: "Sven Scheu, Simone N. Loeffler and Alexander Maedche. (2026). Designing a mobile chatbot-based learning journaling system for intrinsic motivation and engagement. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-026-00589-7"
     author: Sven Scheu, Simone N. Loeffler and Alexander Maedche
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Using the chatbot-based journaling system improves self-reported SRL strategy use from pre-survey to 12-week follow-up in all groups, including baseline
+# Students who used a chatbot-based journaling app for three weeks reported more use of cognitive and metacognitive learning strategies 12 weeks later than before, with no comparison group that did not journal
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Significant pre-to-follow-up differences appeared in cognitive, metacognitive (including self-reflection), and resource-related SRL strategy use across groups. [→ Sven Scheu 2026](#sven-scheu-2026)
+`q1 i?` With all four app versions combined, self-reported use of cognitive (p < 0.001), metacognitive (p < 0.001) and external-resource strategies (p = 0.042) was higher at the 12-week follow-up than before the study; internal-resource strategies did not change significantly (p = 0.659), and no scale had changed significantly right after the three weeks. [→ Sven Scheu 2026](#sven-scheu-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Sven Scheu, Simone N. Loeffler and Alexander Maedche. (2026). Designing a mobile chatbot-based learning journaling system for intrinsic motivation and engagement. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-026-00589-7
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Longitudinal comparison of LIST-K SRL sub-scale scores across the pre-, post-, and follow-up surveys, including only participants who filled out both surveys. The authors state the reflective journal writing system with integrated prompting positively affected SRL in all groups, including the baseline group, contrary to previous structured-journal research.
+Before-after comparison of self-reported strategy use (LIST-K questionnaire) among university students in Germany, 107 of whom are in the follow-up comparison. Students were randomised to four versions of the app, but the tests over time combine all groups, and every group kept a journal, so the change cannot be separated from time or from who answered the follow-up. The authors read it as a positive effect of the journaling system in all groups, including the baseline version.
 
 > "As seen in Table 4, significant differences exist between the pre-survey and the follow-up survey regarding the participants' usage of cognitive and metacognitive self-regulation strategies (including self-reflection) as well as resource-related strategies."
 

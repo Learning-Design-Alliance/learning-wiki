@@ -47,7 +47,7 @@ Review synthesis of six preschool studies (children 0–5 years). The discussion
 ## Related Claims
 
 - [Cooking, taste-testing, games, role-playing, and gardening had the greatest effects on nutrition outcomes in primary school children](cooking-taste-testing-games-role-playing-gardening-effective-primary-school.md)
-- [Taste-testing showed large effects on behavioral outcomes but was usually combined with other experiential strategies](taste-testing-large-behavioral-effects-usually-combined.md)
+- [Most programmes that included taste-testing had small effects on children's eating behaviour, and the one with a large effect also involved gardening](taste-testing-large-behavioral-effects-usually-combined.md)
 - [School gardening showed large effects on knowledge, preferences, and consumption of fruits and vegetables in primary school children](gardening-large-effects-fruits-vegetables-primary-school.md)
 - [Successful interventions combined multiple experiential strategies, involved parents, used theory, and were shorter but more intense](successful-intervention-features-multiple-strategies-parents-intensity.md)
 - [Evidence for effective experiential learning approaches is weaker for preschool children than for primary school children](weaker-evidence-preschool-versus-primary-school.md)

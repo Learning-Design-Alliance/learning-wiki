@@ -17,7 +17,7 @@ sources:
 # Surgical effectiveness as a dynamic, lifelong learning process
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article proposes that "surgical effectiveness is a dynamic process", in which continuous exposure to complex laparoscopic tasks in high-fidelity environments facilitates skill refinement and consolidation even after formal training ends. It challenges "the traditional assumption that once competence is achieved, additional technical training yields limited benefits", attributing observed gains to enhanced dexterity, economy of motion, decision-making speed, and increased readiness and confidence rather than mere procedural familiarity.
@@ -37,7 +37,7 @@ The article proposes that "surgical effectiveness is a dynamic process", in whic
 - maintenance and enhancement of surgical skill after competence is achieved
 
 ### Claims
-- [Porcine Model Training Reduces Operative Time Consultants](../claims/porcine-model-training-reduces-operative-time-consultants.md) [+M]
+- [Porcine Model Training Reduces Operative Time Consultants](../claims/porcine-model-training-reduces-operative-time-consultants.md) [+W]
 
 ## Related Designs
 - 

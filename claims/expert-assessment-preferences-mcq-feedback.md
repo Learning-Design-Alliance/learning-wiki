@@ -47,6 +47,6 @@ Findings from the same thematic analysis of eight specialist interviews on asses
 ## Related Claims
 - [Image-based quizzes with multiple choice questions and formative feedback for self-evaluation were the most frequently reported assessment methods in digital and blended histology and pathology education](quizzes-formative-feedback-dominant-assessment.md) — a broader claim this one bears on
 - [An expert evaluator rated all GPT-4-generated tests as helpful and comprehensive but noted questions were too easy for specialists](expert-rated-tests-very-helpful.md) — related
-- [Expert evaluation found the virtual patient realistic and immediate ACT feedback increased therapists' awareness of intervention choices](expert-evaluation-realism-and-feedback-awareness.md) — related
+- [Two psychologists rated an AI virtual patient as realistic and said its immediate ACT feedback made them more aware of their intervention choices](expert-evaluation-realism-and-feedback-awareness.md) — related
 - [Expert interviews identified patient assessment and prioritization, basic and advanced resuscitation, and injury management as the priority content for a mobile trauma-education tool](trauma-education-needs-three-domains.md) — related
 - [Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity](feedback-timing-post-session-debrief-preference.md) — related

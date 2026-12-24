@@ -17,7 +17,7 @@ sources:
 # Combine immersive VR simulation with existing traditional teaching resources for venipuncture training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends introducing immersive VR simulation as a complement to, not a replacement for, current resources for teaching vacuum blood collection. It cites literature noting that studies comparing traditional methods with virtual simulators "did not present significant results but show that the combination of strategies, that is, virtual simulations with traditional methods, is indicated". The simulator is positioned for students beginning to study the topic and technique.
@@ -38,7 +38,7 @@ The article recommends introducing immersive VR simulation as a complement to, n
 
 ## Claims
 
-- [Simulation-based teaching reduces the time required to complete venipuncture and arterial blood gas sampling compared with traditional teaching](../claims/simulation-reduces-procedure-completion-time.md) [+W]
+- [First-semester medical students taught with simulation completed venipuncture and arterial blood gas sampling faster at post-test than students taught with traditional practicals](../claims/simulation-reduces-procedure-completion-time.md) [+W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice

@@ -17,7 +17,7 @@ sources:
 # Use deliberate concealment (e.g. hiding the blow dryer) to make a demonstration's observation seem impossible, then devote class time to debunking the trick
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The paper recommends adding deception so the observation is even more unexpected. The authors "modified the classical Bernoulli's principle demo where a ping-pong ball floats above a blow dryer by hiding the blow dryer below a table", with loud magic-ambiance music covering the noise so the ball appears to levitate. Class time is then devoted to debunking the trick and initiating an inquiry process.
@@ -39,7 +39,7 @@ The paper recommends adding deception so the observation is even more unexpected
 ## Claims
 
 - [Cognitive conflict — a situation that cannot be accounted for within existing preconceptions — is a process that triggers conceptual change](../claims/cognitive-conflict-triggers-conceptual-change.md) [+W]
-- [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations require active prediction to be effective](../claims/passive-observation-demonstrations-no-learning-gain.md) [~W]
+- [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations need to engage students actively, for instance by having them predict the outcome](../claims/passive-observation-demonstrations-no-learning-gain.md) [~W]
 
 ## Related Strategies
 

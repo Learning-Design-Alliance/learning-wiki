@@ -48,7 +48,7 @@ Linear mixed model on post-test fractions-on-number-line knowledge (log-transfor
 ## Related Claims
 - [Adaptive task difficulty significantly improved performance for students at non-academic-track schools compared to control](adaptive-task-difficulty-benefits-nonacademic-track.md) — related
 - [The two unfavorable profiles differ significantly only in sustained attention, while both differ from the favorable profile in prior and post-test fraction knowledge](unfavorable-profiles-differ-attention-only.md) — related
-- [None of the three scaffolds showed a significant main effect on fraction knowledge across the whole sample](no-main-effects-of-scaffolds.md) — related
+- [None of the three scaffolds showed a significant main effect on students' fraction knowledge](no-main-effects-of-scaffolds.md) — related
 - [Adaptive task difficulty in an ITS did not improve second-graders' mathematics posttest performance compared with an identical non-adaptive ITS](task-difficulty-adaptation-no-learning-benefit-second-grade.md) — related
 - [Lower SES predicts assignment to the inattentive unfavorable and attentive unfavorable learner profiles](lower-ses-predicts-unfavorable-profiles.md) — related
 - [SES differs significantly between school tracks, and academic-track attendance relates to better fraction performance](school-track-ses-and-performance.md) — related

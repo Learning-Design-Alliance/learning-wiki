@@ -39,7 +39,7 @@ The article recommends that concerns about AI-generated content quality in educa
 
 ## Claims
 
-- [Adult learners emphasize human-in-the-loop AI design that keeps final learning decisions with learners and instructors](../claims/human-in-the-loop-ai-design-pf.md) [+W]
+- [Adult learners wanted human-in-the-loop AI that leaves final decisions to the learner and is refined by feedback from learners and instructors](../claims/human-in-the-loop-ai-design-pf.md) [+W]
 
 ## Related Strategies
 

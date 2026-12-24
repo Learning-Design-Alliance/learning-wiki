@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Disciplinary identity shapes the nature of students' real-world physics connections, with concurrent life-science coursework enabling cross-disciplinary connections"
-description: "Disciplinary identity shapes the nature of students' real-world physics connections, with concurrent life-science coursework enabling cross-disciplinary connections"
+title: "In a case study, one student's real-world physics connections were shaped by her identity as a microbiologist and emerged when a concurrent biology course used physics ideas"
+description: "In a case study, one student's real-world physics connections were shaped by her identity as a microbiologist and emerged when a concurrent biology course used physics ideas"
 id: disciplinary-identity-shapes-physics-connections
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Disciplinary identity shapes the nature of students' real-world physics connections, with concurrent life-science coursework enabling cross-disciplinary connections
+# In a case study, one student's real-world physics connections were shaped by her identity as a microbiologist and emerged when a concurrent biology course used physics ideas
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
@@ -49,7 +49,7 @@ In Maria's second semi-structured interview (case-study interview data), she exp
 - [Domain Context](../learner-variables/domain-context.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Concurrent enrollment in a disciplinary course alongside physics amplified a life-science major's sense of physics relevance through mesosystem connections](mesosystem-cross-course-connections-amplify-relevance-maria.md) — possibly the same claim (merge candidate)
+- [A microbiology major taking physiology alongside physics described the overlap between the two courses as helping her see physics as relevant](mesosystem-cross-course-connections-amplify-relevance-maria.md) — possibly the same claim (merge candidate)
 - [Life-science students rarely think of or talk about physics in everyday life yet make a variety of connections to the real world](life-science-students-rarely-think-physics-but-connect.md) — related
 - [Two-category distinctions between describing the real world and caring about everyday physics are insufficient for life-science students' connections](two-category-distinction-insufficient.md) — a broader claim this one bears on
 - [In one case study, a life-science student who began with high physics anxiety later reported using physics to reason through everyday phenomena, in contrast to the common deterioration of relevance beliefs](contrasting-case-student-finds-physics-relevant-in-daily-life.md) — related

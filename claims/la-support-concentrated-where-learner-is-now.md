@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Learning analytics research most often supports the 'where the learner is now' stage of formative assessment (51% of studies) and rarely the 'how to get there' stage (2%)"
-description: "Learning analytics research most often supports the 'where the learner is now' stage of formative assessment (51% of studies) and rarely the 'how to get there' stage (2%)"
+title: "Learning analytics studies of formative assessment mostly address 'where the learner is now' (51% address only that stage) and rarely 'how to get there' (2% address only that stage)"
+description: "Learning analytics studies of formative assessment mostly address 'where the learner is now' (51% address only that stage) and rarely 'how to get there' (2% address only that stage)"
 id: la-support-concentrated-where-learner-is-now
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Learning analytics research most often supports the 'where the learner is now' stage of formative assessment (51% of studies) and rarely the 'how to get there' stage (2%)
+# Learning analytics studies of formative assessment mostly address 'where the learner is now' (51% address only that stage) and rarely 'how to get there' (2% address only that stage)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 51% of reviewed studies used learning analytics for the 'where the learner is now' process, only 6% addressed 'where the learner is going', and only 2% addressed 'how to get there'. [→ Seyyed Kazem Banihashem 2025](#seyyed-kazem-banihashem-2025)
+`q2 i?` 51% of the 93 reviewed studies used learning analytics only for the 'where the learner is now' process, 6% only for 'where the learner is going' and 2% only for 'how to get there'; another 35% covered the first two together, 4% covered 'now' and 'how to get there', and 2% covered all three. [→ Seyyed Kazem Banihashem 2025](#seyyed-kazem-banihashem-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Seyyed Kazem Banihashem, Dragan Gašević, Omid Noroozi, Halszka Jarodzka, Desir
 
 `q2 · i?` · `review · r3`
 
-Descriptive synthesis across the 93 included studies coding learning analytics use against the three formative assessment processes. The review reports "51% of the studies employed learning analytics to provide insights into the 'where the learner is now' process," versus 6% for 'where the learner is going' and 2% for 'how to get there'.
+Descriptive synthesis across the 93 included studies coding learning analytics use against the three formative assessment processes. The review reports "51% of the studies employed learning analytics to provide insights into the 'where the learner is now' process," versus 6% for 'where the learner is going' and 2% for 'how to get there'. These figures count studies that addressed one stage alone; a further 35% combined 'now' with 'going', 4% combined 'now' with 'how to get there', and 2% addressed all three.
 
 > "51% of the studies employed learning analytics to provide insights into the "where the learner is now" process, thus shedding light on students' past and current performance and progress"
 

@@ -17,7 +17,7 @@ sources:
 # Break large cohorts into small groups for one-hour bifurcated CT sessions combining problem-based learning with phantom setup
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 causal, 1 qualitative), `q2`–`q3` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 2 studies (1 causal, 1 qualitative), `q2` · 1 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 To manage a large cohort of 50 students, one-hour CT sessions are bifurcated into two parts within the hour, each involving five students: one group engages in a problem-based learning scenario concerning CT scanning and localization while the other sets up the anthropomorphic phantom for subsequent image acquisition. This responds to the timetabling challenge of breaking larger cohorts into smaller groups, particularly for CT sessions, to ensure effective hands-on learning.

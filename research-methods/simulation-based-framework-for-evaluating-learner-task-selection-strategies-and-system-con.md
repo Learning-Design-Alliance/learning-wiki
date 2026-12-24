@@ -23,7 +23,7 @@ A simulation framework that models mastery learning as a repeated problem-level 
 
 ### Claims
 - [The risk-averse Minimize Worst Case Loss task-selection strategy produces far higher overpractice than other strategies in simulated mastery learning](../claims/risk-averse-task-selection-high-overpractice.md) [+M]
-- [A closer-to-mastery task-selection constraint sharply reduces overpractice for the risk-averse strategy, with large Cohen's d effect sizes](../claims/closer-to-mastery-constraint-reduces-overpractice.md) [+M]
+- [In simulated mastery learning, a closer-to-mastery task-selection constraint sharply reduces overpractice for the risk-averse strategy, with large Cohen's d effect sizes](../claims/closer-to-mastery-constraint-reduces-overpractice.md) [+M]
 
 ## Related Research Methods
 -

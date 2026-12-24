@@ -45,12 +45,12 @@ The review's synthesis of a mixed-methods Primary Education study conducted in C
 
 
 ## Related Claims
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — related
 - [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — a broader claim this one bears on
 - [Extraneous cognitive load in IVR negatively predicted learning outcomes: environmental load reduced SRL gains in both groups, and instructional load reduced knowledge in the NSRL group](extraneous-load-negatively-predicts-ivr-outcomes.md) — related
-- [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
+- [A review of 117 K-12 STEM articles found VR/AR benefits reported most often for academic achievement, then motivation, though AR did not always beat conventional technologies such as digital video](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
 - [IVR in higher education improves student learning and behaviours, while presenting challenges of technology issues, learning-inhibiting behaviours, and learning to use IVR](ivr-higher-ed-benefits-and-challenges-overview.md) — a broader claim this one bears on
 - [Students learning social studies via IVR experienced significantly lower overall cognitive load than students in conventional classrooms](ivr-lower-cognitive-load-social-studies.md) — related
 - [Immersion level moderates the model: IVR showed a stronger control–presence effect and stronger flow effects on motivation, interest, and self-efficacy, while Desktop VR reduced extraneous cognitive load more effectively](ivr-desktop-vr-moderating-effects.md) — reports the opposite

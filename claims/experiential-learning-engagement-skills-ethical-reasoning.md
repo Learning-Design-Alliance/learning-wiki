@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Reviewed studies report experiential learning benefits for engagement, skills, confidence and outcomes in human services education
-description: Reviewed studies report experiential learning benefits for engagement, skills, confidence and outcomes in human services education
+title: "Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education"
+description: "Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education"
 id: experiential-learning-engagement-skills-ethical-reasoning
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 1
 ---
 
-# Reviewed studies report experiential learning benefits for engagement, skills, confidence and outcomes in human services education
+# Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r1` · `q2`
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q2 i?` The literature review reports, citing Clem, Mennicke and Beasley (2014), that experiential learning increases student engagement, practical skill development and ethical reasoning and judgement in human services education. [→ Patil 2020](#patil-2020)
-`q2 i?` The article reports, citing Gates and Dauenhauer (2016), a comparative study that suggested no comparable difference in learning outcomes between face-to-face and blended learning. [→ Patil 2020 (2)](#patil-2020-2)
+`q2 i?` The article reports, citing Gates and Dauenhauer (2016), a comparative study of student perceptions of their practice skills that suggested no comparable difference in learning outcomes between face-to-face and blended learning. [→ Patil 2020 (2)](#patil-2020-2)
 
 ## Evidence
 
@@ -47,7 +47,7 @@ Patil, T., Hunt, M., Cooper, K., & Townsend, R. (2020). Developing a case-based 
 
 `q2 · i?` · `design · r1`
 
-Narrative review attribution: the review reports, citing Clem, Mennicke and Beasley (2014), that experiential learning yields "student learner engagement, practical skill development and improvements in student ethical reasoning and judgement". No effect sizes are reported; the review narrates the cited study without reproducing its design.
+The article, a reflection on developing a programme-level teaching model, reports, citing Clem, Mennicke and Beasley (2014), that experiential learning yields "student learner engagement, practical skill development and improvements in student ethical reasoning and judgement". No effect sizes are reported; the review narrates the cited study without reproducing its design.
 
 > "Clem, Mennicke, and Beasley (2014) suggest that experiential learning increases student learner engagement, practical skill development and improvements in student ethical reasoning and judgement"
 
@@ -57,7 +57,7 @@ Patil, T., Hunt, M., Cooper, K., & Townsend, R. (2020). Developing a case-based 
 
 `q2 · i?` · `design · r1`
 
-Narrative review attribution: the article reports, citing Gates and Dauenhauer (2016), a comparison of face-to-face and blended learning suggesting "no comparable difference in the learning outcomes". The cited study's design and statistics are not reproduced; equivalence was not formally tested in this article.
+Narrative review attribution: the article reports, citing Gates and Dauenhauer (2016), a comparison of face-to-face and blended learning suggesting "no comparable difference in the learning outcomes". The cited study's title describes it as a study of student perceptions of social work practice skills; its design and statistics are not reproduced, and equivalence was not formally tested in this article.
 
 > "A study by Gates and Dauenhauer (2016) reported that a comparative study between face-to-face and blended learning suggested no comparable difference in the learning outcomes for students"
 
@@ -69,7 +69,7 @@ Narrative review attribution: the article reports, citing Gates and Dauenhauer (
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Patil 2020 | q2 · design · r1 | i? | this claim |
-| [Pau Benazet i Montobbio 2026](https://doi.org/10.48550/arxiv.2607.20047) | q3 · causal · r2 | i2; i1; i? | [Experiential instruction produces larger immediate pre-post gains than instructional lectu](experiential-beats-instructional-immediate-aie-mkc.md) (supports); [The experiential group showed a delayed, continued within-group increase in regulation of ](experiential-delayed-mrc-increase.md) (supports); [Immediate experiential advantages in knowledge of cognition and engagement converged with ](five-week-convergence-aie-mkc.md) (qualifies) |
+| [Pau Benazet i Montobbio 2026](https://doi.org/10.48550/arxiv.2607.20047) | q3 · causal · r2 | i2; i1; i? | [Students in a hands-on session reported larger immediate gains in AI engagement and metacognitive knowledge of cognition than students given a lecture](experiential-beats-instructional-immediate-aie-mkc.md) (supports); [The experiential group showed a delayed, continued within-group increase in regulation of ](experiential-delayed-mrc-increase.md) (supports); [Immediate advantages of a hands-on session in self-reported knowledge of cognition and AI engagement were no longer significant after five weeks](five-week-convergence-aie-mkc.md) (qualifies) |
 | [McGaghie et al. 2011](https://doi.org/10.1097/acm.0b013e318217e119) | q3 · quant-synthesis · r? | i3 · large effect, pooled effect size correlation r=0.71 | [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) (supports) |
 | [Carbonneau et al. 2013](https://doi.org/10.1037/a0031084) | q4 · quant-synthesis · r2 | i? | [Manipulatives Improve Math Learning](manipulatives-improve-math-learning.md) (supports) |
 | [Kontra et al. 2015](https://doi.org/10.1177/0956797615569355) | q3 · causal · r? | i? | [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) (qualifies) |

@@ -66,12 +66,12 @@ Same correlation analysis (Table 2). Repetitions in Basic showed a near-zero, no
 ## Related Claims
 - [Better mean performance in the Basic module is associated with shorter suturing time and a higher final Suture Score](basic-module-score-predicts-suturing-proficiency.md) — related
 - [Longer time spent in the Fundamentals module is associated with longer total suturing time](fundamentals-time-longer-suturing-time.md) — related
-- [Higher-performing suturing groups differ mainly in suturing time, accurate needle passages, and unnecessary piercing points, not other components](suture-components-group-discrimination.md) — related
+- [Robotic surgery trainees with higher simulator suturing scores were faster and more accurate with the needle, but did not differ significantly on the score's other components](suture-components-group-discrimination.md) — related
 - [Trainees show significant post-training improvements in self-assessed laparoscopic skills including hand–eye coordination, bimanual dexterity, energy device use and suturing](post-training-self-assessed-laparoscopic-skill-improvements.md) — related
 - [A 2-day endoscopic mitral annuloplasty course significantly improved operative speed, suture accuracy and theoretical knowledge](sardari-nia-endoscopic-mv-course-gains.md) — related
 - [Post-training objective assessments show significantly reduced operation time in pattern cutting and suturing tasks and improved suturing quality](objective-task-time-reduction-suturing-quality-gain.md) — related
 - [Simulation-based training improves suturing, cutting, and cautery skills](simulation-training-improves-suturing-cutting-cautery.md) — related
-- [Repeated practice in a case-based VR suture simulation significantly improved stomatology undergraduates' item and total scores from formative to final test](vr-facial-wound-suture-score-improvement.md) — reports the opposite
+- [Stomatology undergraduates' scores in a case-based VR facial wound suture simulation rose from formative to final test over five days of daily practice, in a study with no comparison group](vr-facial-wound-suture-score-improvement.md) — reports the opposite
 - [Performance in the VR suture training improved with practice repetitions but reached a plateau after 2 to 4 practices](vr-suture-practice-plateau.md) — related
 - [Basic operative laparoscopic skills do not correlate significantly with laparoscopic suturing performance before or after an advanced training course](no-correlation-basic-laparoscopic-skills-suturing.md) — related
 - [Number of self-guided practice sessions correlates significantly with total laparoscopic simulator performance score](practice-sessions-correlate-performance-score.md) — related

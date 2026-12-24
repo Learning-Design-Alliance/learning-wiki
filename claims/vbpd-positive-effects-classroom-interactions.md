@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Video-based professional development positively affects classroom interactions and assessment practices
-description: Video-based professional development positively affects classroom interactions and assessment practices
+title: "A review of assessment professional development cites one study reporting positive effects of video-based professional development on classroom interactions and assessment practices"
+description: "A review of assessment professional development cites one study reporting positive effects of video-based professional development on classroom interactions and assessment practices"
 id: vbpd-positive-effects-classroom-interactions
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Video-based professional development positively affects classroom interactions and assessment practices
+# A review of assessment professional development cites one study reporting positive effects of video-based professional development on classroom interactions and assessment practices
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` VBPD improves classroom interactions, assessment practices, and teachers' self-awareness. [→ Sanusi 2025](#sanusi-2025)
+`q2 i?` One study cited in the review reported positive effects of video-based professional development on classroom interactions, assessment practices and teachers' self-awareness. [→ Sanusi 2025](#sanusi-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Sanusi, N., Zulkifli, H., Hamzah, M. I., & Jait, K. (2025). Professional develop
 
 `q2 · i?` · `review · r2`
 
-The review reports on studies of video-based professional development. The article states: "Video-based professional development (VBPD) has shown positive effects on classroom interactions, assessment practices, and teachers' self-awareness."
+The review cites a single study of video-based professional development and gives no design, sample or figures for it. The article states: "Video-based professional development (VBPD) has shown positive effects on classroom interactions, assessment practices, and teachers' self-awareness."
 
 > "Video-based professional development (VBPD) has shown positive effects on classroom interactions, assessment practices, and teachers' self-awareness."
 

@@ -66,7 +66,7 @@ Paired samples t-test for the PI discussion group (n=16); Table 3 reports pre-te
 ## Related Claims
 - [Debate was more effective than Philosophy Inquiry discussion in enhancing ESL learners' WTC at post-test](debate-more-effective-than-pi-for-wtc.md) — related
 - [The Debate and PI groups did not differ significantly in WTC at pre-test](no-pretest-wtc-group-difference.md) — related
-- [Participation in interpersonal audio discussions produced no statistically significant changes in overall willingness to communicate, though most students reported unchanged or increased WTC](audio-discussions-no-significant-wtc-change.md) — related
+- [Introductory French students' overall willingness to communicate did not change significantly over three interpersonal audio discussions, and most reported it unchanged or increased](audio-discussions-no-significant-wtc-change.md) — related
 - [Communicative Apprehension increased slightly more in the Debate group than in the PI group](debate-slightly-more-apprehension.md) — related
 - [English pronunciation self-efficacy is strongly and positively associated with willingness to communicate in English among Chinese EFL learners](pronunciation-self-efficacy-associated-with-wtc.md) — related
 - [The Debate group showed a larger descriptive gain in Self-Perceived Communicative Competence than the PI group](debate-larger-communicative-competence-gain.md) — related

@@ -53,11 +53,11 @@ ANCOVA on post-test mock scores in a 16-week quasi-experiment with intact classe
 - [Non-layered AI feedback produced significantly higher post-test performance than layered AI feedback after controlling for pre-test](non-layered-ai-feedback-beats-layered-post-test.md) — related
 - [Peer assessment through tests, marks, and grades produces learning gains and reduced anxiety, with most participants reporting learning benefits](peer-marks-tests-learning-gains.md) — related
 - [STEM students using real-time AI feedback achieved nearly double the mean gain score of students receiving conventional human-led instruction](ai-feedback-nearly-doubles-technical-skill-gain-kwara.md) — related
-- [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
+- [In one non-randomised comparison, a university class using ChatGPT averaged 81.81 on the final test and a conventionally taught class averaged 70.45](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
 - [AI-generated (GPT-4) feedback produced no greater linguistic progress than human tutor feedback among ENL students over six weeks](gpt4-feedback-no-superior-linguistic-progress-enl.md) — related
 - [Studies report experiment classes using JAS achieve higher average study results than control classes](jas-experiment-class-higher-than-control.md) — related
-- [Assessment for learning significantly improves pre-medical ESP students' final exam achievement compared with summative assessment](afl-improves-esp-achievement-premedical.md) — related
-- [Daily assessments improved final exam performance on five of eight topics](daily-assessments-improved-final-exam-topics.md) — related
+- [A pre-medical ESP class taught with assessment for learning scored higher on the final exam than a similar class taught with summative assessment](afl-improves-esp-achievement-premedical.md) — related
+- [Accounting students given daily assessments scored higher than the previous year's students on five of eight final exam topics and lower on two](daily-assessments-improved-final-exam-topics.md) — related
 - [Class 1 students outperformed Class 2 on post-intervention knowledge tests, a contrast the authors interpret in terms of teacher involvement and motivation](class-1-outperformed-class-2-knowledge-tests.md) — related
 - [AI-generated feedback improved overall critical writing scores more than instructor feedback over a four-week intervention](aigc-feedback-improves-overall-critical-writing-did.md) — related
 - [Instructor-designed AI innovations improved student learning in applied STEM classes, by 0.32 SD at the student level and 0.26 SD at the class level](instructor-designed-ai-improves-learning-rct.md) — related

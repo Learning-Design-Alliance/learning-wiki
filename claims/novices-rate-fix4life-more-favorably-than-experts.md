@@ -47,4 +47,4 @@ Mann-Whitney U comparison of 30 novices versus 10 experts on face validation rat
 ## Related Claims
 - [Residents rate the TEP hernia repair on Fix4Life cadavers better than the laparoscopic cholecystectomy on several face validity points](tep-rated-better-than-cholecystectomy-fix4life.md) — related
 - [Expert surgeons rate Fix4Life as a valuable training modality, with no significant between-procedure differences after Bonferroni adjustment](experts-rate-fix4life-valuable-training-modality.md) — related
-- [Surgical residents rate laparoscopic procedures on Fix4Life cadavers as Good or Very Good for face validity](residents-rate-fix4life-good-face-validity.md) — related
+- [Junior residents rated Fix4Life embalmed cadavers good or very good for realism in laparoscopic training; surgeons mostly agreed but rated lifelike organ handling only sufficient in two of three procedures](residents-rate-fix4life-good-face-validity.md) — related

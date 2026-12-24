@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learners in agent interaction became locked in lower-order self-transition loops (e.g., Understand z = 49.08, Application z = 51.48) and rarely transitioned spontaneously to higher-order cognition
-description: Learners in agent interaction became locked in lower-order self-transition loops (e.g., Understand z = 49.08, Application z = 51.48) and rarely transitioned spontaneously to higher-order cognition
+title: "Students questioning an LLM course agent tended to repeat the same kind of question, and only 3.92% of coded interactions reached higher-order thinking"
+description: "Students questioning an LLM course agent tended to repeat the same kind of question, and only 3.92% of coded interactions reached higher-order thinking"
 id: lower-order-self-transition-lock
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Learners in agent interaction became locked in lower-order self-transition loops (e.g., Understand z = 49.08, Application z = 51.48) and rarely transitioned spontaneously to higher-order cognition
+# Students questioning an LLM course agent tended to repeat the same kind of question, and only 3.92% of coded interactions reached higher-order thinking
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` All cognitive behaviors except UN showed significant self-transitions in student-agent interaction, with strong lower-order loops indicating learners stayed in routine information processing. [→ Li 2026](#li-2026)
+`q2 i?` In student-agent interaction nearly every type of question, lower-order and higher-order alike, tended to be followed by another of the same type, and 3.92% of coded behaviors were higher-order (54.52% lower-order, 41.56% medium-order). [→ Li 2026](#li-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Li, X., Liu, Z., Jiang, S., Chen, J., & Chen, W. (2026). The impact of an LLM-ba
 
 `q2 · i?` · `causal · r2`
 
-LSA of student-agent interaction logs shows strong self-transition loops in lower-order states — "Understand (z = 49.08) and Application (z = 51.48)" — which the authors interpret as learners locked in routine processing rather than progressing to Analysis or Creating.
+Lag sequential analysis of student-agent logs (17,856 coded behaviors) shows the strongest self-transitions for Understand (z = 49.08) and Application (z = 51.48), which the authors interpret as learners locked in routine processing. Their own coding framework classes Application as medium-order, and higher-order codes also repeated themselves (Creating z = 25.97, Evaluate z = 26.44). In the control class, 31.37% of the 102 coded behaviors with the instructor were higher-order.
 
 > "strong self-transition loops were observed within lower-order states, such as Understand (z = 49.08) and Application (z = 51.48), indicating that learners tend to become "locked" in routine information processing rather than progressing to Analysis or Creating"
 

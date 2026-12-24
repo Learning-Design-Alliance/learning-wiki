@@ -42,7 +42,7 @@ The authors recommend that researchers investigating gender or performance gaps 
 - [The E-CLASS gender gap disappears for beyond-first-year physics majors but persists for BFY non-physics majors and for first-year students regardless of major](../claims/eclass-gap-vanishes-bfy-physics-majors.md) [+W]
 - [The E-CLASS gender gap is smaller in beyond-first-year than first-year courses — decreasing from a moderate to a small effect size — while remaining statistically significant, and BFY students of both genders score higher](../claims/eclass-gender-gap-smaller-bfy-than-fy.md) [+W]
 - [The E-CLASS gender gap is of moderate size for non-physics majors but small for physics majors, and physics majors of both genders outscore non-physics majors](../claims/eclass-gender-gap-smaller-physics-majors.md) [+W]
-- [ACT scores show significant subgroup misprediction by race, ethnicity, and gender that HSGPA models do not, and school-level variance is smaller among students with the same ACT score than the same HSGPA](../claims/act-subgroup-misprediction-and-school-variance.md) [+W]
+- [Models using ACT scores leave significant differences in college graduation for Asian and male students that HSGPA models do not, and school-level variance is smaller among students with the same ACT score than the same HSGPA](../claims/act-subgroup-misprediction-and-school-variance.md) [+W]
 
 ## Related Strategies
 

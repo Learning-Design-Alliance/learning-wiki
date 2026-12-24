@@ -45,7 +45,7 @@ Semi-structured interviews with study participants, transcribed and inductively 
 
 
 ## Related Claims
-- [Students overwhelmingly support VR as a supplementary anatomy learning tool but a majority do not see it fully replacing physical labs](students-support-vr-supplement-not-replacement.md) — related
+- [In a survey, 93% of medical students supported adding VR anatomy scenarios to the curriculum, while 51% agreed that VR could fully replace physical labs](students-support-vr-supplement-not-replacement.md) — related
 - [First-year medical students reacted positively to the e-modules and preferred them as a supplement to, not a replacement for, traditional teaching](students-prefer-e-modules-as-supplement.md) — possibly the same claim (merge candidate)
 - [Simulation leaders perceive IVR as a supplement rather than a replacement for other simulation modalities, best suited to familiarising junior learners with algorithms, clinical findings and verbal communication](ivr-perceived-as-supplement-not-replacement.md) — related
 - [Residents strongly prefer VR as an adjunct to conventional training rather than a replacement (89% support adjunct use; only 3.4% prefer VR alone)](residents-prefer-vr-as-adjunct.md) — related

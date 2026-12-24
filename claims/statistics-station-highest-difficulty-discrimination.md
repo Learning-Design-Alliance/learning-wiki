@@ -49,5 +49,4 @@ Item analysis of team performance on research questions at each escape room stat
 - [Thirteen questions discriminate passing from non-passing students, and moderate-complexity items discriminate better than difficult ones](moderate-complexity-questions-discriminate-best.md) — related
 - [The VR-based OSCE station shows higher item discrimination and discrimination index than the matched physical station](vrs-higher-discrimination-than-phs.md) — related
 - [Simulated-data study shows difficulty and skill are estimated from few data, while discrimination and variance require far more (at least 30 solvers; 50 problems and 150 students)](simulation-data-requirements-parameter-estimation.md) — related
-- [Teams' research competency performance in the escape room averaged 336 ± 137.1 raw, 38.8 ± 20.9 negative, and 298 ± 150.1 final scores](morad-escape-team-competency-scores.md) — related
 - [VR-based and physical OSCE stations testing identical emergency content show comparable item difficulty within the ideal reference range](vrs-item-difficulty-comparable.md) — related

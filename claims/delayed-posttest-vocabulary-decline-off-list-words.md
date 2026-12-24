@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both groups declined in vocabulary scores on the delayed posttest, possibly because rare off-list words were encountered too few times
-description: Both groups declined in vocabulary scores on the delayed posttest, possibly because rare off-list words were encountered too few times
+title: "With or without clickers, students recalled fewer new vocabulary words one month later than right after instruction, possibly because the rare words were met too few times"
+description: "With or without clickers, students recalled fewer new vocabulary words one month later than right after instruction, possibly because the rare words were met too few times"
 id: delayed-posttest-vocabulary-decline-off-list-words
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Both groups declined in vocabulary scores on the delayed posttest, possibly because rare off-list words were encountered too few times
+# With or without clickers, students recalled fewer new vocabulary words one month later than right after instruction, possibly because the rare words were met too few times
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A relative decline in acquired words on the delayed posttest was observed for both groups (Clickers: M=4.29; No clickers: M=3.40), attributed to insufficient exposure to rare and off-list words. [→ Sénécal 2018](#senecal-2018)
+`q2 i?` Of 30 target words, mean scores fell between the immediate and the one-month delayed posttest in both groups (clickers: 6.61 to 4.29; no clickers: 4.97 to 3.40), which the authors suggest may be due to too little exposure to rare and off-list words. [→ Sénécal 2018](#senecal-2018)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Sénécal, A.-M., Mezzaluna, V., & Cardoso, W. (2018). Make words click! Learnin
 
 `q2 · i?` · `causal · r1`
 
-Delayed posttest scores from Table 1 of the two-group vocabulary study. The authors interpret the decline as possible 'unlearning' due to rare and off-list words; this is an author interpretation, not a tested result.
+Delayed posttest scores from Table 1 of a study of 61 Grade 8 learners of English in two groups. Delayed scores stayed above the pretest means (1.29 and 0.93), and no separate test of the decline is printed. The authors interpret the decline as possible 'unlearning' due to rare and off-list words; this is an author interpretation, not a tested result.
 
 > "a relative decline in the number of acquired words on the delayed posttest, which was observed for both groups. It is possible that this decline (or ‘unlearning’) is due to the inclusion of rare and off-list words"
 

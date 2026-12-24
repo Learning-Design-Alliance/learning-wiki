@@ -45,4 +45,4 @@ Second phase of the same experiment: each experimental-group learner's average s
 
 
 ## Related Claims
-- [The read-note-and-discuss task type ranked highest, followed by read-and-discuss, with read-and-think and read-and-write equal](read-note-discuss-task-type-highest-reading-performance.md) — a narrower finding that bears on this claim
+- [Within one task-based reading class, students scored highest on read-note-and-discuss tasks and, by the printed mean differences, lowest on read-and-discuss tasks](read-note-discuss-task-type-highest-reading-performance.md) — a narrower finding that bears on this claim

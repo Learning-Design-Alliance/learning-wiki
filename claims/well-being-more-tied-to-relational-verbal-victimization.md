@@ -69,4 +69,4 @@ The review attributes to Marsh et al. (2011), in Australian student data, that "
 ## Related Claims
 - [Gender differences in victimization vary systematically across the physical, verbal, and relational components](gender-differences-vary-across-victimization-components.md) — related
 - [A three-component (tripartite) model of victimization shows superior explanatory power to unidimensional and two-component models in cross-national PISA2018 data](tripartite-model-superior-fit-pisa2018.md) — related
-- [More teachers rate verbal aggression as serious (38.6%) than rate relational aggression as very serious (23.8%)](verbal-rated-more-serious-than-relational-aggression.md) — related
+- [Teachers rated relational aggression as less serious than physical and verbal aggression in bullying vignettes](verbal-rated-more-serious-than-relational-aggression.md) — related

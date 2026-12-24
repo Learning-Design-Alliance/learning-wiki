@@ -1,7 +1,7 @@
 ---
 type: claim
-title: L1 translation instruction produced higher free active vocabulary scores than L2 definitions
-description: L1 translation instruction produced higher free active vocabulary scores than L2 definitions
+title: "Intermediate English learners taught 20 nouns through L1 translations named more of them on a timed picture test than learners given L2 definitions (9.23 vs 5.95)"
+description: "Intermediate English learners taught 20 nouns through L1 translations named more of them on a timed picture test than learners given L2 definitions (9.23 vs 5.95)"
 id: l1-translation-boosts-free-active-vocabulary
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# L1 translation instruction produced higher free active vocabulary scores than L2 definitions
+# Intermediate English learners taught 20 nouns through L1 translations named more of them on a timed picture test than learners given L2 definitions (9.23 vs 5.95)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Experimental groups taught via L1 translation performed significantly better on the free active vocabulary test than control groups taught via L2 definitions (p = .007). [→ Asiyaban 2012](#asiyaban-2012)
+`q2 i?` Experimental groups taught via L1 translation performed significantly better on the free active vocabulary test, a timed picture-naming test of the 20 taught nouns, than control groups taught via L2 definitions (p = .007). [→ Asiyaban 2012](#asiyaban-2012)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Asiyaban, A. & Bagheri, M. S. (2012). Does translation contribute to learners' f
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experiment with four groups (N=22 each) of intermediate learners; experimental groups received L1 translations, controls L2 definitions, over four sessions. ANOVA showed a significant group effect; Table 2 reports means of 9.23 (experimental) vs 5.95 (control).
+Quasi-experiment with four groups (N=22 each) of intermediate learners; experimental groups received L1 translations, controls L2 definitions, over four sessions. The article does not say how learners were assigned to groups. ANOVA showed a significant group effect; Table 2 reports means of 9.23 (experimental) vs 5.95 (control).
 
 > "According to Table 1 for the independent variable "group" the p value is smaller than .05 (p<.05). Thus the difference between "experimental" and "control" groups is significant."
 

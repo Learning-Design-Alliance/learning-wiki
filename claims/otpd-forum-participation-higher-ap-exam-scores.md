@@ -45,4 +45,4 @@ Review report of Frumin et al. (2018), an observational study of AP science teac
 
 
 ## Related Claims
-- [In-class chat engagement significantly predicts higher test scores in MAIC courses](chat-engagement-predicts-test-scores.md) — related
+- [Students who sent more and longer in-class chat messages scored higher on module tests in a MAIC course](chat-engagement-predicts-test-scores.md) — related

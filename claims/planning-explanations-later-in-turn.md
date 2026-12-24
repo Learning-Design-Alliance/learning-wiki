@@ -48,4 +48,4 @@ Qualitative synthesis in the review's results, building on its reassurance findi
 - [Experts scaffold by reassuring novices to continue acting or thinking, removing uncertainty about whether they chose the right action](reassurance-cues-sustain-novice-continuation.md) — related
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — related
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — related
-- [Teacher support with real-time labs requires adaptive expert input that closes cognitive, social, and design gaps](adaptive-expert-teacher-closes-gaps-real-time-labs.md) — related
+- [In one study of real-time labs, students who struggled with the graphs needed procedural and conceptual support, which the teacher gave through prompts, elicitation and contextual guidance](adaptive-expert-teacher-closes-gaps-real-time-labs.md) — related

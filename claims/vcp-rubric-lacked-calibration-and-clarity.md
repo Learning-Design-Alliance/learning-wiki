@@ -57,5 +57,5 @@ Qualitative evaluation of the VCP rubric used for developmental purposes only fr
 - [Case-study states rely on locally developed performance assessments created and piloted by teachers, with collaborative scoring](locally-developed-performance-assessments-teacher-collaborative-scoring.md) — related
 - [Districts defined pilot success differently, making it difficult to set a standard for evaluating product effects on student improvement](varied-success-definitions-hinder-evaluation.md) — related
 - [By the final assessment, 82% of artefacts demonstrated mapping between content descriptors, assessment tasks, and success criteria aligned with AITSL Graduate Standards 2.1, 2.2, and 3.2](artefact-pedagogical-alignment-improvement.md) — related
-- [Training reviewers and using rubrics reduces inconsistent evaluation and bias in CBA/HA](reviewer-training-rubrics-reduce-bias.md) — related
+- [Health professions programmes use reviewer training, explicit instructions and rubrics to counter inconsistent and biased admissions review, though the review reports no measured effect on bias](reviewer-training-rubrics-reduce-bias.md) — related
 - [Deficiencies in assessment tool design and scoring consistency undermine the reliability and validity of some Assessment Center tools](ac-tool-design-gaps-undermine-reliability-validity.md) — related

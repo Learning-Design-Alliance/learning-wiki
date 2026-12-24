@@ -39,7 +39,7 @@ The article describes a reusable course-level design: an illustrated story follo
 - functional knowledge of metabolism: applying details to specific situations
 
 ### Claims
-- [Storytelling Improved Metabolism Attitudes](../claims/storytelling-improved-metabolism-attitudes.md) [+M]
+- [Storytelling Improved Metabolism Attitudes](../claims/storytelling-improved-metabolism-attitudes.md) [+W]
 - [Functional Knowledge Exam Questions Mixed](../claims/functional-knowledge-exam-questions-mixed.md) [+M]
 
 ## Sequence

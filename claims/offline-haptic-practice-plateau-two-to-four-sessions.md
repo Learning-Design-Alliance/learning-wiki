@@ -50,7 +50,7 @@ Repeated-measures comparison across six weekly offline VSTES sessions (two-way A
 - [Online VLNP test scores for etching, rinsing, bracket positioning and total score rose 3–17% from formative test to final online test](online-vlnp-formative-to-final-gains.md) — related
 - [Tablet-based training reaches peak accuracy faster in training time than real-world practice, with similar repetitions-to-plateau but more total repetitions](tablet-faster-peak-performance-time.md) — related
 - [Learning curves on the VR hysterectomy module plateau after the third training session for time, path length and number of movements](vr-hysterectomy-module-learning-curve-plateau-third-session.md) — related
-- [Procedural checklist scores improve over the sessions with similar plateauing, and all steps except the timed basket catch are accomplished](checklist-scores-improve-plateau-steps-mastered.md) — related
+- [Medical students' checklist scores in simulated ureterorenoscopy rose over six sessions and then plateaued, with every step accomplished except the timed basket catch](checklist-scores-improve-plateau-steps-mastered.md) — related
 - [The median percentage of clinical performance scores significantly increased in the third practice (p = 0.03) and then remained unchanged](clinical-performance-increased-third-practice.md) — related
 - [Student compliance with weekly online self-tests decreased over the course of the test sequence](online-self-test-compliance-declines-over-time.md) — related
 - [Scan-path alignment score decreases across failed attempts, tracking deviation from the reference reasoning sequence](alignment-score-decreases-across-attempts.md) — related

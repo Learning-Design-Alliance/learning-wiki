@@ -46,7 +46,7 @@ The review reports validation evidence for the HLQ: a 9-factor CFA model with "e
 
 ## Related Claims
 - [The HLS19-Q12 shows good factorial validity across 17 countries, with CFI ≥ 0.97 and internal consistency above 0.8](hls19-q12-validated-17-countries.md) — related
-- [Confirmatory factor analysis supports STRICT's construct validity with acceptable fit indices](strict-cfa-acceptable-fit.md) — related
+- [STRICT, an 18-item student questionnaire on how often clinical teachers use four kinds of teaching practice, showed acceptable model fit at one Australian medical school](strict-cfa-acceptable-fit.md) — related
 - [The MUSCAT shows acceptable model fit and internal consistency as a 10-item, two-factor scale (Cronbach's alpha 0.903)](muscat-acceptable-fit-reliability.md) — related
 - [Adapted PCE and MSLQ scales show good model fit and internal consistency for measuring collective and self-efficacy in simulation contexts](adapted-pce-mslq-scales-valid-in-simulation-context.md) — related
 - [The HLS19-Q12 score correlates positively in the moderate range (r = 0.24 to 0.42) with the nine HLQ scales, with only partial content overlap](hlq-hls19-q12-moderate-correlation.md) — related

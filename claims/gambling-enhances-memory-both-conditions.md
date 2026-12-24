@@ -47,7 +47,7 @@ Mixed-effects models on recognition data from 79 participants; the play-versus-p
 
 ## Related Claims
 - [Competitive attitudes toward the observed player predict memory strength in experiential but not observational learning](competitiveness-predicts-memory-experiential-only.md) — related
-- [More extreme potential reward values are associated with reduced memory strength across learning conditions and choices](extreme-trial-values-reduce-memory.md) — related
+- [More extreme potential reward values are associated with reduced memory strength when learning conditions and choices are pooled](extreme-trial-values-reduce-memory.md) — related
 - [Positive image reward prediction errors during gambling or observed gambling selectively enhance memory in both experiential and observational learning](positive-image-rpe-enhances-memory-gambling.md) — related
 - [Recognition accuracy for incidentally encoded images does not significantly differ between experiential and observational learning conditions](recognition-accuracy-no-difference-el-ol.md) — related
 - [Subjective memory strength is higher for images from experiential than observational learning trials](memory-strength-higher-experiential.md) — related

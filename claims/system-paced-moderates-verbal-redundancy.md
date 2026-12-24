@@ -55,6 +55,6 @@ Moderator analysis of presentational features: system-paced studies (k = 24) sho
 - [The animation advantage is largest when instruction includes no accompanying text](animation-advantage-largest-without-accompanying-text.md) — related
 - [Redundant speech-gesture cooperation improves recall and social perception more than complementarity](speech-gesture-redundancy-better.md) — related
 - [The modality effect tends to be strongest when material is fast-paced and under system control](modality-boundary-conditions-pace-control.md) — related
-- [System-paced multimedia learning environments with spoken narration yield higher learning outcomes than self-paced ones](system-pacing-beats-self-pacing-with-narration.md) — related
+- [Biology students learned slightly more from system-paced than from self-paced narrated visualizations, a small difference significant only on a one-tailed test](system-pacing-beats-self-pacing-with-narration.md) — related
 - [Learner-paced part-part presentation yielded better transfer than whole-whole presentation in Experiment 2](exp2-part-part-transfer-advantage.md) — related
 - [Spoken text with pictures beats printed text when the system sets the pace but not significantly when learners do](modality-effect-system-paced-not-self-paced-70-comparisons.md) — related

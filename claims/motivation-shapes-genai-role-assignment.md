@@ -58,5 +58,5 @@ Chi-square test of independence on 120 interaction logs coded for motivation and
 - [Role framing shifts toward non-use in team contexts, with non-use more than doubling](role-framing-shifts-toward-non-use-in-teams.md) — related
 - [Students predominantly conceptualize the LLM as an Assistant rather than Peer or Expert, and role distributions differ significantly across assignments](assistant-role-dominates-llm-conceptualization.md) — related
 - [Extrinsic goals are more strongly associated with cheating than intrinsic enjoyment of learning](extrinsic-goals-associated-with-cheating.md) — related
-- [Most African students enrolled in the SuaCode smartphone coding course for intrinsic rather than extrinsic reasons (68.7% vs 31.3% of coded motivations)](suacode-african-students-intrinsically-motivated.md) — related
+- [Intrinsic reasons made up 68.7% of the motivations African students gave for enrolling in the SuaCode smartphone coding course, and extrinsic reasons 31.3%](suacode-african-students-intrinsically-motivated.md) — related
 - [Students using the ACF-PA approach showed significantly higher intrinsic motivation than students using the C-PA approach, with no significant difference in extrinsic motivation](acf-pa-improves-intrinsic-motivation.md) — related

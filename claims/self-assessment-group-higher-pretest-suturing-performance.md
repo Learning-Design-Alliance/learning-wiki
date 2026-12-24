@@ -46,4 +46,4 @@ Between-group Kruskal Wallis comparisons at pre-test in the three-group design (
 
 ## Related Claims
 - [At the after-test for knot tying by hand, the continuous training and self-assessment groups scored better than the clinical exposure group](knot-tying-aftertest-training-groups-better.md) — related
-- [The self-assessment group showed a smaller improvement delta in time, distance or composite score than the other groups for most suturing tasks](self-assessment-group-smaller-improvement-delta.md) — related
+- [Medical students who studied a self-assessment form before suturing scored better at the pre-test on most tasks but not at the after-test, so they gained less than the other groups](self-assessment-group-smaller-improvement-delta.md) — related

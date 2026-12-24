@@ -28,7 +28,7 @@ Kahoot! is a game-based classroom response and assessment platform made by Kahoo
 - **Kahoot! online gamification platform for classroom questionnaires**: Kahoot! is a free online platform on which instructors present topic questionnaires that students answer in real time during class. The article describes it as "a type of software that allows the instructor to present questions or questionnaires related to the material being taught, with the students then able to respond using their own mobile devices", and the authors used it over four months to reinforce and evaluate understanding of theoretical content in a Physiotherapy degree program. (Aibar-Almazán A et al. (2024))
 
 ### Claims
-- [Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions](../claims/team-based-kahoot-quiz-scores-higher-than-individual.md) [+M]
+- [Teams scored higher than individual players on in-class Kahoot® quizzes in histology teaching sessions](../claims/team-based-kahoot-quiz-scores-higher-than-individual.md) [+M]
 - [Students reported high satisfaction and increased motivation to learn from the gamified histology course](../claims/kahoot-satisfaction-motivation-histology.md) [+M]
 - [In a lesson common to all courses, 89 .7% of students answered all Kahoot! questions and 70 .7% of their answers was correct](../claims/kahoot-quiz-participation-lesson-analysis.md) [+M]
 - [Kahoot! scores correlate positively with theory test, image exam and final grade in neuroanatomy](../claims/kahoot-score-positive-correlation-neuroanatomy-exam-components.md) [+M]

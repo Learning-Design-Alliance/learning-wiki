@@ -52,4 +52,4 @@ True experimental post-test control group study with fourth graders in Bartın, 
 - [Visuals improved fourth graders' scores on the carrying-out-the-plan step](visuals-improve-carrying-out-the-plan-step.md) — a narrower finding that bears on this claim
 - [Students receiving a computational thinking intervention significantly outperform control students on intervened mathematics topics in primary school](ct-intervention-improves-intervened-math-topics.md) — related
 - [Enacting support—gestures and manipulatives—facilitates explanation quality and problem-solving, partly by adding strategies to verbal explanations](enacting-support-facilitates-explaining.md) — related
-- [Cartoon-supported problem-based learning improves fourth-grade students' achievement on two Science, Technology and Society outcomes in Social Studies](cartoon-pbl-improves-social-studies-achievement.md) — related
+- [A fourth-grade class taught with cartoon-supported problem-based learning scored higher than a comparison class on a test of two Science, Technology and Society outcomes in Social Studies](cartoon-pbl-improves-social-studies-achievement.md) — related

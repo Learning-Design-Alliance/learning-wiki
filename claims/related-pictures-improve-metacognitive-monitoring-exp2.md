@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Related decorative pictures improve metacognitive monitoring accuracy for knowledge items in eighth-graders (Experiment 2), but not for transfer items
-description: Related decorative pictures improve metacognitive monitoring accuracy for knowledge items in eighth-graders (Experiment 2), but not for transfer items
+title: "Related decorative pictures improved the accuracy of eighth-graders' confidence judgments for knowledge items but not transfer items (Experiment 2); university students showed no such gain (Experiment 1)"
+description: "Related decorative pictures improved the accuracy of eighth-graders' confidence judgments for knowledge items but not transfer items (Experiment 2); university students showed no such gain (Experiment 1)"
 id: related-pictures-improve-metacognitive-monitoring-exp2
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Related decorative pictures improve metacognitive monitoring accuracy for knowledge items in eighth-graders (Experiment 2), but not for transfer items
+# Related decorative pictures improved the accuracy of eighth-graders' confidence judgments for knowledge items but not transfer items (Experiment 2); university students showed no such gain (Experiment 1)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -38,7 +38,7 @@ Demian Scherer, Annika Verkühlen, Stephan Dutke. (2023). Effects of related dec
 
 `q3 · i?` · `causal · r2`
 
-Randomized experiment with 75 eight-graders (n = 29 with pictures, n = 27 without after exclusions). Table 3 reports AC t(54) = 2.56, p = .013 and DIS t(54) = 2.31, p = .025 for knowledge items; bias did not differ between groups.
+Randomized experiment with 75 eight-graders (n = 29 with pictures, n = 27 without after exclusions). Table 3 reports AC t(54) = 2.56, p = .013 and DIS t(54) = 2.31, p = .025 for knowledge items; bias did not differ between groups. In Experiment 1, with 71 university students, the same measures showed no significant effect of the pictures.
 
 > "Participants in the condition with related decorative pictures had a higher absolute accuracy (AC) of confidence judgments and showed a better discrimination of correct and incorrect responses (DIS) based on the confidence ratings (see Table 3)."
 
@@ -48,5 +48,5 @@ Randomized experiment with 75 eight-graders (n = 29 with pictures, n = 27 withou
 ## Related Claims
 - [Related decorative pictures do not increase triggered or maintained situational interest; in Experiment 2 they reduced maintained interest](related-pictures-no-interest-increase.md) — related
 - [Related decorative pictures do not enhance transfer performance in either experiment (null results for correctness and metacognitive monitoring)](related-decorative-pictures-no-transfer-effect.md) — related
-- [Reading a text with related decorative pictures yields more correct answers to knowledge items than reading the text without pictures (Experiment 1, university students)](related-decorative-pictures-improve-knowledge-exp1.md) — related
+- [University students answered more knowledge items correctly after reading a text with related decorative pictures than without; eighth-graders in a second experiment did not](related-decorative-pictures-improve-knowledge-exp1.md) — related
 - [Metacognitive instruction reduced students' tendency to be more confident in wrong than in right answers on a conceptual physics test, but did not improve two other measures of monitoring accuracy](metacognitive-instruction-monitoring-discrimination.md) — related

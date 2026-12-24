@@ -13,7 +13,7 @@ generated:
 # 20-item lateral thinking essay test on environmental change
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A researcher-developed, validity- and reliability-tested 20-item essay assessment for measuring four lateral-thinking factors in high-school biology students studying environmental change.
@@ -22,7 +22,7 @@ A researcher-developed, validity- and reliability-tested 20-item essay assessmen
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Problem-based learning produces significantly higher lateral thinking skill gains than conventional instruction in high school biology](../claims/pbl-higher-lateral-thinking-gains-biology.md) [+M]
+- [High school biology students in a class taught with problem-based learning gained more on a lateral thinking test than students in a conventionally taught class](../claims/pbl-higher-lateral-thinking-gains-biology.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -14,8 +14,8 @@ sources:
     resource: "https://doi.org/10.1136/bmjopen-2020-048497"
     title: "Dong Haitao, Guo Chunlan, Zhou Lian, Zhao Jizhi, Wu Xiaomin, Zhang Xinyuan, Zhang Xin. (2022). Effectiveness of case-based learning in Chinese dental education: a systematic review and meta-analysis. BMJ Open. https://doi.org/10.1136/bmjopen-2020-048497"
     author: Dong Haitao, Guo Chunlan, Zhou Lian, Zhao Jizhi, Wu Xiaomin, Zhang Xinyuan, Zhang Xin
-    q: 3
-    i: "?"
+    q: 4
+    i: 3
     kind: quant-synthesis
     rigour: 3
 ---
@@ -23,11 +23,11 @@ sources:
 # CBL improves knowledge scores for senior and 5th-year students but not significantly for juniors
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
+> **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Subgroup analysis by training level found significant knowledge-score improvements for senior (p=0.001) and 5th-year students (p=0.007) but not juniors (p=0.11). [→ Dong Haitao 2022](#dong-haitao-2022)
+`q4 i3` Subgroup analysis by training level found significant knowledge-score improvements for senior (p=0.001) and 5th-year students (p=0.007) but not juniors (p=0.11). [→ Dong Haitao 2022](#dong-haitao-2022)
 
 ## Evidence
 
@@ -35,15 +35,13 @@ sources:
 
 Dong Haitao, Guo Chunlan, Zhou Lian, Zhao Jizhi, Wu Xiaomin, Zhang Xinyuan, Zhang Xin. (2022). Effectiveness of case-based learning in Chinese dental education: a systematic review and meta-analysis. BMJ Open. https://doi.org/10.1136/bmjopen-2020-048497
 
-`q3 · i?` · `quant-synthesis · r3`
+`q4 · i3` · `quant-synthesis · r3`
 
-Subgroup analysis in Table 3 of the meta-analysis by student level. Junior students showed no significant knowledge-score benefit (SMD 0.82, 95% CI −0.17 to 1.82, p=0.11), while senior (SMD 1.53) and 5th-year (SMD 1.05) subgroups were significant. The quote itself prints no effect size.
+Subgroup analysis in Table 3 of the meta-analysis by student level. Junior students showed no significant knowledge-score benefit (SMD 0.82, 95% CI −0.17 to 1.82, p=0.11), while senior (SMD 1.53) and 5th-year (SMD 1.05) subgroups were significant. No test of the difference between levels is printed.
 
 > "a subgroup analysis of the level of training showed that the CBL teaching model also significantly improved the knowledge scores of senior and 5th-year students (table 3)."
 
 ## Discussion
-
-
 ## Related Claims
 - [Problem-solving benefits of modern methods hold across durations, designs, sample sizes, and sophomore/senior grades, but not third-year students](problem-solving-benefits-robust-across-moderators.md) — related
 - [PBL implementation shows the best performance in sophomore students, with a nonsignificant effect in juniors](pbl-sophomore-grade-best-performance.md) — related

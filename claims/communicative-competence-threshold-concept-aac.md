@@ -47,4 +47,4 @@ Conceptual argument in the section on adequacy of communication: the article sta
 ## Related Claims
 - [Interactive engagement requires both partners' utterances to be primarily constructive and a sufficient degree of turn taking](interactive-requires-constructive-turn-taking.md) — related
 - [The skills occupational therapists report as most developed are also those they report as least developed, indicating perceived mastery gaps after training](most-developed-skills-also-least-mastered.md) — related
-- [A single 30-minute conversational placement raises speech pathology students' self-reported communication skill, knowledge and confidence regardless of whether the partner is a real patient, standardised patient or virtual patient](single-conversational-placement-raises-communication-self-efficacy.md) — related
+- [Speech pathology students rated their communication skill, knowledge and confidence higher after a single conversational placement of up to 30 minutes, whether the partner was a nursing home resident, an actor or a virtual patient](single-conversational-placement-raises-communication-self-efficacy.md) — related

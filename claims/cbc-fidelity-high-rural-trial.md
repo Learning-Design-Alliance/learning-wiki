@@ -1,7 +1,7 @@
 ---
 type: claim
-title: CBC and behavioral plan implementation were delivered with high fidelity in the rural trial
-description: CBC and behavioral plan implementation were delivered with high fidelity in the rural trial
+title: "In a rural trial, teachers in the consultation condition delivered 82% of observed behaviour-plan steps, two thirds of them at a quality rated highly effective"
+description: "In a rural trial, teachers in the consultation condition delivered 82% of observed behaviour-plan steps, two thirds of them at a quality rated highly effective"
 id: cbc-fidelity-high-rural-trial
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1016/j.jsp.2016.12.002"
     title: "Sheridan, S. M., Witte, A. L., Holmes, S. R., Coutts, M. J., Dent, A. L., Kunza, G. M., & Wu, C. (2017). A randomized trial examining the effects of conjoint behavioral consultation in rural schools: Student outcomes and the mediating role of the teacher-parent relationship. Journal of School Psychology, 61, 33-53. https://www.elsevier.com/journals/journal-of-school-psychology/0022-4405/guide-for-authors. [doi:10.1016/j.jsp.2016.12.002](https://doi.org/10.1016/j.jsp.2016.12.002)"
     author: "Sheridan, S. M., Witte, A. L., Holmes, S. R., Coutts, M. J., Dent, A. L., Kunza, G. M., & Wu, C."
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# CBC and behavioral plan implementation were delivered with high fidelity in the rural trial
+# In a rural trial, teachers in the consultation condition delivered 82% of observed behaviour-plan steps, two thirds of them at a quality rated highly effective
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2017 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Teachers implemented plan steps with high quality (mean overall quality 1.56 on a 0-2 scale). [→ Sheridan 2017](#sheridan-2017)
+`q1 i?` Teachers delivered 82% of observable plan steps on average, with a mean quality of 1.56 on a 0-2 scale, as rated by the consultants who worked with them. [→ Sheridan 2017](#sheridan-2017)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Sheridan, S. M., Witte, A. L., Holmes, S. R., Coutts, M. J., Dent, A. L., Kunza, G. M., & Wu, C. (2017). A randomized trial examining the effects of conjoint behavioral consultation in rural schools: Student outcomes and the mediating role of the teacher-parent relationship. Journal of School Psychology, 61, 33-53. https://www.elsevier.com/journals/journal-of-school-psychology/0022-4405/guide-for-authors. [doi:10.1016/j.jsp.2016.12.002](https://doi.org/10.1016/j.jsp.2016.12.002)
 
-`q3 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Plan implementation fidelity was assessed by consultant classroom observations on four occasions during active intervention, using checklists tied to each student's plan summary form. Sixty-seven percent of plan steps were delivered at levels deemed highly effective; descriptive only.
+Plan implementation fidelity was assessed by consultant classroom observations on four occasions during active intervention, using checklists tied to each student's plan summary form. On average 82% of observable steps were delivered (range 10-100%) and 67% of steps were delivered at levels deemed highly effective. The figures are descriptive, for the consultation group only. The observers were the consultants themselves, and no reliability was obtained, so the authors say no definitive conclusion about teachers' fidelity is possible.
 
 > "Average overall implementation quality was 1.56 (SD = 0.38) with a maximum of 2.0 indicting that the plan steps were implemented by teachers with high quality."
 

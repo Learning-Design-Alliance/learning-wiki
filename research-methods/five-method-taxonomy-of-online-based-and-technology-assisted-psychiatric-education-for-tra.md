@@ -24,7 +24,7 @@ The review organizes the literature on online-based and technology-assisted psyc
 ### Claims
 
 - [Videoconference-based learning was the most widely implemented online method in psychiatric trainee education](../claims/videoconference-most-implemented-psychiatric-education.md) [+W]
-- [Virtual patient simulators show construct validity for assessing psychopharmacology proficiency](../claims/virtual-patient-simulator-construct-validity-psychopharmacology.md) [+W]
+- [Scores on one virtual patient simulator correlated, at class level, with residents' exam scores in somatic therapies, which suggests construct validity for assessing psychopharmacology proficiency](../claims/virtual-patient-simulator-construct-validity-psychopharmacology.md) [+W]
 - [Online modules show significant pre-post knowledge gains in psychiatric trainees](../claims/online-modules-knowledge-gains-psychiatric-trainees.md) [+W]
 - [Remote psychotherapy supervision showed comparable skill quality to face-to-face supervision but was less preferred](../claims/remote-psychotherapy-supervision-comparable-quality-less-preferred.md) [+W]
 - [Trainer-led online training outperformed self-paced online training for behavioral activation skills](../claims/trainer-led-beats-self-paced-online-skills-training.md) [+W]

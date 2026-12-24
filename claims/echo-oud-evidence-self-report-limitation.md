@@ -46,7 +46,7 @@ The review's own quality assessment across the seven included studies. It states
 
 ## Related Claims
 - [ECHO session attendance is variable, higher among prescribers than non-prescribers, with time demands and clinic leadership support as reported barriers](echo-attendance-prescribers-barriers.md) — related
-- [ECHO case-based sessions led most responding physicians to report new learning and many case presenters to change patient care plans](echo-case-learning-care-plan-changes.md) — related
+- [In post-session surveys, 85% of responses from physicians in ECHO case-based sessions on opioid use disorder reported new learning, and 77% of responses about a presented case reported a changed care plan](echo-case-learning-care-plan-changes.md) — related
 - [A hub-and-spoke ECHO-supported OUD program reported majority-physician gains in knowledge, reduced isolation, improved MOUD ability, and reduced patient wait times](echo-hub-spoke-kawasaki-outcomes.md) — a narrower finding that bears on this claim
 - [OUD-focused ECHO programs are associated with more buprenorphine-waivered and prescribing physicians](echo-oud-buprenorphine-waiver-increases.md) — related
 - [Project ECHO participation is associated with increased self-reported knowledge and self-efficacy for treating opioid use disorder](echo-oud-self-reported-knowledge-self-efficacy-gains.md) — related

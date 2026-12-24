@@ -32,7 +32,7 @@ sources:
     resource: "https://doi.org/10.1007/s10648-023-09814-5"
     title: "Steven C. Pan, Shana K. Carpenter. (2023). Prequestioning and Pretesting Effects: a Review of Empirical Research, Theoretical Perspectives, and Implications for Educational Practice. Educational Psychology Review. https://doi.org/10.1007/s10648-023-09814-5"
     author: Steven C. Pan, Shana K. Carpenter
-    q: 3
+    q: 2
     i: "?"
     kind: review
     rigour: 3
@@ -41,7 +41,7 @@ sources:
 # Pretesting enhances learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 3 studies · 2 causal `r1`, 1 review `r3` · `q3` · `i2`–`i3`
+> **Evidence** · 3 studies · 2 causal `r1`, 1 review `r3` · `q2`–`q3` · `i2`–`i3`
 > **Currency** · newest study 2023 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 Attempting to answer questions about material before it has been taught — even when those attempts fail — improves later retention of that material relative to studying for the same time without a pretest, provided the attempt is followed by the answer or the instruction. The two multi-experiment laboratory studies recorded here (undergraduates; expository text, fictional trivia and word pairs) test retention, not transfer.
@@ -59,7 +59,7 @@ Attempting to answer questions about material before it has been taught — even
 `q3 i3` Testing readers on passage content *before* they had read it ("pretesting") produced better retention than giving equivalent extra study time; every pretest was followed by reading the full passage, so the study shows the unsuccessful attempt enhancing the reading that followed it, and does not test a pretest without that reading. [→ Richland et al. 2009](#richland-kornell-and-kao-2009)
 <!-- deprecated (2026-10-05, overstated its evidence): Testing readers on passage content *before* they had read it ("pretesting") produced better retention than giving equivalent extra study time, but again every pretest was immediately followed by reading the full passage — the unsuccessful retrieval attempt enhanced encoding of the answer that followed it, rather than substituting for encoding. -->
 
-`q3 i?` Participants who attempted practice questions before reading a text passage outperformed controls on posttest questions targeting that content, both immediately and after one week. [→ Steven C. Pan 2023](#steven-c-pan-2023)
+`q2 i?` Participants who attempted practice questions before reading a text passage outperformed controls on posttest questions targeting that content, both immediately and after one week. [→ Steven C. Pan 2023](#steven-c-pan-2023)
 
 ## Evidence
 
@@ -103,9 +103,9 @@ Experiment 1: 25 UCLA undergraduates were given fictional trivia questions (inve
 
 Steven C. Pan, Shana K. Carpenter. (2023). Prequestioning and Pretesting Effects: a Review of Empirical Research, Theoretical Perspectives, and Implications for Educational Practice. Educational Psychology Review. https://doi.org/10.1007/s10648-023-09814-5
 
-`q3 · i?` · `review · r3`
+`q2 · i?` · `review · r3`
 
-Narrative review of Richland et al. (2009), in which participants attempted five practice questions on a cerebral achromatopsia passage before reading; the review reports that "participants in the experimental group consistently outperformed the control group" on immediate and one-week delayed posttests.
+Narrative review of research on testing before instruction. This finding comes from its account of Richland et al. (2009), in which participants attempted five practice questions on a cerebral achromatopsia passage before reading; the review reports that "participants in the experimental group consistently outperformed the control group" on immediate and one-week delayed posttests.
 
 > "When the test questions were re-administered on an immediate posttest (experiments 1–3) or on a one-week delayed posttest (experiment 4), however, participants in the experimental group consistently outperformed the control group"
 
@@ -123,7 +123,7 @@ Narrative review of Richland et al. (2009), in which participants attempted five
 | Maass 2016 | q3 · causal · r2 | i? | [In a model of retrieval practice, earlier unsuccessful attempts predicted later success less strongly than earlier successful ones, and the gap was wider for short-answer and applied questions](unsuccessful-retrieval-smaller-benefit-than-successful.md) (qualifies) |
 | [Metcalfe 2017](https://doi.org/10.1146/annurev-psych-010416-044022) | q2 · review · r? | i? | [High-confidence errors are more likely than low-confidence errors to be corrected on a lat](high-confidence-errors-improve-retention.md) (qualifies) |
 | [Fazio & Marsh 2009](https://doi.org/10.3758/pbr.16.1.88) | q3 · causal · r? | i? | [High-confidence errors are more likely than low-confidence errors to be corrected on a lat](high-confidence-errors-improve-retention.md) (qualifies) |
-| [Mahir Akgun and Sacip Toker 2026](https://doi.org/10.48550/arxiv.2606.22328) | q3 · causal · r2 | i3 | [Post-baseline practice condition has a significant multivariate effect on combined posttes](condition-multivariate-effect-posttest-effort.md) (supports) |
+| [Mahir Akgun and Sacip Toker 2026](https://doi.org/10.48550/arxiv.2606.22328) | q3 · causal · r2 | i3 | [After adaptive AI-assisted pretesting, adaptive and fixed spaced retrieval both drew more observed practice effort than learner-directed AI study, but only adaptive retrieval gave significantly higher posttest scores](condition-multivariate-effect-posttest-effort.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -47,8 +47,8 @@ Three-group pre/post quasi-experiment with 192 junior nursing students (Com 1 le
 ## Related Claims
 - [Groups whose education included HFS showed higher total performance scores than the vSim-only group in pediatric asthma care](hfs-groups-higher-performance-than-vsim-only.md) — related
 - [Nursing student groups whose education included vSim showed larger confidence-in-practice gains than the HFS-only group](vsim-groups-larger-confidence-gains-than-hfs-only.md) — related
-- [High-fidelity simulation training produced larger immediate MCQ knowledge gains than interactive video-case training for acute asthma management in final-year medical students](hfs-larger-mcq-gains-than-ivc-acute-asthma.md) — related
+- [Final-year medical students' immediate MCQ scores on acute asthma were close after high-fidelity simulation and interactive video-case training (14.5 vs 13.9 out of 20)](hfs-larger-mcq-gains-than-ivc-acute-asthma.md) — related
 - [Groups were equivalent on baseline acute asthma knowledge before training, with no statistically significant pre-test difference](no-pretest-difference-hfs-ivc.md) — related
-- [Knowledge gains from high-fidelity simulation training were more durable over two years than gains from interactive video-case training](hfs-better-two-year-knowledge-retention.md) — related
+- [Two years after training, the MCQ improvement over pre-test was larger with high-fidelity simulation than with video cases, but the decline since training did not differ significantly between groups](hfs-better-two-year-knowledge-retention.md) — related
 - [Knowledge of asthma diagnosis and treatment improves after simulation training in both groups, with no between-group difference](knowledge-improves-after-asthma-simulation.md) — related
 - [Students trained by high-fidelity simulation scored higher on the acute asthma simulation scenario checklist clinical score than video-case-trained students](hfs-higher-checklist-clinical-score.md) — related

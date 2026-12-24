@@ -45,5 +45,5 @@ Pre–post analysis of interpretations of a 60-s video in which a teacher ignore
 
 
 ## Related Claims
-- [Short online pedagogy courses shifted university teachers’ interpretations of a learning-focused teaching video from knowledge transmission toward learning facilitation](short-online-training-shifts-interpretations-learning-focused-video.md) — related
+- [After short online pedagogy courses, more university teachers interpreted a learning-focused teaching video as learning facilitation rather than knowledge transmission](short-online-training-shifts-interpretations-learning-focused-video.md) — related
 - [The authors argue that analysing interpretations of video situations gives a more reliable view of teachers’ conceptions than self-report Likert questionnaires](video-interpretation-more-reliable-than-self-report-conceptions.md) — related

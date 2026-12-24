@@ -47,7 +47,7 @@ Descriptive reliability analysis across the May, August, and January IENCAP admi
 
 ## Related Claims
 - [Inter-station generalizability was unchanged at 0.3 across modalities, while the index of dependability varied across administrations (0.65 to 0.83)](generalizability-indices-across-modality-studies.md) — related
-- [Cronbach's alpha values for OSCE scores vary widely across studies, ranging from 0.43 to 0.93, with most studies not reaching good internal consistency](osce-cronbach-alpha-wide-variability.md) — a broader claim this one bears on
+- [Cronbach's alpha values for OSCE scores vary widely, from 0.43 to 0.93, with 15 of 26 reported values below the 0.8 threshold for good internal consistency](osce-cronbach-alpha-wide-variability.md) — a broader claim this one bears on
 - [The PJ-OSCE achieved high internal consistency, with circuit-level Cronbach's alpha averaging 0.84.](pj-osce-high-reliability-cronbach-alpha-084.md) — related
 - [Internal reliability (Cronbach's alpha) remained similar across the unmodified 2019 and the modified 2020 and 2021 OSCEs](osce-reliability-stable-across-modified-formats.md) — related
 - [Rasch analysis showed no relationship between rating modality and station difficulty, undermining the May exam's modality effect](rasch-no-modality-station-difficulty-relationship.md) — related

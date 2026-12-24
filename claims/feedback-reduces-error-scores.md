@@ -45,7 +45,7 @@ Across the three included RCTs, error scores improved in the feedback groups ver
 
 
 ## Related Claims
-- [Feedback improves balloon placement accuracy and yields a smoother learning curve in simulated renal artery angioplasty](feedback-angioplasty-accuracy-learning-curve.md) — related
+- [Feedback improves balloon placement accuracy in simulated renal artery angioplasty](feedback-angioplasty-accuracy-learning-curve.md) — related
 - [Intraoperative feedback reduces procedure time and improves economy of movement in live cholecystectomy](feedback-cholecystectomy-time-economy.md) — related
 - [Virtual reality training reduces intraoperative error counts compared with no additional training in laparoscopic cholecystectomy](vrt-reduces-intraoperative-errors-versus-nat.md) — related
 - [Intraoperative feedback improves instrument path length and smoothness in simulated laparoscopic colectomy](feedback-simulated-colectomy-instrument-metrics.md) — related

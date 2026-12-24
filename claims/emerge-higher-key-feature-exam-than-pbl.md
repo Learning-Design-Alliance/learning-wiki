@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2018 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The EMERGE group (n = 78) scored significantly higher than the PBL group (n = 34) in the key feature examination (62.5% vs. 54.2%; p = 0.015). [→ Middeke Angélina 2018](#middeke-angelina-2018)
+`q2 i?` The EMERGE group (n = 78) scored significantly higher than the PBL group (n = 34) in the key feature examination (62.5% vs. 54.2%; p = 0.015), but four of the six examination cases covered content only the EMERGE group had met, and two of those four produced the overall difference. [→ Middeke Angélina 2018](#middeke-angelina-2018)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Middeke Angélina, Anders Sven, Schuelper Madita, Raupach Tobias, Schuelper Niko
 
 `q2 · i?` · `causal · r1`
 
-Prospective monocentric study in which 112 fifth-year medical students self-selected into ten 90-minute sessions of EMERGE or PBL; aggregate key feature scores were compared with Mann-Whitney-U tests. The EMERGE group scored "significantly higher than the PBL group" with 62.5 (IQR: 17.7)% vs. 54.2 (IQR: 21.9)%; p = 0.015.
+Prospective monocentric study in which 112 fifth-year medical students self-selected into ten 90-minute sessions of EMERGE or PBL; aggregate key feature scores were compared with Mann-Whitney-U tests. The EMERGE group scored "significantly higher than the PBL group" with 62.5 (IQR: 17.7)% vs. 54.2 (IQR: 21.9)%; p = 0.015. The difference came from two cases, heart failure and hyponatremia, whose content only the EMERGE group had been taught; the two cases covered in both formats showed no significant difference.
 
 > "Overall, the EMERGE group (n = 78) scored significantly higher than the PBL group (n = 34) in the key feature examination (62.5 (IQR: 17.7)% vs. 54.2 (IQR: 21.9)%; p = 0.015)."
 

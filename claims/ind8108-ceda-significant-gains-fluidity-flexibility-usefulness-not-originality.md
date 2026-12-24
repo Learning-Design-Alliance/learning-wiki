@@ -50,12 +50,12 @@ Pre-post experiment using the CEDA test administered on the 2nd and 14th class, 
 
 ## Related Claims
 - [CREATE benefits transfer to a new task on all three creativity components: fluency, flexibility, and originality](create-transfer-effects-all-components.md) — related
-- [Within the CREACT group, flexibility and originality improved significantly while fluency and elaboration did not](creact-experimental-subcomponent-mixed-gains.md) — related
+- [Seventh graders taught ecosystem topics with the creative reversal act scored higher on flexibility and originality after the unit than before, while fluency and elaboration did not change significantly](creact-experimental-subcomponent-mixed-gains.md) — related
 - [CREATE does not produce a significant immediate interaction effect on flexibility, though the experimental group improved pre-to-post](create-immediate-flexibility-null-interaction.md) — related
 - [Control group showed no significant total creativity gain, improving significantly only on fluency](control-group-no-total-creativity-gain.md) — related
 - [CREATE improves students' originality immediately after the intervention across all three originality scoring methods](create-immediate-originality-gain.md) — related
 - [CREATE meta-creative pedagogy raised sixth-graders' fluency and originality on the immediate post-test, but not their flexibility](create-omnibus-immediate-effect-creative-thinking.md) — related
-- [Brainstorming instruction improved each creative-thinking skill — fluency, flexibility and originality — on the posttest](brainstorming-improves-fluency-flexibility-originality.md) — related
+- [Tenth graders taught English with brainstorming scored higher than conventionally taught students on fluency, flexibility and originality after instruction](brainstorming-improves-fluency-flexibility-originality.md) — related
 - [Experimental group's total creativity rose significantly from pre-test to post-test after CREACT practice](creact-experimental-prepost-total-gain.md) — related
 - [After a STEAM curriculum, elementary students’ fluency and flexibility scores in scientific creativity rose significantly, but originality did not change significantly](steam-improves-fluency-flexibility-not-originality.md) — related
 - [No significant difference between the experimental and control groups in creativity originality after the intervention](cps-ball-originality-no-significant-difference.md) — related

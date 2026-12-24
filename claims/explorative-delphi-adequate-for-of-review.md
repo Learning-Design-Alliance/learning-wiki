@@ -47,4 +47,4 @@ Authors' concluding interpretation of their own application of the method to the
 ## Related Claims
 - [In a two-round explorative Delphi survey, 231 of the 288 Consensus Statement practical-skills learning goals were assessed as relevant and 57 as irrelevant for the short-term future of undergraduate medical education](delphi-231-of-288-practical-skills-goals-relevant.md) — related
 - [Elective learning goals were disproportionately judged irrelevant: 56.4% of elective goals were assessed as irrelevant, and more than half of all irrelevant goals were elective](elective-goals-disproportionately-irrelevant.md) — a narrower finding that bears on this claim
-- [The indicator system's predictive validity — whether scores correlate with clinical performance and patient outcomes — remains unverified and requires future multi-center testing](indicator-system-predictive-validity-unverified.md) — related
+- [A 34-indicator competency framework for emergency medicine residents rests on the consensus of 19 experts, and whether its scores predict clinical performance or patient outcomes is untested](indicator-system-predictive-validity-unverified.md) — related

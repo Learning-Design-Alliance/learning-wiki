@@ -48,5 +48,5 @@ Pre/post observational study of 29 tenth-grade students comparing character deve
 - [After simulation, observed student character reached the very good category, with good at 56.29% and very good at 42.71%](simulation-character-very-good-category.md) — a narrower finding that bears on this claim
 - [Students perceived the character-education simulation positively (mean 3.22)](students-perceive-character-simulation-positively.md) — related
 - [Giving best service was the character aspect with the only bad ratings after the simulation, in one group with no comparison group](best-service-least-developed-aspect.md) — a narrower finding that bears on this claim
-- [Inquiry-based integrated thematic instruction produces significantly higher character education scores than thematic instruction in primary school students](inquiry-integrated-thematic-beats-thematic-character-education.md) — related
+- [Primary students taught with inquiry-based integrated thematic instruction scored higher on a character-values questionnaire than students taught with thematic instruction](inquiry-integrated-thematic-beats-thematic-character-education.md) — related
 - [Students taught with culture-based RME show better character than students taught with conventional mathematics education](rme-culture-based-better-character.md) — related

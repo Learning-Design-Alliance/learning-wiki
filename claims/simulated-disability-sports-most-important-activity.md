@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulated disability sport activities (wheelchair basketball, wheelchair rugby, boccia) were perceived by the authors as the most important activities leading to positive attitude change
-description: Simulated disability sport activities (wheelchair basketball, wheelchair rugby, boccia) were perceived by the authors as the most important activities leading to positive attitude change
+title: "The authors of a disability awareness camp study suggest that simulated disability sports (wheelchair basketball, wheelchair rugby, boccia) were perhaps the activity that did most for attitudes, but did not test activities separately"
+description: "The authors of a disability awareness camp study suggest that simulated disability sports (wheelchair basketball, wheelchair rugby, boccia) were perhaps the activity that did most for attitudes, but did not test activities separately"
 id: simulated-disability-sports-most-important-activity
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Simulated disability sport activities (wheelchair basketball, wheelchair rugby, boccia) were perceived by the authors as the most important activities leading to positive attitude change
+# The authors of a disability awareness camp study suggest that simulated disability sports (wheelchair basketball, wheelchair rugby, boccia) were perhaps the activity that did most for attitudes, but did not test activities separately
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
@@ -37,7 +37,7 @@ Papaioannou, C., Evaggelinou, C., & Block, M. (2014). The effect of a disability
 
 `q1 · i?` · `causal · r1`
 
-This is the authors' interpretation rather than a directly tested result. They reason that experiencing difficulty in wheelchair sports fostered appreciation for rule adaptations, consistent with Hutzler et al.'s (2007) findings on active simulation activities.
+This is the authors' interpretation rather than a directly tested result: campers in the programme did ten activities, and only the whole programme was compared with the regular camp. They reason that experiencing difficulty in wheelchair sports fostered appreciation for rule adaptations, consistent with Hutzler et al.'s (2007) findings on active simulation activities.
 
 > "Perhaps the most important activity that lead to positive attitudes was though simulated disability sport activities like wheelchair basketball, wheelchair rugby and boccia."
 

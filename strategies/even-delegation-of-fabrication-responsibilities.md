@@ -17,7 +17,7 @@ sources:
 # Teachers ensure even delegation of construction responsibilities in making teams
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Because possession of particular tools, such as shaping materials, "could... give the user the authority to control team activities", the article recommends that "teachers should ensure that the construction responsibilities are delegated evenly and provide everyone a chance to participate in joint fabrication work." This is an implementable facilitation move for open-ended making projects where participation is otherwise uneven. It complements other facilitation duties the article lists: sparking initial interest, introducing tools and materials, modeling, and assisting students through frustrating moments.
@@ -39,7 +39,7 @@ Because possession of particular tools, such as shaping materials, "could... giv
 
 ## Claims
 
-- [Off-task activity appeared more common in the larger six-to-seven-member teams than in the compact teams, though not in every larger team](../claims/off-task-more-common-in-larger-making-teams.md) [~M] (participation is harder to keep even in larger teams)
+- [Off-task activity appeared more common in the larger six-to-seven-member teams than in the compact teams, though not in every larger team](../claims/off-task-more-common-in-larger-making-teams.md) [~W] (participation is harder to keep even in larger teams)
 - [Successful seventh-grade co-invention teams spent a much larger share of their embodied making actions on model making and experimenting than the unsuccessful team](../claims/model-making-experimenting-share-successful-co-invention-teams.md) [+M]
 
 ## Related Patterns

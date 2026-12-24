@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Trauma care training on the job is suboptimal for 3 stated reasons: variable trainee experience, unmanaged stress exposure, and inadequate leadership training"
-description: "Trauma care training on the job is suboptimal for 3 stated reasons: variable trainee experience, unmanaged stress exposure, and inadequate leadership training"
+title: "Developers of a virtual reality trauma course argue that on-the-job trauma training falls short in three ways: uneven experience, unmanaged stress and too little leadership training"
+description: "Developers of a virtual reality trauma course argue that on-the-job trauma training falls short in three ways: uneven experience, unmanaged stress and too little leadership training"
 id: on-the-job-trauma-training-suboptimal
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Trauma care training on the job is suboptimal for 3 stated reasons: variable trainee experience, unmanaged stress exposure, and inadequate leadership training
+# Developers of a virtual reality trauma course argue that on-the-job trauma training falls short in three ways: uneven experience, unmanaged stress and too little leadership training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`

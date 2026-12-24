@@ -48,4 +48,3 @@ Comparison of ESTBS and SLT ratings by the 37 participants in the crossover stud
 - [In a randomized crossover study, surgeons rated the EndoSuture Trainer Box Simulator higher overall than a standard laparoscopic trainer for training laparoscopic skills](estbs-overall-score-higher-than-slt.md) — a broader claim this one bears on
 - [The proportion of very good and excellent ratings was greater for ESTBS than SLT on every item, at least twice higher on six items](estbs-proportion-very-good-excellent-higher.md) — related
 - [ESTBS and SLT received similar ratings for stereotaxy, fulcrum effect and visibility](estbs-slt-similar-stereotaxy-fulcrum-visibility.md) — related
-- [Surgeons rated the VATS simulator's design, ergonomics and triangulation as very good or excellent, supporting face validity](vats-simulator-face-validity-ratings.md) — related

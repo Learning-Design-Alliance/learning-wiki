@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Most catalog competencies were classified as perform independently (n=274), followed by perform under supervision (n=55) and master the technique (n=34)
-description: Most catalog competencies were classified as perform independently (n=274), followed by perform under supervision (n=55) and master the technique (n=34)
+title: "Brazilian specialists agreed that graduating medical students should be able to perform most of 363 listed surgical and anesthesiology skills independently"
+description: "Brazilian specialists agreed that graduating medical students should be able to perform most of 363 listed surgical and anesthesiology skills independently"
 id: competence-level-distribution-perform-independently-dominant
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1590/1806-9282.20261096"
     title: "Nogueira Rodrigo de Melo, Dolci José Eduardo Lutaif, Fernandes Cesar Eduardo, Gonçalves Antonio José, Parreira José Gustavo, Colleoni Ramiro Neto, Menezes-Rodrigues Francisco Sandro, Tallo Fernando Sabia. (2026). National Consensus Catalog of Psychomotor Competencies for Brazilian Medical Graduates: a modified Delphi study – Part I. Revista da Associação Médica Brasileira. https://doi.org/10.1590/1806-9282.20261096"
     author: Nogueira Rodrigo de Melo, Dolci José Eduardo Lutaif, Fernandes Cesar Eduardo, Gonçalves Antonio José, Parreira José Gustavo, Colleoni Ramiro Neto, Menezes-Rodrigues Francisco Sandro, Tallo Fernando Sabia
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# Most catalog competencies were classified as perform independently (n=274), followed by perform under supervision (n=55) and master the technique (n=34)
+# Brazilian specialists agreed that graduating medical students should be able to perform most of 363 listed surgical and anesthesiology skills independently
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q3`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Among the 363 specialty-specific competencies, most were classified as perform independently (n=274), followed by perform under supervision (n=55) and master the technique (n=34). [→ Nogueira Rodrigo de Melo 2026](#nogueira-rodrigo-de-melo-2026)
+`q1 i?` Among the 363 specialty-specific competencies that reached consensus (at least 75% agreement), most were classified as perform independently (n=274), followed by perform under supervision (n=55) and master the technique (n=34). [→ Nogueira Rodrigo de Melo 2026](#nogueira-rodrigo-de-melo-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Nogueira Rodrigo de Melo, Dolci José Eduardo Lutaif, Fernandes Cesar Eduardo, Gonçalves Antonio José, Parreira José Gustavo, Colleoni Ramiro Neto, Menezes-Rodrigues Francisco Sandro, Tallo Fernando Sabia. (2026). National Consensus Catalog of Psychomotor Competencies for Brazilian Medical Graduates: a modified Delphi study – Part I. Revista da Associação Médica Brasileira. https://doi.org/10.1590/1806-9282.20261096
 
-`q3 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
 Descriptive distribution of validated competency statements by expected competence level at graduation, presented in Table 2; the article reports "perform independently (n=274)", "perform under supervision (n=55)" and "master the technique (n=34)".
 

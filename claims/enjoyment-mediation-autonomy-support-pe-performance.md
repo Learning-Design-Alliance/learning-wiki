@@ -51,6 +51,6 @@ Mediation analysis (PROCESS model 4, 10,000-sample bootstrap) in a cross-section
 
 ## Related Claims
 - [Perceived autonomy support correlates positively with PE enjoyment and PE score and negatively with boredom](autonomy-support-correlations-pe-enjoyment-score-boredom.md) — related
-- [Perceived autonomy support does not directly predict PE academic performance in Mexican secondary students](autonomy-support-no-direct-prediction-pe-score.md) — possibly the same claim (merge candidate)
+- [Perceived autonomy support correlated weakly with Mexican secondary students' PE grades, but did not predict them once satisfaction and boredom with PE were taken into account](autonomy-support-no-direct-prediction-pe-score.md) — possibly the same claim (merge candidate)
 - [Boredom with PE does not mediate the relation between autonomy support and PE academic performance](boredom-no-mediation-autonomy-support-pe-performance.md) — related
 - [Autonomy support predicts enjoyment but not boredom, and enjoyment predicts PE grades, in the mediation model](mediation-model-paths-enjoyment-boredom-pe-grades.md) — related

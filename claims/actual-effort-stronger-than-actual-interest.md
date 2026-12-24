@@ -45,7 +45,7 @@ Study 2 (N = 120) likelihood ratio test comparing standardized coefficients in t
 
 
 ## Related Claims
-- [Actual effort is a significant positive predictor of test achievement across all three learning tasks](actual-effort-predicts-test-achievement-across-tasks.md) — related
+- [Effort that students report while working on a task is a significant positive predictor of test achievement across three learning tasks](actual-effort-predicts-test-achievement-across-tasks.md) — related
 - [Triggered interest predicts test achievement only when learners have prior experience with the task domain (CPT), not in the MPT or computer-based environment](triggered-interest-predicts-achievement-only-with-prior-experience.md) — related
 - [Triggered interest is a significantly stronger predictor of test achievement than planned effort only for the CPT](triggered-interest-stronger-than-planned-effort-cpt.md) — related
 - [Actual interest predicts test achievement indirectly through actual effort across all three learning tasks, while triggered interest does not carry forward into actual interest](actual-interest-acts-through-actual-effort.md) — related

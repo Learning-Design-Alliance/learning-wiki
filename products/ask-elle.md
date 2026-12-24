@@ -28,7 +28,7 @@ Ask-Elle is a web-based intelligent tutoring system developed for teaching first
 - [Strategy-based assessment recognised 62 of 72 correct student programs (86%) from four model solutions with no false positives](../claims/ask-elle-assessment-recognises-62-of-72-programs.md) [+W]
 - [Strategy-based assessment statically determines which solution strategy a student used and guarantees correctness of recognised programs](../claims/strategy-based-assessment-static-benefits.md) [+W]
 - [Compiler errors accounted for over half of diagnosis interactions in the log analysis](../claims/ask-elle-compiler-errors-majority-of-interactions.md) [+W]
-- [Students rated the tutor 3.4 out of 5 overall and particularly liked the worked-out solution feedback](../claims/ask-elle-student-satisfaction-3-4-of-5.md) [+W]
+- [Students using a Haskell programming tutor rated seeing the complete solution as its most useful feature and the size of its steps lowest](../claims/ask-elle-student-satisfaction-3-4-of-5.md) [+W]
 
 ## Related Products and Programmes
 

@@ -48,7 +48,7 @@ Between-groups Mann–Whitney comparisons (n = 68) of high vs limited interactiv
 - [Body ownership mediates the relationship between ECL and spatial presence in IVR safety training](body-ownership-mediates-ecl-spatial-presence.md) — related
 - [ECL, spatial presence, and VR experience predict body ownership in IVR safety training](ecl-presence-vr-experience-predict-body-ownership.md) — related
 - [VR novices report more ECL-related difficulties and diminished spatial presence in qualitative interviews than experienced VR users](vr-novices-qualitative-ecl-presence-difficulties.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [Previous VR experience increases sense of embodiment in IVR safety training, driven by body ownership rather than motor agency](previous-vr-experience-increases-embodiment-body-ownership.md) — related

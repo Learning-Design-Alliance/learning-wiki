@@ -47,7 +47,7 @@ The review attributes this to its included studies (Fann, Maluf, Ito), citing th
 ## Related Claims
 - [Coronary anastomosis simulation training is associated with faster task completion than no formal simulation training](simulation-improves-coronary-anastomosis-time.md) — related
 - [Coronary anastomosis simulation training is associated with higher objective skill scores than no formal simulation training](simulation-improves-coronary-anastomosis-skill-score.md) — related
-- [Simulation improves trainee scores on individual technical subtasks of coronary anastomosis](simulation-improves-anastomosis-subtask-scores.md) — related
+- [Trainees' scores on individual technical subtasks of coronary anastomosis were higher after simulation training than before it](simulation-improves-anastomosis-subtask-scores.md) — related
 - [Attending surgeon supervision does not significantly improve coronary anastomosis simulation scores in medical students](supervision-no-significant-effect-anastomosis-simulation.md) — related
 - [Simulator fidelity does not significantly affect improvement rates in coronary anastomosis simulation training](simulator-fidelity-no-significant-effect.md) — related
 - [Junior and non-cardiothoracic residents show larger time improvements from coronary anastomosis simulation than senior residents](junior-residents-gain-more-time-from-simulation.md) — related

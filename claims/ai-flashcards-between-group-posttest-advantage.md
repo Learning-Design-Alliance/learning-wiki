@@ -70,4 +70,4 @@ Table 6 reports the between-group post-test effect size: "Between groups (post-t
 - [The experimental group's sentence-level fluency rose from M = 10.45 to M = 17.82 over the intervention, with a printed effect size of d = 2.65](ai-flashcards-experimental-large-prepost-gain.md) — related
 - [Lexical chunks instruction significantly improved the speaking fluency of Iranian EFL intermediate learners compared with a control group](lexical-chunks-instruction-improves-efl-speaking-fluency.md) — related
 - [Four months of daily Duolingo use produced significantly higher EFL speaking post-test scores than no use among Saudi secondary students](duolingo-four-months-speaking-posttest-gain.md) — related
-- [Cooperative Learning activities improve EFL university students' oral fluency of speaking compared with conventional instruction](cooperative-learning-activities-improve-efl-oral-fluency.md) — related
+- [EFL university students taught through cooperative learning activities for a month scored higher on oral fluency than a control group](cooperative-learning-activities-improve-efl-oral-fluency.md) — related

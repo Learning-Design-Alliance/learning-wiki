@@ -50,7 +50,7 @@ Randomized comparison (n = 76, 38 per group) with decision-making assessed throu
 - [Remote MDT teaching raises overall competency scores in urology postgraduate trainees, driven mainly by clinical reasoning, teamwork and communication domains](remote-mdt-higher-overall-competency.md) — related
 - [Trainees evaluate the remote MDT teaching model more favourably than conventional teaching on a 100-point questionnaire scale](remote-mdt-higher-model-evaluation-score.md) — related
 - [Remote MDT teaching shows no significant difference in practical skills compared with conventional teaching](remote-mdt-no-practical-skills-gain.md) — related
-- [CBE-MDT teaching yields higher trainee satisfaction than traditional teaching](cbe-mdt-higher-satisfaction-radiation-oncology.md) — related
+- [A 2024 radiation oncology cohort taught with CBE-MDT reported higher satisfaction than a 2023 cohort taught traditionally](cbe-mdt-higher-satisfaction-radiation-oncology.md) — related
 - [A 2024 cohort taught with CBE-MDT scored higher on final exams than a 2023 cohort taught traditionally in radiation oncology rotations](cbe-mdt-improves-exam-scores-radiation-oncology.md) — related
 - [MDT-CBL interns scored numerically higher than traditionally taught interns on a urology knowledge test, but the difference was not statistically significant](mdt-cbl-knowledge-test-null-pilot.md) — related
 - [Students taught with a progressive blended case-based model scored significantly higher on the post-test than lecture-taught students in an integrated urology module](blended-cbl-higher-posttest-urology.md) — related

@@ -50,6 +50,6 @@ Narrative synthesis of the review's discussion section, which reports that in st
 ## Related Claims
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — a broader claim this one bears on
 - [More teacher support in AI-based instruction is not always better; a review found support worked well when balanced with students' autonomy and independent thinking](teacher-support-benefits-conditional-on-autonomy-balance.md) — related
-- [The autonomy-supportive physics unit fostered need satisfaction, positive achievement emotions, and learning behaviors, and reduced negative emotions](autonomy-support-fosters-need-satisfaction-emotions-behaviors.md) — related
+- [Ninth graders taught an autonomy-supportive physics unit reported more need satisfaction, joy, interest and effort, and less boredom and anger, than classes taught in the regular style](autonomy-support-fosters-need-satisfaction-emotions-behaviors.md) — related
 - [Dependent versus autonomous cognitive offloading to GenAI shows opposite motivational and cognitive outcome patterns](dependent-autonomous-offloading-genai.md) — related
 - [The review reports that constructivist approaches foster intrinsic motivation through autonomy over learning](constructivist-approaches-foster-intrinsic-motivation.md) — related

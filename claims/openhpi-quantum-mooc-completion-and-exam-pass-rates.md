@@ -65,5 +65,5 @@ Descriptive summary in the conclusions (Sect. 5) of final-exam results across th
 
 ## Related Claims
 - [Retention in 8.02x shows massive attrition from enrollment to final exam, with most MOOCs certifying less than 10% of initial enrollees](802x-retention-massive-attrition.md) — related
-- [Large-scale psychiatry MOOC achieved steady test-score gains despite low completion rate](psychiatry-mooc-cbt-score-gains-low-completion.md) — related
+- [In a large psychiatry MOOC on CBT, average weekly test scores rose slightly from the first to the final week, and 26% of enrolled participants completed the course](psychiatry-mooc-cbt-score-gains-low-completion.md) — related
 - [KSX participation is associated with substantially higher MOOC completion rates (64.9% vs 6.4%), persisting after propensity score matching](ksx-participation-higher-mooc-completion.md) — related

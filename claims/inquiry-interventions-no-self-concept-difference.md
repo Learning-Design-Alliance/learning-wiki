@@ -15,7 +15,7 @@ sources:
     title: "Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy. (2017). Using inquiry-based interventions to improve secondary students' interest in science and technology. European Journal of Science and Mathematics Education, Vol. 5, No. 3, 262-270. [doi:10.30935/scimath/9510](https://doi.org/10.30935/scimath/9510)"
     author: Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy
     q: 2
-    i: "?"
+    i: 0
     kind: causal
     rigour: 1
 ---
@@ -23,11 +23,11 @@ sources:
 # Inquiry-based interventions show no detectable difference from control teaching on students' school science and technology self-concept
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q2` · `i0` negligible
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Increases in school S&T self-concept did not differ between experimental and control groups; neither significance nor minimal effect-size thresholds were reached. [→ Potvin et al. 2017](#potvin-et-al-2017)
+`q2 i0` Changes in school S&T self-concept did not differ between experimental and control groups; neither significance nor minimal effect-size thresholds were reached. [→ Potvin et al. 2017](#potvin-et-al-2017)
 
 ## Evidence
 
@@ -35,15 +35,15 @@ sources:
 
 Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy. (2017). Using inquiry-based interventions to improve secondary students' interest in science and technology. European Journal of Science and Mathematics Education, Vol. 5, No. 3, 262-270. [doi:10.30935/scimath/9510](https://doi.org/10.30935/scimath/9510)
 
-`q2 · i?` · `causal · r1`
+`q2 · i0` · `causal · r1`
 
-T-test on self-concept gains (six items, Cronbach's α = 0.82) for experimental (N = 146) and control (N = 137) groups; the article reports no difference and no printed effect size, so equivalence was not tested.
+T-test on self-concept gains (six items, Cronbach's α = 0.82) for experimental (N = 146) and control (N = 137) groups; the article reports no difference (θ = -0.020, p = .866). Equivalence was not tested.
 
 > "The results presented in Table 3 do not allow us to record any difference between the two treatments in terms of self-concept. The thresholds for significance and for detection of a minimal effect size have not been reached."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The authors write of 'increases' and 'gains', but Tables 2 and 3 and the discussion show decreases in both groups; three-decimal means used.
 
 ## Related Claims
-- [Inquiry-based teaching interventions produce a statistically significant, medium-sized increase in secondary students' interest in school science and technology compared with control classes](inquiry-interventions-increase-school-science-interest.md) — related
+- [Secondary students' self-reported interest in school science held steady in classes with inquiry-based units while it fell in their teachers' other classes, a medium-sized difference](inquiry-interventions-increase-school-science-interest.md) — related
 - [The 5E intervention produced no significant differences on any of the three attitude-scale subfactors](5e-attitude-scale-no-significant-differences.md) — related

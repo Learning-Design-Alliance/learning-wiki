@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students invest more mental effort in paper-based questions than in equivalent computer-based questions
-description: Students invest more mental effort in paper-based questions than in equivalent computer-based questions
+title: "Students report investing more mental effort in paper-based questions than in equivalent computer-based questions"
+description: "Students report investing more mental effort in paper-based questions than in equivalent computer-based questions"
 id: greater-mental-effort-paper-questions
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Students invest more mental effort in paper-based questions than in equivalent computer-based questions
+# Students report investing more mental effort in paper-based questions than in equivalent computer-based questions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Mental effort ratings were higher for paper questions (M = 4.08) than computer questions (M = 3.71), significant for both easy and difficult questions. [→ James Pengelley · Peter R. Whipp · Nina Rovis-Hermann 2023](#james-pengelley-peter-r-whipp-nina-rovis-hermann-2023)
+`q3 i?` Self-rated mental effort (9-point scale) was higher for paper questions (M = 4.08) than computer questions (M = 3.71), significant for both easy and difficult questions. [→ James Pengelley · Peter R. Whipp · Nina Rovis-Hermann 2023](#james-pengelley-peter-r-whipp-nina-rovis-hermann-2023)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ James Pengelley · Peter R. Whipp · Nina Rovis-Hermann. (2023). A Testing Load:
 
 `q3 · i?` · `causal · r2`
 
-The mental-effort hierarchical linear model showed "Students invested more effort in paper questions (M = 4.08, 95% CI = 3.19, 4.96) compared to computer questions (M = 3.71, 95% = 2.83, 4.59)"; post-hoc comparisons were significant for easy (p < 0.001) and difficult (p = 0.039) questions, with a nonsignificant interaction (p = 0.08).
+Year 9 students took equivalent paper and computer science quizzes in counterbalanced order and rated their mental effort after each question. The hierarchical linear model showed "Students invested more effort in paper questions (M = 4.08, 95% CI = 3.19, 4.96) compared to computer questions (M = 3.71, 95% = 2.83, 4.59)"; post-hoc comparisons were significant for easy (p < 0.001) and difficult (p = 0.039) questions, with a nonsignificant interaction (p = 0.08).
 
 > "Students invested more effort in paper questions (M = 4.08, 95% CI = 3.19, 4.96) compared to computer questions (M = 3.71, 95% = 2.83, 4.59)"
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Rubric-based assessment yields significantly higher total crown preparation scores than conventional evaluation in preclinical dental training
-description: Rubric-based assessment yields significantly higher total crown preparation scores than conventional evaluation in preclinical dental training
+title: "Dental students given a structured rubric scored much higher on a crown preparation marked against that rubric than students evaluated conventionally"
+description: "Dental students given a structured rubric scored much higher on a crown preparation marked against that rubric than students evaluated conventionally"
 id: rubric-assessment-higher-crown-preparation-total-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Rubric-based assessment yields significantly higher total crown preparation scores than conventional evaluation in preclinical dental training
+# Dental students given a structured rubric scored much higher on a crown preparation marked against that rubric than students evaluated conventionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -37,7 +37,7 @@ Chen Marie Fung Ying, Mundathaje Mahesh, Natarajan Srikant, Bajantri Prashant, M
 
 `q3 · i3` · `causal · r2`
 
-Randomized controlled trial of 90 fourth-year dental students randomized 1:1 to rubric-based or conventional assessment. The abstract's results report the total-score contrast: "30.53 ± 4.99 in the test group versus 10.56 ± 4.34 in the control group" with Cohen's d = 4.21.
+Randomized controlled trial of 90 fourth-year dental students randomized 1:1 to rubric-based or conventional assessment. Students in the test group were given the rubric that set out the assessment criteria, and two calibrated examiners, blinded to group, scored all preparations out of 40 using the same criteria. The total-score contrast after training was "30.53 ± 4.99 in the test group versus 10.56 ± 4.34 in the control group" with Cohen's d = 4.21. The authors caution that this shows assessment performance rather than definitive learning gain, and that the effect size may be inflated by novice learners and a limited score range.
 
 > "Mean total score was 30.53 ± 4.99 in the test group versus 10.56 ± 4.34 in the control group (p < 0.001; Cohen’s d = 4.21)."
 

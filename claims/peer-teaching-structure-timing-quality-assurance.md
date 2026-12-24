@@ -67,5 +67,5 @@ Results section on desired structure: quality assurance concerns included unasse
 - [Students want peer-teacher training to include evidence-based educational theory and contextualized practical teaching experience with feedback](desired-training-content-theory-practice-feedback.md) — related
 - [Students hold mixed opinions on making peer teaching mandatory in the medical curriculum](mixed-opinions-mandatory-peer-teaching.md) — related
 - [Students with busy schedules are wary of mandatory services such as orientation and student success courses, but want high quality if services are mandatory](students-wary-of-mandatory-services.md) — related
-- [Demanding curriculum characteristics including overload, mandated flexibility constraints, and lack of time hinder implementation](macro-demanding-curriculum-hinders-implementation.md) — related
+- [Foreign-language teachers report that an overloaded curriculum, a mandate that leaves little room to adapt, and lack of time get in the way of putting a new curriculum into practice](macro-demanding-curriculum-hinders-implementation.md) — related
 - [In one design report on 25 cybersecurity tabletop exercises, the authors observed that trainees consistently wanted more debriefing time than the schedule allowed](reflection-debriefing-time-underscheduled.md) — related

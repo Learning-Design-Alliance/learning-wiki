@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adult learners emphasize human-in-the-loop AI design that keeps final learning decisions with learners and instructors
-description: Adult learners emphasize human-in-the-loop AI design that keeps final learning decisions with learners and instructors
+title: "Adult learners wanted human-in-the-loop AI that leaves final decisions to the learner and is refined by feedback from learners and instructors"
+description: "Adult learners wanted human-in-the-loop AI that leaves final decisions to the learner and is refined by feedback from learners and instructors"
 id: human-in-the-loop-ai-design-pf
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: "?"
 ---
 
-# Adult learners emphasize human-in-the-loop AI design that keeps final learning decisions with learners and instructors
+# Adult learners wanted human-in-the-loop AI that leaves final decisions to the learner and is refined by feedback from learners and instructors
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
@@ -47,7 +47,7 @@ Within the human-AI collaboration theme of the focus group findings, participant
 
 ## Related Claims
 - [Instructor roles shift from exclusive information source toward orchestrating and regulating AI-mediated learning activities](instructor-role-shift-orchestrating-genai.md) — related
-- [Practitioners near-universally reject AI as a replacement for instructor expertise while affirming its supportive, collaborative role](rejection-of-ai-replacing-instructor-expertise.md) — related
+- [Most higher education practitioners surveyed reject the idea that AI can replace instructor expertise, while nearly all agree that it can support instructors](rejection-of-ai-replacing-instructor-expertise.md) — related
 - [Students oppose preferring AI videos over instructor-recorded videos and distrust AI video information as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) — related
 - [A 2026 text-mining review chapter reports that studies of ChatGPT in programming education find benefits where it is used with structured pedagogical guidance and teacher facilitation](structured-chatgpt-integration-improves-programming-learning.md) — related
 - [Adult learners expect AI to enhance relevance through real-time goal monitoring, goal breakdown, career companionship, and networking recommendations](ai-enhances-learning-relevance-goal-career.md) — related

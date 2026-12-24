@@ -71,7 +71,7 @@ A study by Budde et al. (2008), reported in this review, in which adolescent chi
 ## Related Claims
 
 - [Evidence for effects of acute bouts of physical activity on children's attention is weak and inconclusive](acute-physical-activity-children-attention-weak-evidence.md) — related
-- [School-setting studies show no overall significant difference between active and classroom lessons, but subgroup effects emerge](school-setting-acute-pa-attention-subgroups.md) — a broader claim this one bears on
+- [School studies show no overall difference in attention between active and classroom lessons, though single studies found gains for ages 9–10 and for coordinative exercise](school-setting-acute-pa-attention-subgroups.md) — a broader claim this one bears on
 - [Duration and intensity of PA bouts may moderate attention effects, consistent with an inverted-U hypothesis](pa-duration-intensity-inverted-u-attention.md) — related
 - [Age may moderate acute PA effects on attention: effects appeared for 9–10 year olds but not 7–8 year olds](age-moderates-pa-attention-effect.md) — related
 - [Five of six laboratory studies found significant effects of acute PA on cognitive control of attention, mainly on accuracy not reaction time](laboratory-studies-acute-pa-attention-accuracy.md) — related

@@ -53,5 +53,5 @@ Component-outcome analysis with OSCE-case fixed effects (N=473): raw coefficient
 - [Adding practice volume and case breadth does not improve cross-validated prediction of OSCE scores beyond the platform score](amtes-practice-dose-no-predictive-gain.md) — related
 - [LLM-VSP self-practice improves medical history-taking performance in matched comparison (Cohen d=0.52)](llm-vsp-improves-history-taking-matched.md) — related
 - [The largest OSCE-domain improvement from multi-agent scaffolding was in communication performance](communication-largest-osce-gain.md) — related
-- [LLM-VSP advantages appear in both content and communication skills subscores](llm-vsp-content-and-skills-subscores.md) — related
+- [Medical students who volunteered to practise with an LLM virtual standardized patient scored higher than matched non-users on both the content and the skills parts of a history-taking exam](llm-vsp-content-and-skills-subscores.md) — related
 - [Voluntary extracurricular AMTES use is associated with a 2.09-point higher final history-taking examination score in propensity score-matched comparisons](amtes-voluntary-use-att-2-points.md) — related

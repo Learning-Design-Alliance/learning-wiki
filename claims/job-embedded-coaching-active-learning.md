@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Coaching is more effective when it is job-embedded with frequent face-to-face interaction between coach and teacher
-description: Coaching is more effective when it is job-embedded with frequent face-to-face interaction between coach and teacher
+title: "Coached teachers rated one-to-one meetings and classroom visits as among their most valuable interactions with a coach, and more often than non-coached peers said they had time to try and evaluate new ideas"
+description: "Coached teachers rated one-to-one meetings and classroom visits as among their most valuable interactions with a coach, and more often than non-coached peers said they had time to try and evaluate new ideas"
 id: job-embedded-coaching-active-learning
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Coaching is more effective when it is job-embedded with frequent face-to-face interaction between coach and teacher
+# Coached teachers rated one-to-one meetings and classroom visits as among their most valuable interactions with a coach, and more often than non-coached peers said they had time to try and evaluate new ideas
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Coached teachers more often reported their PD included enough time to try and evaluate new ideas (49% vs. 38.5%, Chi-Sq p < .001), and more than 87% ranked 1:1 meetings and classroom visits among the most valuable coach-teacher interactions. [→ Mahsa Bakhshaei 2020](#mahsa-bakhshaei-2020)
+`q2 i?` Coached teachers more often reported their PD included enough time to try and evaluate new ideas (49% vs. 38.5%, Chi-Sq p < .001), and more than 87% ranked 1:1 meetings and classroom visits among the most valuable coach-teacher interactions. The study did not compare job-embedded coaching with other forms of coaching. [→ Mahsa Bakhshaei 2020](#mahsa-bakhshaei-2020)
 
 ## Evidence
 
@@ -48,7 +48,7 @@ DLP year 2 survey contrast of coached versus non-coached teachers on active-lear
 ## Related Claims
 - [Time spent between teachers and coaches is one of the most important factors in a successful coaching program](coach-teacher-time-key-success-factor.md) — a broader claim this one bears on
 - [In one survey, coached teachers more often report sustained, followed-up professional development than non-coached peers, and more than 81% received at least 30 minutes of one-on-one coaching a week](sustained-coaching-contact-hours.md) — related
-- [Coaching is more effective when support is personalized to teachers' needs and classroom contexts](personalized-coaching-coherence-fit.md) — related
+- [Teachers whose coaching was tailored to them more often said their professional development fit their needs than non-coached peers did, and better fit went with higher confidence in using technology with students](personalized-coaching-coherence-fit.md) — related
 - [Effective professional development is content focused, active, collaborative, modeled, coached, feedback-rich, and sustained over time](effective-pd-seven-features.md) — a broader claim this one bears on
 - [Micro-credentials incorporate prominent features of effective professional development: they are content-focused, job-embedded, and incorporate active learning](micro-credentials-features-of-effective-professional-development.md) — related
 - [The Web-based learning literature supports the assumption that interaction is important for a successful online course, while questions remain about its nature, extent, and effects on performance.](interaction-assumed-important-online-course-questions-remain.md) — related

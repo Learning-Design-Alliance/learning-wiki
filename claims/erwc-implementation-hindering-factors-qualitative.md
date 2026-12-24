@@ -51,4 +51,4 @@ Exploratory analysis of open-ended responses from teacher and coach data-collect
 - [Teachers reported that insufficient instructional minutes during the school year prevented them from teaching all required ERWC modules with fidelity](insufficient-instructional-minutes-blocked-full-erwc-coverage.md) — related
 - [Teachers least often taught the aspects of the ERWC curriculum associated with writing and metacognition](teachers-least-often-taught-writing-and-metacognition.md) — related
 - [Teachers viewed district pacing calendars and standardized assessments as impediments when they pressured rushing through material regardless of mastery](pacing-calendars-standardized-assessments-impediments.md) — related
-- [Demanding curriculum characteristics including overload, mandated flexibility constraints, and lack of time hinder implementation](macro-demanding-curriculum-hinders-implementation.md) — related
+- [Foreign-language teachers report that an overloaded curriculum, a mandate that leaves little room to adapt, and lack of time get in the way of putting a new curriculum into practice](macro-demanding-curriculum-hinders-implementation.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Preventive medicine students taught with case-based learning scored higher on the final exam (77.62) than traditionally taught peers (69.2)
-description: Preventive medicine students taught with case-based learning scored higher on the final exam (77.62) than traditionally taught peers (69.2)
+title: "Medical students in a joint programme taught preventive medicine with case-based learning averaged 77.62 on the final exam, against 69.2 for traditionally taught students in other programmes"
+description: "Medical students in a joint programme taught preventive medicine with case-based learning averaged 77.62 on the final exam, against 69.2 for traditionally taught students in other programmes"
 id: cbl-higher-final-exam-preventive-medicine
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Preventive medicine students taught with case-based learning scored higher on the final exam (77.62) than traditionally taught peers (69.2)
+# Medical students in a joint programme taught preventive medicine with case-based learning averaged 77.62 on the final exam, against 69.2 for traditionally taught students in other programmes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` CBL students in the Sino-foreign joint program averaged 77.62 on the final exam, 7.8 points higher than the 69.2 average of other medical students taught with the traditional method in the same period. [→ Liu Zhipeng 2024](#liu-zhipeng-2024)
+`q2 i?` CBL students in the Sino-foreign joint program averaged 77.62 on the final exam, against an average of 69.2 for other medical students taught with the traditional method in the same period; the groups were not randomised and may have differed in ability. [→ Liu Zhipeng 2024](#liu-zhipeng-2024)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Observational comparison reported in the Discussion: the 79 CBL joint-program st
 > "when compared to students who used the traditional teaching method during the same time period, the average final exam score of other medical students (n = 1716) in Preventive Medicine was 69.2 points. The average final exam score of Sino-foreign joint training students was still 7.8 points higher"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article gives the exam difference as 7.8 points, but its own averages (77.62 and 69.2) differ by 8.4.
 
 ## Related Claims
 - [Medical students taught under the reformed biochemistry model (stomatology cohorts) earned significantly higher final-exam grades than traditionally taught peers (clinical medicine cohorts) across 2020–2022, with mean differences of 2.76–3.92 points](biochem-reform-higher-exam-scores-three-cohorts.md) — related

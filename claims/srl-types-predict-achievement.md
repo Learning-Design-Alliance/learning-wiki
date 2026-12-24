@@ -47,7 +47,7 @@ Model validation showed "a positive correlation with learning achievement (β = 
 ## Related Claims
 - [Perceived teacher support is positively correlated with all three types of self-regulated learning (preparation, performance, self-evaluation).](teacher-support-correlates-srl-types.md) — related
 - [Motivational SRL factors correlate with but do not directly predict Japanese EFL learners' proficiency](motivational-factors-correlate-not-predict-efl-proficiency.md) — related
-- [Metacognitive regulation of interactive metadiscourse strategies significantly predicts L2 argumentative writing performance, explaining about 11.3% of variance](mrim-predicts-l2-argumentative-writing-performance.md) — related
+- [Chinese university students' self-reported metacognitive regulation of interactive metadiscourse strategies predicts L2 argumentative writing scores, explaining about 11.3% of variance](mrim-predicts-l2-argumentative-writing-performance.md) — related
 - [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — a broader claim this one bears on
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — a broader claim this one bears on
 - [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) — related

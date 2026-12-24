@@ -50,5 +50,5 @@ In the same quasi-experimental study of 193 nursing students, the linear mixed-e
 - [Humanistic care-integrated Mini-CEX teaching improves Mini-CEX scores and comprehensive course performance but not the personal traits dimension](mini-cex-humanistic-care-minicex-course-gains.md) — reports the opposite
 - [Integrated online-PBL-CBL teaching improves overall Mini-CEX clinical competence but not its individual sub-dimensions](online-pbl-cbl-minicex-overall-competence-gain.md) — related
 - [Integrated model improves all seven Mini-CEX domains, largest gain in physical examination](microskills-cptm-minicex-all-domains.md) — related
-- [Improved PBL advantages for rubber dam isolation concentrate in interpersonal domains, with no significant operational-capability difference](improved-pbl-rdi-interpersonal-advantages.md) — related
+- [In rubber dam isolation, improved PBL beat conventional PBL on overall performance and interpersonal skills, but not on operational capability](improved-pbl-rdi-interpersonal-advantages.md) — related
 - [No significant SBL-LBL difference in Mini-CEX pre-procedure preparation or communication and humanistic care](minicex-no-difference-communication-preparation.md) — related

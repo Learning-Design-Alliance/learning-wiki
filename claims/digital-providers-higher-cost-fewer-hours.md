@@ -45,6 +45,6 @@ Descriptive comparison of invoiced hours and hourly rates from district administ
 
 
 ## Related Claims
-- [Among students receiving at least 24 hours of Air Tutors tutoring, the program showed no significant impact on statewide summative assessments but a positive, statistically significant impact on district benchmark assessments in both districts (effect sizes 0.13 and 0.33)](air-tutors-24-hour-dosage-benchmark-gains.md) — related
+- [Students who received at least 24 hours of Air Tutors tutoring grew more on district benchmark tests than matched untutored students (effect sizes 0.13 and 0.33) but did not differ significantly on state tests](air-tutors-24-hour-dosage-benchmark-gains.md) — related
 - [Gains were achieved with a relatively small tutoring dose: about 27 sessions averaging 25–45 minutes, roughly 15–19 hours across one school year](tutoring-dose-27-sessions-15-19-hours.md) — related
 - [Digital tutoring sessions rated lower than nondigital sessions on instructional rigor indicators](digital-tutoring-lower-rigor-ratings.md) — related

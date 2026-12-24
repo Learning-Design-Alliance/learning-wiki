@@ -46,7 +46,7 @@ The review presents this as an interpretive limitation of performance tasks, cit
 
 
 ## Related Claims
-- [Assessment methods unintentionally impose differing working-memory demands that confound measurement of the target construct (test impurity), biasing results along a gradient of students' WM capacity](assessment-test-impurity-working-memory-confound.md) — a broader claim this one bears on
+- [Assessment methods may unintentionally impose different working-memory demands, so that tests of the same skill also partly measure students' working-memory capacity](assessment-test-impurity-working-memory-confound.md) — a broader claim this one bears on
 - [Self/informant questionnaire measures of EF yield much larger effect sizes than psychometric tests or experimental tasks in ASD](ef-questionnaire-format-inflates-effect-size.md) — related
 - [Same-construct memory task correlations exceed different-construct correlations](within-construct-span-correlations-larger.md) — related
 - [MAKQ dimensions show convergent validity with parent-rated attention and executive functioning (moderate-to-strong negative correlations)](makq-convergent-validity-parent-measures.md) — related

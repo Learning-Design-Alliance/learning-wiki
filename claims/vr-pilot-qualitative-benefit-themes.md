@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits
-description: Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits
+title: "Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions"
+description: "Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions"
 id: vr-pilot-qualitative-benefit-themes
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-08507-7"
     title: "Dávidovics A, Dávidovics K, Hillebrand P, Rendeki S, Németh T. (2025). Virtual patient simulation to enhance medical students’ clinical communication and decision-making skills: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-025-08507-7"
     author: Dávidovics A, Dávidovics K, Hillebrand P, Rendeki S, Németh T.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits
+# Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Qualitative thematic analysis of open-ended questionnaire responses and two focus group interviews found students valued immersion, communication practice and risk-free decision-making. [→ Dávidovics A 2025](#davidovics-a-2025)
+`q1 i?` Qualitative thematic analysis of open-ended questionnaire responses and two focus group interviews found students valued immersion, communication practice and risk-free decision-making. [→ Dávidovics A 2025](#davidovics-a-2025)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Dávidovics A, Dávidovics K, Hillebrand P, Rendeki S, Németh T. (2025). Virtual patient simulation to enhance medical students’ clinical communication and decision-making skills: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-025-08507-7
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Braun and Clarke thematic analysis of two post-course focus groups (five and six students) and open-ended questionnaire responses, coded inductively with consensus review. The analysis surfaced themes of “perceived value and benefits”, communication and diagnostic skills, novelty and engagement, and suggestions for improvement.
 
@@ -75,11 +75,11 @@ Braun and Clarke thematic analysis of two post-course focus groups (five and six
 - [Thematic analysis of debrief responses revealed six themes: communication, quality of care, team function and dynamics, resource allocation, preparation and response, and support](six-themes-clinical-debriefing-thematic-analysis.md) — related
 - [Free-text trainee comments yielded three additional learning-need themes: procedural skills, dealing with difficult colleagues, and acute care](trainee-free-text-three-themes.md) — related
 - [Small-group VPS training significantly improved perceived curricular integration on all 7 paired items](vps-training-improves-perceived-curricular-integration.md) — related
-- [Participants reported improved communication skills after ACP-SCT, including patient listening, inferring message meanings, and responding to emotions](acp-sct-self-reported-communication-gains.md) — related
+- [Nurses reported improved communication skills after an advance care planning simulation course (ACP-SCT), including patient listening, inferring message meanings, and responding to emotions](acp-sct-self-reported-communication-gains.md) — related
 - [Scores of perceived benefits for communication skills were relatively lower than scores of perceived usefulness for future practice.](communication-skills-utility-lower-than-practice.md) — related
 - [Learners reported valuing teamwork, confidence, and a safe learning space, while requesting improved debriefing content and more procedural skills training](simulation-survey-themes-nepal.md) — related
 - [Qualitative responses reveal students' difficulty feeling compassion despite showing empathic behaviour after communication skills training](difficulty-feeling-compassion-despite-empathic-behaviour.md) — related
-- [Trainees valued VP cases for safe practice without consequences, cognitive interactivity, repetitive practice, and learning customized to their actions](vp-case-valued-safe-practice-interactivity-customization.md) — a narrower finding that bears on this claim
+- [Trainees valued virtual patient cases as a safe place to practice without consequences for patients, and liked their interactivity](vp-case-valued-safe-practice-interactivity-customization.md) — a narrower finding that bears on this claim
 - [All interns evaluated the patient experience simulation positively, citing realism and role modeling as strengths, and unanimously supported repeating it](interns-valued-simulation-realism-role-modeling.md) — related
 - [Virtual Patient participants more frequently acknowledged the clinical relevance of the trauma case than lecture participants in open-ended appraisals](vp-group-more-clinical-relevance-acknowledged.md) — related
 - [Free-text comments showed pre-programme lack of exposure to genital examinations (especially male) and post-programme positive experience, with comments about tutor quality and the experience](free-text-themes-exposure-and-tutor-quality.md) — related

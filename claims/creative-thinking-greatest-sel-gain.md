@@ -46,5 +46,5 @@ Figure 1 percentages for the experimental group across three sessions: "this num
 - [Creativity](../learner-variables/creativity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Experimental-group students' learning achievement and creative thinking posttest scores were significantly higher than their pretest scores after learning with the model](model-pretest-posttest-gains-creative-thinking-achievement.md) — a broader claim this one bears on
+- [Ninth-graders' mathematics achievement and creative thinking scores were higher after 30 hours with a creative-thinking teaching model than before, in one group without a comparison for the gain](model-pretest-posttest-gains-creative-thinking-achievement.md) — a broader claim this one bears on
 - [A three-session SEL intervention in elementary PE significantly improved teamwork, self-awareness, and creative thinking across sessions](sel-pe-within-group-gains-across-sessions.md) — a broader claim this one bears on

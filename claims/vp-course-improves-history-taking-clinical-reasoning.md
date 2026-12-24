@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-018-1395-8"
     title: "Isaza-Restrepo Andrés, Gómez María Teresa, Cifuentes Gary, Argüello Arturo. (2018). The virtual patient as a learning tool: a mixed quantitative qualitative study. BMC Medical Education. https://doi.org/10.1186/s12909-018-1395-8"
     author: Isaza-Restrepo Andrés, Gómez María Teresa, Cifuentes Gary, Argüello Arturo
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -24,11 +24,11 @@ sources:
 # Preclinical medical students' history taking and clinical reasoning skills rose significantly from pre-test to post-test across all five assessed descriptors after a constructivist VP-based course, in one single-group pre-post study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Student skills in interview, physical exam, clinical judgment, relevance of medical exams, and presentation of case rose significantly from pre-test to post-test across all five assessed descriptors in one single-group pre-post study of the 16-week VP course (Wilcoxon signed rank test, p < 0.01). [→ Isaza-Restrepo Andrés 2018](#isaza-restrepo-andres-2018)
+`q1 i?` Student skills in interview, physical exam, clinical judgment, relevance of medical exams, and presentation of case rose significantly from pre-test to post-test across all five assessed descriptors in one single-group pre-post study of the 16-week VP course (Wilcoxon signed rank test, p values of 0.02 or lower for each of three evaluators). [→ Isaza-Restrepo Andrés 2018](#isaza-restrepo-andres-2018)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Isaza-Restrepo Andrés, Gómez María Teresa, Cifuentes Gary, Argüello Arturo. (2018). The virtual patient as a learning tool: a mixed quantitative qualitative study. BMC Medical Education. https://doi.org/10.1186/s12909-018-1395-8
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Quasi-experimental before-and-after study with 20 voluntary undergraduate medical students without prior semiology training; performance with an actor patient was videotaped and scored 1-3 by three evaluators using a validated matrix, analyzed with the Wilcoxon signed rank test. The article reports "significantly improved after taking the course" with Table 3 printing z and p values (e.g., interview evaluator 1: z = −2.37 p = 0.01).
 

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1038/s41415-021-3125-6"
     title: "Binnie Rebecca S. L., Bonsor Stephen J. (2021). The implementation of a flipped classroom approach at a UK dental school. British Dental Journal. https://doi.org/10.1038/s41415-021-3125-6"
     author: Binnie Rebecca S. L., Bonsor Stephen J.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Transitioning a dental materials course to a flipped classroom format was followed by positive shifts in student satisfaction feedback across delivery, time, accessibility and content
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After the flipped classroom transition, four times as many students commented satisfaction as dissatisfaction with teaching delivery, and comments on time and accessibility moved from unsatisfied to satisfied. [→ Binnie Rebecca S. L. 2021](#binnie-rebecca-s-l-2021)
+`q1 i?` After the flipped classroom transition, four times as many students commented satisfaction as dissatisfaction with teaching delivery, and comments on time and accessibility moved from unsatisfied to satisfied. [→ Binnie Rebecca S. L. 2021](#binnie-rebecca-s-l-2021)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Binnie Rebecca S. L., Bonsor Stephen J. (2021). The implementation of a flipped classroom approach at a UK dental school. British Dental Journal. https://doi.org/10.1038/s41415-021-3125-6
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Service evaluation comparing student course evaluation form (SCEF) comments before and after the flipped classroom transition in the ADM&B course at Aberdeen. Comments fell into four categories: "teaching delivery method, teaching time, accessibility to information and content". No numerical scores were collected before 2019/20.
+Service evaluation comparing student course evaluation form (SCEF) comments before and after the flipped classroom transition in the ADM&B course at Aberdeen. Comments fell into four categories: "teaching delivery method, teaching time, accessibility to information and content". No numerical scores were collected before 2019/20, and the article does not say how many students commented.
 
 > "Regarding teaching delivery method, prior to the change, more students commented that they were dissatisfied than satisfied. Following the change, four times the number of students commented that they were satisfied rather than being dissatisfied."
 

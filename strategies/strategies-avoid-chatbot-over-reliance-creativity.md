@@ -44,7 +44,7 @@ The article's practical implications call for deliberate safeguards when ChatBot
 - [Interviews with ChatBot-group students highlighted increased confidence, motivation, and engagement, alongside concerns about over-reliance and plagiarism](../claims/chatbot-interviews-confidence-motivation-engagement.md) [+W]
 - [Among 245 Indonesian undergraduates, majorities reported concern about reduced critical thinking when depending on AI (75%), excessive reliance (73%), misinformation (70%) and unintentional plagiarism (69%), and 40% about algorithmic bias](../claims/malik-student-perceptions-ai-writing-percentages.md) [+W]
 - [Potential negative consequences of LLM use in nursing education include academic integrity concerns, inaccurate output, bias, and over-reliance](../claims/llm-nursing-education-negative-consequences.md) [+W]
-- [Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI](../claims/teacher-constraints-responsible-ai-integration.md) [+W]
+- [In interviews, a few of ten AI-trained primary teachers raised concerns about infrastructure, reliability, age appropriateness, teacher competence, and students' over-reliance on AI](../claims/teacher-constraints-responsible-ai-integration.md) [+W]
 
 ## Related Strategies
 

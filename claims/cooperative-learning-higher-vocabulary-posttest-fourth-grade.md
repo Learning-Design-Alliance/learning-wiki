@@ -45,5 +45,5 @@ Quasi-experimental study of 48 fourth-grade students in a private school, with p
 
 
 ## Related Claims
-- [A cooperative learning program produced significantly higher mathematics achievement than traditional teaching in fourth-grade students](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
+- [Fourth graders in a cooperative learning class scored higher in mathematics than those in a traditionally taught class](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
 - [Eighth-standard students taught mathematics through cooperative learning achieved higher gain scores than control-group students taught by lecture method](cooperative-learning-higher-math-gain-scores-eighth-standard.md) — related

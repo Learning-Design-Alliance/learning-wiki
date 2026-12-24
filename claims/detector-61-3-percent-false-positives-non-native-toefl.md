@@ -17,7 +17,7 @@ sources:
     resource: "https://doi.org/10.1007/s43681-026-01376-w"
     title: "Victor Angelier. (2026). The pitfalls of AI detection in academic writing: bias, false positives, and the need for inclusive assessment. AI and Ethics. https://doi.org/10.1007/s43681-026-01376-w"
     author: Victor Angelier
-    q: 3
+    q: 2
     i: "?"
     kind: review
     rigour: 3
@@ -34,12 +34,12 @@ sources:
 # AI-text detectors misclassify authentic TOEFL essays by non-native English speakers at a mean false-positive rate of 61.3% across seven detectors, far more often than native-speaker essays
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 1 review `r3`, 1 associational `r1` · `q3`
+> **Evidence** · 2 studies · 1 review `r3`, 1 associational `r1` · `q2`–`q3`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 
-`q3 i?` Across seven detectors, authentic TOEFL essays by non-native English speakers were misclassified as AI-generated at a mean false-positive rate of 61.3%, while native-speaker comparator essays were recognised far more reliably. [→ Victor Angelier 2026](#victor-angelier-2026)
+`q2 i?` Across seven detectors, authentic TOEFL essays by non-native English speakers were misclassified as AI-generated at a mean false-positive rate of 61.3%, while native-speaker comparator essays were recognised far more reliably. [→ Victor Angelier 2026](#victor-angelier-2026)
 
 `q3 i?` GPT detectors incorrectly labeled more than half of TOEFL essays by non-native English speakers as AI-generated, at an average false-positive rate of 61.3%, while accurately classifying US student essays. [→ Liang Weixin 2023](#liang-weixin-2023)
 
@@ -51,7 +51,7 @@ sources:
 
 Victor Angelier. (2026). The pitfalls of AI detection in academic writing: bias, false positives, and the need for inclusive assessment. AI and Ethics. https://doi.org/10.1007/s43681-026-01376-w
 
-`q3 · i?` · `review · r3`
+`q2 · i?` · `review · r3`
 
 The review reports Liang et al.'s controlled benchmark of seven detectors on authentic TOEFL essays, finding a "mean false-positive rate of 61.3%" for non-native-authored essays against far better recognition of native-speaker comparators. No effect size is printed.
 
@@ -68,9 +68,6 @@ Evaluation of GPT detectors on essays by non-native and native English writers: 
 > "While the detectors accurately classified the US student essays, they incorrectly labeled more than half of the TOEFL essays as "AI-generated" (average false-positive rate: 61.3%)."
 
 ## Discussion
-
-
-
 ## Related Claims
 
 - [A detector can achieve high aggregate accuracy while producing materially different over-detection rates across author groups](aggregate-accuracy-group-fairness-detectors.md) — a broader claim this one bears on

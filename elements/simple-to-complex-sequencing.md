@@ -55,7 +55,7 @@ Sequencing from simple to complex manages intrinsic cognitive load by ensuring t
 - [Students in simulator training encounter a progression from simplified low-fidelity tasks to more complex higher-fidelity tasks as a deliberate instructional logic.](../claims/simulator-task-progression-low-to-high-fidelity.md) [+W]
 - [Delayed post-learning assessments of ICL, ECL, and GCL do not differ between increasing and decreasing complexity sequences](../claims/delayed-assessments-invariant-to-sequence.md) [-W]
 - [ECL ratings also follow the complexity sequence, rising in the increasing condition and falling in the decreasing condition, though ECL was not manipulated](../claims/ecl-ratings-follow-complexity-sequence.md) [+W]
-- [Activity order influences strategy adoption: starting with the easier Beer's Law Lab doubles the rate of moving to a systematic strategy on the second simulation](../claims/activity-order-influences-strategy-adoption.md) [+W]
+- [Among learners who began with free exploration, 51% moved to a systematic strategy when the easier Beer's Law Lab came first, against 26% when the harder Capacitor Lab came first](../claims/activity-order-influences-strategy-adoption.md) [+W]
 - [Stepwise task progression was reported in five of ten included studies and identified as important for skills training](../claims/stepwise-task-progression-in-dp-sbst.md) [+W]
 
 ## The evidence by question

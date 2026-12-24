@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Simulation-based training modestly improved board members' perceived skills and confidence in communicating during board meetings (d=0.40, one-sided p=0.068)"
-description: "Simulation-based training modestly improved board members' perceived skills and confidence in communicating during board meetings (d=0.40, one-sided p=0.068)"
+title: "After simulation-based training, board members rated their own communication skills and confidence slightly higher than a wait-list group, but the confidence interval included no effect (d=0.40)"
+description: "After simulation-based training, board members rated their own communication skills and confidence slightly higher than a wait-list group, but the confidence interval included no effect (d=0.40)"
 id: simulation-training-communication-skills-confidence
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1136/bmjopen-2019-034994"
     title: "Faulkner Nicholas, Wright Breanna, Lennox Alyse, Bismark Marie, Boag Jane, Boffa Sophie, Waxman Bruce, Watson-Kruse Janet, Paine Geoff, Bragge Peter. (2020). Simulation-based training for increasing health service board members' effectiveness: a cluster randomised controlled trial. BMJ Open. https://doi.org/10.1136/bmjopen-2019-034994"
     author: Faulkner Nicholas, Wright Breanna, Lennox Alyse, Bismark Marie, Boag Jane, Boffa Sophie, Waxman Bruce, Watson-Kruse Janet, Paine Geoff, Bragge Peter
-    q: 3
+    q: 4
     i: 2
     kind: causal
     rigour: 2
 ---
 
-# Simulation-based training modestly improved board members' perceived skills and confidence in communicating during board meetings (d=0.40, one-sided p=0.068)
+# After simulation-based training, board members rated their own communication skills and confidence slightly higher than a wait-list group, but the confidence interval included no effect (d=0.40)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q4` · `i2` medium
 > **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Perceived skills and confidence in communicating during board meetings was higher after training than in the wait list control (mean difference 0.31), but with one-sided p=0.068 at the pre-specified p<0.1 threshold, d=0.40. [→ Faulkner Nicholas 2020](#faulkner-nicholas-2020)
+`q4 i2` Perceived skills and confidence in communicating during board meetings was higher three months after training than in the wait list control (mean difference 0.31, 90% CI −0.03 to 0.66, d=0.40); one-sided p=0.068 met the trial's pre-specified p<0.1 threshold but not the usual 0.05. [→ Faulkner Nicholas 2020](#faulkner-nicholas-2020)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Faulkner Nicholas, Wright Breanna, Lennox Alyse, Bismark Marie, Boag Jane, Boffa Sophie, Waxman Bruce, Watson-Kruse Janet, Paine Geoff, Bragge Peter. (2020). Simulation-based training for increasing health service board members' effectiveness: a cluster randomised controlled trial. BMJ Open. https://doi.org/10.1136/bmjopen-2019-034994
 
-`q3 · i2` · `causal · r2`
+`q4 · i2` · `causal · r2`
 
-Cluster randomised trial (12 boards, 57 members); GEE estimated intervention effect on time 2 skills-and-confidence scale controlling for time 1 and region, giving d=0.40 with a 90% CI crossing zero (−0.03 to 0.66) and one-sided p=0.068.
+Prospectively registered cluster randomised trial (12 boards, 57 members, no blinding); a GEE model estimated the effect on a self-rated skills-and-confidence scale at three months, controlling for time 1 scores and region. The mean difference was 0.31 (90% CI −0.03 to 0.66) and d=0.40 (90% CI −0.04 to 0.84), with one-sided p=0.068. Communication itself was not observed.
 
 > "Skills and confidence in communicating during board meetings was higher after training (control marginal mean=5.11, intervention marginal mean=5.42, mean difference=0.31, 90% CI (−0.03 to 0.66), one-sided p=0.068, d=0.40)."
 

@@ -48,6 +48,6 @@ Theme 1 finding from semi-structured interviews with 16 rheumatology clinicians 
 - [Professional identity, working culture, and a habit of problem-solving on patients’ behalf made implementing self-management approaches difficult for some clinicians](professional-identity-barrier-self-management-facilitation.md) — related
 - [Rheumatology clinicians who attended brief self-management skills training found generic courses less relevant than rheumatology-specific training](rheumatology-specific-training-preferred-over-generic.md) — related
 - [After brief training, clinicians reported shifting consultations from the clinician’s agenda to the patient’s agenda using Socratic questioning](socratic-questioning-shifts-consultation-to-patient-agenda.md) — related
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
 - [CHW trainees value realistic standardized patient scenarios as a key benefit of simulation-based MI training](chws-value-realistic-sp-scenarios-in-mi-simulation-training.md) — related
 - [Students perceived VEGA's on-demand vignette generation as compensating for limited clinical practicum opportunities](vega-unlimited-vignettes-compensate-practicum.md) — related

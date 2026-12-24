@@ -51,4 +51,4 @@ Perceived-impact survey items (Figure 1): "70.2%" reported time savings; 51.2% (
 - [Students rated ChatGPT highly for completing activities more quickly, among the highest-scoring survey items in both courses](chatgpt-rated-high-for-speed-of-completion.md) — related
 - [Students' perceived deep-learning benefits of LLMs declined over the term while satisfaction and time savings remained high](perceived-deep-learning-benefits-declined-over-term.md) — related
 - [Optimistic Advocates view ChatGPT as a time-saving tool for storyboarding, content editing, and differentiating learning experiences](optimistic-advocates-time-saving-storyboarding-editing.md) — related
-- [Wary Thinkers share over-reliance and privacy concerns with Pessimists but acknowledge ChatGPT's time-saving benefits](wary-thinkers-overreliance-privacy-time-saving.md) — related
+- [One group of instructional designers ("Wary Thinkers") worries about over-reliance on ChatGPT, privacy and copyright but acknowledges that it saves time](wary-thinkers-overreliance-privacy-time-saving.md) — related

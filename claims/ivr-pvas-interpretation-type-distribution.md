@@ -45,8 +45,7 @@ Analysis of interpretation-subtask responses in the 24-participant implementatio
 
 
 ## Related Claims
-- [Cognitive load during the IVR-based PVAS task was generally low despite unsatisfactory perception and interpretation performance](ivr-pvas-low-cognitive-load-poor-performance.md) — related
+- [Student teachers rated their mental effort in a VR classroom-perception assessment as low although their perception and interpretation of events was unsatisfactory](ivr-pvas-low-cognitive-load-poor-performance.md) — related
 - [In the IVR-based PVAS case study, most student teachers identified misbehaving students in all events, but a quarter made 10 or more perception errors](ivr-pvas-perception-performance-case-study.md) — related
-- [Expert evaluation supported the VR classroom's vividness and the expert validity of the classroom events' likely interpretations](ivr-pvas-expert-evaluation-vividness-validity.md) — related
 - [Perception was hardest in Event 3, which involved the least noticeable distracted behaviour (looking out a window)](ivr-pvas-event3-lowest-perception.md) — related
 - [Perception performance was superior for independent-study events (6–7) than for lecture events (1–5)](ivr-pvas-perception-better-independent-study-events.md) — related

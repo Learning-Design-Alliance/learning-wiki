@@ -17,7 +17,7 @@ sources:
 # Inquiry-based integrated thematic instructional model
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article defines this model, per Regulation of Ministry of Education and Culture No. 57 of 2014, as "a learning model that combines various competencies of various subjects in a variety of themes to provide a meaningful experience to the students", while highlighting students' critical and analytical thinking to seek answers or solve problems. It merges inquiry strategy with thematic learning, with the teacher acting as facilitator and motivator. The article lists eleven characteristics including child-centeredness, direct experiences, flexibility, fun learning while playing, and self-study skill improvement.

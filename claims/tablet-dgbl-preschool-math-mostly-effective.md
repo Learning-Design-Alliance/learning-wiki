@@ -46,4 +46,4 @@ Systematic review synthesis of 33 preschool tablet-game intervention studies cod
 
 ## Related Claims
 - [Tablet-based DGBL shows strong efficacy for children from low-SES families](tablet-dgbl-effective-low-ses-children.md) — a narrower finding that bears on this claim
-- [Prior mathematical ability moderates tablet-DGBL gains, with mixed direction across studies](prior-math-ability-mixed-moderator.md) — related
+- [Evidence on whether children's prior mathematical ability changes how much they gain from tablet maths games is mixed](prior-math-ability-mixed-moderator.md) — related

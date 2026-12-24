@@ -48,8 +48,8 @@ Process models built with the Fuzzy Miner Algorithm in Disco from coded think-al
 - [Metacognitive prompting increases domain-general metacognitive SRL activities (goal specification and strategic planning) in young learners in a CBLE](prompting-increases-domain-general-metacognitive-srl.md) — related
 - [Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities, though prompted learners showed more domain-general metacognitive SRL activities](prompting-no-overall-srl-frequency-difference.md) — related
 - [Students' learning strategies can be detected and interpreted from activity sequences in the Betty's Brain open-ended learning environment](bettys-brain-strategy-detection-activity-sequences.md) — related
-- [Video review produces more structured reflective behavior patterns, with modality-specific video interaction sequences](video-review-structured-reflective-behavior-patterns.md) — related
+- [Students who could review a video while practising circuit fault detection showed more recurring action sequences than students who could not, and the sequences differed between virtual and hands-on practice](video-review-structured-reflective-behavior-patterns.md) — related
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on
 - [Process mining shows differences in the process models of prompted and unprompted learners, demonstrating the added value of activity order](process-models-differ-eg-cg-regulatory-patterns.md) — a broader claim this one bears on
-- [Regulatory activities correspond positively with learning outcomes](regulatory-activities-correspond-positively-learning-outcomes.md) — related
+- [Learners who show more metacognitive activity, especially monitoring, during computer-based learning score higher on transfer](regulatory-activities-correspond-positively-learning-outcomes.md) — related
 - [Developers of a kindergarten STEM project programme report that children stayed more engaged once open-ended project phases were reorganized into clear sequential stages](sequential-stages-improved-engagement-pilot.md) — related

@@ -47,7 +47,7 @@ Management competency results from the same three-timepoint study of 91 interns;
 ## Related Claims
 - [Diagnostic accuracy for common orofacial conditions rose by 12.5% after the lecture and remained above baseline at two-month follow-up in one uncontrolled pre-post study](lecture-improves-diagnostic-accuracy-sustained.md) — related
 - [In one uncontrolled pre-post study, dental interns' overall competency scores for common orofacial conditions rose from 78% to 91% after a one-hour interactive online lecture and remained 8.5% above baseline at two months](one-hour-lecture-raises-intern-orofacial-competency.md) — related
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — a broader claim this one bears on
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — a broader claim this one bears on
 - [Extremity tourniquet skill and self-confidence decline significantly at two months while remaining above baseline](extremity-tourniquet-skill-decay-two-months.md) — a broader claim this one bears on
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — a broader claim this one bears on
 - [Prescription competency improved after the lecture but returned to nearly baseline level at two-month follow-up](prescription-competency-decays-to-baseline.md) — related

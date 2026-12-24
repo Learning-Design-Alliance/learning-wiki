@@ -73,7 +73,7 @@ Study 1 ANCOVA interaction term on motion sickness was a non-significant tendenc
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](photon-fusion-minimal-vr-sickness-ssq.md) — related
 - [Cybersickness remains a persistent practical challenge, affecting approximately 42% of VR users, and can occur in AR where symptoms may exceed those in VR](cybersickness-prevalence-vr-ar-immersive-learning.md) — related
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](ivr-motion-sickness-negligible-minority-discomfort.md) — related
-- [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
+- [Trainee teachers' simulator sickness scores did not change significantly after a first session in a virtual classroom](vr-immersion-no-cybersickness.md) — related
 - [Cybersickness increases over time in VR simulation regardless of movement condition](cybersickness-increases-over-time-vr.md) — related
 - [Visuospatial ability was weakly and negligibly associated with bellringer and VR question success, and unrelated to cybersickness](mrt-negligible-association-br-success.md) — reports the opposite
 - [External factors including usability, cyber sickness, prior experience, and individual differences moderate IVR learning](external-factors-moderate-ivr-learning.md) — a broader claim this one bears on

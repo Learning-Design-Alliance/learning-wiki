@@ -47,4 +47,4 @@ Answer to RQ4 of the mapping, supported by eighteen cited studies; the passage a
 ## Related Claims
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](analogy-strategy-improves-organic-chemistry-achievement.md) — related
 - [An a posteriori video analysis found the worksheet instructor used significantly more analogies, but a causal link between analogy use and students' Real-World Connections attitudes could not be confirmed](analogy-use-associated-real-world-connections.md) — related
-- [Analogical bridges were the most frequently used mechanism of interest integration, with illustrative examples and contextualizing scenarios also employed](interest-integration-mechanisms-frequency.md) — related
+- [Tutors asked to teach through a student's interest used analogies most often (38 of 71 instances), then illustrative examples (23) and scenarios (10)](interest-integration-mechanisms-frequency.md) — related

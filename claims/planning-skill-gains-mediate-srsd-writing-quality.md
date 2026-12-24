@@ -39,12 +39,12 @@ Jonathan Fernandez, Jessica Guilbert. (2024). Self-regulated strategy developmen
 
 `q2 · i?` · `causal · r?`
 
-Mediation analysis with planning measures (planning-sheet words, idea units, and story parts) as mediators, run on the matched SRSD versus regular-instruction comparison. The article reports that "Mediation analyses indicated that progress in producing high-quality texts was explained by improvements in students' planning skills". No effect size is printed in the supplied text.
+Mediation analysis with planning measures (planning-sheet words, idea units, and story parts) as mediators, run on the matched SRSD versus regular-instruction comparison. The article reports that "Mediation analyses indicated that progress in producing high-quality texts was explained by improvements in students' planning skills". The total indirect effect through the planning and story measures was 1.54 (95% CI 0.70 to 3.00), while extra planning time that did not lead to better-organised ideas went with lower text quality (-1.89, 95% CI -3.27 to -0.33). The mediators and text quality were measured at the same post-test. No standardised effect size is printed for the mediation.
 
 > "Mediation analyses indicated that progress in producing high-quality texts was explained by improvements in students' planning skills, enabling them to write stories that were better-structured and contained more ideas."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The two conditional effects printed for working memory contradict the sentence they support: students with better working memory are said to spend more time planning (b = 378.29) than those with less (b = 618.69); the labels look swapped.
 
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: instruction changes it
@@ -52,7 +52,7 @@ Mediation analysis with planning measures (planning-sheet words, idea units, and
 ## Related Claims
 - [French fourth- and fifth-graders who received SRSD instruction produced higher-quality stories than matched peers who received regular writing instruction](srsd-improves-french-pupils-story-quality.md) — related
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — a broader claim this one bears on
-- [Some SRSD students, particularly those with poor working memory, struggled to implement the planning strategies they were taught](poor-working-memory-hinders-srsd-planning-implementation.md) — related
+- [SRSD raised planning time less for students with poor working memory, whom the authors judged less likely to master the planning strategies](poor-working-memory-hinders-srsd-planning-implementation.md) — related
 - [SRSD instruction improved students' accuracy in self-evaluating their texts' quality, although overestimation persisted](srsd-improves-monitoring-accuracy-overestimation-persists.md) — related
 - [In a cross-sectional path model of fourth graders, handwriting fluency statistically mediated the relation between inhibition/updating and all narrative outcomes (text length, syntactic complexity, story content)](handwriting-fluency-mediates-ef-narrative-writing.md) — related
 - [Both SRSD interventions improved teacher-rated cognitive planning, working memory, and inhibition relative to wait list, but showed no group effect on regulation](srsd-groups-improved-executive-functions-vs-waitlist.md) — related

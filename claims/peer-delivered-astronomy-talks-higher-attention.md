@@ -47,6 +47,6 @@ Author's informal observation, offered without measurement, comparing student au
 ## Related Claims
 - [The first part of the outreach talk was too long for the youngest students, and a shortened version worked better](shortened-lecture-worked-better-youngest.md) — a narrower finding that bears on this claim
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — related
-- [Wireless keypads with immediate-response questions convert a passive lecture audience into active learners by providing rapid feedback](wireless-keypads-convert-passive-audience-to-active-learners.md) — related
+- [Two physics instructors argue that frequent keypad questions requiring immediate responses turn a passive lecture audience into active learners and give the teacher rapid feedback](wireless-keypads-convert-passive-audience-to-active-learners.md) — related
 - [Hands-on astronomy visits were extremely well appreciated by children and teachers and promoted early excitement of science](astronomy-outreach-appreciated-promotes-excitement.md) — related
 - [A storyline format better holds the attention of the audience than a lecture-style physics show, according to the authors' experience](storyline-holds-audience-attention-physics-show.md) — related

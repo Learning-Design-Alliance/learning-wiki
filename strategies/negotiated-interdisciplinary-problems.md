@@ -17,7 +17,7 @@ sources:
 # Co-design interdisciplinary problems with biologists, negotiating realism, modeling, and multiple representations, and explicitly naming what biology is simplified away
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 qualitative, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors created problems in conversation with biologist colleagues, matching biological relevance to what introductory students can do. Their worm-growth scaling problem, negotiated with Todd Cooke, "has been successfully used in our IPLS class both as a homework assignment and as a group problem-solving activity." A cellular gradient problem seeds the Nernst potential while deliberately omitting multiple mobile ions and active pumping — omissions that are both made and explained to students as simplifications.

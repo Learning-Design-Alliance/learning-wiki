@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adding PGS as an either-cutoff screener alongside progress monitoring raises negative predictive value (fewer false negatives) at all effectiveness levels, while generally lowering PPV
-description: Adding PGS as an either-cutoff screener alongside progress monitoring raises negative predictive value (fewer false negatives) at all effectiveness levels, while generally lowering PPV
+title: "In a simulation, adding a polygenic score as an either-cutoff screener alongside progress monitoring raised negative predictive value (fewer missed students) by 0.3 to 3.4 percentage points, while generally lowering positive predictive value"
+description: "In a simulation, adding a polygenic score as an either-cutoff screener alongside progress monitoring raised negative predictive value (fewer missed students) by 0.3 to 3.4 percentage points, while generally lowering positive predictive value"
 id: either-cutoff-pgs-reduces-false-negatives
 status: review
 generated:
@@ -29,15 +29,15 @@ sources:
     rigour: 3
 ---
 
-# Adding PGS as an either-cutoff screener alongside progress monitoring raises negative predictive value (fewer false negatives) at all effectiveness levels, while generally lowering PPV
+# In a simulation, adding a polygenic score as an either-cutoff screener alongside progress monitoring raised negative predictive value (fewer missed students) by 0.3 to 3.4 percentage points, while generally lowering positive predictive value
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r2`–`r3` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Classifying students as at-risk by meeting either the progress monitoring or the PGS cutoff raised NPV in every situation except when PGS was at its theoretical limit and progress monitoring was least effective, and lowered PPV. [→ Shero 2021](#shero-2021)
-`q2 i?` The NPV increase ranged from 3.4% (progress monitoring least effective, PGS at theoretical limit) to 0.3% (progress monitoring highest, PGS weakest). [→ Shero 2021 (2)](#shero-2021-2)
+`q2 i?` Classifying students as at-risk by meeting either the progress monitoring or the PGS cutoff raised NPV in every situation, and lowered PPV in every situation except when PGS was at its theoretical limit and progress monitoring was least effective, where PPV rose by 3.9 percentage points. [→ Shero 2021](#shero-2021)
+`q2 i?` The NPV increase ranged from 3.4 percentage points (progress monitoring least effective, PGS at theoretical limit) to 0.3% (progress monitoring highest, PGS weakest). [→ Shero 2021 (2)](#shero-2021-2)
 
 ## Evidence
 
@@ -47,7 +47,7 @@ Shero, J., van Dijk, W., Edwards, A., Schatschneider, C., Solari, E. J., & Hart,
 
 `q2 · i?` · `theoretical · r2`
 
-Density-function simulation (Results, Research question 2; Table 3) of an either-cutoff screener at the tenth-percentile disability definition, with PPV and NPV computed for each combination of PGS and progress monitoring effectiveness.
+Density-function simulation (Results, Research question 2; Table 3) of an either-cutoff screener at the tenth-percentile disability definition, with PPV and NPV computed for each combination of PGS and progress monitoring effectiveness. In Table 3 NPV is above the progress-monitoring baseline in all twelve combinations.
 
 > "introducing PGS as a secondary method of being identi ﬁed as at-risk lowered positive predictive while raising NPV for every situation except when PGS reached its theoretical limit and progress monitoring was at its least effective."
 

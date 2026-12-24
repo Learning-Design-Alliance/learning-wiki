@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A standing committee structure sustains middle school change despite personnel turnover
-description: A standing committee structure sustains middle school change despite personnel turnover
+title: "Wiles and Bondi argue that a standing committee structure can sustain middle school change despite personnel turnover"
+description: "Wiles and Bondi argue that a standing committee structure can sustain middle school change despite personnel turnover"
 id: committee-structure-sustains-change-despite-turnover
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# A standing committee structure sustains middle school change despite personnel turnover
+# Wiles and Bondi argue that a standing committee structure can sustain middle school change despite personnel turnover
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` The authors report from consulting experience that an elaborate committee structure creates an advocacy group that maintains progress toward middle school goals despite turnover among board members, superintendents, and teachers. [→ Wiles 1986](#wiles-1986)
+`q1 i?` The authors' premise is that an elaborate committee structure creates an advocacy group that can maintain progress toward middle school goals despite turnover among board members, superintendents, and teachers. [→ Wiles 1986](#wiles-1986)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Wiles, Jon W.; Bondi, Joseph W. (1986). Making Middle Schools Work. Association 
 
 `q1 · i?` · `theoretical · r2`
 
-The authors' expert interpretation from consulting across many districts, not a tested study. They argue the CMP committee structure "guarantees continuity of effort across the district" so curriculum work proceeds uninterrupted over the long haul.
+The authors' expert interpretation from consulting across many districts, not a tested study. They present the committee structure as a basic premise of their Curriculum Management Plan (CMP), and say that the plan "guarantees continuity of effort across the district" so that critical curriculum work proceeds uninterrupted over the long haul.
 
 > "Teachers turn over, boards change, superintendents come and go; it is a rare district in the United States that can look ahead five years and carry out a plan to improve instruction."
 

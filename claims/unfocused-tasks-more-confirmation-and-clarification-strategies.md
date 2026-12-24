@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Unfocused tasks elicit significantly more confirmation checks and clarification requests than focused tasks
-description: Unfocused tasks elicit significantly more confirmation checks and clarification requests than focused tasks
+title: "EFL learners made more confirmation checks and clarification requests in unfocused tasks than in focused tasks, and the mix of negotiation strategies differed by task type"
+description: "EFL learners made more confirmation checks and clarification requests in unfocused tasks than in focused tasks, and the mix of negotiation strategies differed by task type"
 id: unfocused-tasks-more-confirmation-and-clarification-strategies
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Unfocused tasks elicit significantly more confirmation checks and clarification requests than focused tasks
+# EFL learners made more confirmation checks and clarification requests in unfocused tasks than in focused tasks, and the mix of negotiation strategies differed by task type
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The relationship between negotiation strategy type and task type (focused vs. unfocused) was statistically significant, with more confirmation checks and clarification requests in unfocused tasks. [→ Roohani 2022](#roohani-2022)
+`q2 i?` The relationship between negotiation strategy type and task type (focused vs. unfocused) was statistically significant, with more confirmation checks (47 vs. 12) and clarification requests (23 vs. 9) in unfocused tasks; clarification requests made up about the same share of strategies in both (31% vs. 32%). [→ Roohani 2022](#roohani-2022)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Roohani, A. (2022). Effect of (Un)Focused Tasks on L2 Learners' Meaning Negotiat
 
 `q2 · i?` · `causal · r1`
 
-Chi-square test on strategy frequencies (confirmation checks, clarification requests, comprehension checks) coded by two raters from the 36 learners' task transcripts; confirmation checks were the most frequent and comprehension checks the least frequent strategy in both task types; no effect size printed.
+Chi-square test on strategy frequencies (confirmation checks, clarification requests, comprehension checks) coded by two raters from the 36 learners' task transcripts; every learner did two unfocused and two focused tasks. Confirmation checks were the most frequent strategy in both task types (63% of strategies in unfocused tasks, 43% in focused tasks), and comprehension checks the least frequent (6% and 25%). The test covers the mix of the three strategies, not each one separately; no effect size is printed.
 
 > "the relationship between the type of negotiation strategies and task type (focused vs. unfocused) was statistically significant, (χ2 = 7.293, p = .0260)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 6 counts do not add up to their printed totals (47+23+5 = 75, printed 74; 12+9+7 = 28, printed 24), its text swaps focused and unfocused, and χ2 = 0.06, p = .805 is called statistically significant.
 
 ## Related Claims
 - [Strategy-specific effects: time affects self-repetitions and marginally clarification requests; proficiency pairing affects confirmation checks and negative feedback; language affects other-repetitions and negative feedback](strategy-specific-factor-effects.md) — related

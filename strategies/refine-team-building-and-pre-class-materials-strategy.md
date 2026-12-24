@@ -39,7 +39,7 @@ The authors recommend two concrete refinements for future FC-TBL implementations
 
 ## Claims
 
-- [FC-TBL students expressed high satisfaction, with about 78% reporting sparked interest and over 74% willing to choose the model again](../claims/fc-tbl-high-satisfaction.md) [+W]
+- [More flipped team-based learning (FC-TBL) students than lecture students said the teaching stimulated independent learning (76% vs 28%) and developed independent thinking (78% vs 32%)](../claims/fc-tbl-high-satisfaction.md) [+W]
 - [FC-TBL students achieved significantly higher molecular biology laboratory exam scores than LBL students](../claims/fc-tbl-higher-lab-exam-scores.md) [+W]
 - [FC-TBL students outperformed LBL students in four subsequent molecular-biology-related courses in the seventh and eighth semesters](../claims/fc-tbl-improves-subsequent-course-outcomes.md) [+W]
 - [Seven months after the course, FC-TBL and LBL students showed no significant difference in retention of basic molecular biology concepts, though FC-TBL scores were marginally higher](../claims/fc-tbl-no-retention-advantage-seven-months.md) [~W]

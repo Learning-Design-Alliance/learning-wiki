@@ -48,7 +48,7 @@ The review's synthesis of knowledge versus practical outcomes across the 34 incl
 - [Higher-order OSATS subdomains are most vulnerable to decay while fundamental psychomotor domains remain stable](higher-order-osats-subdomains-vulnerable-to-decay.md) — related
 - [TEE knowledge and view-acquisition skills persisted at three months, with scores decreasing only slightly from post-training levels](tee-scores-persist-three-month-follow-up.md) — related
 - [Knowledge and skills decline significantly at 3 months after both training modalities](knowledge-and-skills-decline-significantly-at-3-months.md) — related
-- [Robotic simulation technical performance (OSATS) declines significantly after training gaps of roughly three months or more](robotic-simulation-osats-decay-after-training-gap.md) — related
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
+- [Robotic simulation technical performance (OSATS) was significantly lower after training gaps of at least one month (median about three months)](robotic-simulation-osats-decay-after-training-gap.md) — related
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Knowledge gains from the WeChat push program declined slightly by 4 weeks while practice scores remained more stable, and neither within-group change differed significantly from the control group's change](knowledge-decay-practice-stability-after-wechat-push.md) — reports the opposite
 - [Cardiac and selected image acquisition skills decline within weeks to months after training](cardiac-acquisition-declines-weeks-months.md) — related

@@ -46,4 +46,4 @@ The editors synthesize Cluster IV papers, reporting that "equity is not guarante
 
 ## Related Claims
 - [Even districts with consistent curriculum use encountered persistent equity access gaps for multilingual learners and students with learning differences](consistent-hqim-use-does-not-guarantee-equitable-access.md) — related
-- [Episodes of off-task play with maker materials caused temporal fragmentation of groups' joint attention on the learning challenge](temporal-fragmentation-joint-attention-makerspace.md) — related
+- [In one makerspace group, playing with laser pens briefly broke up joint work on the challenge, but the students returned to it and finished](temporal-fragmentation-joint-attention-makerspace.md) — related

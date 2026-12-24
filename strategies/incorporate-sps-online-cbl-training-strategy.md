@@ -43,7 +43,7 @@ The authors' forward-looking recommendation is that "Incorporating SPS combined 
 - [Baseline anxiety and self-efficacy did not differ between the intervention and control groups before the intervention](../claims/sps-cbl-baseline-equivalence-observed.md) [+W]
 - [Self-efficacy (GSES) scores were significantly higher in the intervention group at 1 month after on-call initiation](../claims/sps-cbl-higher-gses-one-month.md) [+W]
 - [GAD-7 scores were lower in the intervention group at 1 and 3 months after on-call initiation](../claims/sps-cbl-lower-gad7-early-followup.md) [+W]
-- [Junior pediatric surgeons who received SPS plus online CBL had significantly lower SAS scores than the control group at 1 month after on-call initiation](../claims/sps-cbl-lower-sas-one-month.md) [+W]
+- [Junior pediatric surgeons who had standardized patient simulation plus online case-based learning rated their anxiety lower than earlier trainees 1 month after starting on-call work, but not significantly so at 3 or 6 months](../claims/sps-cbl-lower-sas-one-month.md) [+W]
 
 ## Related Strategies
 

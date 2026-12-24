@@ -46,7 +46,7 @@ Thematic analysis of stakeholder interviews. Graduates described the shift from 
 
 ## Related Claims
 - [Students, recent graduates, and educators emphasize different aspects of preparedness, with graduates highlighting a theory–practice gap](stakeholder-groups-differ-in-preparedness-emphasis.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — related
 - [Critical thinking and clinical judgment are identified as central indicators of readiness for autonomous dental hygiene practice](critical-thinking-clinical-judgment-readiness-indicator.md) — related
 - [Dental educators' assessment beliefs are centered on patient safety and graduate readiness for independent practice](dental-educator-assessment-beliefs-centered-on-patient-safety.md) — related

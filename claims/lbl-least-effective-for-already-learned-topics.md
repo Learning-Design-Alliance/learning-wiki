@@ -45,5 +45,5 @@ The sixth matched question pair, a five-point application-level short-answer que
 
 
 ## Related Claims
-- [Learn-before-lecture assignments combined with in-class active learning significantly increase performance on matched exam questions in large introductory biology](lbl-increases-matched-exam-performance.md) — related
+- [Introductory biology students given learn-before-lecture assignments with in-class active learning answered matched exam questions correctly more often than earlier cohorts without them](lbl-increases-matched-exam-performance.md) — related
 - [Learning gains from LBLs did not come at the expense of non-LBL material, and cohort composition was similar across years](lbl-no-cost-to-non-lbl-performance.md) — related

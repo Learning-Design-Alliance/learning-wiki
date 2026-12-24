@@ -46,6 +46,6 @@ A supplementary condition in which trainees heard the best commentary without se
 
 ## Related Claims
 - [Audience participation during a factual film improves learning of the practiced verbal material compared with simple viewing, with gains attributable to practice rather than motivation](audience-participation-practice-gains.md) — related
-- [Reading a text with related decorative pictures yields more correct answers to knowledge items than reading the text without pictures (Experiment 1, university students)](related-decorative-pictures-improve-knowledge-exp1.md) — related
+- [University students answered more knowledge items correctly after reading a text with related decorative pictures than without; eighth-graders in a second experiment did not](related-decorative-pictures-improve-knowledge-exp1.md) — related
 - [Modified film commentaries were consistently superior to the original commentary although differences were not statistically significant at a high level of confidence](modified-commentaries-consistently-superior-not-significant.md) — related
-- [Multimedia presentation effects are strongest for procedural knowledge (technical and contextual)](multimedia-strongest-effect-procedural-knowledge.md) — related
+- [Economics students who chose to watch a multimedia presentation were more likely to answer procedural knowledge questions correctly than similar students who did not, but not reliably so among viewers only](multimedia-strongest-effect-procedural-knowledge.md) — related

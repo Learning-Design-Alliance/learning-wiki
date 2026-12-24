@@ -47,5 +47,5 @@ In the cluster randomized controlled trial, the teacher-led strategy showed no s
 ## Related Claims
 - [One-time OHE produced significant but limited improvements: knowledge and gingivitis-prevention behavior improved but oral cancer prevention behavior and oral hygiene status did not](one-time-ohe-limited-effects.md) — reports the opposite
 - [Knowledge gains from RR-OHE in dentist-led and peer-led groups declined significantly at 12-month evaluation while teacher-led group knowledge was sustained](knowledge-decline-differential-by-strategy.md) — related
-- [Repeated and reinforced oral health education produced significantly larger and more sustained gains in oral health knowledge than one-time OHE](rr-ohe-sustained-knowledge-gains.md) — related
-- [Repeated and reinforced OHE produced sustained improvements in oral health behavior and oral hygiene status across all educator strategies](rr-ohe-behavior-hygiene-gains.md) — related
+- [After monthly reinforced oral health education, the same pupils scored much higher on oral health knowledge than after a single session, though part of the gain had faded a year later](rr-ohe-sustained-knowledge-gains.md) — related
+- [After monthly reinforced oral health education, the same pupils reported better oral health behavior and had better oral hygiene than after a single session, whether dentists, teachers or peers led it](rr-ohe-behavior-hygiene-gains.md) — related

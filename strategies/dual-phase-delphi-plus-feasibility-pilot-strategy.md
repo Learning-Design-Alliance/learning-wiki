@@ -43,7 +43,7 @@ The article offers a sequential two-phase developmental method: a three-round Mo
 - [A two-round modified Delphi consultation with nine experts reduced the 55-item preliminary CEI-HAIPCPs to 44 items while raising the S-CVI/Ave from 0.87 to 0.89](../claims/delphi-reduced-cei-haipcps-55-to-44-items.md) [+W]
 - [The ICO-OCEX achieved strong content validity through a modified Delphi technique with expert consensus on all 33 items](../claims/ico-ocex-content-validity-delphi-consensus.md) [+W]
 - [The clinical simulation scenario reached 100% expert agreement on all items after a second Delphi round in which four modified items improved their Content Validity Index](../claims/simulation-scenario-cvi-improvement-second-round.md) [+W]
-- [Expert-constructed competence frameworks for nurse airway training achieved a Content Validation Index of at least 0.85 on all items after Delphi revision](../claims/competence-frameworks-cvi-085-all-items.md) [+W]
+- [Expert nurses agreed on competence frameworks for training nurses in emergency airway care, with every item reaching a Content Validation Index of at least 0.85 after one revision](../claims/competence-frameworks-cvi-085-all-items.md) [+W]
 - [All ForPEC and Operational Manual items reach adequate content validity, with a total CVI of 0.98 after expert revision rounds](../claims/forpec-content-validity-total-cvi-0-98.md) [+W]
 - [A pharmacist-specific Chinese-language Mini-CEX with nine domains achieved acceptable inter-rater reliability (0.7) after expert Delphi validation and evaluator workshops](../claims/pharmacist-chinese-mini-cex-reliability-0-7.md) [+W]
 

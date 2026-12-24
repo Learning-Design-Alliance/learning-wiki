@@ -46,7 +46,7 @@ Post-simulation descriptive statistics and Kruskal–Wallis comparisons across a
 
 ## Related Claims
 - [Second-year physiotherapy students showed statistically significant decreases in engagement (dedication, absorption, total) and empathy (perspective taking) after simulation-based learning, unlike third- and fourth-year students](sbl-decreases-engagement-empathy-second-year-students.md) — related
-- [Third- and fourth-year physiotherapy students showed consistent significant improvements across most self-efficacy, engagement, and empathy dimensions after simulation-based learning, with effect sizes approaching medium magnitude in fourth-year students](sbl-improves-outcomes-advanced-year-students.md) — related
+- [Third- and fourth-year physiotherapy students reported higher self-efficacy and academic engagement after simulation-based learning than before it, with small effects, while total empathy scores were higher only in the fourth year](sbl-improves-outcomes-advanced-year-students.md) — related
 - [Students' perceptions of mandatory attendance are significantly below neutral and decline across academic years](attendance-perceptions-below-neutral-decline-by-year.md) — related
 - [The focus-on-students effect was not robust: significant in the ANOVA but not in non-parametric tests](focus-on-students-effect-not-robust.md) — related
 - [Confidence, risk-recognition and trauma-management scores differed significantly across study years, with senior students (Year VI) outperforming earlier years](study-year-differences-senior-students-higher.md) — related

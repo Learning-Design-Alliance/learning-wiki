@@ -66,7 +66,7 @@ Same feedback survey: "35.3% of the students stated that they engaged with them"
 
 ## Related Claims
 - [Online Wellbeing Programme Higher Self Reported Flourishing Undergraduates](online-wellbeing-programme-higher-self-reported-flourishing-undergraduates.md)
-- [Students sustained video watching across the six weeks but sharply reduced online exercise completion after the second week](mbfl-participation-videos-vs-exercises.md) — related
+- [In a six-week MOOC-based flipped chemistry class, most students kept watching the videos but far fewer completed all the online exercises after the second week](mbfl-participation-videos-vs-exercises.md) — related
 - [Asynchronous use of the tutoring platform far exceeded synchronous attendance, with about 9000 registered Moodle users versus 385 average weekly session attendees](asynchronous-engagement-exceeded-synchronous.md) — related
 - [Only 23.1% of registrants attended all four sessions, with a 26.6% dropout rate](low-completion-voluntary-course.md) — related
 - [A discussion article on music education asserts that MOOC completion is typically under 10% and that embodied musical learning resists short video lectures and self-graded quizzes](moocs-low-completion-embodied-music-learning.md) — a broader claim this one bears on

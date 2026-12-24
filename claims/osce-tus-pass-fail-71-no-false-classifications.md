@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A contrasting-groups pass/fail score of 71 points on the OSCE produced no false positives or false negatives
-description: A contrasting-groups pass/fail score of 71 points on the OSCE produced no false positives or false negatives
+title: "A contrasting-groups pass/fail score of 71 points on a thoracic ultrasound OSCE misclassified none of 4 novices and 13 experienced operators"
+description: "A contrasting-groups pass/fail score of 71 points on a thoracic ultrasound OSCE misclassified none of 4 novices and 13 experienced operators"
 id: osce-tus-pass-fail-71-no-false-classifications
 status: review
 generated:
@@ -16,20 +16,20 @@ sources:
     resource: "https://doi.org/10.1186/s12890-022-02285-4"
     title: "Pietersen Pia Iben, Bhatnagar Rahul, Andreasen Freja, Konge Lars, Laursen Christian Borbjerg, Rahman Najib, Nielsen Anders Bo. (2023). Objective structured clinical examination in basic thoracic ultrasound: a European study of validity evidence. BMC Pulmonary Medicine. https://doi.org/10.1186/s12890-022-02285-4"
     author: Pietersen Pia Iben, Bhatnagar Rahul, Andreasen Freja, Konge Lars, Laursen Christian Borbjerg, Rahman Najib, Nielsen Anders Bo
-    q: 3
+    q: 2
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# A contrasting-groups pass/fail score of 71 points on the OSCE produced no false positives or false negatives
+# A contrasting-groups pass/fail score of 71 points on a thoracic ultrasound OSCE misclassified none of 4 novices and 13 experienced operators
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2026: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Using the contrasting groups' method, the pass/fail score was set at 71 of 105 points; no novices passed and no experienced operators failed, and pass/fail categorisation was statistically significant (Fisher's exact test, p < 0.001). [→ Pietersen Pia Iben 2023](#pietersen-pia-iben-2023)
+`q2 i?` Using the contrasting groups' method, the pass/fail score was set at 71 of 105 points; none of the 4 novices passed and none of the 13 experienced operators failed, and pass/fail categorisation was statistically significant (Fisher's exact test, p < 0.001). [→ Pietersen Pia Iben 2023](#pietersen-pia-iben-2023)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Pietersen Pia Iben, Bhatnagar Rahul, Andreasen Freja, Konge Lars, Laursen Christian Borbjerg, Rahman Najib, Nielsen Anders Bo. (2023). Objective structured clinical examination in basic thoracic ultrasound: a European study of validity evidence. BMC Pulmonary Medicine. https://doi.org/10.1186/s12890-022-02285-4
 
-`q3 · i?` · `design · r2`
+`q2 · i?` · `design · r2`
 
-Consequences analysis in the 25-candidate validation study: normal distributions of novice and experienced scores intersected at 71 points. In the intermediate group six candidates passed (75%) and two failed (25%); categorisation was significant on Fisher's exact test, p < 0.001.
+Consequences analysis in the 25-candidate validation study (4 novices, 8 intermediates, 13 experienced; the authors note the novice and intermediate groups were smaller than recommended): normal distributions of novice and experienced scores intersected at 71 points. In the intermediate group six candidates passed (75%) and two failed (25%); categorisation was significant on Fisher's exact test, p < 0.001.
 
 > "The pass/fail score of 71 points entailed no false positives and no false negatives; no novices passed and no experienced failed the test."
 

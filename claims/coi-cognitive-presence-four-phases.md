@@ -46,6 +46,6 @@ Definitional statement from the article's background section on the Community of
 
 ## Related Claims
 - [Partially correct predictions on the AgreementSet were mostly Exploration-labelled messages, with Integration more often the alternative predicted label than Triggering event](exploration-integration-partial-prediction-pattern.md) — related
-- [In the coded dataset, exploration was the most frequent phase (727 units, 48%), followed by integration (444, 29%), resolution (235, 15%), and non-cognitive presence (115, 8%)](phase-distribution-skew.md) — a narrower finding that bears on this claim
+- [In an online course whose assignments pushed students to integrate and resolve ideas, 29% of coded discussion units reached integration and 15% resolution, shares the authors report as higher than in earlier studies](phase-distribution-skew.md) — a narrower finding that bears on this claim
 - [Multi-label classifiers predicted MOOC messages as one label or two adjacent cognitive presence phases only, while expert coders produced non-adjacent and three-phase labels on almost 4% of messages](multi-label-predictions-adjacent-phases-only.md) — related
 - [Tested on coder-disagreement messages, multi-label classifiers labelled most messages into two adjacent phases with one predicted label matching the manual label, and partially correct predictions exceeded half of the set](disagreementset-partially-correct-adjacent-predictions.md) — related

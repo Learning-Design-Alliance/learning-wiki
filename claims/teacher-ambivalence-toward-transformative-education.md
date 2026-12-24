@@ -45,4 +45,4 @@ Tension identified in thematic analysis of teacher interviews; the article repor
 
 
 ## Related Claims
-- [Critical science education requires explicit attention to philosophy of science and rival theories](critical-science-education-philosophy-of-science.md) — related
+- [Siegel argues that critical science education should teach philosophy of science and have students compare rival theories](critical-science-education-philosophy-of-science.md) — related

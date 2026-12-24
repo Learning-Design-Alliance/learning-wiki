@@ -40,7 +40,7 @@ From the study's results the researcher recommends that EFL instruction "encoura
 
 ## Claims
 
-- [Digital-poster production improved EFL college students' engagement more than regular instruction over 12 weeks](../claims/digital-posters-improve-efl-engagement.md) [+W]
+- [Digital-poster production raised EFL college students' self-reported engagement more than regular instruction over 12 weeks](../claims/digital-posters-improve-efl-engagement.md) [+W]
 - [Digital-poster production improved EFL college students' reading comprehension more than regular instruction over 12 weeks](../claims/digital-posters-improve-efl-reading-comprehension.md) [+W]
 
 ## Related Strategies

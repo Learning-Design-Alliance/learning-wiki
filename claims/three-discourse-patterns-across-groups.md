@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The three groups exhibited three distinct collaboration forms—a centralized model, loosely coordinated collaboration, and balanced and regulated collaboration—with group 3 showing the highest regulative-action percentage (40% during synthesis)"
-description: The three groups exhibited three distinct collaboration forms—a centralized model, loosely coordinated collaboration, and balanced and regulated collaboration—with group 3 showing the highest regulative-action percent...
+title: "In one graduate class session, three student groups drawing on individual syntheses collaborated in three ways: led by one student, loosely coordinated, or balanced and regulated"
+description: "In one graduate class session, three student groups drawing on individual syntheses collaborated in three ways: led by one student, loosely coordinated, or balanced and regulated"
 id: three-discourse-patterns-across-groups
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11412-025-09463-6"
     title: "Xinran Zhu · Bodong Chen · David DeLiema. (2026). Advancing collaborative discourse through knowledge synthesis. Intern. J. Comput.-Support. Collab. Learn. https://doi.org/10.1007/s11412-025-09463-6"
     author: Xinran Zhu · Bodong Chen · David DeLiema
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1007/s11412-025-09463-6"
     title: "Xinran Zhu · Bodong Chen · David DeLiema. (2026). Advancing collaborative discourse through knowledge synthesis. Intern. J. Comput.-Support. Collab. Learn. https://doi.org/10.1007/s11412-025-09463-6"
     author: Xinran Zhu · Bodong Chen · David DeLiema
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# The three groups exhibited three distinct collaboration forms—a centralized model, loosely coordinated collaboration, and balanced and regulated collaboration—with group 3 showing the highest regulative-action percentage (40% during synthesis)
+# In one graduate class session, three student groups drawing on individual syntheses collaborated in three ways: led by one student, loosely coordinated, or balanced and regulated
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The analysis revealed a centralized model (group 1), loosely coordinated collaboration with limited verbal interaction (group 2), and balanced and regulated collaboration (group 3). [→ Xinran Zhu · Bodong Chen · David DeLiema 2026](#xinran-zhu-bodong-chen-david-deliema-2026)
-`q2 i?` Group 3's discussion featured the highest percentage of regulative actions, 40% during the synthesis phase, supporting coordination and idea development. [→ Xinran Zhu · Bodong Chen · David DeLiema 2026 (2)](#xinran-zhu-bodong-chen-david-deliema-2026-2)
+`q1 i?` The analysis revealed a centralized model (group 1), loosely coordinated collaboration with limited verbal interaction (group 2), and balanced and regulated collaboration (group 3). [→ Xinran Zhu · Bodong Chen · David DeLiema 2026](#xinran-zhu-bodong-chen-david-deliema-2026)
+`q1 i?` Group 3's discussion featured the highest percentage of regulative actions, 40% during the synthesis phase, supporting coordination and idea development. [→ Xinran Zhu · Bodong Chen · David DeLiema 2026 (2)](#xinran-zhu-bodong-chen-david-deliema-2026-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Xinran Zhu · Bodong Chen · David DeLiema. (2026). Advancing collaborative discourse through knowledge synthesis. Intern. J. Comput.-Support. Collab. Learn. https://doi.org/10.1007/s11412-025-09463-6
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Comparative analysis of discourse patterns across the three groups, visualized in Fig. 7. Group 2 also displayed the highest rate of off-task talk, while group 3 showed the most structured and interactive collaboration with all members contributing to discussion and artifact.
+Comparative analysis of discourse patterns across three groups, ten consenting students in all, during one in-class synthesis activity. Group 2 also displayed the highest rate of off-task talk, while group 3 showed the most structured and interactive collaboration with all members contributing to discussion and artifact.
 
 > "(1) a centralized model, where one student assumed a dominant leadership role (group 1); (2) loosely coordinated collaboration, characterized by limited verbal interaction and independent work (group 2)"
 
@@ -54,7 +54,7 @@ Comparative analysis of discourse patterns across the three groups, visualized i
 
 Xinran Zhu · Bodong Chen · David DeLiema. (2026). Advancing collaborative discourse through knowledge synthesis. Intern. J. Comput.-Support. Collab. Learn. https://doi.org/10.1007/s11412-025-09463-6
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Group-level coding analysis of group 3's discussion: "40%" of actions during the synthesis phase were regulative, intertwined with epistemic moves such as negotiating meaning and elaborating peer ideas. Aria initiated discussion by pointing out consistent structures across individual syntheses.
 

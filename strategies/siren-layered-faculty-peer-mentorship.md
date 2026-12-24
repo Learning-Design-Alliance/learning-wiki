@@ -17,7 +17,7 @@ sources:
 # Layered mentorship combining faculty advisors with near-peer mentors
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 SIREN assigned each student team a faculty advisor and a peer mentor with prior research experience, a layered mentorship approach that "combined faculty guidance with peer support." Advisors directed research goals, technical development, and project milestones, while peer mentors offered day-to-day support, helped troubleshoot technical challenges, and fostered collaboration within and across teams. The article credits this dual approach with reinforcing skill development, encouraging autonomy, and promoting a sense of community.
@@ -42,7 +42,7 @@ SIREN assigned each student team a faculty advisor and a peer mentor with prior 
 ## Claims
 
 - [Mentoring relationships in undergraduate research are highly influential in students' campus connection, retention in their major, and persistence to graduation](../claims/ur-mentoring-retention-persistence.md) [+W]
-- [Open-ended student feedback on SIREN yielded four major themes: hands-on learning, collaboration and mentorship, program structure, and personal growth](../claims/siren-qualitative-four-themes.md) [+W]
+- [Students in a three-week undergraduate research program named hands-on work, teamwork and supportive mentoring as its strengths, and asked for more time and more detailed workshop instruction](../claims/siren-qualitative-four-themes.md) [+W]
 
 ## Related Strategies
 

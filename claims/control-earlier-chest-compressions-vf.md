@@ -48,7 +48,7 @@ Ventricular fibrillation scenario with 10 teams per arm. "The only notable perfo
 - [Time to first defibrillation is numerically shorter in the app group but not statistically significant](app-numerical-earlier-defibrillation-trend.md) — related
 - [Remote AR simulation is noninferior to traditional in-person simulation for team leader checklist performance in a VF cardiac arrest scenario](remote-ar-noninferior-checklist-team-leader-performance.md) — related
 - [Technical performance during the simulated cardiac arrest was low, with a mean of 16 of 42 points](technical-performance-16-of-42-points-during-simulation.md) — related
-- [App-guided laypersons significantly delayed the call for help and first chest compression compared with unassisted controls in a simulated cardiac arrest](app-use-delays-call-and-first-compression.md) — related
+- [In a simulated cardiac arrest, pupils allowed or required to use a CPR app called for help and began chest compressions later than pupils without the app](app-use-delays-call-and-first-compression.md) — related
 - [Intervention teams initiated cardiac compressions 41 seconds faster than Control teams at the end of the first simulation week](cleims-resuscitation-compressions-year3.md) — reports the opposite
 - [Medical students with access to an online computer-based ACLS simulator defibrillated ventricular fibrillation significantly faster in a Mega Code assessment than students without access](online-acls-simulator-faster-defibrillation.md) — related
 - [Distributing the Microsim e-learning programme before an ALS course did not improve performance during cardiac arrest simulation testing](microsim-precourse-no-castest-improvement.md) — a broader claim this one bears on

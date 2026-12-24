@@ -42,7 +42,7 @@ The review recommends that research on tests of prescribing competence be extend
 ## Claims
 
 - [Written knowledge tests, OSCEs and situational judgement tests all show predictive validity for later clinical performance](../claims/assessments-predictive-validity-later-clinical-performance.md) [+W]
-- [National demographic data show significant differential attainment on prescribing-related assessments by age, sex and ethnicity](../claims/differential-attainment-national-prescribing-assessments.md) [+W]
+- [In one national pharmacist recruitment programme, White and Chinese candidates scored higher than Asian, Black, Mixed and Other candidates on numeracy and situational judgement tests, while differences by age and sex were small](../claims/differential-attainment-national-prescribing-assessments.md) [+W]
 - [Most published studies of prescribing competence assessment use multiple-choice formats, with scenario-based skills tests, short answer questions and calculations also common](../claims/mcq-most-common-prescribing-assessment-format.md) [+W]
 - [Predictive validity, cost, and differential attainment by demographics are not indicated in the prescribing assessment literature](../claims/missing-predictive-validity-cost-differential-attainment.md) [+W]
 

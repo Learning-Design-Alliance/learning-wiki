@@ -39,7 +39,7 @@ The article recommends structuring continuing health education around Kolb's fou
 
 ## Claims
 
-- [Healthcare providers' learning experiences during single-port robotic surgery transition training align with Kolb's four-stage experiential learning cycle](../claims/sp-transition-training-aligns-kolb-cycle.md) [+W]
+- [Most surgical staff described single-port robotic surgery training in terms that fit Kolb's four learning stages, but some highly experienced surgeons reported learning little](../claims/sp-transition-training-aligns-kolb-cycle.md) [+W]
 - [Thematic analysis of occupational therapy students' interviews yielded four overarching themes mapped onto the four stages of Kolb's experiential learning cycle](../claims/dvsim-four-kolb-themes-qualitative.md) [+W]
 - [The e-learning platform mapped onto the four stages of the Kolb experiential learning cycle within a blended learning design](../claims/kolb-cycle-blended-elearning-mapping.md) [+W]
 

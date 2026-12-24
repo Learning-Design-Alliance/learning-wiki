@@ -13,7 +13,7 @@ generated:
 # MathsFlip
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 MathsFlip is an online mathematics learning environment built on Microsoft Office 365, comprising teacher-managed class sites and a topic-organised learning zone for primary pupils' learning inside and outside school.
@@ -24,11 +24,11 @@ MathsFlip is an online mathematics learning environment built on Microsoft Offic
 
 ### Claims
 
-- [Ongoing technical and pedagogical support plus ample mathematics resources were the two elements teachers identified as key to successful implementation](../claims/mathsflip-implementation-support-resources.md) [+W]
-- [Lesson observations indicated MathsFlip was delivered well, with class behaviour reflecting key components of a flipped learning approach](../claims/mathsflip-fidelity-observations-hots.md) [+W]
+- [The MathsFlip process evaluation identified ongoing technical and professional support for teachers and ample mathematics resources as the two elements that signalled likely successful implementation](../claims/mathsflip-implementation-support-resources.md) [+W]
+- [Observed lessons in four MathsFlip schools reflected a flipped learning approach, but the evaluators collected no objective fidelity data and could not say definitively how well it was implemented](../claims/mathsflip-fidelity-observations-hots.md) [+W]
 
 ## Related Products and Programmes
 -
 
 ## Key Sources
-- Rudd, P., Villaneuva Aguilera, A. B., Elliott, L., & Chambers, B. (2017). MathsFlip: Flipped Learning — Evaluation report and executive summary. Education Endowment Foundation. https://www.isrctn.com/search?q=&filters=intervention%3AMathsFlip%2CfunderName%3AEducation+Endowment+Foundation&searchType=advanced-search
+- Rudd, P., Villaneuva Aguilera, A. B., Elliott, L., & Chambers, B. (2017). MathsFlip: Flipped Learning — Evaluation report and executive summary. Education Endowment Foundation. https://eric.ed.gov/?id=ED581151

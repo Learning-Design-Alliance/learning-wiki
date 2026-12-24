@@ -42,7 +42,7 @@ The article develops asymmetry, defined as "a lack of proportion," as an analyti
 
 - Spanish Resource Asymmetry Inferior Materials [+M]
 - [Language Clique Segregation Peer Choice](../claims/language-clique-segregation-peer-choice.md) [+M]
-- [Contrary to program guidelines, English acquisition was given priority over Spanish acquisition in practice](../claims/english-priority-over-spanish-in-practice.md) [+W]
+- [In one dual-language program, an observer found signs that English was favoured over Spanish, contrary to the program's guidelines](../claims/english-priority-over-spanish-in-practice.md) [+W]
 
 ## Related Theories
 - 

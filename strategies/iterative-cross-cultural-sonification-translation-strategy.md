@@ -39,7 +39,7 @@ The article's translation process proceeded by identifying the most musical soni
 
 ## Claims
 
-- [Musical culture shapes whether an educational sonification feels relatable and understandable to its audience](../claims/musical-culture-shapes-sonification-relatability.md) [+W]
+- [An educational sonification that works for Western audiences may not feel relatable or understandable to audiences from other musical cultures, the authors of a design case study argue](../claims/musical-culture-shapes-sonification-relatability.md) [+W]
 - [The Caribbean AUTSS premiere drew record local blind and low-vision attendance and positive qualitative feedback, without formal evaluation](../claims/caribbean-autss-premiere-positive-qualitative-feedback.md) [+W]
 
 ## Related Strategies

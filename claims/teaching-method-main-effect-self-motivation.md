@@ -46,5 +46,5 @@ Main effect of teaching method from the repeated-measures ANOVA on MSLQ self-mot
 
 ## Related Claims
 - [Collaborative learning with self-assessment promotes higher self-regulated learning strategies than traditional teaching in high-school geometry](collaborative-self-assessment-raises-self-regulation-geometry.md) — a broader claim this one bears on
-- [The teaching-method effect on self-regulation differed across the three groups, with a significant group-by-test interaction](self-regulation-group-test-interaction-significant.md) — related
+- [Self-reported self-regulation in geometry changed differently across traditional, cooperative, and cooperative-plus-self-assessment classes, and was highest afterwards with self-assessment added](self-regulation-group-test-interaction-significant.md) — related
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — related

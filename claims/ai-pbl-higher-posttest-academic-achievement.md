@@ -76,7 +76,7 @@ Simple main effects follow-up from the same ANCOVA study reported in the Results
 - [No significant improvement in science test performance from the robotics and programming unit](mbot-no-science-improvement.md) — related
 - [PBL effect sizes on science achievement do not differ significantly across instructional variations of PBL](pbl-effect-similar-across-instructional-variations.md) — related
 - [AI-powered PBL/CBL outperforms traditional lectures for knowledge acquisition, but shows no significant advantage over AI-free PBL/CBL](ai-pbl-cbl-knowledge-subgroups.md) — related
-- [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related
+- [Undergraduates taught with tablets and mobile access to course materials scored higher on a course achievement test than those taught by lectures with computer access to the materials](mobile-learning-improves-achievement-quasi-experiment.md) — related
 - [Mean student test scores rose from pretest 62.46 to posttest 81.21 after using the PBL-based civic education material](pbl-civic-pretest-posttest-gain.md) — related
 - [AI-supported PBL students scored significantly higher on academic achievement than traditional PBL students](ai-supported-pbl-achievement-effect.md) — related
 - [Mathematical reasoning scores of 47 slow learners in inclusive classrooms rose after an AI-embedded robotic learning programme with adaptive scaffolding (single group, no control)](ai-robotic-learning-improves-math-reasoning-slow-learners.md) — related

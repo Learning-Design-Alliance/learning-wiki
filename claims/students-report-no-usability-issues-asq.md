@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students report no usability issues with the formative assessment tool (ASQ means 5.2–5.5)
-description: Students report no usability issues with the formative assessment tool (ASQ means 5.2–5.5)
+title: "Students using an automated grading tool for formative practice rated its usability 5.2 to 5.5 out of 7, but most asked for feedback that better explains their mistakes"
+description: "Students using an automated grading tool for formative practice rated its usability 5.2 to 5.5 out of 7, but most asked for feedback that better explains their mistakes"
 id: students-report-no-usability-issues-asq
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s40593-020-00230-2"
     title: "Pierpaolo Vittorini, Stefano Menini, Sara Tonelli. (2021). An AI-Based System for Formative and Summative Assessment in Data Science Courses. International Journal of Artificial Intelligence in Education. https://doi.org/10.1007/s40593-020-00230-2"
     author: Pierpaolo Vittorini, Stefano Menini, Sara Tonelli
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Students report no usability issues with the formative assessment tool (ASQ means 5.2–5.5)
+# Students using an automated grading tool for formative practice rated its usability 5.2 to 5.5 out of 7, but most asked for feedback that better explains their mistakes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` After Scenario Questionnaire results showed no particular usability problems: Q1 = 5.2, Q2 = 5.2, Q3 = 5.5 on a 7-point scale. [→ Pierpaolo Vittorini 2021](#pierpaolo-vittorini-2021)
+`q1 i?` After Scenario Questionnaire ratings averaged 5.2 for ease, 5.2 for time and 5.5 for support information on a 7-point scale, and 85% of the students asked for feedback that better explains why an analysis was wrong. [→ Pierpaolo Vittorini 2021](#pierpaolo-vittorini-2021)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Pierpaolo Vittorini, Stefano Menini, Sara Tonelli. (2021). An AI-Based System for Formative and Summative Assessment in Data Science Courses. International Journal of Artificial Intelligence in Education. https://doi.org/10.1007/s40593-020-00230-2
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-36 students voluntarily used the tool for formative assessment and completed the ASQ (3 questions, 1–7 scale). "The results did not highlight particular problems" across effectiveness, efficiency, and satisfaction.
+36 students voluntarily used the tool for formative assessment and completed the ASQ (3 questions, 1–7 scale). "The results did not highlight particular problems" across effectiveness, efficiency, and satisfaction. Asked how they used the tool, 85% of the students wanted the feedback to explain better why an analysis was not the correct one. There was no comparison tool or group.
 
 > "The results did not highlight particular problems: on average, ¯Q1 = 5.2, ¯Q2 = 5.2, and ¯Q3 = 5.5."
 

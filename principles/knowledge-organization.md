@@ -19,7 +19,7 @@ sources:
 # Knowledge Organization
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 36 claims (22 for, 14 mixed) · 41 studies (15 causal, 8 review, 6 quant-synthesis, 4 associational, 4 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 10 of 41 report an effect size · 30 claims rest on one study
+> **Evidence** · 35 claims (20 for, 15 mixed) · 40 studies (15 causal, 8 review, 6 quant-synthesis, 4 associational, 4 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 10 of 40 report an effect size · 29 claims rest on one study
 
 ## Conditional relationship
 
@@ -153,11 +153,10 @@ Assisted sorting, unaided rebuilding, integrative-task performance, detail recal
 - [Structural signals show no consistent recall benefits but can aid deeper understanding measured by problem-solving tests](../claims/structural-signals-aid-problem-solving-not-recall.md) [~W]
 - [Hierarchical top-down schema-based instruction improved transfer performance compared with single-level and control instruction](../claims/hierarchical-schema-instruction-transfer.md) [~W]
 - [Technology type, collaboration level, and intervention duration show no significant differences in concept-mapping effects](../claims/concept-map-effects-null-technology-collaboration-duration.md) [~W]
-- [Concept-mapping effect sizes vary by science subject (physics/earth science g = 1.040, biology g = 0.671, chemistry g = 0.590) but not significantly](../claims/concept-map-effects-vary-by-science-subject.md) [+W]
+- [Concept-mapping effects on science achievement did not differ significantly between physics/earth science (g = 1.040), biology (g = 0.671) and chemistry (g = 0.590)](../claims/concept-map-effects-vary-by-science-subject.md) [~W]
 - [Better diagrammatic reasoners sort external representations into fewer, more cohesive and more accurately named categories than poorer diagrammatic reasoners](../claims/card-sort-diagrammatic-reasoning-differences.md) [~W]
-- [In classroom-learned history content, sorting-task network overlap with an expert network correlates significantly with both lesson test and unit test scores one month later](../claims/sorting-overlap-correlates-classroom-test-scores.md) [+W]
-- [Sorting tasks elicited networks with more expert overlap than essay writing, suggesting sorting better captures nascent conceptual structures](../claims/sorting-elicits-more-overlap-than-essays.md) [~W]
-- [Students rated the bridging function of the course most highly, with the top course model items being strengthened basic-clinical linkage (4.72) and helped construct a coherent medical knowledge framework (4.70).](../claims/pbl-bridge-course-top-items-basic-clinical-linkage.md) [+W]
+- [Grade 7 students' sorting of history terms, done one month after the unit exam, overlapped more with an expert's network when their earlier lesson and unit test scores were higher](../claims/sorting-overlap-correlates-classroom-test-scores.md) [+W]
+- [Sorting supplied key terms right after reading gave networks closer to an expert's than essays written from memory a month later](../claims/sorting-elicits-more-overlap-than-essays.md) [~W]
 
 ## Related Principles
 - [Cognitive Load Management](cognitive-load-management.md) — knowledge organization is often one concrete route to load reduction

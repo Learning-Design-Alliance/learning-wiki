@@ -44,11 +44,11 @@ The review recommends grounding classroom activity-break interventions in behavi
 - [In-classroom physical activity breaks significantly improve primary school children's foreign language learning](../claims/icpab-improve-foreign-language.md) [+W]
 - [In-classroom physical activity breaks significantly improve primary school children's spelling performance](../claims/icpab-improve-spelling.md) [+W]
 - [In-classroom physical activity breaks produce a large significant increase in primary school children's moderate-to-vigorous physical activity levels](../claims/icpab-increase-mvpa-primary-children.md) [+W]
-- [In-classroom physical activity breaks show no significant effects on children's executive function and attention outcomes](../claims/icpab-no-effect-cognition.md) [~W]
+- [In-classroom physical activity breaks show no significant pooled gains in children's executive function or attention](../claims/icpab-no-effect-cognition.md) [~W]
 - [In-classroom physical activity breaks show no significant effect on primary school children's mathematics performance](../claims/icpab-no-effect-mathematics.md) [-W]
 - [In-classroom physical activity breaks show no significant effect on children's test anxiety](../claims/icpab-no-effect-test-anxiety.md) [~W]
 - [In-classroom physical activity breaks show no significant effect on primary school children's reading performance](../claims/icpab-no-effect-reading.md) [-W]
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+M]
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+M]
 - [Classroom active breaks show no reliable effect on mathematical fluency](../claims/active-breaks-null-effect-mathematical-fluency.md) [-W]
 
 ## Related Strategies

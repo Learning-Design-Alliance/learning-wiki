@@ -12,7 +12,7 @@ newest_evidence: 2011
 sources:
   - id: malik-behlol-mohammad-munir-kaini-2011
     resource: "https://doi.org/10.5539/elt.v4n1p90"
-    title: "Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). http://www.ccsenet.org/elt [doi:10.5539/elt.v4n1p90](https://doi.org/10.5539/elt.v4n1p90)"
+    title: "Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). https://eric.ed.gov/?id=EJ1080442 [doi:10.5539/elt.v4n1p90](https://doi.org/10.5539/elt.v4n1p90)"
     author: "Malik Behlol & Mohammad Munir Kaini"
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Malik Behlol & Mohammad Munir Kaini 2011
 
-Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). http://www.ccsenet.org/elt [doi:10.5539/elt.v4n1p90](https://doi.org/10.5539/elt.v4n1p90)
+Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). https://eric.ed.gov/?id=EJ1080442 [doi:10.5539/elt.v4n1p90](https://doi.org/10.5539/elt.v4n1p90)
 
 `q3 · i?` · `causal · r1`
 
@@ -46,4 +46,4 @@ Posttest comparison of the high-achiever subgroups (6 per group) in the matched-
 
 ## Related Claims
 - [Average and low achievers taught with the structural method outperformed their counterparts taught with the contextual method on the posttest](structural-method-better-average-low-achievers-posttest.md) — reports the opposite
-- [Students taught with the structural method of vocabulary teaching scored significantly higher than students taught with the contextual method on the posttest](structural-method-outperforms-contextual-posttest-vocabulary.md) — reports the opposite
+- [Average and low achievers scored higher on a vocabulary posttest with the structural method, while high achievers scored higher with the contextual method](structural-method-outperforms-contextual-posttest-vocabulary.md) — reports the opposite

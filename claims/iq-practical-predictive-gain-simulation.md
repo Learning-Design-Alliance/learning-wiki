@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a worked simulation of 1,000 struggling readers, a predictor with R2 of .001 improves accuracy by only 16 children over chance, and the 3% IQ effect improves accuracy to 58.6% at a cost of about 1.5 hours of testing per 1,000 students. [→ Stuebing 2009](#stuebing-2009)
+`q2 i?` In a worked simulation of 1,000 struggling readers, a predictor with R2 of .001 improves accuracy by only 16 children over chance, and the 3% IQ effect improves accuracy to 58.6% at a cost of about 1.5 hours of IQ testing for each of the 1,000 students. [→ Stuebing 2009](#stuebing-2009)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Stuebing, K. K., Barth, A. E., Molfese, P. J., Weiss, B., & Fletcher, J. M. (200
 
 `q2 · i?` · `quant-synthesis · r2`
 
-A hypothetical simulation assuming 1,000 struggling readers with a 50% response base rate; an R2 of .001 adds 16 children and the 3% IQ effect adds 86 cases, raising accuracy to "58.6", only 8.6% above chance, at 1.5 hr per 1,000 students.
+A hypothetical simulation assuming 1,000 struggling readers with a 50% response base rate; an R2 of .001 adds 16 children and the 3% IQ effect adds 86 cases, raising accuracy to "58.6", only 8.6% above chance, at an average of 1.5 hr of testing for each student.
 
 > "This improvement of 86 cases would require an average of 1.5 hr to administer a multi-factorial IQ test to each of 1,000 students in order to increase the predictive accuracy to 58.6, an increase of 8.6% over chance."
 

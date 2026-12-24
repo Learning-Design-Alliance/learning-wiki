@@ -47,7 +47,7 @@ The article's implemented recipe: teach story-book chapters twice weekly over th
 - [Experimental-group learners expressed positive attitudes toward animation films in the reading class](../claims/positive-learner-attitudes-animation-films-reading.md) [+W]
 - [The experimental and control groups did not differ significantly in reading comprehension at pretest](../claims/pretest-equivalence-animation-reading-study.md) [+W]
 - [The authors selected the animation film using criteria of soundtrack, animated character, short duration, age-appropriate content, and depiction of planetary motion](../claims/animation-film-selection-criteria.md) [~W]
-- [A short animated film transmits a high density of information that cannot be learned in a single viewing and can negatively affect understanding](../claims/animation-information-density-single-viewing.md) [-W]
+- [Authors of a small first-grade study conclude that a five-minute animated film with 38 facts holds too much to learn in one viewing, after scores rose only 0.6 to 1.1 points out of 10](../claims/animation-information-density-single-viewing.md) [-W]
 
 ## Related Patterns
 - [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out Guided viewing

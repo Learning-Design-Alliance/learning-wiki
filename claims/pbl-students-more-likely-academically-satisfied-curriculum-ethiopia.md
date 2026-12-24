@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PBL students are more likely to be academically satisfied with their type of curriculum than LBL students in Ethiopian health science colleges
-description: PBL students are more likely to be academically satisfied with their type of curriculum than LBL students in Ethiopian health science colleges
+title: "Health science students in a problem-based curriculum had higher adjusted odds of being academically satisfied than those in a lecture-based one, though the raw rates were nearly equal"
+description: "Health science students in a problem-based curriculum had higher adjusted odds of being academically satisfied than those in a lecture-based one, though the raw rates were nearly equal"
 id: pbl-students-more-likely-academically-satisfied-curriculum-ethiopia
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# PBL students are more likely to be academically satisfied with their type of curriculum than LBL students in Ethiopian health science colleges
+# Health science students in a problem-based curriculum had higher adjusted odds of being academically satisfied than those in a lecture-based one, though the raw rates were nearly equal
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In multiple logistic regression, PBL students were more likely to be academically satisfied with their type of curriculum than LBL students (AOR = 1.50, 95% CI = 1.02, 2.21). [→ Tadesse Selamawit Girma 2022](#tadesse-selamawit-girma-2022)
+`q2 i?` In multiple logistic regression, PBL students had higher odds of being academically satisfied than LBL students (AOR = 1.50, 95% CI = 1.02, 2.21), but the unadjusted rates were almost the same (50.9% and 49.9%). [→ Tadesse Selamawit Girma 2022](#tadesse-selamawit-girma-2022)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Tadesse Selamawit Girma, Tadesse Dereje Girma, Dagnaw Eyaya Habtie. (2022). Prob
 
 `q2 · i?` · `associational · r2`
 
-Result of a multiple binary logistic regression in an institution-based comparative cross-sectional survey of 850 students (425 PBL at Debretabor University, 425 LBL at Mekelle University), reporting "AOR = 1.50, 95% CI = 1.02, 2.21" for curriculum-type satisfaction. The confidence interval barely excludes 1.00.
+Result of a multiple binary logistic regression in an institution-based comparative cross-sectional survey of 850 students (425 PBL at Debretabor University, 425 LBL at Mekelle University), reporting "AOR = 1.50, 95% CI = 1.02, 2.21" for type of curriculum as a predictor of self-rated academic satisfaction. The confidence interval barely excludes 1.00, 50.9% of PBL and 49.9% of LBL students were satisfied, and each curriculum was at a different university, so the difference cannot be put down to the curriculum.
 
 > "Similarly, problem based learning students were more likely to be academically satisfied than lecture based learning students in their type of curriculum with (AOR = 1.50, 95% CI = 1.02, 2.21)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The crude odds ratio for curriculum type (1.31, 95% CI 1.05-2.15) does not match its own counts (216/209 vs 212/213 gives about 1.04), so the adjusted 1.50 is doubtful; LBL satisfaction is given as 49.9% and as 48.9%.
 
 ## Related Claims
 - [Quality of teaching and course content acceptance are the factors associated with academic satisfaction common to both PBL and LBL students](shared-satisfaction-factors-quality-teaching-course-content.md) — related

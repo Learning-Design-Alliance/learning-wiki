@@ -42,7 +42,7 @@ The article describes a specific instructional sequence for caregiver emergency-
 
 ## Claims
 
-- [Overall PBLS performance scores of caregivers of children with Rett syndrome were higher after simulation-based PBLS training in one uncontrolled pre-post study](../claims/simulation-pbls-improves-rett-caregiver-performance.md) [+W]
+- [Ten caregivers of children with Rett syndrome scored higher on a pediatric basic life support checklist right after a one-day simulation training than before it, in a study with no comparison group](../claims/simulation-pbls-improves-rett-caregiver-performance.md) [+W]
 - [Simulation-based PBLS training significantly improves specific life-support skills including airway opening, rescue breathing, and chest compression quality](../claims/simulation-pbls-improves-specific-pbls-steps.md) [+W]
 - [After simulation-based PBLS training, caregivers report high confidence and satisfaction with the training (measured only after training)](../claims/simulation-pbls-increases-caregiver-confidence.md) [+W]
 - [The proportion of successful attempts on key PBLS actions rose significantly from pre-test to post-test after training, in one uncontrolled pre-post study](../claims/simulation-pbls-increases-successful-attempts.md) [+W]

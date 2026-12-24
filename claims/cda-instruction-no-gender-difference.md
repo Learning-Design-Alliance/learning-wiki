@@ -49,7 +49,7 @@ Independent t-test on pre-to-post gains of male and female students in the exper
 
 ## Related Claims
 - [Critical discourse-based instruction significantly improves EFL learners' reading comprehension compared with conventional instruction](cda-instruction-improves-efl-reading-comprehension.md) — related
-- [Collaborative joint reading through a teacher's blog produces significantly larger reading comprehension gains than individual reading of the same stories on paper](blog-joint-reading-improves-reading-comprehension-gains.md) — related
+- [EFL students who discussed stories with peers on a teacher's blog had larger reading comprehension gains than students who read the same stories alone on paper](blog-joint-reading-improves-reading-comprehension-gains.md) — related
 - [Female EFL learners attain significantly higher reading comprehension scores than male learners under question-generation strategy](female-efl-learners-outperform-males-reading-comprehension.md) — reports the opposite
 - [Experimental-group females significantly outperformed both control-group subgroups in post-hoc comparisons](experimental-females-outperformed-control-subgroups.md) — related
 - [Male and female experimental groups did not differ significantly in reading comprehension at post-test after Telegram instruction](no-gender-difference-telegram-reading-posttest.md) — related

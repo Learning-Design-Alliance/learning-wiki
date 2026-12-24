@@ -13,7 +13,7 @@ generated:
 # Coaching
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 36 claims (22 for, 10 mixed, 4 against) · 38 studies (12 causal, 11 review, 4 quant-synthesis, 4 design, 3 qualitative, 2 associational, 2 theoretical), `q2`–`q4` · 4 of 38 report an effect size · 28 claims rest on one study
+> **Evidence** · 35 claims (21 for, 10 mixed, 4 against) · 38 studies (12 causal, 11 review, 4 quant-synthesis, 4 design, 3 qualitative, 2 associational, 2 theoretical), `q1`–`q4` · 4 of 38 report an effect size · 27 claims rest on one study
 
 ## Description
 Coaching is the provision of individualized support and guidance while learners actively perform a task. The coach observes performance, diagnoses gaps between current and target performance, and intervenes with hints, questions, modeling, or [Feedback](feedback.md) calibrated to what the learner needs at that moment. Unlike one-time instruction, coaching is sustained and adaptive — support rises and falls with learner performance.
@@ -65,11 +65,10 @@ Coaching accelerates skill development by keeping learners in a productive strug
 - [Expert modeling, feedback, hints, and multiple strategies improve cognitive outcomes, but question prompts show no evident difference from control](../claims/scaffolding-strategy-moderator-question-prompts-null.md) [+W]
 - [Coaching and pretest effects on PISA performance were studied separately for each content domain (reading and mathematics)](../claims/pisa-coaching-effects-studied-per-content-domain.md) [~W]
 - [Student ratings of hint and feedback content trend negatively at 60% cultural density, likely linked to informal dialect](../claims/negative-ratings-60-percent-density-hints-feedback.md) [~W]
-- [Use of a previously validated coaching model yields significantly higher change scores but not significantly higher final performance scores](../claims/validated-coaching-model-change-scores-only.md) [~W]
+- [In surgical training trials using a previously validated coaching model, video-based coaching gave significantly higher change scores than control but not significantly higher final performance scores](../claims/validated-coaching-model-change-scores-only.md) [~W]
 - [Video-based coaching produces significantly higher final surgical technical performance scores than control feedback methods](../claims/vbc-higher-final-performance-scores.md) [+W]
-- [Video-based coaching produces significantly larger improvement from baseline to final assessment than control feedback](../claims/vbc-larger-change-scores-baseline.md) [+W]
-- [Teachers rated the coaching process positively and agreed they would continue using the Pyramid Model practices](../claims/teachers-rate-pyramid-coaching-positively.md) [+W]
-- [Teachers maintained Pyramid Model practices after coaching ended, with two of three teachers needing only brief reminders](../claims/pyramid-practice-maintenance-after-coaching-ends.md) [~W]
+- [In surgical training, video-based coaching produces significantly larger improvement in technical skill from baseline to final assessment than control conditions](../claims/vbc-larger-change-scores-baseline.md) [+W]
+- [Three preschool teachers kept using Pyramid Model practices after coaching on them ended, two of them with brief reminders](../claims/pyramid-practice-maintenance-after-coaching-ends.md) [~W]
 - [Double Check coaching significantly reduced coached teachers' office discipline referrals of Black students relative to non-coached teachers, though this effect was sensitive to multiple-comparison adjustment](../claims/double-check-coaching-reduces-odrs-black-students.md) [+M] — attached 2026-11-02 from Bradshaw et al. (2018), which proposed "Classroom Check-Up (CCU) coaching adapted for culturally responsive practices"; tests this page's relationship.
 - [Coaching produced no additional experimental gains on teacher self-reported efficacy or stress, and no significant pre-post ODR changes appeared in the full sample](../claims/no-coaching-effect-on-teacher-self-reports.md) [-W]
 - [Supportive coaching had no direct impact on technology integration strategies due to standardized testing](../claims/coaching-no-direct-impact-tech-integration.md) [-W]

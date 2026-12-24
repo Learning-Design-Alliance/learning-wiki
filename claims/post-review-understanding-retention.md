@@ -47,7 +47,7 @@ Understanding self-reflections administered after each exam stage and after a st
 ## Related Claims
 - [The asynchronous online cohort reported higher perceived understanding after the collaborative exam than the asynchronous in-person cohort](online-cohort-higher-understanding.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Midwives' knowledge gains from e-learning decay: one-month retention knowledge is significantly lower than immediately post-intervention but still significantly above pre-intervention](knowledge-decays-one-month-after-e-learning-but-stays-above-baseline.md) — related
 - [In one uncontrolled pre-post study of medical students, confidence scores were higher three months after the SBE ophthalmology workshop than before it, while knowledge scores were lower than immediately after but higher than before the workshop](sbe-ophthalmology-three-month-retention.md) — related
 - [Extremity tourniquet skill and self-confidence decline significantly at two months while remaining above baseline](extremity-tourniquet-skill-decay-two-months.md) — related

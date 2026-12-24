@@ -28,7 +28,7 @@ Practicum time is only part of the design. The practicum depends on who observes
 #### Requirements
 
 - Access to real learners and a host site (school, classroom or community setting) willing to give students teaching responsibility.
-- Mentors or supervisors at the site who can observe, give feedback and work jointly with the student. Students value practice with feedback from supervisors or teachers ([students want theory plus contextualized practice with feedback](../claims/desired-training-content-theory-practice-feedback.md) [+M]).
+- Mentors or supervisors at the site who can observe, give feedback and work jointly with the student. Students value practice with feedback from supervisors or teachers ([students want theory plus contextualized practice with feedback](../claims/desired-training-content-theory-practice-feedback.md) [+W]).
 - Preparation before teaching. Students should plan lessons and then reflect on the teaching afterward. [Including real school teaching in a plan–teach–reflect cycle](../claims/teach-component-strengthens-ppck-effect.md) [+M] strengthened the effect on pre-service biology teachers' pPCK compared with replacing teaching by oral presentations of lesson plans.
 - Structured support during the placement, such as team teaching. [Team teaching with support](../claims/team-teaching-support-relating-theory-practice.md) [+M] improved student teachers' active relating of theory and practice more than traditional teaching.
 
@@ -67,7 +67,7 @@ Practicum time is only part of the design. The practicum depends on who observes
 - [Team teaching with support](../claims/team-teaching-support-relating-theory-practice.md) [+M] improved the active relating of theory and practice, with a medium effect.
 - [Medical students who taught BLS to community members](../claims/teaching-bls-improves-student-practical-skills.md) [+M] achieved superior practical performance to students reassessed before teaching.
 - [Focus groups reported four themes](../claims/cop-ls-qualitative-confidence-themes.md) [+M]: confidence, professional identity and commitment, real-world teaching challenges, and collaborative reflection.
-- [Students want theory-informed training with contextualized practice and feedback](../claims/desired-training-content-theory-practice-feedback.md) [+M].
+- [Students want theory-informed training with contextualized practice and feedback](../claims/desired-training-content-theory-practice-feedback.md) [+W].
 - [Additional in-situ hours did not raise pedagogical content knowledge achievement](../claims/insitu-hours-no-achievement-gain.md) [-M], a caution that hours alone do not guarantee gains.
 - [Mentors rated collaboration below the necessary level](../claims/practicum-mentor-collaboration-below-needed-level.md) [-M], and [collaboration was infrequent in preparation and joint work](../claims/collaboration-infrequent-in-preparation-and-joint-work.md) [-M].
 - [Systematization of pre-professional practice was inadequate](../claims/pre-professional-practice-systematization-inadequate.md) [-M].

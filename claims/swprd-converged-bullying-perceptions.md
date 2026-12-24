@@ -14,7 +14,7 @@ sources:
     resource: "https://eric.ed.gov/?id=ED595733"
     title: "Fronius, Darling-Hammond, Persson, Guckenburg, Hurley, & Petrosino. (2019). Restorative Justice in U.S. Schools: An Updated Research Review. WestEd Justice & Prevention Research Center. https://eric.ed.gov/?id=ED595733"
     author: "Fronius, Darling-Hammond, Persson, Guckenburg, Hurley, & Petrosino"
-    q: 2
+    q: 1
     i: "?"
     kind: review
     rigour: 3
@@ -23,11 +23,11 @@ sources:
 # After school-wide positive and restorative discipline training, Black-White and LGBTQ-straight differences in perceived bullying converged at one majority-minority school
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q2`
+> **Evidence** · 1 study · review `r3` · `q1`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Prior to SWPRD implementation, Black students and LGBTQ students were more likely than their White and straight peers to indicate bullying; after implementation, perceptions were similar across these groups. [→ Fronius 2019](#fronius-2019)
+`q1 i?` Prior to SWPRD implementation, Black students and LGBTQ students were more likely than their White and straight peers to indicate bullying; after implementation, perceptions were similar across these groups. [→ Fronius 2019](#fronius-2019)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Fronius, Darling-Hammond, Persson, Guckenburg, Hurley, & Petrosino. (2019). Restorative Justice in U.S. Schools: An Updated Research Review. WestEd Justice & Prevention Research Center. https://eric.ed.gov/?id=ED595733
 
-`q2 · i?` · `review · r3`
+`q1 · i?` · `review · r3`
 
 The review reports Vincent et al.'s (2016) study of student opinion shifts after full-staff SWPRD trainings at "a large, majority-minority school." Before implementation Black and LGBTQ students reported more bullying; after implementation "Black and White students had similar perceptions." No statistics are printed.
 

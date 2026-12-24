@@ -45,7 +45,7 @@ Coding analysis of 399 Metacognition and 271 V&W GRF submissions using the rubri
 
 
 ## Related Claims
-- [The Guided Reflection Form elicited at least one narrative, growth, or action statement in nearly all student reflections](grf-elicits-narrative-growth-action-statements.md) — related
+- [Nearly all weekly reflections written with the Guided Reflection Form contained a narrative, growth or action statement, though action statements appeared in only about 40%](grf-elicits-narrative-growth-action-statements.md) — related
 - [Student reflections focused on out-of-class academic work and time management, with resilience rarely addressed](grf-reflection-content-time-management-dominant.md) — related
 - [Students' skill selection on the online form aligned with author skill codes for about 72% of growth and 71% of action statements](grf-skill-selection-fidelity.md) — related
 - [Unguided and partially guided journals are considerably richer in statement-type diversity than classroom GRFs](journals-richer-than-grfs.md) — related

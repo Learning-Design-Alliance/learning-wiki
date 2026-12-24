@@ -50,4 +50,4 @@ Sex-comparison t-tests on the combined Spanish undergraduate dataset (Table 4) c
 ## Related Claims
 - [Multiple regression models predict each Academic Behavioural Confidence subscale from sex and personality, with conscientiousness the strongest predictor and sex itself not a significant contributor](regression-personality-predicts-academic-confidence-conscientiousness.md) — related
 - [Big Five traits correlate significantly with Academic Behavioural Confidence subscales, positively except neuroticism, with conscientiousness showing the strongest correlations](big-five-correlations-academic-behavioural-confidence.md) — related
-- [Female students show stronger academic self-confidence, more positive attitudes, higher achievement, and fewer absences, but this advantage diminishes almost completely under mastery learning](sex-advantage-diminishes-under-mastery-learning.md) — related
+- [In an undergraduate education course, being female was related to higher final test scores in traditionally taught sections but hardly at all in mastery learning sections](sex-advantage-diminishes-under-mastery-learning.md) — related

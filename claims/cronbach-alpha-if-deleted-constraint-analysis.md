@@ -68,6 +68,6 @@ Same iterative procedure on experiment 2 data (23 students, 6 analyzable constra
 - [Point-biserial correlation analysis detects anomalous constraints in CBM problem solving data](pbc-detects-anomalous-constraints.md) — possibly the same claim (merge candidate)
 - [AITAQS dimension reliabilities fall within 0.721–0.745 Cronbach's α, exceeding acceptability thresholds, with all CR values above 0.7 though some AVE values fall below 0.5.](aitaqs-reliability-alpha-cr-ave.md) — related
 - [The post-study survey instrument showed high internal consistency (alpha = 0.90)](cyberagents-survey-alpha-090.md) — related
-- [Theoretically defined test reliability computable from a single administration via parallel-half vector lengths and angle exceeds split-half reliability but falls below Cronbach alpha](single-administration-theoretical-reliability-vectors.md) — related
+- [In one 50-item test, reliability calculated from two matched halves of a single sitting was higher than the split-half correlation but lower than Cronbach's alpha](single-administration-theoretical-reliability-vectors.md) — related
 - [An exam with low internal consistency cannot be used to verify peer assessment validity](low-reliability-exam-excluded-from-validity-check.md) — related
 - [The FLAS shows acceptable internal consistency, with total Cronbach's alpha of 0.893](flas-reliability-cronbach-alpha-0893.md) — related

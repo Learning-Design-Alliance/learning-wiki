@@ -50,7 +50,7 @@ Problems in the article itself, found on checking this page against it: Table 14
 
 ## Related Claims
 
-- [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Natural science graduates scored higher than other senior high school majors on calculus conceptual understanding and self-efficacy, whichever flipped method they were taught with](majors-background-affects-outcomes.md) — related
 - [Peer-teaching flipped classroom students show higher calculus conceptual understanding than conventional flipped classroom students after controlling for pretest](ptfc-beats-cfc-conceptual-understanding.md) — related
 - [In one flipped calculus study, teaching method (peer-teaching versus conventional flipped classroom) and prior achievement level interact on self-efficacy](method-achievement-interaction-self-efficacy.md) — related

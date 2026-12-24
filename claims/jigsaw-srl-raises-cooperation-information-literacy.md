@@ -45,9 +45,9 @@ Between-group t-tests on SRL scale subdomains after the intervention in the two-
 
 
 ## Related Claims
-- [Integrating jigsaw teaching into SRL cycle instruction improves nursing students' total self-regulated learning ability more than traditional lecture teaching](jigsaw-srl-instruction-raises-srl-ability-nursing.md) — related
-- [Jigsaw-plus-SRL instruction improves nursing students' learning engagement, especially vitality and dedication, but not concentration](jigsaw-srl-raises-learning-engagement.md) — related
-- [Cooperative learning produced significantly higher overall learning motivation than lecture-based teaching in a nine-week Vietnamese higher education course](cooperative-learning-higher-motivation-vietnamese-higher-ed.md) — a broader claim this one bears on
+- [Nursing students taught with jigsaw teaching built into a self-regulated learning cycle rated their self-regulated learning ability higher than students taught by traditional lectures](jigsaw-srl-instruction-raises-srl-ability-nursing.md) — related
+- [Nursing students taught with jigsaw plus self-regulated learning instruction rated their overall learning engagement and dedication higher than a lecture class, but not their vitality or concentration](jigsaw-srl-raises-learning-engagement.md) — related
+- [Vietnamese higher education students in a class taught with cooperative learning reported higher motivation after nine weeks than a class taught by lecture](cooperative-learning-higher-motivation-vietnamese-higher-ed.md) — a broader claim this one bears on
 - [In secondary-school research, cooperative learning beat frontal teaching in 68% of comparisons, with STAD most and Jigsaw least successful](secondary-cooperative-learning-newmann-thompson.md) — a broader claim this one bears on
 - [The 7E instructional model raised self-regulated learning ability in nursing probation students, with gains in motivation, cooperation and information literacy but no significant difference in independent learning ability](7e-model-self-regulated-learning-nursing.md) — related
 - [Jigsaw cooperative learning produces higher post-test achievement than lecture-based teaching among Vietnamese university students](jigsaw-higher-achievement-vietnam-mae.md) — related

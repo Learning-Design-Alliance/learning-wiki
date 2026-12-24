@@ -45,5 +45,5 @@ The national competency test (Test for English Majors Band 4) administered after
 
 
 ## Related Claims
-- [Cooperative learning produced significantly higher posttest listening scores than traditional teaching in this study](cl-posttest-higher-than-traditional-listening.md) — related
+- [A class taught listening through cooperative learning scored higher on the posttest than a traditionally taught class](cl-posttest-higher-than-traditional-listening.md) — related
 - [Cooperative learning improves course exam achievement more than lecture teaching in college Comprehensive English classes](cooperative-learning-improves-course-exam-achievement-college.md) — related

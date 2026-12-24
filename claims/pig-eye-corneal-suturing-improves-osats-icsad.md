@@ -47,4 +47,4 @@ The article attributes this finding to cited literature [4, 7], reporting that p
 ## Related Claims
 - [Corneal suturing on pig eyes was ranked the most valuable learning station and suturing on skills boards the least (z = 6.06, p < 0.01).](anzmsc-pig-eyes-most-valued-skills-boards-least.md) — related
 - [Post-training objective assessments show significantly reduced operation time in pattern cutting and suturing tasks and improved suturing quality](objective-task-time-reduction-suturing-quality-gain.md) — related
-- [A 3-week high-fidelity mitral valve repair simulation program improved residents' scores on all 11 OSATS assessment points and reduced completion time](joyce-mvr-osats-improvement.md) — related
+- [Residents scored higher on all 11 points of a surgical skills assessment and worked faster after a 3-week mitral valve repair simulation program than before it](joyce-mvr-osats-improvement.md) — related

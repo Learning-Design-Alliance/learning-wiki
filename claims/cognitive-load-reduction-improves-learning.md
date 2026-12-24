@@ -122,13 +122,13 @@ Concrete load-reduction levers documented elsewhere in this wiki include [chunki
 - [Cognitive Load Management](cognitive-load-management.md) — related
 - [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) — possibly the same claim (merge candidate)
 - [Redundancy Effect Impairs Learning](redundancy-principle.md) — related
-- [Placing heavier cognitive demands on learners can be counterproductive in mapping tasks](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) — related
+- [The authors report that an earlier study suggests heavier cognitive demands in concept-mapping tasks can be counterproductive](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) — related
 - [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — related
 - [Despite ignorance of CLT, surveyed teachers report using some of its principles when designing instructions](teachers-use-clt-principles-despite-ignorance.md) — related
 - [A narrative review cites one study in which simultaneous notes, worked example and explanation aided understanding, and another in which temporally contiguous instruction lowered perceived cognitive load](temporal-contiguity-lower-cognitive-load.md) — related
 - [Reported limitations of AR enhanced analytics include cognitive overload from immersive environments, technological constraints, usability challenges, and inconsistent measurement approaches](ar-analytics-limitations-cognitive-overload-inconsistency.md) — related
 - [Supplementary process estimates linked differentiated support to lower cognitive load for low-proficiency and higher discourse awareness for intermediate learners, but were descriptive only](descriptive-process-estimates-support-layers.md) — related
-- [Step-linked visual grounding externalizes spatial reasoning: synchronized diagrams that reveal auxiliary lines step by step reduce split-attention effort](step-linked-visualization-externalizes-reasoning.md) — a narrower finding that bears on this claim
+- [Students using a geometry AI tutor valued diagrams that draw auxiliary lines step by step with the text, and one said this spared scrolling back and forth to the figure](step-linked-visualization-externalizes-reasoning.md) — a narrower finding that bears on this claim
 - [Presenting related material contiguously in space and time yields large learning benefits](contiguity-spatial-temporal-large-learning-benefits.md) — a broader claim this one bears on
 - [Split-attention worked examples lose their advantage over conventional practice, while integrated formats restore it](split-attention-effect-in-worked-examples.md) — a narrower finding that bears on this claim
 - [The learning benefit of increasing integration is substantially larger for high element interactivity (complex) materials than for low element interactivity materials](element-interactivity-moderates-contiguity-effect.md) — related
@@ -136,12 +136,12 @@ Concrete load-reduction levers documented elsewhere in this wiki include [chunki
 - [Spatial and temporal contiguity effects do not differ significantly in mean magnitude](spatial-temporal-contiguity-equivalent-magnitudes.md) — related
 - [Contiguity effects show no statistically reliable difference between static and dynamic presentation of visual information](static-dynamic-presentation-no-moderation.md) — related
 - [Reduction of cognitive load can sometimes impair learning rather than enhance it](load-reduction-can-impair-learning.md) — reports the opposite
-- [Adding equations to tree diagrams reduced cognitive load but did not improve learning outcomes](adding-equations-to-diagrams-reduced-load-not-outcomes.md) — related
+- [Learners given tree diagrams with equations rated their cognitive load lower than learners given tree diagrams alone, but did not learn more](adding-equations-to-diagrams-reduced-load-not-outcomes.md) — related
 - [Material-oriented interventions such as complexity reduction, cueing/signaling, and text-picture integration are empirically tested support procedures for visual displays](material-oriented-interventions-tested.md) — a broader claim this one bears on
 - [The voluntary/involuntary attention distinction in the embedded-processes model maps onto signaling, coherence, and split-attention principles](voluntary-involuntary-attention-distinction-explains-multimedia-principles.md) — related
 - [Meta-analytic effect sizes for cognitive-motivational techniques are substantial: multimedia d = 1.09 overall (1.01 on recall), elaborative feedback d = 0.71 recall, intrinsic integration d = 0.62](cognitive-motivational-techniques-effect-sizes.md) — related
 - [Reducing extraneous cognitive load is not a significant moderator of drawing support effects on comprehension](extraneous-load-reduction-non-significant-moderator.md) — related
 - [Incorporating interacting elements into a diagrammatic schema reduces cognitive load and enhances understanding](diagrammatic-schema-reduces-load-enhances-understanding.md) — possibly the same claim (merge candidate)
 - [DHH students suggest applying spatial contiguity between interpreter and visuals to reduce split attention](dhh-spatial-contiguity-interpreter-visuals.md) — a narrower finding that bears on this claim
-- [Learners in the integrated-format condition experienced fewer cognitive-load challenges than learners in the split-attention condition](split-attention-integrated-format-fewer-challenges.md) — a narrower finding that bears on this claim
+- [Learners given a problem and its questions on one page reported less difficulty than learners whose questions were on the back of the page](split-attention-integrated-format-fewer-challenges.md) — a narrower finding that bears on this claim
 - [Linking too many embodied interventions at once risks extraneous cognitive load](excessive-embodiment-extraneous-cognitive-load.md) — related

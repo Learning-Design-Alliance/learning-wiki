@@ -45,7 +45,7 @@ Post-course overall assessment on 5-point scales covering simulator effectivenes
 
 
 ## Related Claims
-- [Experienced HEMS participants rate the MeTra simulator's enclosed environment and communication system as highly similar to a real helicopter](metra-simulator-fidelity-ratings.md) — related
+- [Experienced helicopter medical crew rate a simulator's enclosed space and radio communication as closer to a real helicopter than its vibration, noise and visuals](metra-simulator-fidelity-ratings.md) — related
 - [Technical skill scores rose significantly from pre-test to post-test after the course, with the largest gain in fire extinguisher use (+1.11 points)](metra-course-technical-skill-gains.md) — related
 - [Non-technical skills scores rose significantly from pre-test to post-test after a blended simulation-based HEMS basic course, in one uncontrolled pre-post study, with the largest gain in patient management during aircraft malfunction (+1.49 points)](metra-course-nontechnical-skill-gains.md) — related
 - [Participants rated the VOC training highly on means efficacy, usefulness, and satisfaction, suggesting strong perceived value of the tool.](voc-training-high-means-efficacy-satisfaction.md) — related

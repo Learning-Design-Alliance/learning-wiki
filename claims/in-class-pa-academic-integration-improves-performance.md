@@ -45,7 +45,7 @@ The review reports, citing Kibbe et al., a summary of evidence on TAKE 10!, an i
 
 
 ## Related Claims
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — a broader claim this one bears on
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — a broader claim this one bears on
 - [Systematic implementation of Energizers improves on-task behavior during academic instruction in third- and fourth-grade students](energizers-improved-on-task-behavior.md) — a narrower finding that bears on this claim
 - [A classroom-based physical activity program (Energizers) increases children's daily in-school physical activity compared with no program](energizers-increased-in-school-steps.md) — related
 - [A 16-week integrated structured breakfast and morning sport program was associated with greater improvement in Stroop Test performance (selective attention and inhibitory control) than ordinary school routine](breakfast-morning-sport-improves-stroop-selective-attention.md) — related

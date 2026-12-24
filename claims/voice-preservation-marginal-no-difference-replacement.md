@@ -47,5 +47,5 @@ Welch's t-tests on two AI-perception survey items administered to both AI condit
 ## Related Claims
 - [Script&Shift users reported significantly greater perceived control, satisfaction, and publication comfort than both chat-based and standard conditions](scriptshift-greater-writer-agency-all-three-measures.md) — related
 - [Script&Shift participants showed significantly higher Analysis knowledge-transformation scores than both chat-based and standard interface participants](scriptshift-higher-analysis-knowledge-transformation.md) — related
-- [Synchronous AI suggestions shape subsequent writing, offering new ideas but risking influence over the writer's voice and argument](synchronous-suggestions-shape-subsequent-writing.md) — related
+- [Writers reported that suggestions from a synchronous AI agent shaped what they wrote next, giving new ideas but risking their own voice and argument](synchronous-suggestions-shape-subsequent-writing.md) — related
 - [Three multilingual international students critically evaluated AI feedback, recognized peer-AI agreement, and maintained their voices while revising](multilingual-students-critically-evaluate-ai-feedback-pairr.md) — related

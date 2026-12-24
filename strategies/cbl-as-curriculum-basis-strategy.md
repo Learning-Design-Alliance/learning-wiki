@@ -44,7 +44,7 @@ Based on the study's findings, the authors recommend that "CBL can be taken as a
 
 - [Students reported that case-based learning increased interest in the course and awareness of the teaching profession](../claims/cbl-affective-impact-student-opinions.md) [+W]
 - [Students reported cognitive benefits of case-based learning, with CBL2 frequencies higher but time-management problems reported](../claims/cbl-cognitive-impact-student-opinions.md) [+W]
-- [Case-based learning groups achieved significantly higher post-test acquisition scores than control groups in an Introduction to Educational Science course](../claims/cbl-higher-posttest-than-control-teacher-education.md) [+M]
+- [Two case-based learning classes scored significantly higher on the post-test than three conventionally taught classes in an Introduction to Educational Science course](../claims/cbl-higher-posttest-than-control-teacher-education.md) [+M]
 - [Students reported that case-based learning positively affected socialization, communication and cooperative working](../claims/cbl-social-impact-student-opinions.md) [+W]
 - [CBL1 and CBL2 implementations did not differ significantly from each other in post-test acquisition scores](../claims/cbl1-cbl2-no-significant-difference.md) [~M]
 

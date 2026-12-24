@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Finding another job (29.1%) and low apprenticeship pay (13.9%) are the largest barriers to completing the LC101 apprenticeship phase"
-description: "Finding another job (29.1%) and low apprenticeship pay (13.9%) are the largest barriers to completing the LC101 apprenticeship phase"
+title: "Finding another job (29.1%) and low apprenticeship pay (13.9%) were the reasons most often given for not completing the LC101 apprenticeship phase"
+description: "Finding another job (29.1%) and low apprenticeship pay (13.9%) were the reasons most often given for not completing the LC101 apprenticeship phase"
 id: job-and-pay-largest-apprenticeship-barriers
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Finding another job (29.1%) and low apprenticeship pay (13.9%) are the largest barriers to completing the LC101 apprenticeship phase
+# Finding another job (29.1%) and low apprenticeship pay (13.9%) were the reasons most often given for not completing the LC101 apprenticeship phase
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
@@ -38,16 +38,16 @@ Huang, Wenrui, Dajanae Palmer, Ekaete Udoh, Yung Chun, and Jason Jabbari. (2025)
 
 `q2 · i?` · `associational · r2`
 
-Descriptive analysis of survey-reported reasons for non-persistence in the apprenticeship phase (524 participants). The article reports "finding another job with 29.1% of participants" and low pay at 13.9% as the leading reasons.
+Descriptive analysis of survey-reported reasons for non-persistence in the apprenticeship phase. The survey sample was 524 people, but the breakdown by gender counts 223 responses to this question. The article reports "finding another job with 29.1% of participants" and low pay at 13.9% as the leading reasons.
 
 > "The most significant barrier to persistence was finding another job with 29.1% of participants citing it as a reason for non-completion. Low pay was also a notable barrier to persistence with 13.9% of participants."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article words the reason percentages as shares of 524 participants, but its own figures count 188 (coursework) and 223 (apprenticeship) responses.
 
 ## Related Claims
 - [Interest alignment is highest among course completers while economic motivations (higher pay, better benefits, increased stability) are highest among non-completers](interest-alignment-vs-economic-motivations-persistence.md) — related
-- [Time constraints (47.3%) and course difficulty (27.7%) are the two largest barriers to completing the LC101 coursework phase](time-and-difficulty-largest-coursework-barriers.md) — related
+- [Time constraints (47.3%) and course difficulty (27.7%) were the reasons non-completers gave most often for not finishing the LC101 coursework phase](time-and-difficulty-largest-coursework-barriers.md) — related
 - [The most cited barriers to adult learning are situational, but adults also face internal barriers such as low confidence in their ability to learn](adult-learner-barriers-situational-and-internal.md) — a broader claim this one bears on
 - [An adult-education market report asserts, quoting earlier research it does not detail, that adult training yields better results the more closely it relates to a real job or occupation](employer-relevant-training-improves-adult-outcomes.md) — related
 - [Physics Ph.D. students report three main areas of difficulty: professional, economic and personal](physics-phd-three-difficulty-areas.md) — related

@@ -46,7 +46,7 @@ One-way repeated-measures ANOVA on experiment-1's pre-test, post-test and retent
 
 
 ## Related Claims
-- [Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores](time-by-group-interaction-problem-solving-plan.md) — related
+- [In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second](time-by-group-interaction-problem-solving-plan.md) — related
 - [Within the experimental group, attitudes rose significantly from pretest to posttest and monitoring test, and the gain held between posttest and monitoring test](experimental-group-within-group-attitude-increase.md) — related
 - [Within the experimental group, POESPBEE produced significant gains in attitudes and behaviors that were maintained at follow-up, with large within-group effect sizes](poespbee-within-group-gains-maintained-followup.md) — related
 - [Technology-supported teaching produced higher learning retention four months later, while control-group retention fell below its pre-test level](technology-supported-teaching-higher-retention-four-months.md) — related
@@ -63,12 +63,12 @@ One-way repeated-measures ANOVA on experiment-1's pre-test, post-test and retent
 - [Experimental-group students showed significant pre-to-post gains in learning achievement with the CoBl model](cobl-achievement-pre-post-gains.md) — related
 - [Both groups improved greatly from pretest to posttest and maintained performance from posttest to delayed posttest](both-groups-gained-and-maintained-over-time.md) — related
 - [Both groups improved vocabulary retention from pre-test to post-test, with a larger gain in the PowerPoint group](within-group-vocabulary-gains-both-conditions.md) — related
-- [Concept mapping supports retention of science knowledge over five days](concept-mapping-supports-retention-delayed-posttest.md) — related
+- [Third graders who made concept maps lost fewer points over five days after a science unit than peers who answered teacher questions, though the difference in loss was not tested](concept-mapping-supports-retention-delayed-posttest.md) — related
 - [Students' reading and writing scores improved significantly from pre-test to post-tests in all three classes](cle-peer-teaching-reading-writing-gains.md) — related
 - [Within-group gains over time occurred in both groups for academic performance, but only the embodied learning group showed significant within-group gains in attitudes and self-efficacy.](el-within-group-gains-three-outcomes.md) — related
 - [Repeated measures ANOVA confirms significant within-group improvement over time in both intervention groups but not control](repeated-anova-within-group-improvement.md) — related
 - [Both teaching methods produced statistically significant pretest-to-posttest knowledge gains, with no significant difference in posttest scores between groups](pretest-posttest-gains-both-methods-no-posttest-difference.md) — related
-- [LEEP scores improved over five attempts on both simulators, but only the in-house simulator retained statistically significant pairwise gains after correction](leep-learning-progression-in-house-only-significant-pairwise.md) — a narrower finding that bears on this claim
+- [Novices' excision scores improved steadily over five attempts on an in-house 3D-printed simulator, while early gains on a commercial simulator were not sustained](leep-learning-progression-in-house-only-significant-pairwise.md) — a narrower finding that bears on this claim
 - [Post-game engagement in follow-up activities did not affect retention of quiz gains among follow-up respondents.](venomventure-postgame-engagement-null.md) — related
 - [Within the experimental group all pairwise score gains across assessments were significant, whereas the control group showed no significant admission-to-mid-term gain](within-group-score-trajectories-experimental-versus-control.md) — related
 - [Group×time interactions were significant for all four outcomes in two-way repeated measures ANOVA](snpcohs-group-time-interaction-significant.md) — related

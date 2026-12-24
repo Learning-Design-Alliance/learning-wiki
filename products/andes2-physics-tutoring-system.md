@@ -13,7 +13,7 @@ generated:
 # Andes2 physics tutoring system
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (6 for) · 4 studies (2 causal, 1 review, 1 design), `q2` · 1 of 4 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 4 studies (2 causal, 1 review, 1 design), `q2`–`q3` · 1 of 4 report an effect size · 6 claims rest on one study
 
 ## Description
 Andes2 is an intelligent tutoring system for supporting students solving introductory physics homework problems, including algebraic equation solving and validity checking.
@@ -30,7 +30,7 @@ Andes2 is an intelligent tutoring system for supporting students solving introdu
 ### Claims
 - [A changed meaning of equation correctness and derivation method is discussed and its effect on tutor effectiveness evaluated](../claims/changed-correctness-method-evaluated.md) [+W]
 - [Dyads instructed to jointly explain requested bottom-out hints at a lower rate than individual self-explainers in the Andes physics tutor](../claims/joint-explanation-lower-bottom-out-hint-rate.md) [+M]
-- [Dyads requested nearly half as many total on-demand hints as individual self-explainers while solving Andes physics problems](../claims/joint-explanation-fewer-on-demand-hints.md) [+M]
+- [Dyads requested about half as many on-demand hints as individual self-explainers while solving Andes physics problems](../claims/joint-explanation-fewer-on-demand-hints.md) [+M]
 - [Agent-based tutoring systems such as Andes increase student learning in physics, though they cost instructors and students time to learn](../claims/andes-tutor-increases-physics-learning.md) [+M]
 - [Andes produces learning gains by making graded homework feasible and by encouraging semantically well-formed problem solving with step-based feedback](../claims/andes-learning-gains-mechanisms.md) [+M]
 - [Doing homework in Andes raised physics exam performance by approximately one standard deviation over pencil-and-paper homework in a US Naval Academy field evaluation](../claims/andes-homework-support-increases-learning.md) [+M]

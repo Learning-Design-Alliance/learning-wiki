@@ -46,5 +46,5 @@ Friedman test across the three procedures with Wilcoxon Signed Rank post hoc tes
 
 ## Related Claims
 - [Novices rate Fix4Life procedures more favorably than experts, particularly for lifelike tissue manipulation and tissue color](novices-rate-fix4life-more-favorably-than-experts.md) — related
-- [Surgical residents rate laparoscopic procedures on Fix4Life cadavers as Good or Very Good for face validity](residents-rate-fix4life-good-face-validity.md) — related
+- [Junior residents rated Fix4Life embalmed cadavers good or very good for realism in laparoscopic training; surgeons mostly agreed but rated lifelike organ handling only sufficient in two of three procedures](residents-rate-fix4life-good-face-validity.md) — related
 - [Expert surgeons rate Fix4Life as a valuable training modality, with no significant between-procedure differences after Bonferroni adjustment](experts-rate-fix4life-valuable-training-modality.md) — related

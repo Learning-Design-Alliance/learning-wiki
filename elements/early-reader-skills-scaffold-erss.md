@@ -42,7 +42,7 @@ The Early Reader Skills Scaffold is a series of practice activities given to stu
 
 ## Claims
 
-- [Automated speech recognition tutoring supports early reading in three areas: word identification, attention to meaning, and motivation](../claims/asr-tutoring-supports-word-identification-attention-motivation.md) [+W]
+- [A 2024 vendor white paper describes three ways speech-recognition reading tutors may help early readers: word identification, attention to meaning, and motivation](../claims/asr-tutoring-supports-word-identification-attention-motivation.md) [+W]
 - [An intelligent reading tutor used 20 minutes a day offered time efficiencies over conventional human tutoring of 30 or more minutes a day](../claims/intelligent-reading-tutor-time-efficiency-over-human-tutoring.md) [+W]
 - [Word recognition fluency significantly predicted reading comprehension in grades 1-3, with rate becoming the stronger predictor by third grade](../claims/word-recognition-fluency-predicts-comprehension-grades-1-3.md) [+W]
 

@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s11251-021-09570-5"
     title: "Keller, L., Cortina, K. S., Müller, K., & Miller, K. F. (2022). Noticing and weighing alternatives in the reflection of regular classroom teaching: Evidence of expertise using mobile eye-tracking. Instructional Science. https://doi.org/10.1007/s11251-021-09570-5"
     author: "Keller, L., Cortina, K. S., Müller, K., & Miller, K. F."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 1
@@ -24,11 +24,11 @@ sources:
 # Expert and novice teachers do not differ significantly in the number of classroom events they notice when reflecting on their own MET video footage
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3`
+> **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Expert and novice teachers did not differ significantly in the number of noticed classroom events while watching their own MET video footage. [→ Keller 2022](#keller-2022)
+`q2 i?` Expert and novice teachers did not differ significantly in the number of noticed classroom events while watching their own MET video footage. [→ Keller 2022](#keller-2022)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Keller, L., Cortina, K. S., Müller, K., & Miller, K. F. (2022). Noticing and weighing alternatives in the reflection of regular classroom teaching: Evidence of expertise using mobile eye-tracking. Instructional Science. https://doi.org/10.1007/s11251-021-09570-5
 
-`q3 · i?` · `associational · r1`
+`q2 · i?` · `associational · r1`
 
 T-test comparison of 37 teachers (19 novices, 18 experts) reflecting on their own MET videos found no significant difference in noticed events: "M Diff = −0.56, 95% CI [–14.18, 13.06], p = .933". This contradicted Hypothesis 1.
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Social presence influences how social interaction unfolds in online group learning, which in turn affects learning outcomes
-description: Social presence influences how social interaction unfolds in online group learning, which in turn affects learning outcomes
+title: "Social presence is held to shape how social interaction unfolds in online group learning, and through it learning outcomes"
+description: "Social presence is held to shape how social interaction unfolds in online group learning, and through it learning outcomes"
 id: social-presence-shapes-online-group-interaction-and-outcomes
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Social presence influences how social interaction unfolds in online group learning, which in turn affects learning outcomes
+# Social presence is held to shape how social interaction unfolds in online group learning, and through it learning outcomes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Social presence affects the way social interaction in online group learning unfolds, which in turn affects learning outcomes, and social interaction may reciprocally reinforce social presence. [→ Karel Kreijns 2022](#karel-kreijns-2022)
+`q2 i?` Drawing on earlier studies, the authors state that social presence influences how social interaction in online group learning unfolds, which in turn affects learning outcomes, and that social interaction may reinforce social presence. [→ Karel Kreijns 2022](#karel-kreijns-2022)
 
 ## Evidence
 

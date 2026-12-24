@@ -48,7 +48,6 @@ Survey of students and teachers in a Vibrations and Waves course for third-year 
 ## Related Claims
 - [Students' feedback on embedding wxMaxima and other CAS in Calculus courses was predominantly negative](student-feedback-negative-toward-cas-embedding.md) — related
 - [Among RFETM-group students, 95.85% gave positive open-ended feedback, 3.63% neutral or uncertain, and 0.52% negative](rfetm-open-ended-comments-mostly-positive.md) — related
-- [Teachers who engaged with EducaSim generally viewed it as a positive experience](educasim-positive-teacher-sentiment-254-sessions.md) — related
 - [Student feedback on the EYE-ECG2 video was largely positive or neutral, with 74% of intervention students responding](student-feedback-mostly-positive-neutral.md) — related
 - [Thematic analysis of open-ended feedback finds roughly twice as many positive as negative comments on the VR station, dominated by realism and fairness](vrs-thematic-realism-fairness.md) — related
 - [Students trained with formative assessment reported positive course experiences, with 81.4% of open-ended responses expressing positive sentiment](positive-student-satisfaction-formative-assessment-course.md) — related

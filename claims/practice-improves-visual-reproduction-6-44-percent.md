@@ -47,5 +47,5 @@ Small-n laboratory study of three trained observers across about thirty series e
 ## Related Claims
 
 - [Practice gains are greater for nonsense material (average final gain 28%) than for sense-material (average final gain 10%).](nonsense-material-gains-exceed-sense-material.md) — related
-- [Practice effects in visual reproduction are specific: they transfer to new conditions only in proportion to identical ability-conditioning factors.](practice-effects-specific-to-conditions.md) — related
+- [Three trained adults who practised drawing briefly seen images improved, but the author judged the gain specific to the practised material and conditions](practice-effects-specific-to-conditions.md) — related
 - [Percentage of conditioned eyelid responses increases across conditioning sessions, from 7% (initial) to 25% (halfway) to 81% (final)](conditioned-response-percentage-increases-across-sessions.md)

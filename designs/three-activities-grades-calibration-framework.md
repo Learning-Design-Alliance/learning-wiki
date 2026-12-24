@@ -17,7 +17,7 @@ sources:
 # Three-activity framework for interventions that use grades to improve calibration accuracy
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article proposes that improving calibration with grades requires support on three sequential activities: making an estimate, checking the estimate against the actual grade, and reflecting on the cause of any miscalibration. As the authors put it, "First, students need to actually provide a grade estimate before receiving the actual grade. Second, students should check whether there is a mismatch between their initial estimate and their actual grade." Third, students should "reflect on the cause of their miscalibration" to improve future estimates. The study's three conditions operationalized increasing levels of support on these activities.

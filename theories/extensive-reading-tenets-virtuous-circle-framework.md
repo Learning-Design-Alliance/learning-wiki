@@ -41,7 +41,7 @@ The article presents extensive reading as an approach in which learners "read qu
 
 ### Claims
 
-- [Extensive reading improves vocabulary acquisition and spelling through repeated meaningful exposure](../claims/extensive-reading-improves-vocabulary-and-spelling.md) [+W]
+- [Extensive reading is reported to build vocabulary through repeated exposure to words in context, and is strongly related to better spelling](../claims/extensive-reading-improves-vocabulary-and-spelling.md) [+W]
 
 ## Related Theories
 - 

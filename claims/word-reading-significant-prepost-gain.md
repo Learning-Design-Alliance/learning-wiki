@@ -51,6 +51,6 @@ Paired-samples t-test on word reading (pronunciation) scores of the 30 third gra
 - [The synthetic phonics trial significantly improved students' text comprehension scores](comprehension-significant-prepost-gain.md) — related
 - [Explicit phonological awareness instruction significantly improved adult Saudi EFL learners' oral reading literacy from pretest to posttest](pa-instruction-improves-adult-arab-efl-literacy-prepost.md) — related
 - [Indonesian EFL learners' ability to pronounce the target English phonemes rose significantly from pretest to posttest in a single-group pretest-posttest study of QDPR](qdpr-improved-pronunciation-ability.md) — related
-- [Over a decade of legally mandated synthetic phonics in England has not improved standardized reading outcomes (PIRLS, PISA, SATs)](england-mandated-phonics-no-standardized-outcome-gains.md) — related
+- [A review author finds little or no evidence that over a decade of legally mandated synthetic phonics in England improved standardized reading outcomes (PIRLS, PISA, SATs)](england-mandated-phonics-no-standardized-outcome-gains.md) — related
 - [Most students in one uncontrolled pre-post study reported that the trial was helpful or very helpful for their reading skills](students-perceived-reading-skill-gains.md) — related
 - [The group taught by synthetic phonics showed better word reading, spelling, and reading comprehension overall than the analytic phonics group](synthetic-phonics-group-better-overall-outcomes.md) — related

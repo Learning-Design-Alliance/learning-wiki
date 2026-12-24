@@ -46,7 +46,7 @@ Dependent-sample t-tests within each arm of the RCT showed significant pretest-t
 
 ## Related Claims
 - [Within-group knowledge gains from pre-test to post-test are statistically significant in both the intervention and control groups](within-group-knowledge-gains-both-groups-immunohematology.md) — related
-- [Both flipped learning and traditional teaching significantly improved facial nerve anatomy knowledge within groups, with no statistically significant difference between the groups](flipped-learning-facial-nerve-no-between-group-difference.md) — related
+- [Facial nerve anatomy scores rose after both flipped and traditional teaching, with no statistically significant difference between the groups](flipped-learning-facial-nerve-no-between-group-difference.md) — related
 - [Flipped learning produced higher total patient safety competency scores than traditional instruction in fourth-year nursing students](flipped-learning-higher-pscse-total-nursing.md) — related
 - [Flipped learning improved knowledge and skill subscale gains but not attitude gains relative to traditional instruction](flipped-learning-knowledge-skill-not-attitude-gains.md) — related
 - [Knowledge gains after patient safety training were larger for female nurses and nurses working fewer weekly hours; demographic factors showed no significant relation to attitude change](demographic-moderators-patient-safety-learning.md) — related

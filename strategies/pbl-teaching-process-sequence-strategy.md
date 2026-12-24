@@ -42,7 +42,7 @@ The included trials consistently describe a recurring PBL teaching process. As t
 
 - [PBL is associated with higher theoretical examination scores than traditional lecture-based teaching in Chinese pharmacy education (SMD = 1.17)](../claims/pbl-higher-theoretical-scores-chinese-pharmacy.md) [+W]
 - [Heterogeneity among pooled PBL trials in Chinese pharmacy education is high (I2 = 93%)](../claims/pbl-pharmacy-meta-analysis-high-heterogeneity.md) [+W]
-- [Questionnaire results show PBL superior to conventional teaching for learning interest, independent analysis skills, scope of knowledge, self-study, team spirit, and oral expression](../claims/pbl-questionnaire-superiority-six-outcomes.md) [+W]
+- [In Chinese pharmacy trials, students' questionnaire answers favored PBL over conventional teaching for learning interest, independent analysis, scope of knowledge, self-study, team spirit, and oral expression](../claims/pbl-questionnaire-superiority-six-outcomes.md) [+W]
 - [Sensitivity analysis excluding five studies with inadequate randomization leaves the PBL effect on theoretical scores unchanged (SMD = 1.06)](../claims/pbl-sensitivity-analysis-robust-effect.md) [+W]
 
 ## Related Strategies

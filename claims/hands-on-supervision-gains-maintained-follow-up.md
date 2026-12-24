@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The teaching-skill advantage of hands-on supervision was maintained at two-month follow-up
-description: The teaching-skill advantage of hands-on supervision was maintained at two-month follow-up
+title: "Two months after training, students given hands-on supervision still showed more correct teaching skills than students given a self-instructional manual (87% vs 50%), though they had also scored higher before the two trainings began"
+description: "Two months after training, students given hands-on supervision still showed more correct teaching skills than students given a self-instructional manual (87% vs 50%), though they had also scored higher before the two trainings began"
 id: hands-on-supervision-gains-maintained-follow-up
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The teaching-skill advantage of hands-on supervision was maintained at two-month follow-up
+# Two months after training, students given hands-on supervision still showed more correct teaching skills than students given a self-instructional manual (87% vs 50%), though they had also scored higher before the two trainings began
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
@@ -37,14 +37,14 @@ Hatlenes, L. T., & Eikeseth, S. (2016). Effects of Theory Training, Hands-on Sup
 
 `q3 · i?` · `causal · r1`
 
-Follow-up retesting one and two months after the four training sessions showed the hands-on group's advantage was "maintained at a two -month follow -up" with a statistically significant group difference.
+Follow-up retesting one and two months after the four training sessions showed the hands-on group's advantage was "maintained at a two -month follow -up" with a statistically significant group difference. Before the two trainings began, after a shared three-hour lecture, the groups already stood at 56% and 25%, a 31-point gap the article reports as nonsignificant.
 
 > "At the two -month follow-up, mean correct teaching skills for the hands -on group was 87 %, and the mean correct teaching skills for the self-instructional manual group was 50 %, also a statistically significant group difference."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The t values in Table 1 do not follow from its means and SDs with six students per group: about 2.6 after training (printed 6.38) and 3.4 at follow-up (printed 9.38); the lecture-stage t(10)=2.77 is printed as nonsignificant although it would pass p<.05.
 
 ## Related Claims
-- [Hands-on supervision produced higher correct teaching skills than a self-instructional manual after training](hands-on-supervision-superior-to-self-instructional-manual.md) — related
+- [After training, students given hands-on supervision showed more correct teaching skills than students given a self-instructional manual (81% vs 50%), but the gap was already as large before the two trainings began](hands-on-supervision-superior-to-self-instructional-manual.md) — related
 - [Manual group participants reached levels similar to the hands-on group after receiving hands-on supervision](manual-group-catches-up-with-hands-on-supervision.md) — related
 - [The trial hypothesizes video-based supervision outperforms verbal-report supervision on therapist competencies, persisting to 3-month follow-up](video-feedback-supervision-hypothesis-vs-verbal-report.md) — related

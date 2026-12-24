@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Statistically significant linguistic gains after one year of EMI were detected in the semi-immersion group only, despite the immersion group's larger mean gains"
-description: "Statistically significant linguistic gains after one year of EMI were detected in the semi-immersion group only, despite the immersion group's larger mean gains"
+title: "After one year of English-medium instruction, only the semi-immersion group showed a statistically significant gain, on the grammar task alone, although the full-immersion group's mean gains were similar or larger"
+description: "After one year of English-medium instruction, only the semi-immersion group showed a statistically significant gain, on the grammar task alone, although the full-immersion group's mean gains were similar or larger"
 id: emi-gains-semi-immersion-only
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Statistically significant linguistic gains after one year of EMI were detected in the semi-immersion group only, despite the immersion group's larger mean gains
+# After one year of English-medium instruction, only the semi-immersion group showed a statistically significant gain, on the grammar task alone, although the full-immersion group's mean gains were similar or larger
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across groups, significant gains appeared only in the semi-immersion group, although the immersion group's mean improvements were larger on several tasks. [→ Ament 2015](#ament-2015)
+`q2 i?` The only significant gain was in the semi-immersion group's grammar score (32.0 to 43.6, p = .01); the immersion group's mean rose by 12.6 points on grammar and 14.1 on cloze, but neither gain was significant, and listening did not improve in either group. [→ Ament 2015](#ament-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Ament, J. R., & Pérez Vidal, C. (2015). Linguistic outcomes of English medium i
 
 `q2 · i?` · `causal · r1`
 
-Discussion-section contrast of the two groups' T1-to-T2 results: "statistically significant gains were detected in the SIM group only," while IM means were higher; the comparison rests on small samples (N=7 and N=9) analysed with non-parametric tests.
+Discussion-section contrast of the two groups' T1-to-T2 results: "statistically significant gains were detected in the SIM group only," while IM means were higher; the comparison rests on small samples (N=7 and N=9) analysed with non-parametric tests within each group. Students were in different degree programmes, not randomly assigned, gains were not compared directly between groups, and some participants took only one of the two tests.
 
 > "The mean values reflect more average improvements in the IM group but when tested statistically significant gains were detected in the SIM group only."
 

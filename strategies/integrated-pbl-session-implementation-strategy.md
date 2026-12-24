@@ -17,7 +17,7 @@ sources:
 # Implement a two-stage integrated PBL process: pre-class preparation, in-class group case discussion, self-study, and next-class group reporting
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 1 mixed, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (3 for, 1 mixed, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 The article's implementable recipe runs: instructors prepare PowerPoint, cases and handouts delivered "at least a week before the class"; students in groups of 8 or 9 preview and clarify unfamiliar concepts; in class they read case materials, discuss within groups led by an appointed group leader, raise, define and analyze problems, identify key issues and set learning goals; instructors give only brief guidance without detailed answers; students then self-study, and each group's speaker reports solutions in the next class before instructor summary.
@@ -48,7 +48,6 @@ The article's implementable recipe runs: instructors prepare PowerPoint, cases a
 - [Baseline characteristics of the integrated PBL + LBC and LBC groups did not differ significantly in gender, nationality, or age](../claims/baseline-equivalence-integrated-pbl-groups.md) [~W]
 - [Up to 90% of students felt their humanistic care literacy was improved after the clinical-medicine integrated PBL course, with <36.7% feeling stressed](../claims/integrated-pbl-humanistic-care-and-stress-findings.md) [+W]
 - [Undergraduate medical students receiving integrated PBL combined with LBC scored significantly higher than LBC-only students in most clinical examinations (all P < .01)](../claims/integrated-pbl-lbc-higher-clinical-exam-scores.md) [+W]
-- [About 75% of students endorsed promoting integrated PBL, with >80% satisfaction and perceived gains in independent learning and problem-solving](../claims/integrated-pbl-student-satisfaction-feedback.md) [+W]
 - [No significant difference in Obstetrics and Gynecology scores between integrated PBL + LBC and LBC groups](../claims/obgyn-no-significant-difference-integrated-pbl.md) [-W]
 - [Scores in the basic-medicine and clinical-medicine integrated PBL courses did not differ significantly within the experimental group when comparing the two course stages](../claims/two-integrated-pbl-stages-similar-scores.md) [+W]
 

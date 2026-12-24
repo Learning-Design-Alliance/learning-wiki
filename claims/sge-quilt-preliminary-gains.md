@@ -46,4 +46,4 @@ Preliminary classroom evaluation (n = 22 undergraduates): pre-test, then QuILT, 
 
 ## Related Claims
 - [Working on the SGE QuILT after traditional instruction substantially improved post-test performance in two junior-senior level classes (53% to 92% and 37% to 84%)](sge-quilt-improves-posttest-scores.md) — a broader claim this one bears on
-- [The tutorials helped students who performed poorly (0-33%) on the pre-test after traditional instruction](tutorials-help-low-pretest-scorers.md) — related
+- [Students who scored 0-33% before research-based electrostatics tutorials scored far higher on the post-test (no untreated comparison)](tutorials-help-low-pretest-scorers.md) — related

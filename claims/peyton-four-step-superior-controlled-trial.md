@@ -60,7 +60,7 @@ Bugaj T. J., Nikendei C. (2016). Practical Clinical Training in Skills Labs: The
 
 `q2 · i?` · `review · r2`
 
-The review reports, citing controlled trials by Krautter and colleagues, that Peyton's Four-Step Approach (demonstration, deconstruction, comprehension, performance) outperformed simple instructions in technical skills training. No effect size is printed in the review.
+The review reports, citing a controlled trial and a later clarification study by Krautter and colleagues, that Peyton's Four-Step Approach (demonstration, deconstruction, comprehension, performance) outperformed simple instructions in technical skills training. No effect size is printed in the review.
 
 > "Compared to the provision of simple instructions, Peyton's approach has been shown to be more conducive, especially, in regard to observed professionalism and concomitant doctor-patient communication and also leads to the more rapid implementation of new activities [29], [30]."
 

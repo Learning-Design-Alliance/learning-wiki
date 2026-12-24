@@ -17,7 +17,7 @@ sources:
 # Provide about five repeats of scenario training after an introductory session for the technical core, and train basket stone retrieval separately according to each trainee's skill level
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The authors derive a curriculum recommendation from their own plateau observations: "Based on our observation that OSATS scores reached a plateau in the 5th and 6th sessions, we consider that five repeats of scenario-training of stone treatment after the introduction session would be sufficient to learn the core tasks of stone surgery regarding technical aspects." Basket training is treated as a separable component, since the timed basket-catch step was the only one not accomplished and its completion time did not improve across sessions.
@@ -41,7 +41,7 @@ The authors derive a curriculum recommendation from their own plateau observatio
 ## Claims
 
 - [OSATS-assessed technical skill improves over six repeated high-fidelity ureterorenoscopy simulation sessions with evidence of plateauing in both tasks](../claims/osats-improves-plateau-six-sessions-ureterorenoscopy.md) [+W]
-- [Procedural checklist scores improve over the sessions with similar plateauing, and all steps except the timed basket catch are accomplished](../claims/checklist-scores-improve-plateau-steps-mastered.md) [+W]
+- [Medical students' checklist scores in simulated ureterorenoscopy rose over six sessions and then plateaued, with every step accomplished except the timed basket catch](../claims/checklist-scores-improve-plateau-steps-mastered.md) [+W]
 - [Time needed to catch the stone in the basket shows no significant improvement across the six ureterorenoscopy simulation sessions](../claims/basket-stone-retrieval-time-no-improvement.md) [+W]
 
 ## Related Patterns

@@ -50,5 +50,4 @@ Problems in the article itself, found on checking this page against it: Table 7'
 - [In one EFL study, students taught with discussion-based approaches scored higher than basal-instruction students on comprehension of texts beyond the lessons, though the printed basal mean appears to be a misprint](discussion-based-instruction-improves-beyond-lesson-transfer-efl.md) — related
 - [Discussion-based instruction improves theme-related essay performance over basal instruction](discussion-based-instruction-improves-theme-essays-efl.md) — related
 - [Discussion-based instruction does not improve factual comprehension relative to basal instruction](discussion-based-instruction-no-factual-comprehension-advantage.md) — related
-- [The article concludes that reading comprehension in general is enhanced through collaboration and interaction](comprehension-enhanced-through-collaboration-interpretation.md) — a broader claim this one bears on
 - [Saudi young EFL learners taught reading with talking story books significantly outperformed control-group peers on the combined reading comprehension measures](talking-story-books-manova-omnibus-significant.md) — related

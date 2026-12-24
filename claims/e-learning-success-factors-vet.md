@@ -65,4 +65,4 @@ Narrative review discussion attributing factors to Regmi & Jones (2020), plus th
 
 ## Related Claims
 - [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — related
-- [Ongoing technical and pedagogical support plus ample mathematics resources were the two elements teachers identified as key to successful implementation](mathsflip-implementation-support-resources.md) — related
+- [The MathsFlip process evaluation identified ongoing technical and professional support for teachers and ample mathematics resources as the two elements that signalled likely successful implementation](mathsflip-implementation-support-resources.md) — related

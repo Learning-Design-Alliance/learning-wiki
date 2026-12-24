@@ -14,7 +14,7 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1469668"
     title: "Ismayilli, T. M., Mammadova, K. M., & Asadova, A. A. (2025). The impact of educational games on speaking skills in the foreign language teaching process. Novitas-ROYAL (Research on Youth and Language), 19(1), 229–240. https://eric.ed.gov/?id=EJ1469668"
     author: "Ismayilli, T. M., Mammadova, K. M., & Asadova, A. A."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -23,12 +23,12 @@ sources:
 # Students view games as relaxing and fun, building confidence for speaking
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Relaxing and fun were the most frequent codes in students' general views on using games to develop speaking skills. [→ Ismayilli 2025](#ismayilli-2025)
+`q1 i?` Relaxing and fun were the most frequent codes in students' general views on using games to develop speaking skills. [→ Ismayilli 2025](#ismayilli-2025)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Ismayilli, T. M., Mammadova, K. M., & Asadova, A. A. (2025). The impact of educational games on speaking skills in the foreign language teaching process. Novitas-ROYAL (Research on Youth and Language), 19(1), 229–240. https://eric.ed.gov/?id=EJ1469668
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Content analysis of general views on games (Table 1) found relaxing and fun were each coded for 11 students, useful for 9, and exciting for 7; one student said games reduce stress while speaking and increase enthusiasm because they are fun.
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students learning software modeling through an educational escape room outperform students taught by traditional lecture in knowledge acquisition (ANCOVA-adjusted post-test, r = 0.25)
-description: Students learning software modeling through an educational escape room outperform students taught by traditional lecture in knowledge acquisition (ANCOVA-adjusted post-test, r = 0.25)
+title: "Students reviewing software modeling through an educational escape room outperform students given a traditional review lecture on a knowledge test (ANCOVA-adjusted post-test, r = 0.25)"
+description: "Students reviewing software modeling through an educational escape room outperform students given a traditional review lecture on a knowledge test (ANCOVA-adjusted post-test, r = 0.25)"
 id: escape-room-outperforms-lecture-software-modeling
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Students learning software modeling through an educational escape room outperform students taught by traditional lecture in knowledge acquisition (ANCOVA-adjusted post-test, r = 0.25)
+# Students reviewing software modeling through an educational escape room outperform students given a traditional review lecture on a knowledge test (ANCOVA-adjusted post-test, r = 0.25)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
@@ -37,7 +37,7 @@ Aldo Gordillo and Daniel López-Fernández. (2024). Are Educational Escape Rooms
 
 `q3 · i2` · `causal · r2`
 
-Cluster randomized controlled trial with 326 software engineering students; 164 played the escape room, 162 received a traditional lecture of equal duration covering the same UML topics. ANCOVA with pretest as covariate showed "a statistically signiﬁcant difference with a small to medium effect size ( p-value < 0.001, r = 0.25)" favoring the escape room group.
+Cluster randomized controlled trial with 326 software engineering students; 164 played the escape room, 162 received a traditional lecture of equal duration covering the same UML topics. Both sessions came after the course unit on software modeling and were meant to reinforce topics students had already learned. ANCOVA with pretest as covariate showed "a statistically signiﬁcant difference with a small to medium effect size ( p-value < 0.001, r = 0.25)" favoring the escape room group.
 
 > "The comparison of the post-test scores between groups, which was performed by using ANCOV A with the pretest scores as covariate, revealed a statistically signiﬁcant difference with a small to medium effect size ( p-value < 0.001, r = 0.25) in favor of the experimental group."
 

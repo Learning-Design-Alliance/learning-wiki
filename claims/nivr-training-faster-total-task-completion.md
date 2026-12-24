@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Nurses trained with NIVR simulation completed the six OSCE tasks significantly faster than conventionally trained nurses
-description: Nurses trained with NIVR simulation completed the six OSCE tasks significantly faster than conventionally trained nurses
+title: "Nurses trained with NIVR simulation completed six OSCE tasks in less total time than conventionally trained nurses, with significant gains on two of the six tasks and no difference in scores"
+description: "Nurses trained with NIVR simulation completed six OSCE tasks in less total time than conventionally trained nurses, with significant gains on two of the six tasks and no difference in scores"
 id: nivr-training-faster-total-task-completion
 status: review
 generated:
@@ -29,14 +29,14 @@ sources:
     rigour: 3
 ---
 
-# Nurses trained with NIVR simulation completed the six OSCE tasks significantly faster than conventionally trained nurses
+# Nurses trained with NIVR simulation completed six OSCE tasks in less total time than conventionally trained nurses, with significant gains on two of the six tasks and no difference in scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3` · `i3` large
 > **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i3` The NIVR group's total completion time for the six target tasks was significantly shorter than the control group's (t88=5.10, P<.001, Cohen d=1.08), an average reduction of about 3 minutes. [→ Zhang D 2025](#zhang-d-2025)
+`q3 i3` The NIVR group's total completion time for the six target tasks was significantly shorter than the control group's (t88=5.10, P<.001, Cohen d=1.08), an average reduction of about 3 minutes. Only two of the six tasks were significantly faster, and performance scores did not differ. [→ Zhang D 2025](#zhang-d-2025)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Zhang D, Fu M, Zhang J, Li Y, Chen L, Chen Y, Zhong Z, Zhang Y. (2025). Evaluati
 
 `q3 · i3` · `causal · r2`
 
-Secondary outcome in the randomized trial: time spent at each OSCE station was recorded for 90 nurses; the NIVR group showed "a notably shorter total duration in completing the 6 target tasks than the control group" with a large effect size of Cohen d=1.08.
+Secondary outcome in the randomized trial: time spent at each OSCE station was recorded for 90 nurses; the NIVR group showed "a notably shorter total duration in completing the 6 target tasks than the control group" with a large effect size of Cohen d=1.08. The difference was significant only for receiving patients in the ward (d=0.68) and leaving the isolation area (d=0.64). Speed before training was not measured.
 
 > "However, the intervention group demonstrated a notably shorter total duration in completing the 6 target tasks than the control group (t88=5.10, P<.001, Cohen d=1.08; Table 3)."
 

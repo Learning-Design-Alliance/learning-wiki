@@ -50,5 +50,5 @@ The article cites investigations on learning as the basis for this teaching prin
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — a broader claim this one bears on
 - [Distributed presentations are recalled better than massed presentations in free recall (the spacing effect), and requiring likelihood ratings did not significantly alter this effect](spacing-effect-free-recall-dp-beats-mp.md) — a broader claim this one bears on
 - [In Experiment 1, the type-of-recall by varied-constant by distribution interaction was significant, with a massed-distributed effect only in constant cued recall and a distribution effect in both free-recall conditions](cued-free-recall-interaction-varied-constant-distribution.md) — related
-- [Reading a selection through as a whole gives better study results than studying it part by part](whole-method-study-beats-part-method.md) — related
+- [A 1916 essay for teachers reported that most psychological investigations favoured reading a selection through as a whole over studying it part by part](whole-method-study-beats-part-method.md) — related
 - [Microteaching gives ACP facilitator trainees a feeling of self-efficacy through successful repetition, according to the authors' course experience](microteaching-self-efficacy-successful-repetition.md) — related

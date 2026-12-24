@@ -45,7 +45,7 @@ Quasi-experimental study by Turnuklu et al. in Turkey with a control group and 6
 
 
 ## Related Claims
-- [Conflict resolution, peace education and peer mediation programs have a large overall positive effect on students' conflict resolution skills (Hedge's g = 1.256)](cre-pe-pm-large-overall-effect-conflict-resolution-skills.md) — related
+- [Across 23 Turkish studies with control groups, students given conflict resolution, peace education or peer mediation programs scored much higher on conflict resolution scales (Hedges' g = 1.256)](cre-pe-pm-large-overall-effect-conflict-resolution-skills.md) — related
 - [Program effects were maintained one year later, and aggressive conflict-resolution strategies decreased significantly at follow-up](ei-program-effects-maintained-follow-up.md) — related
 - [Implementation of pocket restorative practice approaches in schools is associated with positive effects in the large majority of reviewed studies, though most evidence is of low methodological quality](prpa-implementation-mostly-positive-effects-review.md) — a broader claim this one bears on
 - [Effect sizes do not differ significantly by education level, though primary school applications showed the largest point estimate (g = 1.564)](no-significant-difference-by-education-level.md) — related

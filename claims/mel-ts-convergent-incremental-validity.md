@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The scale showed convergent and incremental validity through medium-size correlations with established cognitive load measures
-description: The scale showed convergent and incremental validity through medium-size correlations with established cognitive load measures
+title: "Mental load and mental effort ratings correlated with matching cognitive load measures, and load ratings detected distracting details that a difficulty rating missed"
+description: "Mental load and mental effort ratings correlated with matching cognitive load measures, and load ratings detected distracting details that a difficulty rating missed"
 id: mel-ts-convergent-incremental-validity
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# The scale showed convergent and incremental validity through medium-size correlations with established cognitive load measures
+# Mental load and mental effort ratings correlated with matching cognitive load measures, and load ratings detected distracting details that a difficulty rating missed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` The new scale correlated at medium size with established cognitive load measures, supporting both convergent validity and incremental validity over difficulty appraisals. [→ Tino Endres 2025](#tino-endres-2025)
+`q3 i?` Mental load ratings correlated most with intrinsic load (r = .76) and extraneous load (r = .46), and mental effort ratings most with germane load (r = .59). Adding distracting details raised load ratings but not ratings of task difficulty. [→ Tino Endres 2025](#tino-endres-2025)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Tino Endres, Lisa Bender, Stoo Sepp, Shirong Zhang, Louise David, Melanie Trypke
 
 `q3 · i?` · `causal · r2`
 
-Quantitative validity analysis accompanying the preregistered experiment. The article reports "evidence for convergent and incremental validity shown by medium-size correlations with established cognitive load measures". Correlation coefficients are not printed in the available text, so no effect size is coded.
+Quantitative validity analysis accompanying the preregistered experiment. The article reports "evidence for convergent and incremental validity shown by medium-size correlations with established cognitive load measures". The comparison scale was Klepsch et al. (2017). Load and difficulty ratings correlated at r = .77, but the distracting details changed only the load ratings (η2 = .03) and not the difficulty ratings (p = .331).
 
 > "We found evidence for convergent and incremental validity shown by medium-size correlations with established cognitive load measures."
 

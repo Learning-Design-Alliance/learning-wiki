@@ -47,5 +47,5 @@ Exploratory qualitative analysis (EA4): interest texts were embedded with jina-e
 
 
 ## Related Claims
-- [Students critiqued the broad grain size of teacher-in-the-loop personalization and personalization itself met resistance](students-critique-grain-size-personalization-resistance.md) — related
+- [A few students (9 of 422 response sets) critiqued how teacher-in-the-loop personalization was implemented, including some who objected to personalization itself](students-critique-grain-size-personalization-resistance.md) — related
 - [Prior difficulty collections mostly lack fine-grained classification of student difficulties](prior-difficulty-collections-lack-fine-grained-classification.md) — related

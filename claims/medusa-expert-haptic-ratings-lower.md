@@ -65,7 +65,7 @@ In the same validation study, the learnability of haptic interaction with the an
 
 ## Related Claims
 - [IVR application shows face validity for realism of anatomy and equipment, but tissue-interaction realism is rated low due to suboptimal haptic feedback](ivr-face-validity-haptic-limitation.md) — related
-- [VR neurosurgical simulators show favourable visual realism but low haptic fidelity, with only 12% of participants in one study agreeing haptics were realistic](vr-neurosurgical-simulators-low-haptic-fidelity.md) — possibly the same claim (merge candidate)
+- [Users rate VR neurosurgical simulators favourably for visual realism but often low for haptic realism, with only 12% in one study agreeing the haptics matched real surgery](vr-neurosurgical-simulators-low-haptic-fidelity.md) — possibly the same claim (merge candidate)
 - [Content validity of the Endonix simulator is merely sufficient, with realism ratings lowest among experienced endoscopists](endonix-limited-content-validity-realism.md) — related
 - [Neurosurgical simulation models across 18 included studies received favourable face validity ratings for visual realism, but haptic realism was a key limitation](neurosurgical-simulation-face-validity-visual-favourable-haptic-limited.md) — possibly the same claim (merge candidate)
 - [The mixed-reality aneurysm clipping simulator achieved robust face and content validity, with mean questionnaire scores between 3.13 and 4.25 among 40 neurosurgeons](medusa-simulator-face-content-validity.md) — related

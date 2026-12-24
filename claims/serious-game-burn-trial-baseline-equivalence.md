@@ -46,7 +46,7 @@ Baseline comparison in the randomized trial (Table 2): age (P = 0.351), sex (P >
 
 
 ## Related Claims
-- [The serious game intervention produced statistically significant post-intervention improvements in all seven Mini-CEX skill domains with large effect sizes (partial η² 0.71–0.90)](serious-game-all-seven-mini-cex-domains.md) — related
+- [Medical students given a serious burn-management game on top of standard training were rated higher than controls in all seven Mini-CEX skill domains (partial η² 0.71–0.90)](serious-game-all-seven-mini-cex-domains.md) — related
 - [Adding a serious game to standard burn training produces a large improvement in Mini-CEX total clinical competence scores relative to standard training alone](serious-game-burn-mini-cex-total-score.md) — related
 - [The adjusted intervention effect varied across Mini-CEX domains, largest for therapeutic planning (MD 3.96) and diagnostic planning (MD 3.70) and smallest for history taking (MD 2.87)](serious-game-domain-effect-size-variation.md) — related
 - [Before intervention, treatment and control kindergartners did not differ on age, demographics, vocabulary, phoneme segmentation, letter knowledge, or reading](pretest-equivalence-phoneme-awareness-kindergarten-trial.md) — related

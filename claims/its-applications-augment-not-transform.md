@@ -49,7 +49,7 @@ The review reports this second-hand from Son's (2024) synthesis, attributing the
 - [Intelligent tutoring systems are a mature, technologically sophisticated implementation of AI-driven personalized learning with mostly positive outcomes in programming, mathematics, and STEM](its-mature-implementation-personalized-learning.md) — reports the opposite
 - [Teaching primarily helps the student agent realize existing potential rather than raise its absolute performance ceiling](teaching-narrow-pass-gap-not-ceiling.md) — related
 - [AI is not yet ready to replace teachers but presents a real possibility to augment them](ai-augments-not-replaces-teachers.md) — related
-- [A minimalist approach to intelligence and adaptivity can still achieve practical success at scale in real classrooms](a-little-intelligence-can-go-a-long-way.md) — related
+- [Editors of a journal issue argue from the wide classroom use of ASSISTments that a tutoring system with little adaptivity can still succeed in practice](a-little-intelligence-can-go-a-long-way.md) — related
 - [Reports of transformation in teaching practices are associated with changes in the roles of teachers and students, with transforming uses focused on active methodologies](transformation-associated-with-role-shifts-active-methodologies.md) — related
 - [SAMR describes levels of subject-based technology integration but omits pedagogical, technological and learning-design supports for transitioning between stages](samr-narrow-descriptive-limits.md) — related
 - [Use of pre-existing domain-specific technology applications facilitates higher teaching quality than generic applications requiring teacher integration](domain-specific-materials-support-quality.md) — related

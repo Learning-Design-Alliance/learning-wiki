@@ -50,6 +50,6 @@ The discussion of the training study reports that the active control group, whic
 ## Related Claims
 - [Method Of Loci Training Increases Durable Word Recall 24H](mnemonic-training-improves-24h-recall.md)
 - [Six weeks of method of loci training did not significantly improve recognition of word order relative to control groups](method-of-loci-training-no-significant-order-recognition-gain.md) — related
-- [No significant differences in attention or working memory were found between intervention and control groups at either follow-up](no-attention-working-memory-effects-social-media-training.md) — related
+- [A 4-week social media workshop produced no significant differences in older adults' attention or working memory compared with a wait-list group at 4 weeks or 4 months](no-attention-working-memory-effects-social-media-training.md) — related
 - [Memory gains from method-of-loci training persist at four-month follow-up](mnemonic-training-gains-persist-4-months.md) — related
 - [Gesture-based Leap Motion instruction improved Grade 12 EFL learners' working memory capacity more than traditional instruction over six weeks.](gesture-based-efl-working-memory-gains.md) — related

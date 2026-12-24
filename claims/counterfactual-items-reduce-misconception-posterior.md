@@ -47,5 +47,5 @@ Proposition 1, an analytical result proved under the Bayesian mixture model of S
 
 ## Related Claims
 - [Counterfactual items reduce a targeted misconception posterior faster than items that do not violate the shortcut (proven bound)](counterfactual-advantage-over-standard-items.md) — a broader claim this one bears on
-- [Counterfactual probabilities of necessity and sufficiency quantify the causal effect of hints and skills on task performance](pn-ps-counterfactuals-help-and-skill-effects.md) — related
+- [A causal model of an assessment can estimate how likely a hint or a skill level is to be necessary or sufficient for solving a task, though its estimates are not yet validated](pn-ps-counterfactuals-help-and-skill-effects.md) — related
 - [Individualised counterfactual inferences estimate whether a specific student would have performed differently under different help conditions](individual-counterfactuals-student-help-conditions.md) — related

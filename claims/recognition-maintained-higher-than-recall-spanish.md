@@ -47,6 +47,6 @@ Interpretation based on the C2 control group (20 adults aged 41–62 with no Spa
 ## Related Claims
 - [Intersession interval and acquisition presentations also have large effects on recognition of unrecalled words, against a base performance of approximately 62%](spacing-and-difficulty-effects-on-recognition-of-unrecalled-words.md) — related
 - [Vocabulary knowledge gained from eight encounters persisted over two weeks, with no significant immediate-to-delayed test differences](vocabulary-gains-persist-two-weeks.md) — related
-- [Structured CAI with spaced practice and spaced review produced better recall and retention than unstructured CAI](structured-cai-spacing-improves-recall-and-retention.md) — related
+- [Undergraduates given a computer lesson with spaced practice and spaced review scored higher at once and a week later than those given the same content without them](structured-cai-spacing-improves-recall-and-retention.md) — related
 - [A no-training control group identified 62% of the Spanish words on the recognition test, showing a substantial incidental-learning contribution to recognition](incidental-learning-recognition-control-baseline.md) — a narrower finding that bears on this claim
 - [Long-term retention of school-learned Spanish over 50 years is predictable from the level of original training, grades received, and training in other Romance languages](spanish-retention-predictable-from-original-training.md) — related

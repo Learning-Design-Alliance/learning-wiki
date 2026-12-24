@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Blended PBL produces greater knowledge gain between pre-test and post-test than original PBL in Japanese medical students
-description: Blended PBL produces greater knowledge gain between pre-test and post-test than original PBL in Japanese medical students
+title: "Japanese medical students in blended PBL gained more from pre-test to post-test than students in original PBL"
+description: "Japanese medical students in blended PBL gained more from pre-test to post-test than students in original PBL"
 id: bpbl-greater-knowledge-gain
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Blended PBL produces greater knowledge gain between pre-test and post-test than original PBL in Japanese medical students
+# Japanese medical students in blended PBL gained more from pre-test to post-test than students in original PBL
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -37,16 +37,16 @@ Shimizu Ikuo, Nakazawa Hideyuki, Sato Yoshihiko, Wolfhagen Ineke H. A. P., Köni
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental comparison using a pre-test post-test design with 10 multiple-choice questions adapted from past national licence examinations. Progress in test scores was computed as the pre-post difference; PBL mean progress was -0.625 and bPBL 0.755 (Table 2, p = 0.026). No effect size is printed in the running text, so impact is uncoded.
+Quasi-experimental comparison of students grouped by month of rotation (original PBL n = 24, blended PBL n = 72), using a pre-test post-test design with 10 multiple-choice questions adapted from past national licence examinations. Progress in test scores was computed as the pre-post difference; PBL mean progress was -0.625 and bPBL 0.755 (Table 2, p = 0.026). The blended group started lower (4.994 vs 5.792) and ended higher (5.740 vs 5.167). The eta-squared printed (0.406) does not fit the F value beside it, so impact is uncoded.
 
 > "Results of the comparison between the conditions revealed that students in the bPBL condition significantly improved on the test score between the pre-test and post-test (p = 0.0026), compared to the PBL condition (see Table 2)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 is inconsistent: with F(1,90) = 2.412, 3.026 and 2.277 the p values would be about .12, .09 and .13, not .032, .007 and .026, and eta squared would be about .03, not .33 to .41 (the "F" column may hold t values). A motivation difference of 0.04 on SDs of 0.9 cannot be significant. The knowledge p value is .026 in the table and .0026 in the text.
 
 ## Related Claims
-- [Blended PBL raises medical students' self-efficacy and motivation triggered by group discussions more than original PBL](bpbl-higher-self-efficacy-motivation.md) — related
-- [Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
+- [Medical students in blended PBL rated their self-efficacy higher than students in original PBL](bpbl-higher-self-efficacy-motivation.md) — related
+- [Nursing students in a blended problem-based learning class scored significantly higher on the course exam than those in problem-based or lecture classes](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
 - [Replacing the first PbL group meeting with a written internet chat does not worsen summative exam results compared with conventional on-site PbL](bpbl-chat-first-session-no-exam-difference.md) — related
 - [Objective AI knowledge scores rose from pretest to posttest among Japanese medical students after a 1-day PBL program on AI ethics, in a single-group pre-post study](pbl-ai-ethics-mcq-knowledge-gain.md) — related
 - [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](bl-pbl-outperform-tlm-algebra.md) — related

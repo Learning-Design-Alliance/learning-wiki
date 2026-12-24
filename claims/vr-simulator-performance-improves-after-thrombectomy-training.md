@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1177/15910199231198275"
     title: "Olav Søvik, Arnstein Tveiten, Halvor Øygarden, Pål Johan Stokkeland, Hanne Brit Hetland, Magnus Sundgot Schneider, Knut Olav Sandve, Marianne Altmann, Dan Levi Hykkerud, Johanna Ospel, Mayank Goyal, Hege Langli Ersdal, Martin Wilhelm Kurz and Per Kristian Hyldmo. (2023). Virtual reality simulation training in stroke thrombectomy centers with limited patient volume—Simulator performance and patient outcome. Interventional Neuroradiology. https://doi.org/10.1177/15910199231198275"
     author: Olav Søvik, Arnstein Tveiten, Halvor Øygarden, Pål Johan Stokkeland, Hanne Brit Hetland, Magnus Sundgot Schneider, Knut Olav Sandve, Marianne Altmann, Dan Levi Hykkerud, Johanna Ospel, Mayank Goyal, Hege Langli Ersdal, Martin Wilhelm Kurz and Per Kristian Hyldmo
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -24,12 +24,12 @@ sources:
 # VR simulator performance of interventional radiologists improved significantly from pretest to posttest on all outcome measures in both test cases, except contrast volume in case 1
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Olav Søvik 2023: the intervention came bundled with another change (read from the study by two models, 2026-11-05)
 
 ## Subclaims
-`q3 i?` After a five-month VR simulator training period, participants improved significantly on procedure time, steps completed, handling errors, fluoroscopy time, and radiation dose in both test cases; contrast volume in case 1 showed only a non-significant trend. [→ Olav Søvik 2023](#olav-svik-2023)
+`q1 i?` After a five-month VR simulator training period, participants improved significantly on procedure time, steps completed, handling errors, fluoroscopy time, and radiation dose in both test cases; contrast volume in case 1 showed only a non-significant trend. [→ Olav Søvik 2023](#olav-svik-2023)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Olav Søvik, Arnstein Tveiten, Halvor Øygarden, Pål Johan Stokkeland, Hanne Brit Hetland, Magnus Sundgot Schneider, Knut Olav Sandve, Marianne Altmann, Dan Levi Hykkerud, Johanna Ospel, Mayank Goyal, Hege Langli Ersdal, Martin Wilhelm Kurz and Per Kristian Hyldmo. (2023). Virtual reality simulation training in stroke thrombectomy centers with limited patient volume—Simulator performance and patient outcome. Interventional Neuroradiology. https://doi.org/10.1177/15910199231198275
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Before-after study of 19 interventional radiologists and residents at three Norwegian stroke centers using a Mentice VIST G5 simulator, with two test cases as pretest and posttest. The article reports "statistically significant for all outcome measures in both cases" except case 1 contrast volume (p = 0.072 in Table 1).
+Before-after study of 19 interventional radiologists and residents at three Norwegian stroke centers using a Mentice VIST G5 simulator, with the same two test cases as pretest and posttest and no comparison group. The article reports "statistically significant for all outcome measures in both cases" except case 1 contrast volume (p = 0.072 in Table 1).
 
 > "The mean improvement between the pretest and posttest was statistically significant for all outcome measures in both cases, except for contrast volume used in case 1, where there was a non-significant trend towards improvement"
 

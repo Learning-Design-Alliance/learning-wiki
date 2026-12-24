@@ -64,6 +64,6 @@ Between-subjects tests on normalized change (c) in Spring 2015 replicated the Fa
 
 
 ## Related Claims
-- [Focal students in a graduate student–led supplemental course improved relative to non-enrolled peers between exam 1 and exam 2, with no additional relative gains on subsequent exams](supplemental-course-focal-students-improve-exam1-to-exam2.md) — a narrower finding that bears on this claim
+- [Students who volunteered for a graduate student–led study-skills course gained on non-enrolled peers between exam 1 and exam 2, with no further relative gains on later exams](supplemental-course-focal-students-improve-exam1-to-exam2.md) — a narrower finding that bears on this claim
 - [Fall clusters of coding-question students trend toward higher exam scores than report-writer clusters](clustering-report-writers-lower-exam-scores.md) — related
 - [Students improved on some but not all emphasized study habits, with gains differing across semesters](study-habit-gains-differ-across-semesters.md) — related

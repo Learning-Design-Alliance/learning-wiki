@@ -48,4 +48,4 @@ The article's stated evidentiary limit on its own analysis: interaction records 
 
 ## Related Claims
 - [Off-line self-reports of strategy use may not correspond to actual learner behavior due to memory-reconstruction problems](off-line-self-reports-memory-reconstruction-problem.md) — related
-- [The deterministic reflection gate reliably distinguished low-effort defenses from substantive ones during validation, coaching filler answers rather than unlocking](reflection-gate-distinguishes-low-effort-defenses.md) — related
+- [In the developers' own testing with sample essays, a rule-based reflection gate coached filler answers and unlocked guidance only for reasoned defenses](reflection-gate-distinguishes-low-effort-defenses.md) — related

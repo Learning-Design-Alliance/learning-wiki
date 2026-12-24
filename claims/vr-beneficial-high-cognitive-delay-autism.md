@@ -48,5 +48,5 @@ This is the authors' interpretation in the conclusions section, not a tested sub
 - [Learning Disabilities and Developmental Differences](../learner-variables/learning-disabilities.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [No significant difference was found between VR and tablet interfaces in improving food-education knowledge for individuals with NDD](vr-tablet-no-significant-difference-ndd-learning.md) — related

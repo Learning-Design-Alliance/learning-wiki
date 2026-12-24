@@ -64,7 +64,7 @@ Spanjers, I. A. E., van Gog, T., & van Merriënboer, J. J. G. (2010). A Theoreti
 
 `q3 · i?` · `review · r2`
 
-The review reports Spanjers et al.'s (2010) experiment on probability calculation procedures, in which segmented animations automatically paused after each segment and continued after 2 s, with no learner control; a significant interaction between segmentation and prior knowledge was found. No effect size is printed.
+The review reports Spanjers et al.'s (2010) experiment on probability calculation procedures, in which segmented animations automatically paused after each segment and continued after 2 s, with no learner control; a significant interaction between segmentation and prior knowledge was found. No effect size is printed. The reference list gives this experiment as in press in Computers in Human Behavior, where the Spanjers et al. (2011) article above appeared, so this is a second account of that experiment, not separate evidence.
 
 > "Students with lower levels of prior knowledge learned more efficiently from segmented animations than from non- segmented animations, while students with higher levels of prior knowledge learned equally efficiently from non-segmented and segmented ones (i.e., an expertise reversal effect; Kalyuga 2007)."
 
@@ -133,7 +133,7 @@ The review reports Spanjers et al.'s (2010) experiment on probability calculatio
 - [Element interactivity and expertise reversal effects: cognitive load effects diminish and may reverse as expertise increases because known elements chunk into single elements](expertise-reversal-effect-element-interactivity.md) — a broader claim this one bears on
 - [A tracing strategy combining segmentation and prediction produced more efficient learning than a non-interactive instructional condition](tracing-strategy-segmentation-prediction-efficiency.md) — related
 - [Prior knowledge may moderate EMME effectiveness, but support for novices benefiting more is inconsistent across studies](emme-prior-knowledge-moderation-inconsistent.md) — related
-- [Animations often do not produce more effective learning than static visualizations, partly because their transience creates high working memory load](animations-transience-working-memory-load.md) — related
+- [Animations often teach no better than static pictures, partly because they are transient and load working memory, though they can help with human movements](animations-transience-working-memory-load.md) — related
 - [Feedback benefits are stronger for children with low prior knowledge, resembling an expertise-reversal effect](feedback-stronger-for-low-prior-knowledge-children.md) — related
 - [Students reported that videos and 3D animations facilitated conceptual understanding via concretization, pausing, slowing down, replaying, and enlarging features](video-animation-features-student-perspectives.md) — related
 - [Prior knowledge moderated the effect of incorrect worked examples: students with low prior knowledge benefited most, and prior knowledge no longer predicted post-test scores in the incorrect examples group](prior-knowledge-moderates-incorrect-examples.md) — related

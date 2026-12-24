@@ -84,7 +84,7 @@ Same regression model; no significant interaction was found between Development 
 
 
 ## Related Claims
-- [Higher proportion of student-generated text in prompts is marginally associated with learning gains, and the structured interface increased self-written input only while in use](self-generated-prompt-input-marginal-learning-association.md) — related
+- [Students who wrote more of their prompts themselves tended to gain more, but not significantly, and a structured interface increased self-written input only while in use](self-generated-prompt-input-marginal-learning-association.md) — related
 - [A structured prompting interface produced no significant differences in learning or performance compared with free ChatGPT use in graduate robotics labs](structured-prompting-interface-no-learning-performance-difference.md) — related
 - [Higher compliance with MetaTutor's review-notes prompt is associated with larger proportional learning gains](review-notes-compliance-predicts-learning-gains.md) — related
 - [Higher compliance with MetaTutor's suggest-subgoal prompt is associated with larger proportional learning gains](suggest-subgoal-compliance-predicts-learning-gains.md) — related

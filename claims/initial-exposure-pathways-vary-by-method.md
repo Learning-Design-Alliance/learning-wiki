@@ -45,7 +45,7 @@ Interview coding of initial method exposure (Table IV, Fig. 5a). The article rep
 
 
 ## Related Claims
-- [Method-specific training differs across named active learning methods: no SCALE-UP users had formal professional development, while all ISLE users trained through direct engagement with multiple training forms](method-specific-training-varies-scale-up-isle.md) — a narrower finding that bears on this claim
+- [In interviews with physics instructors, none of the four SCALE-UP users had formal professional development in the method, while all five ISLE users had learned it by direct engagement and at least one other form of training](method-specific-training-varies-scale-up-isle.md) — a narrower finding that bears on this claim
 - [Professional skills are primarily conveyed through ad-hoc self-training or peer mentorship, with under 20% of skill experience gained via university courses](professional-skills-self-taught-not-formal.md) — related
 - [All interviewed implementers received at least one form of implementation support, with community support and instructor agency the most commonly reported across methods](implementation-supports-community-and-agency-most-common.md) — related
 - [Instructor values play a crucial role in the decision to implement a named method across all four methods, but SCALE-UP is the only method where institutional factors were the most salient reason](instructor-values-drive-method-adoption-except-scale-up.md) — related

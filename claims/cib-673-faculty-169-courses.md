@@ -45,6 +45,6 @@ The article reports program statistics for the course-in-a-box initiative, an on
 
 
 ## Related Claims
-- [Short online pedagogy courses shifted university teachers’ interpretations of a learning-focused teaching video from knowledge transmission toward learning facilitation](short-online-training-shifts-interpretations-learning-focused-video.md) — related
+- [After short online pedagogy courses, more university teachers interpreted a learning-focused teaching video as learning facilitation rather than knowledge transmission](short-online-training-shifts-interpretations-learning-focused-video.md) — related
 - [ePortfolio outcomes were reported as stronger where faculty and staff had extended intensive professional development than where they had brief training or none](intensive-professional-development-stronger-epportfolio-outcomes.md) — related
 - [The Philipsen et al. framework of TPD components for online and blended learning is biased toward higher education settings](philipsen-framework-higher-education-bias.md) — related

@@ -72,7 +72,7 @@ Longitudinal multilevel analysis (HLM) of weekly self-reports from 194 universit
 - [Self-efficacy positively and test anxiety negatively predicted classroom grades, while test anxiety positively predicted cognitive strategy use but negatively predicted regulatory strategy use](self-efficacy-and-test-anxiety-predict-performance.md) — related
 - [Groups perceiving a learning situation as challenging switched frequently between planning and performance phases of regulation](challenging-situations-drive-plan-perform-switching.md) — related
 - [Self-regulatory activities mediate the relationship between person, context, and achievement](srl-activities-mediate-person-context-achievement.md) — related
-- [Emotion Labeling Improves Regulation](emotion-labeling-improves-regulation.md) — related
+- [Putting fear into words during exposure reduces later physiological fear more than reappraisal, distraction or exposure alone, but not reported fear](emotion-labeling-improves-regulation.md) — related
 - [Students use strategies to regulate their own motivation and affect](students-regulate-motivation-affect-strategies.md) — related
 - [An emotion-control strategy is expected to lower state anxiety early in training, with a stronger negative relationship for trainees high in trait anxiety](emotion-control-lowers-state-anxiety-trait-moderation.md) — related
 - [Blended learning designs pay most affective-climate attention to motivating and mental-effort tasks while neglecting appraising and dealing with emotions](affective-climate-neglected-blended-designs.md) — related

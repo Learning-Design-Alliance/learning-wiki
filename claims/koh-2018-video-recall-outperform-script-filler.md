@@ -15,7 +15,7 @@ sources:
     title: "Keiichi Kobayashi. (2022). The Retrieval Practice Hypothesis in Research on Learning by Teaching: Current Status and Challenges. Front. Psychol. 13:842668. https://doi.org/10.3389/fpsyg.2022.842668"
     author: Keiichi Kobayashi
     q: 2
-    i: 1
+    i: 2
     kind: review
     rigour: 2
   - id: kobayashi-2022-2
@@ -31,12 +31,12 @@ sources:
 # In Koh et al.'s experiment, instructional video and free-recall groups outperformed teaching-script and filler-task groups in comprehension, but did not differ from each other
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2` · `q2` · `i0`–`i1`
+> **Evidence** · 1 study (2 entries) · review `r2` · `q2` · `i0`–`i2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i1` Creating an instructional video without materials and taking a free-recall test both produced better comprehension than reading a teaching script aloud or a filler task, with printed effect sizes d s = 0.57, 0.65, 0.82, and 0.91. [→ Kobayashi 2022](#kobayashi-2022)
-`q2 i0` The instructional video and recall test groups did not statistically significantly or substantially differ from each other (d = 0.10), supporting the claim that retrieval practice, not explanation generation, drives the benefit. [→ Kobayashi 2022 (2)](#kobayashi-2022-2)
+`q2 i2` Creating an instructional video without materials and taking a free-recall test both produced better comprehension than reading a teaching script aloud or a filler task, with printed effect sizes d s = 0.57, 0.65, 0.82, and 0.91. [→ Kobayashi 2022](#kobayashi-2022)
+`q2 i0` The instructional video and recall test groups did not statistically significantly or substantially differ from each other (d = 0.10). Koh et al. concluded that retrieval practice, not explanation generation, drives the benefit; the review considers this not yet definitive. [→ Kobayashi 2022 (2)](#kobayashi-2022-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Keiichi Kobayashi. (2022). The Retrieval Practice Hypothesis in Research on Learning by Teaching: Current Status and Challenges. Front. Psychol. 13:842668. https://doi.org/10.3389/fpsyg.2022.842668
 
-`q2 · i1` · `review · r2`
+`q2 · i2` · `review · r2`
 
 The review reports Koh et al.'s (2018) experiment comparing instructional-video, free-recall, teaching-script, and filler-task conditions on comprehension: the first two groups "performed better in comprehension than the teaching script group", with printed effect sizes "d s = 0.57 and 0.65" (ds = 0.57; ds = 0.65) and "d s = 0.82 and 0.91" (ds = 0.82; ds = 0.91).
 
@@ -56,7 +56,7 @@ Keiichi Kobayashi. (2022). The Retrieval Practice Hypothesis in Research on Lear
 
 `q2 · i0` · `review · r2`
 
-The review reports the video-versus-recall comparison in the same experiment: the groups "did not statistically significantly or substantially differ from each other", with the printed "d = 0.10"; Koh et al. concluded retrieval practice, not explanation generation, produces the benefit.
+The review reports the video-versus-recall comparison in the same experiment: the groups "did not statistically significantly or substantially differ from each other", with the printed "d = 0.10"; Koh et al. concluded retrieval practice, not explanation generation, produces the benefit. The review cautions that reading a script aloud may also have removed the generation of explanations, and that other studies found explaining to others better than recalling under certain conditions.
 
 > "The former two groups did not statistically significantly or substantially differ from each other ( d = 0.10)."
 

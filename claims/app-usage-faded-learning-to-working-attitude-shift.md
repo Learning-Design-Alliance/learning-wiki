@@ -46,5 +46,5 @@ Interview and log data from the field trial: "13 students stopped using the app 
 
 ## Related Claims
 - [Within-student transitions are asymmetric: 18.9% of consistent individual users stop using LLMs in teams while only 3.2% start, with framing shifts concentrated in movement to non-use](asymmetric-within-student-llm-disengagement-in-teams.md) — related
-- [Smartphone-based reflection app lowered practical barriers to structural reflection and decreased the mental burden of self-regulated learning for nursing students on clinical placement](reflection-app-lowers-barriers-structural-reflection-nursing-placement.md) — related
+- [Nursing students on clinical placement said a smartphone reflection app made regular reflection easier and lowered their mental workload](reflection-app-lowers-barriers-structural-reflection-nursing-placement.md) — related
 - [SEC-focused app use was limited (7 of 15 students) but involved students used the app longer and reported greater benefits](sec-focused-use-limited-but-longer-and-greater-benefit.md) — related

@@ -46,4 +46,4 @@ Technology Acceptance Model survey subscale (Cronbach's α = 0.896) administered
 
 ## Related Claims
 - [Students engaged most highly with answering PeerWise questions and perceived answering as the most beneficial element for learning](peerwise-answering-most-engaged-and-perceived-benefit.md) — related
-- [Students engaged only shallowly in peer feedback on student-generated MCQs despite the opportunity](shallow-peer-feedback-student-mcqs.md) — related
+- [Most student-generated MCQs received no peer comment, and most comments were brief praise, although peer feedback was encouraged](shallow-peer-feedback-student-mcqs.md) — related

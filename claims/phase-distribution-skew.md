@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In the coded dataset, exploration was the most frequent phase (727 units, 48%), followed by integration (444, 29%), resolution (235, 15%), and non-cognitive presence (115, 8%)"
-description: "In the coded dataset, exploration was the most frequent phase (727 units, 48%), followed by integration (444, 29%), resolution (235, 15%), and non-cognitive presence (115, 8%)"
+title: "In an online course whose assignments pushed students to integrate and resolve ideas, 29% of coded discussion units reached integration and 15% resolution, shares the authors report as higher than in earlier studies"
+description: "In an online course whose assignments pushed students to integrate and resolve ideas, 29% of coded discussion units reached integration and 15% resolution, shares the authors report as higher than in earlier studies"
 id: phase-distribution-skew
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# In the coded dataset, exploration was the most frequent phase (727 units, 48%), followed by integration (444, 29%), resolution (235, 15%), and non-cognitive presence (115, 8%)
+# In an online course whose assignments pushed students to integrate and resolve ideas, 29% of coded discussion units reached integration and 15% resolution, shares the authors report as higher than in earlier studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Table 4 shows exploration 727 (48%), integration 444 (29%), resolution 235 (15%), non-cognitive presence 115 (8%), and the authors attribute the high integration and resolution shares to assignments designed to push students toward those phases. [→ Dornauer 2024](#dornauer-2024)
+`q2 i?` Table 4 shows exploration 727 (48%), integration 444 (29%), resolution 235 (15%), non-cognitive presence 115 (8%), and the authors suggest that the high integration and resolution shares could be due to assignments designed to push students toward those phases. [→ Dornauer 2024](#dornauer-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Dornauer, V., Netzer, M., Kaczkó, É., Norz, L.-M., & Ammenwerth, E. (2024). Au
 
 `q2 · i?` · `design · r2`
 
-Manual coding results (Table 4) reported as printed counts and percentages, plus the authors' own interpretation (marked as interpretation, not a tested result): the higher integration and resolution occurrence "could be because our work assignments were designed to urge students" toward those phases.
+Manual coding of 1,521 units from the forum posts of 15 students in one German-language postgraduate course (Table 4), plus the authors' own interpretation (marked as interpretation, not a tested result): the higher integration and resolution occurrence "could be because our work assignments were designed to urge students" toward those phases.
 
 > "In our dataset, the occurrence of integration and resolution was higher than in previous studies, e.g., Kovanović et al. (2016) and Neto et al. (2018, 2021). This could be because our work assignments were designed to urge students to reach integration and even resolution."
 

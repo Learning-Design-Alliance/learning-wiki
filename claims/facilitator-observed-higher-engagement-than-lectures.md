@@ -45,6 +45,6 @@ Observational findings from facilitator notes during the intervention; students 
 
 
 ## Related Claims
-- [Mobile-3G use in class was observed to increase student engagement and involvement in learning activities](mobile-use-increases-classroom-engagement.md) — related
+- [Students in a course section using 3G mobile devices were observed to be more active and involved than students in a parallel section without them](mobile-use-increases-classroom-engagement.md) — related
 - [Students in courses with guided note-taking and other active learning activities reported less difficulty with motivation and engagement after the shift online](guided-note-taking-supported-remote-engagement.md) — related
 - [Recorded lectures are a controversial accessibility strategy: faculty cite decimated attendance and poorer grades, while acknowledging benefits for some student groups](recorded-lectures-controversial-accessibility-strategy.md) — related

@@ -48,4 +48,4 @@ Secondary outcomes in the randomized trial (n = 16 per group): training duration
 ## Related Claims
 - [Learning curve-based individualized simulator training is noninferior to fixed 1-hour training for clinical FOB intubation time in patients](learning-curve-training-noninferior-fob-intubation.md) — related
 - [Pooled mean CUSUM analysis identifies a turning point of 20 procedures for US-guided distal radial artery cannulation by novice anesthesiologists](cusum-turning-point-20-procedures-dra-cannulation.md) — related
-- [Virtual haptic drilling training achieved outcomes similar to conventional practice in less time in restorative dentistry](ir-shortens-dental-training-duration.md) — related
+- [In one restorative dentistry trial, practice on a haptic virtual simulator took less drilling time than practice on plastic teeth, with similar outcomes reported](ir-shortens-dental-training-duration.md) — related

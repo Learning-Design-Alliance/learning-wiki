@@ -42,11 +42,11 @@ Meta-analysis of 11 studies investigating attitude; heterogeneity was high (Q = 
 > "When the effect sizes of 11 studies included in this review were combined according to the random effect model, the common effect size was calculated as (d) 1.113 with 0.227 standard error and 95% confidence intervals of 1.557 and 0.669."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 7 and its paragraph print the retention effect as d = 1.763, which is the upper confidence limit; the correct value is 1.290 (abstract, discussion, interval midpoint).
 
 ## Related Claims
-- [Instruction tailored to students' learning styles shows a large pooled random-effects effect on academic achievement (d = 1.029) across 29 Turkish experimental studies](learning-styles-instruction-large-pooled-achievement-effect.md) — related
-- [Learning-styles-tailored instruction shows a large pooled effect on retention, with inconsistent printed values (d = 1.763 in Table 7; d = 1.290 in the abstract and discussion)](learning-styles-instruction-large-pooled-retention-effect.md) — related
+- [Instruction tailored to students' learning styles shows a large pooled random-effects effect on academic achievement (d = 1.029) across 29 Turkish studies, most of them quasi-experimental](learning-styles-instruction-large-pooled-achievement-effect.md) — related
+- [Learning-styles-tailored instruction shows a large pooled effect on retention (d = 1.290) across 10 Turkish studies](learning-styles-instruction-large-pooled-retention-effect.md) — related
 - [The effect of learning-styles-tailored instruction on academic achievement does not differ significantly by course type](achievement-effect-independent-of-course-type.md) — related
 - [Diagnostic analyses show the pooled effect sizes for achievement, attitude and retention are robust and not attributable to publication bias](learning-styles-meta-analysis-no-publication-bias.md) — related
 - [The effect of learning-styles-tailored instruction on academic achievement does not differ significantly by learning style model](achievement-effect-independent-of-learning-style-model.md) — related

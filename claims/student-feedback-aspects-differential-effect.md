@@ -66,6 +66,5 @@ Results for items measuring overall impression of teaching (8 studies, 10 effect
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
 - [Most students held a positive impression of and adapted well to the WeChat public account based mobile learning mode](wechat-mobile-learning-positive-impression.md) — related
 - [Form-substance discrimination develops from novice holistic impressions toward expert analytical separation and responds to pedagogical intervention](fsd-developmental-trajectory-novice-to-expert.md) — related
-- [Students expressed highly positive feedback toward the game-based learning approach across knowledge, attitude, habit, and viewpoint aspects](positive-student-feedback-game-based-nutrition.md) — related
 - [Across all survey items, learners rated the CME modules highly, with median Likert scores of 4 and means above 4.0 for content quality, clarity, motivation, competence, and perceived educational value](espe-cme-high-likert-satisfaction.md) — related
 - [Student feedback interventions in K-12 education improve teaching quality with an overall weighted mean effect size of d = 0.27](student-feedback-k12-teaching-quality-d-027.md) — related

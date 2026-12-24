@@ -12,7 +12,7 @@ newest_evidence: 2011
 sources:
   - id: rotgans-jerome-i-2011
     resource: "https://doi.org/10.1007/s10459-011-9299-y"
-    title: "Rotgans Jerome I., O'Grady Glen, Alwis W. A. M. (2011). One-day, one-problem. Advances in Health Sciences Education. https://doi.org/10.1007/s10459-011-9299-y"
+    title: "Rotgans Jerome I., O'Grady Glen, Alwis W. A. M. (2011). Introduction: studies on the learning process in the one-day, one-problem approach to problem-based learning. Advances in Health Sciences Education. https://doi.org/10.1007/s10459-011-9299-y"
     author: "Rotgans Jerome I., O'Grady Glen, Alwis W. A. M."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Rotgans Jerome I. 2011
 
-Rotgans Jerome I., O'Grady Glen, Alwis W. A. M. (2011). One-day, one-problem. Advances in Health Sciences Education. https://doi.org/10.1007/s10459-011-9299-y
+Rotgans Jerome I., O'Grady Glen, Alwis W. A. M. (2011). Introduction: studies on the learning process in the one-day, one-problem approach to problem-based learning. Advances in Health Sciences Education. https://doi.org/10.1007/s10459-011-9299-y
 
 `q2 · i?` · `associational · r?`
 
@@ -45,6 +45,5 @@ The introduction attributes to the final study by Lew and Schmidt a content anal
 
 
 ## Related Claims
-- [A special-issue study proposed and tested a model of how collaborative group work and independent self-study interact and build on each other across PBL phases](pbl-cumulative-learning-phase-model-study.md) — related
 - [A special-issue study examined under which conditions students in PBL feel more autonomous and engage more cognitively](pbl-cognitive-engagement-autonomy-study.md) — related
 - [Situational cognitive engagement during the PBL day correlates significantly with end-of-semester course grades](engagement-correlates-with-grades.md) — related

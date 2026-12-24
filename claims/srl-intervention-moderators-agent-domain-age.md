@@ -65,7 +65,7 @@ Same meta-analysis (Dignath et al., 2008) as reported by this conceptual article
 
 ## Related Claims
 
-- [Programme characteristics — longer duration, higher frequency, teacher delivery and older students — were tentatively associated with more significant well-being effects](meditation-programme-characteristics-moderators.md) — reports the opposite
+- [In a review of school meditation, well-being effects were more often significant in programmes that were longer, practised more than once a day, teacher-led or for senior students](meditation-programme-characteristics-moderators.md) — reports the opposite
 - [Effects of SRL scaffolds did not differ significantly by treatment duration, though 2–4 week studies had the largest mean effect](treatment-duration-moderates-scaffold-effects.md) — related
 - [Teacher-supported learning scaffolds show the largest effect (ES = 0.92), and longer intervention durations yield larger effects](teacher-scaffolds-and-longer-duration-stronger-cps-effects.md) — reports the opposite
 - [Longer total intervention time is associated with greater learning gains, especially for low achievers](longer-time-on-task-greater-gains.md) — related

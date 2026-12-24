@@ -46,5 +46,5 @@ Mixed effects logistic regression on per-trial correctness in the feedback group
 
 ## Related Claims
 - [Immediate per-trial feedback improves accuracy in distinguishing human-written from AI-generated texts](feedback-improves-ai-text-detection-accuracy.md) — a broader claim this one bears on
-- [In an online replication, adding feedback in the second half improved immediate extraction of concrete word meanings for congruent trials only, replicating the laboratory effect](exp2-adding-feedback-improves-congruent-extraction.md) — related
+- [In an online replication, adding feedback in the second half improved immediate extraction of word meanings on congruent trials only, whereas the laboratory experiment had found the gain on both congruent and incongruent trials](exp2-adding-feedback-improves-congruent-extraction.md) — related
 - [In a laboratory word-learning task, introducing feedback in the second half of learning improved immediate meaning-extraction performance, while withdrawing feedback produced no significant drop on day 1](exp1-adding-feedback-second-half-improves-immediate-extraction.md) — related

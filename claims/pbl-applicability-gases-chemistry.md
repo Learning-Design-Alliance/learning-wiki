@@ -48,4 +48,4 @@ The article's stated purpose frames applicability of PBL to the gases subject of
 - [Problem-based learning raised 9th-grade chemistry achievement on the gases unit relative to conventional instruction](pbl-gases-achievement-gain.md) — related
 - [PBL instruction produced no significant difference in students' motivation or attitudes towards chemistry compared with the control group](pbl-no-motivation-attitude-difference.md) — related
 - [Prior chemistry studies cited by the authors also favor PBL over traditional methods](prior-pbl-chemistry-studies-favor-pbl.md) — a broader claim this one bears on
-- [PBL produced significantly higher mixtures achievement than teacher-centered traditional instruction in 10th-grade chemistry](pbl-beats-traditional-mixtures-achievement.md) — related
+- [A 10th-grade chemistry class taught mixtures with problem-based learning scored higher on the achievement test than a class taught by teacher-centered traditional instruction](pbl-beats-traditional-mixtures-achievement.md) — related

@@ -39,7 +39,7 @@ The Concrete-Pictorial-Abstract strategy, based on Bruner's enactive-iconic-symb
 
 ## Claims
 
-- [The CPA strategy significantly improves third-grade students' mathematical conceptual understanding and mathematical representation on fractions compared with conventional instruction](../claims/cpa-improves-mcu-mr-fractions-grade3.md) [+M]
+- [Third graders in a class taught fractions with the Concrete-Pictorial-Abstract (CPA) strategy scored higher on conceptual understanding and representation than a control class in another school](../claims/cpa-improves-mcu-mr-fractions-grade3.md) [+M]
 - [Qualitatively, CPA-taught students showed deeper understanding of fractions and gradually increasing mathematical representation across meetings](../claims/cpa-qualitative-deeper-understanding-mr-growth.md) [+W]
 - [Using concrete objects increased third graders' engagement in fraction lessons](../claims/concrete-objects-increase-engagement-fractions.md) [+W]
 - [Circle models lead students to focus on the number of segments rather than their equality, so square models and number lines are more accurate fraction depictions](../claims/circle-models-fraction-equality-errors.md) [~W]

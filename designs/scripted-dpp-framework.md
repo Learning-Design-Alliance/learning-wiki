@@ -43,7 +43,7 @@ The article's framework combines distributed pair programming with collaboration
 - [System-initiated role switching produced more role switches than free collaboration in DPP](../claims/structured-dpp-more-role-switches.md) [+W]
 - [Structured collaboration did not significantly improve balance of student code contributions compared to free collaboration](../claims/structured-dpp-no-contribution-balance-gain.md) [~W]
 - [Both conditions improved Java knowledge from pre- to post-test, with no difference in learning outcomes between structured and free collaboration](../claims/dpp-pre-post-knowledge-gains.md) [~W]
-- [Structured collaboration did not influence assignment completion time compared to free collaboration](../claims/structured-dpp-no-completion-time-effect.md) [~W]
+- [Pairs with system-assigned role switches took no longer on programming assignments than freely collaborating pairs, and were significantly faster in only one of five projects](../claims/structured-dpp-no-completion-time-effect.md) [~W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

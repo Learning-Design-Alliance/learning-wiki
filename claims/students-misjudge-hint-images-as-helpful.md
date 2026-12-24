@@ -37,7 +37,7 @@ van den Broek, G., Van Gog, T., Jansen, E., Pleijsant, M., & Kester, L. (2021). 
 
 `q3 · i?` · `causal · r?`
 
-Judgments of learning in Experiments 2 and 3, where images provided partial hints; students "considered images that provided partial hints about the answer to be helpful" despite weaker recall.
+Predicted recall in Experiment 2 and stated practice preferences in Experiments 2 and 3, where images provided partial hints. Students predicted slightly higher recall after practice with images (Experiment 2, d = .18), and most preferred it (64% in Experiment 2, 55% in Experiment 3); they "considered images that provided partial hints about the answer to be helpful" despite weaker recall.
 
 > "but—incor-rectly—considered images that provided partial hints about the answer to be helpful (Experiments 2 and 3)"
 
@@ -45,8 +45,8 @@ Judgments of learning in Experiments 2 and 3, where images provided partial hint
 
 
 ## Related Claims
-- [Images that reveal the answer during retrieval practice reduce vocabulary recall compared with practice without images](answer-revealing-images-reduce-vocabulary-retrieval-practice-learning.md) — related
-- [Images that reveal the answer reduce recall compared with images appearing after the retrieval attempt](answer-revealing-images-worse-than-post-retrieval-images.md) — related
+- [Images that hint at or reveal the answer during retrieval practice reduce later vocabulary recall without images, compared with practice without images](answer-revealing-images-reduce-vocabulary-retrieval-practice-learning.md) — related
+- [Images that reveal the answer during vocabulary retrieval practice reduce later recall without images, compared with images shown after the retrieval attempt](answer-revealing-images-worse-than-post-retrieval-images.md) — related
 - [Students consistently overestimated how much they learned with answer-revealing images](overestimating-learning-with-answer-revealing-images.md) — related
 - [Active verbal cues provide concrete, partial information that reduces novices' uncertainty during visual problem-solving](verbal-cues-reduce-uncertainty.md) — related
 - [Partial resolution of curiosity through immediate feedback increases subsequent curiosity](immediate-feedback-partial-resolution-increases-curiosity.md) — related

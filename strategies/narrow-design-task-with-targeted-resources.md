@@ -40,7 +40,7 @@ After Y1 showed that a broad design challenge made it difficult for teachers to 
 
 ## Claims
 
-- [A focused design task supported by explicit and targeted disciplinary supports led to a student technology design process driven by disciplinary understanding](../claims/focused-task-disciplinary-understanding-drives-design.md) [+W]
+- [In three yearly case groups, students' robot designs drew more on disciplinary understanding as the design task was narrowed and targeted supports were added](../claims/focused-task-disciplinary-understanding-drives-design.md) [+W]
 - [The Y1 curriculum's engineering design goals were too extensive for an integrated project](../claims/y1-ed-goals-too-extensive-for-integration.md) [+W]
 - [In Year 1, an open-ended biomimetic robot design task led to a wide range of implementation outcomes, with some groups not completing the task or not integrating biology](../claims/y1-open-ended-design-task-wide-range-outcomes.md) [+W]
 

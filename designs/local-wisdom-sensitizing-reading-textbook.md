@@ -17,7 +17,7 @@ sources:
 # Local wisdom-based sensitizing reading textbook for first-semester EFL university students
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A one-semester EFL reading textbook of 'fifteen chapters containing fifteen local reading passages from various famous local tourism objects, famous public figures, cultures, traditional cuisines, and music', each with 'eight exercises generated from the reading text itself' of about 400 to 600 words, built through a four-stage research and development cycle and validated by experts, practitioners, and learners.
@@ -38,7 +38,6 @@ A one-semester EFL reading textbook of 'fifteen chapters containing fifteen loca
 - literal, interpretive, and critical reading comprehension
 
 ### Claims
-- [Local Sensitizing Textbook Good Validation Ratings](../claims/local-sensitizing-textbook-good-validation-ratings.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

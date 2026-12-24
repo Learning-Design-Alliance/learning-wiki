@@ -46,4 +46,4 @@ Phase 3 evaluation of the model's process efficiency using the creative thinking
 
 ## Related Claims
 - [Experimental-group students showed higher creative thinking than the traditionally taught control group at the .01 level of significance](experimental-higher-creative-thinking-than-control.md) — related
-- [Experimental-group students' learning achievement and creative thinking posttest scores were significantly higher than their pretest scores after learning with the model](model-pretest-posttest-gains-creative-thinking-achievement.md) — related
+- [Ninth-graders' mathematics achievement and creative thinking scores were higher after 30 hours with a creative-thinking teaching model than before, in one group without a comparison for the gain](model-pretest-posttest-gains-creative-thinking-achievement.md) — related

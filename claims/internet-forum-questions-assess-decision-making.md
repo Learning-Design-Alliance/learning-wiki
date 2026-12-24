@@ -46,4 +46,4 @@ Concluding statement of the cross-sectional observational study of 147 students'
 
 ## Related Claims
 - [Interactive e-case questions target three foci: symptom patterns, clinical reasoning, and clinical decision making](e-case-questions-three-foci.md) — related
-- [Usability evaluations of e-learning interventions in undergraduate clinical medicine uniformly reported positive feedback, with simple intuitive interactive design identified as key](elearning-usability-evaluations-all-positive.md) — related
+- [All twelve usability evaluations in a review of e-learning for undergraduate clinical medicine were positive, but only one used a formal tool; that study called for simple, intuitive, interactive and enjoyable design](elearning-usability-evaluations-all-positive.md) — related

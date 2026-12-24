@@ -45,9 +45,9 @@ Systematic review synthesis of 29 experimental or quasi-experimental studies com
 
 
 ## Related Claims
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
-- [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
+- [A review of 117 K-12 STEM articles found VR/AR benefits reported most often for academic achievement, then motivation, though AR did not always beat conventional technologies such as digital video](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](ir-dental-equivalence-mixed-findings.md) — related
 - [Prior single-exposure IVR studies show mixed cognitive outcomes: affective gains without cognitive benefits (Parong & Mayer) and short-lived retention gains (Christopoulos)](ivr-single-exposure-mixed-cognitive-outcomes.md) — related
@@ -63,7 +63,7 @@ Systematic review synthesis of 29 experimental or quasi-experimental studies com
 - [Active-engagement IVR learning environments are on par with or superior to other media, while passive IVR environments show no clear advantage](ivr-active-engagement-environments-superior.md) — related
 - [No relative advantage or disadvantage of IVR can be determined compared to other electronic media](ivr-no-advantage-electronic-media.md) — reports the opposite
 - [IVR shows a clear advantage over teacher-based instruction and analog media, particularly for acquiring declarative knowledge](ivr-outperforms-analog-media-declarative-knowledge.md) — possibly the same claim (merge candidate)
-- [Less-immersive VR is more effective than fully immersive VR for knowledge outcomes (g = 0.87 vs −0.13)](less-immersive-vr-better-for-knowledge.md) — reports the opposite
+- [In subgroups of randomised trials with health personnel, less-immersive VR raised knowledge scores (g = 0.87) while fully immersive VR did not (g = −0.13)](less-immersive-vr-better-for-knowledge.md) — reports the opposite
 - [An immersive virtual reality classroom in Primary Education significantly improved students’ academic performance and motivation while reducing cognitive load](ivr-classroom-primary-science-motivation-performance.md) — a narrower finding that bears on this claim
 - [IVR is not necessarily the ideal medium for teaching factual knowledge; comparative findings are mixed](ivr-not-ideal-factual-knowledge.md) — reports the opposite
 - [Motor skill acquisition on the SVIPT occurs at a similar rate in HMD-VR and conventional screen environments](svipt-acquisition-similar-rate-hmd-vr-screen.md) — related

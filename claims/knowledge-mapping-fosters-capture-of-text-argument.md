@@ -47,6 +47,6 @@ Analytic coding of the 63 students' essays on six dichotomous criteria (Cohen's 
 ## Related Claims
 - [Appropriately identifying the author's statement and grounds while underlining was not associated with essay coherence or constructiveness scores](identification-during-underlining-not-critical-for-essay-quality.md) — related
 - [Use of yellow quotation nodes (marking logical inconsistencies) correlated negatively with essay logical coherence in the knowledge-mapping class](yellow-quotation-nodes-negative-coherence-correlation.md) — related
-- [The two classes did not differ in the amount of underlining/highlighting or in appropriate identification of the argument while underlining](no-class-difference-in-underlining-amount-or-identification.md) — related
+- [Students who built a knowledge map and students who did not showed no significant difference in how much they underlined or in identifying the author's argument while underlining](no-class-difference-in-underlining-amount-or-identification.md) — related
 - [Undergraduate students who created knowledge maps from underlined text wrote essays with significantly higher logical coherence and constructiveness than students who did not create maps](knowledge-mapping-improves-argumentative-essay-quality.md) — related
 - [Non-knowledge-mapping students reported concentrating more on identifying the author's argument during reading than knowledge-mapping students](non-mapping-students-concentrated-more-on-identification.md) — related

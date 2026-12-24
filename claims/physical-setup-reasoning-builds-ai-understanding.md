@@ -46,7 +46,7 @@ Thematic analysis of the same qualitative dataset. James replaced a blue card wi
 
 ## Related Claims
 - [High school students in a project-based robotics + AI curriculum developed robotics understanding by troubleshooting hardware and operational factors of physical robots](hardware-troubleshooting-builds-robotics-understanding.md) — related
-- [Playful and creative engagement with robots supported students' learning of robotics and AI, including recognizing that robot behavior is driven by sensor data rather than human-like perception](playful-exploration-supports-robotics-ai-learning.md) — related
+- [In a qualitative study of 15 high school students, playful changes to robot code were occasions for learning about robotics and AI, as when one student realised the robot acted on sensor data rather than sight](playful-exploration-supports-robotics-ai-learning.md) — related
 - [Model accuracy of vision-based proctoring systems can vary across demographics, lighting conditions, and hardware setups, potentially disadvantaging some students](proctoring-accuracy-demographic-bias.md) — related
 - [Pre-operative errors stem largely from insufficient preparation, including setup issues and cognitive distractions that affect accuracy](preoperative-preparation-and-distraction-errors.md) — related
 - [Students in introductory physics labs are almost never engaged in experiment design, so they hold only a theoretical view of setup limitations and how they affect measurement uncertainty](introductory-lab-students-not-engaged-in-design.md) — related

@@ -67,5 +67,5 @@ Prediction-interval analysis of the same rNG distribution (I² = 96.93). The art
 - [Individual differences in domain-specific knowledge are highly stable from pretest to posttest (rP+ = .531), with extreme heterogeneity across studies](high-stability-prior-knowledge-posttest-meta-analysis.md) — related
 - [The average correlation between prior knowledge and absolute knowledge gains is negative (rAG+ = −.263)](negative-correlation-absolute-gains.md) — related
 - [Correlations of prior knowledge with posttest knowledge and with knowledge gains differ significantly and are only weakly associated across studies](posttest-and-gain-correlations-partially-independent.md) — a broader claim this one bears on
-- [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — possibly the same claim (merge candidate)
+- [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — possibly the same claim (merge candidate)
 - [When the γ-process (associative interaction of correct and incorrect knowledge) is considered, the normalized gain correlates positively with pretest score](gamma-process-positive-gain-pretest-correlation.md) — reports the opposite

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Repeated practice in a case-based VR suture simulation significantly improved stomatology undergraduates' item and total scores from formative to final test"
-description: "Repeated practice in a case-based VR suture simulation significantly improved stomatology undergraduates' item and total scores from formative to final test"
+title: "Stomatology undergraduates' scores in a case-based VR facial wound suture simulation rose from formative to final test over five days of daily practice, in a study with no comparison group"
+description: "Stomatology undergraduates' scores in a case-based VR facial wound suture simulation rose from formative to final test over five days of daily practice, in a study with no comparison group"
 id: vr-facial-wound-suture-score-improvement
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-025-08151-1"
     title: "Zhang Yan, Nie Shuai, Dai Yanmei, Yan Yingbin. (2025). Case-based virtual reality simulation for penetrating facial wound suture skill training in medical students: design and pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-025-08151-1"
     author: Zhang Yan, Nie Shuai, Dai Yanmei, Yan Yingbin
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Repeated practice in a case-based VR suture simulation significantly improved stomatology undergraduates' item and total scores from formative to final test
+# Stomatology undergraduates' scores in a case-based VR facial wound suture simulation rose from formative to final test over five days of daily practice, in a study with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Total scores improved significantly with repeated VR practice, with the mean total final test score (98.33) increasing by nearly 30% over the formative test score (74.61). [→ Zhang Yan 2025](#zhang-yan-2025)
+`q1 i?` The mean total score rose from 74.61 on the formative test to 98.33 on the final test after five days of daily VR practice (P < 0.001), levelling off after two to four practices. [→ Zhang Yan 2025](#zhang-yan-2025)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Zhang Yan, Nie Shuai, Dai Yanmei, Yan Yingbin. (2025). Case-based virtual reality simulation for penetrating facial wound suture skill training in medical students: design and pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-025-08151-1
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Pretest-posttest pilot with 26 fourth-year stomatology undergraduates using the VR system daily for 5 days. The article reports the mean total final test score (98.33) "increasing by nearly 30% compared to the formative test score (74.61, P < 0.001)"; no effect size is printed.
+Pretest-posttest pilot with 26 fourth-year stomatology undergraduates using the VR system daily for 5 days. The article reports the mean total final test score (98.33) "increasing by nearly 30% compared to the formative test score (74.61, P < 0.001)"; no effect size is printed. There was no comparison group, and the scores are for the steps of the simulated case, not for suturing on a model or patient.
 
 > "The mean total final test score (98.33) showed significant improvement, increasing by nearly 30% compared to the formative test score (74.61, P < 0.001)."
 

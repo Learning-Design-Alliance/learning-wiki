@@ -47,7 +47,7 @@ Baseline (grade A) comparison of the randomized groups: experimental 7.28 ± 1.4
 ## Related Claims
 - [In the same RCT, no significant between-group differences were observed in baseline theoretical knowledge or clinical skills scores before teaching](pbl-virtual-simulation-no-baseline-differences-trauma-orthopedics.md) — a broader claim this one bears on
 - [The DwGJ and control groups did not differ in admission theoretical or skill examination scores at baseline](dwgj-trial-baseline-equivalence-admission-scores.md) — related
-- [Flipped classroom residents achieve higher post-training theoretical test scores, with equivalent pre-training baseline scores](fc-higher-post-training-theoretical-scores.md) — related
+- [Flipped classroom residents scored higher on a post-training theory test than lecture-taught residents, after similar pre-training scores](fc-higher-post-training-theoretical-scores.md) — related
 - [Within the experimental group, theoretical scores improved significantly from before to one week after virtual simulation training, while the control group showed no significant change](virtual-simulation-within-group-pre-post-improvement.md) — related
 - [Fourth-year dental undergraduates taught with the REPs-VS platform scored significantly higher on the post-intervention theory examination than peers taught traditionally, from a comparable baseline](reps-vs-higher-theory-exam-scores.md) — related
 - [The two groups did not differ in SIMODONT scores or operation times before Mirrosistant training](baseline-simodont-groups-equivalent.md) — related

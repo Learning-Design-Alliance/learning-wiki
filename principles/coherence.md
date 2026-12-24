@@ -64,7 +64,7 @@ sources:
 # Coherence Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 51 claims (25 for, 22 mixed, 4 against) · 47 studies (24 causal, 8 review, 5 quant-synthesis, 5 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 14 of 47 report an effect size · 44 claims rest on one study
+> **Evidence** · 51 claims (25 for, 22 mixed, 4 against) · 47 studies (24 causal, 8 review, 5 quant-synthesis, 5 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 13 of 47 report an effect size · 44 claims rest on one study
 
 ## Conditional relationship
 
@@ -170,7 +170,7 @@ Each question links a general claim that gathers the studies behind it and the n
 - [Irrelevant instructional humour yields worse transfer performance than relevant humour and than no humour in adult learners](../claims/irrelevant-humour-worse-transfer-adults.md) [+W] — attached 2026-11-04 from Bender et al. (2026), which proposed "Avoid irrelevant instructional humour because of the risk of a detrimental seductive details effect"; tests this page's relationship.
 - [Evidence for a seductive-details effect of irrelevant humour versus control is inconsistent across studies](../claims/seductive-humour-effect-inconsistent.md) [~W] — attached 2026-11-04 from Bender et al. (2026), which proposed "Avoid irrelevant instructional humour because of the risk of a detrimental seductive details effect"; tests this page's relationship.
 - [Background music varying in tempo and consonance has no influence on verbal learning performance](../claims/no-background-music-effect-verbal-learning.md) [-W] — attached 2026-11-10 from Jäncke L (2010), which proposed "Do not assume unfamiliar background music harms or helps verbal learning: performance can be preserved across acoustic background conditions"; tests this page's relationship.
-- [Different colors in the two superposition components led five of nine students to interpret Visualization IV as two half-energy photons](../claims/distinct-colors-suggest-half-energy-photons.md) [+W] — attached 2026-11-17 from Antje Kohnle et al. (2014), which proposed "Design visualization cues so perceptual features align with intended meaning and do not suggest classical-object splitting".
+- [Five of nine interviewed students read a two-color depiction of a single-photon superposition as two half-energy photons](../claims/distinct-colors-suggest-half-energy-photons.md) [+W] — attached 2026-11-17 from Antje Kohnle et al. (2014), which proposed "Design visualization cues so perceptual features align with intended meaning and do not suggest classical-object splitting".
 - [Adding background music to a narrated animation reduced the verbal material students remembered from the narration in two experiments](../claims/music-impairs-retention-narrated-animation.md) [+W] — attached 2026-12-12 from Moreno et al. (2000), which proposed "Coherence principle for multimedia audio: include only auditory material relevant to the lesson content"; tests this page's relationship.
 - [Adding background music to a narrated animation led students to produce significantly fewer problem solutions in two experiments](../claims/music-impairs-transfer-narrated-animation.md) [+W] — attached 2026-12-12 from Moreno et al. (2000), which proposed "Coherence principle for multimedia audio: include only auditory material relevant to the lesson content"; tests this page's relationship.
 - [Combining music with environmental sounds was particularly detrimental to retention and transfer in Experiment 1, while in Experiment 2 narration alone beat every version with added sound on transfer](../claims/music-sounds-combination-worst-group.md) [+W] — attached 2026-12-12 from Moreno et al. (2000), which proposed "Coherence principle for multimedia audio: include only auditory material relevant to the lesson content"; tests this page's relationship.
@@ -192,14 +192,14 @@ The expectation should weaken if independent comparisons with comparable learner
 - [Seductive detail amount did not significantly affect transfer performance in Study 1](../claims/sd-amount-no-transfer-effect-study1.md) [-W]
 - [Weeding extraneous information such as music and complex backgrounds improves retention and transfer from video](../claims/weeding-extraneous-content-improves-video-learning.md) [+W]
 - [Working memory capacity interacts with illustration type: seductive illustrations impair comprehension only for low-WMC readers](../claims/wmc-moderates-seductive-details-effect.md) [~W]
-- [Coherence principle: people learn better when extraneous material is excluded rather than included (d = 0.86 across 19 tests)](../claims/coherence-principle-extraneous-material-effect.md) [+W]
+- [Coherence principle: people learn better when extraneous material is excluded rather than included (effect size 0.86 across 19 tests)](../claims/coherence-principle-extraneous-material-effect.md) [+W]
 - [Weeding seductive details fostered learning only in a mandatory (high-reward) learning situation, not a voluntary one](../claims/weeding-effective-only-mandatory-learning.md) [~W]
 - [Practice-test and retention-test scores were lower in the experiment using scrambled facts than in the one using the coherent text (untested comparison across experiments)](../claims/coherence-disruption-lowered-recall-performance.md) [+W]
 - [In the Standard condition, gaze shifts away from text and fixations to extraneous details are negatively associated with reading comprehension](../claims/extraneous-fixations-negatively-associated-comprehension.md) [+W]
-- [In the lab study, adding irrelevant information impaired performance only among low-working-memory participants in the distal condition](../claims/irrelevant-info-impairs-low-kmax-distal.md) [~W]
+- [In the lab study, adding irrelevant information impaired performance only among low-working-memory participants in the distal condition, a pattern resting on a marginally significant interaction](../claims/irrelevant-info-impairs-low-kmax-distal.md) [~W]
 - [Children most prone to looking away from text and fixating extraneous details gain the most comprehension from the streamlined book](../claims/greatest-comprehension-gains-for-attentionally-vulnerable-children.md) [+W]
 - [Control experiment suggests streamlined-book effects are not solely due to enhanced text saliency, and replicates the negative gaze-comprehension association](../claims/control-experiment-rules-out-text-saliency.md) [+W]
-- [Learners prefer and believe they learn best from lectures with visuals of the instructor, despite objective comprehension costs](../claims/instructor-presence-effect-liking-learning-dissociation.md) [-W]
+- [Learners enjoyed a captioned lecture most, and believed they learned best from it, when the instructor was visible, although their comprehension was no better](../claims/instructor-presence-effect-liking-learning-dissociation.md) [-W]
 
 ## Related Principles
 - [Modality Principle](modality.md)

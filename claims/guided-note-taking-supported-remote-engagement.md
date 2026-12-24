@@ -39,7 +39,7 @@ Means, B., Peters, V., Neisler, J., & Griffiths, R. (2020). STEM Courses During 
 
 `q1 · i?` · `qualitative · r2`
 
-Qualitative case studies of 28 STEM courses at nine institutions; interviews and focus groups with 92 students. Instructors assigned for-credit guided lecture outlines submitted as attendance; one biology instructor said the assignment "went from passive to active."
+Qualitative case studies of 28 STEM courses at nine institutions; interviews and focus groups with 92 students. One geology instructor assigned a for-credit guided lecture outline that students submitted as attendance; one biology instructor said the assignment "went from passive to active."
 
 > "Focus group students in courses incorporating guided note-taking or other active learning activities during lectures did not report the same level of difficulty with motivation or staying engaged that other students did."
 
@@ -66,7 +66,6 @@ Qualitative case studies of 28 STEM courses at nine institutions; interviews and
 - [Students in practice-based subjects reported that the online mode impeded their practical learning, though video demonstrations helped in some cases](online-mode-impeded-practical-learning.md) — related
 - [User testing showed free-form note-taking frustrated users, prompting a redesign to drag-and-drop scaffolding that reduced frustration and improved engagement](drag-and-drop-notebook-scaffolding-redesign.md) — a narrower finding that bears on this claim
 - [Guided notes benefit achievement more relative to student-generated notes than relative to professor-provided full lecture notes](guided-notes-vs-note-type-moderator.md) — related
-- [The authors observed higher course motivation among students using the analogy-based simulations](observed-motivation-analogy-simulation-students.md) — related
 - [Active-learning sequence improved student engagement](active-learning-improved-student-engagement.md) — related
 - [Facilitator notes described higher engagement in a problem-based, scaffolded mind-mapping session than in lectures, but engagement was not measured or compared](facilitator-observed-higher-engagement-than-lectures.md) — related
 - [Students in remote biology discussion sections report substantially less group work and more lecture than students in in-person sections](remote-sections-less-group-work-more-lecture.md) — related

@@ -46,7 +46,7 @@ Error-rate analysis computed from attempts and counted errors for each fundament
 
 
 ## Related Claims
-- [First-minute and last-minute arithmetic performance correlate highly across all fundamentals and grades](high-correlation-first-last-minute.md) — related
+- [First-minute and last-minute scores in a ten-minute arithmetic practice correlate in every fundamental, averaging from .54 in addition to .73 in division across grades 4 to 8](high-correlation-first-last-minute.md) — related
 - [First-minute work is less variable than later-minute work in arithmetic practice tests](first-minute-less-variable.md) — related
 - [Daily practice over three weeks reduces the first-minute advantage, with first-minute accomplishment sometimes falling below later minutes](extended-practice-reduces-initial-spurt.md) — related
 - [In ten-minute arithmetic practice tests, pupils accomplish 6–21% more work in the first minute than in the average of the later minutes](first-minute-superiority-arithmetic-practice.md) — related

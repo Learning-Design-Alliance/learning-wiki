@@ -49,5 +49,5 @@ Qualitative analysis of open-ended questions about the learning experience; the 
 
 ## Related Claims
 - [Participants' self-reported learning experience favours the Virtual Patient format in engagement, stimulation, general opinion and expectations, though group discrepancies were generally small](vp-higher-learning-experience-appraisals.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Medical students and residents show no significant difference in short-term knowledge retention (Test 1) between Virtual Patient training and a video-recorded lecture on a spinal trauma case](vp-vs-lecture-similar-short-term-retention.md) — related

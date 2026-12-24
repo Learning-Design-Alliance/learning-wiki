@@ -42,7 +42,7 @@ The courses used case studies and problem-based learning as teaching methods, ch
 
 - [By the end of the Engineering Applications of Nanoscience and Nanotechnology course, students reported increased motivation to investigate implications of nanotechnology and to teach others](../claims/nsnt-applications-course-motivation-increase.md) [+W]
 - [Students in the introductory NSNT courses showed no significant decrease from beginning to end of course in plans to engage in nanotechnology-related activities](../claims/nsnt-intro-course-no-motivation-decrease.md) [+W]
-- [Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies](../claims/student-centred-methods-outperform-teacher-centred.md) [+W]
+- [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](../claims/student-centred-methods-outperform-teacher-centred.md) [+W]
 
 ## Related Patterns
 - [Problem-Based Learning](../patterns/problem-based-learning.md): carries out the whole pattern

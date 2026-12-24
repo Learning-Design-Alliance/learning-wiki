@@ -15,7 +15,7 @@ sources:
     title: "Chen, E., Judicke, S., Beigh, K., Tang, X., Wang, Y., Yuan, M., Xiao, Z., Li, C., Li, S., Luttmer, R., Singh, S., Yampolsky, M., Parikh, N., Zhao, Y., Chen, M., Huang, C., Mohanty, A., Johnson, G., Mackey, J., Lin, J., & Koedinger, K. (2026). Chat-Based Support Alone May Not Be Enough: Comparing Conversational and Embedded LLM Feedback for Mathematical Proof Learning. arXiv. [doi:10.1007/978-3-032-29763-1_41](https://doi.org/10.1007/978-3-032-29763-1_41)"
     author: "Chen, E., Judicke, S., Beigh, K., Tang, X., Wang, Y., Yuan, M., Xiao, Z., Li, C., Li, S., Luttmer, R., Singh, S., Yampolsky, M., Parikh, N., Zhao, Y., Chen, M., Huang, C., Mohanty, A., Johnson, G., Mackey, J., Lin, J., & Koedinger, K."
     q: 3
-    i: 2
+    i: 1
     kind: causal
     rigour: 2
   - id: chen-2026-2
@@ -31,11 +31,11 @@ sources:
 # Earlier access to GPTutor was associated with higher homework scores but this benefit did not transfer to exam scores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Earlier access to GPTutor was associated with higher homework scores (small-to-medium standardized effect), but this benefit did not transfer to independent exam assessments. [→ Chen 2026](#chen-2026)
+`q3 i1` Earlier access to GPTutor was associated with higher homework scores (small-to-medium standardized effect), but this benefit did not transfer to independent exam assessments. [→ Chen 2026](#chen-2026)
 `q3 i?` No significant group differences were found on Midterm 2 or Midterm 3 exam scores by access condition. [→ Chen 2026 (2)](#chen-2026-2)
 
 ## Evidence
@@ -44,7 +44,7 @@ sources:
 
 Chen, E., Judicke, S., Beigh, K., Tang, X., Wang, Y., Yuan, M., Xiao, Z., Li, C., Li, S., Luttmer, R., Singh, S., Yampolsky, M., Parikh, N., Zhao, Y., Chen, M., Huang, C., Mohanty, A., Johnson, G., Mackey, J., Lin, J., & Koedinger, K. (2026). Chat-Based Support Alone May Not Be Enough: Comparing Conversational and Embedded LLM Feedback for Mathematical Proof Learning. arXiv. [doi:10.1007/978-3-032-29763-1_41](https://doi.org/10.1007/978-3-032-29763-1_41)
 
-`q3 · i2` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
 Mixed-effects regression on homework scores in a staggered-access study with 148 students. The article reports "a small-to-medium standardized effect (β = 0.23)" for earlier access on HW5–HW6 scores.
 

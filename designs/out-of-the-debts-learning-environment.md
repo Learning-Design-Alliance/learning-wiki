@@ -17,7 +17,7 @@ sources:
 # 'Out of the Debts' learning environment combining the debts-and-assets context with the number line
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A learning environment developed by Hußmann and Schindler (2014a, b) in the KOSIMA project, which aims at teaching mathematics through real contexts. Students play a board game in groups of four in which each is an indebted person aiming to redeem debts; the board is a number line ('account bar') with positive and negative numbers, and players draw changing account balances with their pieces. Later problems invite reflection on positions on the account bar and the role of the minus sign, with temperatures and altitudes as further contexts.
@@ -37,7 +37,7 @@ A learning environment developed by Hußmann and Schindler (2014a, b) in the KOS
 - understanding negative integers and the order relation
 
 ### Claims
-- [Post Lesson Flexible Perspective Switching](../claims/post-lesson-flexible-perspective-switching.md) [+M]
+- [Post Lesson Flexible Perspective Switching](../claims/post-lesson-flexible-perspective-switching.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

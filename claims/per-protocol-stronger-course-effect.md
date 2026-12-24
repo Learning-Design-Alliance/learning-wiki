@@ -45,5 +45,5 @@ Per-protocol analysis of the same RCT, reallocating the 10 lost to follow-up and
 
 
 ## Related Claims
-- [An e-learning course on breast imaging improves senology knowledge of radiographers and radiology students in a stratified RCT](elearning-breast-imaging-knowledge-gain.md) — a broader claim this one bears on
+- [An e-learning course on breast imaging improved radiographers' knowledge test scores compared with no course in a randomized trial, while the gain among radiology students was unclear](elearning-breast-imaging-knowledge-gain.md) — a broader claim this one bears on
 - [The e-learning effect was clear for radiographers but statistically unclear for students under intention-to-treat analysis](elearning-effect-radiographers-vs-students.md) — related

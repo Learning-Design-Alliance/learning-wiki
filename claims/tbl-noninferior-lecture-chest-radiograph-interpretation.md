@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09452-9"
     title: "Kehrli Kelsey F., Conner Kelly R., Eyadiel Lauren, Sisson Caroline B., Smith Natalie. (2026). Team-based learning versus lecture-based instruction for chest radiograph interpretation in physician associate education: a quasi-experimental study. BMC Medical Education. https://doi.org/10.1186/s12909-026-09452-9"
     author: Kehrli Kelsey F., Conner Kelly R., Eyadiel Lauren, Sisson Caroline B., Smith Natalie
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # TBL and lecture-based instruction show no statistically significant difference in PA students' chest radiograph interpretation test scores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Both TBL and lecture cohorts improved on chest radiograph interpretation pre/post tests with no statistically significant between-group differences in post-test scores or mean improvement. [→ Kehrli Kelsey F. 2026](#kehrli-kelsey-f-2026)
+`q2 i?` Both TBL and lecture cohorts improved on chest radiograph interpretation pre/post tests with no statistically significant between-group differences in post-test scores or mean improvement. [→ Kehrli Kelsey F. 2026](#kehrli-kelsey-f-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Kehrli Kelsey F., Conner Kelly R., Eyadiel Lauren, Sisson Caroline B., Smith Natalie. (2026). Team-based learning versus lecture-based instruction for chest radiograph interpretation in physician associate education: a quasi-experimental study. BMC Medical Education. https://doi.org/10.1186/s12909-026-09452-9
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
 Quasi-experimental cohort comparison with two consecutive PA student cohorts (87 invited to TBL, 90 to lecture; pre- and post-test results analysed for TBL n=75 and lecture n=84) using validated ACR/AMSER pre- and post-tests. Both groups improved substantially, with mean pre-post gains of 23.27 (TBL) and 22.73 (lecture) and no significant between-group difference in gain (p = 0.841) or post-test score (p = 0.094). The authors call TBL noninferior, but no noninferiority margin was stated or tested, so the result shows no detected difference rather than equivalence.
 

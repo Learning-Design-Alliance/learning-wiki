@@ -67,9 +67,8 @@ The review reports from Moreno-Lopez and Hope's retrospective UK study of dental
 - [Angoff-derived cut-off scores exceeded the arbitrary 60% fixed passing mark, with one study reporting a 74.31% cut-off that would have produced a 41% failure rate](angoff-cutoffs-exceed-fixed-60-benchmark.md) — related
 - [The Angoff method produced lower cut-off scores and higher pass rates than Cohen and Hofstee methods in dental written assessments, especially in early and middle years](angoff-lower-cutoffs-higher-pass-rates.md) — related
 - [Percentage rating format in the Modified Angoff method yields higher reliability than the Yes/No format, with ICCs of 0.48–0.65 versus a maximum of 0.41](percentage-format-more-reliable-than-yes-no-angoff.md) — related
-- [Contextual factors (learner level, discipline, format) moderate Angoff outcomes](angoff-contextual-moderators.md) — related
+- [Angoff standards tend to be more lenient for undergraduates and OSCEs, and stricter for postgraduates and in dentistry](angoff-contextual-moderators.md) — related
 - [Angoff methods produce significantly higher pass rates than conventional fixed standard-setting methods](angoff-higher-pass-rates-than-fixed.md) — related
-- [The high overall pass rate of 97.1% may limit the discriminatory power of the PJ-OSCE in its current form.](pj-osce-high-pass-rate-limits-discriminatory-power.md) — related
 - [No students failed the virtual OSCE or their clerkship, with cut-scores set by the Borderline Regression Method and an Angoff process](virtual-osce-no-failures-brm-angoff.md) — related
 - [Single-rater scoring alone yields a higher pass rate than double scoring in the remote OSCE (71.45% vs 68.72%)](single-rater-pass-rate-71-45-vs-double-68-72.md) — related
 - [Borderline regression standard setting produced a pass-fail cut at which all senior trainees passed and 4 of 6 junior trainees failed](sim-assessment-borderline-regression-pass-fail.md) — related

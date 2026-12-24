@@ -47,7 +47,7 @@ The introduction reports, citing Taub et al. (this issue), a self-reflective wri
 ## Related Claims
 - [Cluster analysis identifies two antagonistic student profiles differing in level of technology-supported self-regulated learning](two-srl-technology-profiles-high-and-low.md) — related
 - [Exploratory K-means clustering identifies four heterogeneous student AI-user profiles differing in experience, competence, usefulness, trust, and control, but the solution's optimality and stability are not established](exploratory-four-cluster-student-ai-profiles.md) — related
-- [Skilled EFL writers apply procedural planning strategies of brainstorming, organizing, and outlining before writing, and revising strategies of pause-to-think, reviewing, and local plus global revision.](skilled-writers-planning-revising-strategies.md) — related
+- [Skilled EFL writers report brainstorming, organizing, and outlining before writing, and pausing, rereading, and revising for logic as well as grammar afterwards](skilled-writers-planning-revising-strategies.md) — related
 - [Keystroke patterns during web-based DP exams suggested planning, revision, and sustained cognitive engagement](keystroke-patterns-suggest-cognitive-engagement.md) — related
 - [In one keystroke-logging study, spontaneous sentence production under minimal planning is associated with gains in writers' self-rated understanding and with lower initial text quality](spontaneous-sentence-production-in-synthetic-planning-increases-understanding.md) — related
 - [Planner and reviser questionnaire scores show frequency main effects on several online activities, with no interaction with episode](wsq-main-effects-online-activities.md) — related

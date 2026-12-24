@@ -49,6 +49,5 @@ Google Analytics fidelity analysis during implementation. Completion rates range
 - [RLO use was sustained after project funding ended, with 2107 users accessing RLOs in the 4 months following the project](rlo-use-sustained-post-project.md) — related
 - [External users outside the target cohorts rated the RLOs as excellent or good, with no difference between Nottingham and non-Nottingham respondents](external-users-rated-rlos-excellent-or-good.md) — related
 - [Most students rated RLO media components such as animations as helping them understand concepts including Forest plots](rlo-animations-helped-most-students-understand-concepts.md) — related
-- [A minority of students stated they needed lecturer support alongside the RLOs](minority-students-needed-lecturer-support-alongside-rlos.md) — related
+- [Most students who used online learning objects on meta-analysis after a lecture said they did not need a lecturer's help to understand the content](minority-students-needed-lecturer-support-alongside-rlos.md) — related
 - [Healthcare students' self-reported understanding of five meta-analysis concepts improved significantly after RLO use in both MPH and PGD groups](rlo-use-improves-perceived-meta-analysis-understanding.md) — related
-- [93% of students rated usability and control as important to their learning](usability-and-control-rated-important-by-93-percent.md) — related

@@ -17,7 +17,7 @@ sources:
 # Use post-operative OSATS video review and feedback sessions in surgical training programs while automated video analysis is not yet available
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (1 quant-synthesis, 1 review, 1 associational), `q2`–`q3` · 1 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 3 studies (1 quant-synthesis, 1 review, 1 associational), `q1`–`q3` · 1 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 The article proposes an implementable training activity: reviewing recorded surgical videos and grading them with OSATS after the operation, then using the scores for structured feedback. The authors state that "OSATS can still be effectively used in training programs through post-operative video review and feedback sessions", and that future "automated video analysis and machine learning may offer solutions" to the time cost of real-time scoring.
@@ -39,7 +39,7 @@ The article proposes an implementable training activity: reviewing recorded surg
 ## Claims
 
 - [Video-based coaching produces significantly higher final surgical technical performance scores than control feedback methods](../claims/vbc-higher-final-performance-scores.md) [+W]
-- [A 3-week high-fidelity mitral valve repair simulation program improved residents' scores on all 11 OSATS assessment points and reduced completion time](../claims/joyce-mvr-osats-improvement.md) [+W]
+- [Residents scored higher on all 11 points of a surgical skills assessment and worked faster after a 3-week mitral valve repair simulation program than before it](../claims/joyce-mvr-osats-improvement.md) [+W]
 - [Higher OSATS scores on video-assessed robotic gastroenterostomy predict a lower rate of grade B/C delayed gastric emptying after robotic pancreatoduodenectomy](../claims/osats-rge-score-predicts-grade-bc-dge.md) [+W]
 
 ## Related Strategies

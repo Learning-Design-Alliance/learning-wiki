@@ -49,4 +49,4 @@ Wilcoxon pretest–posttest comparison of the experimental group (n = 98) on the
 - [Service-learning produces a small but statistically significant global improvement in PETE students' Effective Personality](sl-global-ep-improvement.md) — a broader claim this one bears on
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — related
 - [Service-learning does not produce statistically significant changes in PETE students' self-esteem](sl-self-esteem-no-significant-change.md) — related
-- [Service-learning produces a medium-effect improvement in PETE students' social self-realisation](sl-social-self-realisation-improvement.md) — related
+- [Physical education student teachers' self-rated social self-realisation rose over a service-learning course (d=0.51), while a non-randomised traditional-teaching group showed no significant change](sl-social-self-realisation-improvement.md) — related

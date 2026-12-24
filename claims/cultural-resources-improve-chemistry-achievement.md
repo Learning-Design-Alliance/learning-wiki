@@ -66,6 +66,6 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [Treatment and academic self-concept interacted significantly in influencing chemistry achievement when taught with and without cultural resources](treatment-self-concept-interaction-achievement.md) — related
-- [Secondary students taught chemistry with computer simulations achieved higher mean scores than students taught with lecture method](computer-simulation-beats-lecture-chemistry-achievement.md) — related
+- [Secondary students whose teacher demonstrated computer simulations scored higher in chemistry than students at another school taught by lecture](computer-simulation-beats-lecture-chemistry-achievement.md) — related
 - [Descriptive post-test means show the demonstration group (M = 58.57) scored higher than the control group (M = 48.13)](descriptive-posttest-means-demonstration-versus-control.md) — related
-- [Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students](discussion-method-beats-lecture-chemistry-achievement.md) — related
+- [Senior secondary students taught organic chemistry naming by discussion gained more on an achievement test than students in lecture classes](discussion-method-beats-lecture-chemistry-achievement.md) — related

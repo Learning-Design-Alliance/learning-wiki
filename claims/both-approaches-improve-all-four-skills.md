@@ -67,7 +67,7 @@ Within-group pre-post comparison for the lecture-discussion group (n=30) reporte
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Reflective learning produces significantly higher mean gains in conceptual understanding than lecture-discussion among prospective teachers](reflective-learning-higher-conceptual-understanding-gains.md) — related
+- [Prospective teachers in a reflective learning class gained more in conceptual understanding than matched students in a lecture-discussion class](reflective-learning-higher-conceptual-understanding-gains.md) — related
 - [Reflective learning produces significantly higher mean gains in mathematical communication skill than lecture-discussion](reflective-learning-higher-math-communication-gains.md) — related
 - [Reflective learning and lecture-discussion produce comparable gains in critical thinking among prospective teachers](reflective-learning-critical-thinking-gains-comparable.md) — related
 - [Reflective learning produces significantly higher mean gains in problem solving than lecture-discussion](reflective-learning-higher-problem-solving-gains.md) — related

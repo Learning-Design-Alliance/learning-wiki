@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students gained independent telescope operation skills through repeated practice over two weeks
-description: Students gained independent telescope operation skills through repeated practice over two weeks
+title: "Three students at a two-week astronomy summer camp could operate a digital telescope by themselves by the start of the second week, after nightly practice with decreasing supervisor help"
+description: "Three students at a two-week astronomy summer camp could operate a digital telescope by themselves by the start of the second week, after nightly practice with decreasing supervisor help"
 id: students-independent-evscope-operation
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1016/j.actaastro.2022.09.008"
     title: "Barbosa, D., Coelho, B., Bergano, M., Magalhães, C., Mendonça, D., Silva, D., Correia, A. C. M., Pandeirada, J., Ribeiro, V., Esposito, T., & Marchis, F. (2022). Cyber-Cosmos: A New Citizen Science Concept in A Dark Sky Destination. 72nd International Astronautical Congress (IAC), Dubai. Originally published 2021. [doi:10.1016/j.actaastro.2022.09.008](https://doi.org/10.1016/j.actaastro.2022.09.008)"
     author: "Barbosa, D., Coelho, B., Bergano, M., Magalhães, C., Mendonça, D., Silva, D., Correia, A. C. M., Pandeirada, J., Ribeiro, V., Esposito, T., & Marchis, F."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 1
 ---
 
-# Students gained independent telescope operation skills through repeated practice over two weeks
+# Three students at a two-week astronomy summer camp could operate a digital telescope by themselves by the start of the second week, after nightly practice with decreasing supervisor help
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r1` · `q2`
+> **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` By the start of the second week, students were able to operate the eVscope by themselves with progressively less supervisor intervention. [→ Barbosa 2022](#barbosa-2022)
+`q1 i?` By the start of the second week, the three students were able to operate the eVscope by themselves with progressively less supervisor intervention. [→ Barbosa 2022](#barbosa-2022)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Barbosa, D., Coelho, B., Bergano, M., Magalhães, C., Mendonça, D., Silva, D., Correia, A. C. M., Pandeirada, J., Ribeiro, V., Esposito, T., & Marchis, F. (2022). Cyber-Cosmos: A New Citizen Science Concept in A Dark Sky Destination. 72nd International Astronautical Congress (IAC), Dubai. Originally published 2021. [doi:10.1016/j.actaastro.2022.09.008](https://doi.org/10.1016/j.actaastro.2022.09.008)
 
-`q2 · i?` · `design · r1`
+`q1 · i?` · `design · r1`
 
-Observational report of the Cyber-Cosmos summer camp, in which three students practiced telescope collimation and focusing nightly. The article reports that by the second week they could "operate the eVscope by themselves."
+Observational report of the Cyber-Cosmos summer camp, in which three students, who are also co-authors, practiced telescope collimation and focusing nightly. The article reports that by the second week they could "operate the eVscope by themselves."
 
 > "On the first night it was explained to the students how to collimate, and how to focus the eVscope. Night after night, they repeated these procedures with progressively less intervention from the supervisors. By the start of the second week they were able to operate the eVscope by themselves."
 
@@ -46,5 +46,5 @@ Observational report of the Cyber-Cosmos summer camp, in which three students pr
 
 
 ## Related Claims
-- [Students successfully planned and conducted a public outreach observing session independently](students-public-outreach-session.md) — a narrower finding that bears on this claim
+- [After a two-week astronomy summer camp, three students prepared and ran a public telescope observing session by themselves](students-public-outreach-session.md) — a narrower finding that bears on this claim
 - [Among PGY-1 and PGY-2 obstetrics and gynecology residents, task completion times were shorter in later weeks than in Week 1 of a structured four-week laparoscopic simulator curriculum, in one uncontrolled study with no pre-training baseline.](laparoscopic-simulator-training-improves-task-efficiency-pgy1-pgy2.md) — related

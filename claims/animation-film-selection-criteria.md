@@ -45,6 +45,6 @@ Authors' account of comparing three YouTube animated films (ESA's Paxi, The Chil
 
 
 ## Related Claims
-- [A short animated film transmits a high density of information that cannot be learned in a single viewing and can negatively affect understanding](animation-information-density-single-viewing.md) — related
+- [Authors of a small first-grade study conclude that a five-minute animated film with 38 facts holds too much to learn in one viewing, after scores rose only 0.6 to 1.1 points out of 10](animation-information-density-single-viewing.md) — related
 - [The authors recommend creating a Romanian-language database of animated films for Science learning, noting teachers currently find suitable films extremely difficult to locate](romanian-animation-film-database-recommendation.md) — related
 - [Drawing the Solar System without visual support revealed that experimental-group students formed accurate representations of planet order, size, and characteristics](drawing-assessment-solar-system-representations.md) — related

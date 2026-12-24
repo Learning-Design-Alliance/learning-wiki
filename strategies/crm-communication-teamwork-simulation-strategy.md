@@ -39,7 +39,7 @@ The authors propose simulation training strategies targeting the errors identifi
 ## Claims
 
 - [Participants' and tutors' rankings of medical error types were highly similar, indicating strong agreement between the two perspectives](../claims/participant-tutor-ranking-agreement.md) [+W]
-- [In Critical Care simulation sessions, knowledge-based mistakes and lapses (Reason) and communication breakdown and poor team performance (Round) were the most commonly observed errors, while violations and sloths were least frequent](../claims/simulation-error-frequency-reason-round.md) [+W]
+- [After Critical Care simulation sessions, participants and tutors most often reported knowledge-based mistakes and lapses (Reason) and frequent communication breakdown and poor team performance (Round), and least often violations and sloths](../claims/simulation-error-frequency-reason-round.md) [+W]
 - [A literature review up to 2024 revealed a knowledge gap: no existing medical error taxonomy adequately addresses the needs of simulation-based medical education, particularly in Critical Care](../claims/taxonomy-gap-simulation-based-education.md) [+W]
 
 ## Related Patterns

@@ -74,7 +74,7 @@ Problems in the article itself, found on checking this page against it: The AI v
 - [Problem-based learning shows a small but significant pooled advantage over lecture-based learning in dental education (SMD = 0.33)](pbl-small-significant-advantage-dental.md) — related
 - [Most reviewed studies found active learning improved satisfaction and knowledge acquisition and was superior to traditional lectures](active-learning-superior-lectures-dental-classroom.md) — related
 - [PBL methods produce significantly better knowledge scores than traditional teaching among dental students (pooled MD 4.15)](pbl-improves-knowledge-scores.md) — related
-- [Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
+- [Nursing students in a blended problem-based learning class scored significantly higher on the course exam than those in problem-based or lecture classes](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
 - [A blended, peer-led, AI-integrated research methods curriculum produced significantly higher overall student satisfaction than traditional lecture-based instruction in postgraduate dental students](blended-ai-curriculum-higher-satisfaction-postgraduate-dental.md) — related
 - [Blended PbL students report course satisfaction, CbL attitudes and ILIAS familiarity comparable to conventional PbL students](bpbl-comparable-course-evaluation.md) — related
 - [Blended learning designs show no significant pooled effect on students' perceptions of learning, though most individual studies favour interventions](blended-learning-student-perceptions-mixed.md) — related

@@ -45,7 +45,7 @@ Same ANOVA comparison of tutorial group functioning subscales (Table 2): active 
 
 
 ## Related Claims
-- [Blended PBL raises medical students' self-efficacy and motivation triggered by group discussions more than original PBL](bpbl-higher-self-efficacy-motivation.md) — related
-- [Blended PBL produces greater knowledge gain between pre-test and post-test than original PBL in Japanese medical students](bpbl-greater-knowledge-gain.md) — reports the opposite
+- [Medical students in blended PBL rated their self-efficacy higher than students in original PBL](bpbl-higher-self-efficacy-motivation.md) — related
+- [Japanese medical students in blended PBL gained more from pre-test to post-test than students in original PBL](bpbl-greater-knowledge-gain.md) — reports the opposite
 - [Blended PbL students report course satisfaction, CbL attitudes and ILIAS familiarity comparable to conventional PbL students](bpbl-comparable-course-evaluation.md) — related
 - [Replacing the first PbL group meeting with a written internet chat does not worsen summative exam results compared with conventional on-site PbL](bpbl-chat-first-session-no-exam-difference.md) — related

@@ -37,7 +37,7 @@ Sanna Järvelä & Carolyn P. Rosé. (2020). Advocating for group interaction in 
 
 `q2 · i?` · `review · r1`
 
-The editorial reports that audio-recorded small-group discourse in a computer-supported business-case simulation was coded for subject-matter versus meta-level statements (Meta-Self and Meta-Group); the quote above carries the contrast, with two different discourse types named. No effect size is printed.
+The editorial summarises a study by Kuhn et al. in which audio-recorded small-group discourse in a computer-supported business-case simulation was coded for subject-matter versus meta-level statements (Meta-Self and Meta-Group). Talk about the group's process was associated with better group outcomes, and talk about individuals' actions was not. No effect size is printed.
 
 > "Their analysis further suggests that discourse about the group’s process, but not discourse about individuals’ actions, was associated with superior group outcomes."
 

@@ -47,6 +47,6 @@ Pairwise comparison from the three-arm RCT's primary outcome. The article report
 ## Related Claims
 - [Adding proficiency-based progression simulation to e-learning produces higher proficiency rates in ISBAR communication than e-learning alone or e-learning plus standard simulation](pbp-simulation-higher-isbar-proficiency-than-e-learning-or-standard-simulation.md) — related
 - [Adding identical scenario content without PBP produced no significant improvement over standard e-learning alone](self-directed-scenarios-no-better-than-standard-elearning.md) — related
-- [Adding 10 minutes of VR training to conventional training yields overall LP proficiency comparable to 30 minutes of purely conventional training in preclinical medical students](vr-supplemented-lp-training-comparable-overall-proficiency.md) — related
+- [Replacing 10 of 30 minutes of conventional lumbar puncture training with VR made no significant difference to overall proficiency in preclinical medical students](vr-supplemented-lp-training-comparable-overall-proficiency.md) — related
 - [Post-intervention, PBP e-learning produced the highest simulation proficiency (81.1%) among the three training groups, significantly above both comparison groups](pbp-elearning-highest-post-simulation-proficiency.md) — related
 - [AR and haptic feedback simulation training did not significantly improve lumbar puncture success rates compared to traditional bedside teaching](ar-simulation-no-lp-success-rate-improvement.md) — related

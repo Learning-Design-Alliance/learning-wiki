@@ -47,7 +47,7 @@ Quasi-experimental, non-randomized, non-equivalent pre-test/post-test control gr
 ## Related Claims
 - [Performance differed significantly across low, medium and high scoring students taught with behavioural objectives, with low scorers benefiting most](behavioural-objectives-scoring-level-differences-set-theory.md) — related
 - [Post-test means favoured the prior knowledge questions group over the control group](prior-knowledge-questions-posttest-means.md) — related
-- [Strategy-trained students significantly outperformed control students on the posttest objective and subjective measures](strategy-training-posttest-group-differences.md) — related
+- [Students trained in reading strategies scored higher than a comparison group on a summarizing posttest, but not reliably higher on an objective reading test](strategy-training-posttest-group-differences.md) — related
 - [Trainee teachers whose course included an emotional intelligence programme scored higher on the course content test than those without it (d = 1.30)](ei-integration-does-not-harm-academic-performance.md) — related
 - [The personalized-learning class scored significantly higher on the post-test mathematics achievement test than the control class (d = 0.76)](posttest-advantage-conflict-personalized.md) — related
 - [Experimental-group students significantly outperformed control-group students on post-test academic achievement](integrated-strategies-post-test-achievement-advantage.md) — related

@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: The tabl
 
 ## Related Claims
 - [University students given AI-mediated formative feedback gained more on assessment scores over eight weeks than a non-equivalent control group (19.8 versus 9.0 points)](ai-formative-feedback-raises-assessment-scores-quasi-experiment.md) — related
-- [A sixteen-week process-based writing intervention produced significantly higher writing performance than product-based instruction in Vietnamese grade-10 EFL classes](process-approach-improves-efl-writing-vietnamese-secondary.md) — related
+- [Vietnamese grade-10 EFL students in a class taught writing with a process approach for sixteen weeks scored significantly higher at post-test than a class taught with a product approach](process-approach-improves-efl-writing-vietnamese-secondary.md) — related
 - [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [Students who used the AI-CreWLi writing app more also rated it more positively (R = 0.786)](aicrewli-perception-variance-explained.md) — related
 - [Greater use of the AI-CreWLi writing app was associated with higher creative-writing outcomes (standardized Beta = 0.807)](aicrewli-regression-influence-outcomes.md) — related

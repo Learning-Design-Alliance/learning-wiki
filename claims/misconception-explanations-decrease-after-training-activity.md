@@ -45,5 +45,5 @@ Qualitative content analysis of the 162 pre/post response pairs, coded into eigh
 
 
 ## Related Claims
-- [Undergraduate students’ genAI knowledge contains specific confident misconceptions, most prevalently that AI chatbots perform web searches](genai-misconceptions-web-search-item.md) — related
+- [Psychology undergraduates held few confident misconceptions about genAI, the most common being that AI chatbots perform web searches, an item the authors consider outdated](genai-misconceptions-web-search-item.md) — related
 - [A brief hands-on training activity with a small transformer significantly increased CS1 students' attributions of incorrect model output to training data, from 13% to 38%](hands-on-training-shifts-explanations-to-data-centered-reasoning.md) — related

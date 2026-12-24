@@ -45,7 +45,7 @@ Metacognitive knowledge of blocked and interleaved practice was measured in the 
 
 
 ## Related Claims
-- [Interleaved practice yields better auscultation performance than blocked practice in nursing students' diagnostic training](interleaved-practice-better-auscultation-than-blocked.md) — related
+- [Nursing students taught with interleaved lung sounds identified new sounds more accurately than students taught with blocked sounds](interleaved-practice-better-auscultation-than-blocked.md) — related
 - [Perceived learning is higher for blocked than interleaved practice at onset but increases over time for interleaved practice only](perceived-learning-increases-over-time-interleaved.md) — related
 - [In Experiment 1, personalized feedback after the test made students significantly more positive about interleaved studying, yet they still did not consider it more effective or desirable than blocked studying](feedback-improves-interleaved-considerations-exp1.md) — related
 - [Perceived effort is higher and perceived learning lower for interleaving than blocking, and experience-mediated increases in perceived learning raise interleaving choices](interleaving-effort-learning-ratings-onan.md) — related

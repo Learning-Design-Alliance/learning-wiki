@@ -51,7 +51,7 @@ Results section, Clip Applying analysis of the prospective randomized study (80 
 - [Verbal learners improved significantly only in the VR training group, suggesting VR's structured feedback benefits learners with non-spatial cognitive profiles](verbal-learners-improve-only-in-vr-group.md) — related
 - [Simulation-based training translates laparoscopic surgical skills to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — a broader claim this one bears on
 - [VR-trained surgical residents outperform non-VR-trained peers in laparoscopic procedures](vr-trained-residents-fewer-errors-laparoscopy.md) — related
-- [Basic skills acquired on the box trainer transferred to the VR system, but VR skills did not transfer to the box system](box-skills-transferred-to-vr-not-vice-versa.md) — related
+- [In a small trial, box-trained students matched VR-trained students on three of four VR tasks, while VR-trained students scored lower on every box task, suggesting that skills transferred from box to VR but not back](box-skills-transferred-to-vr-not-vice-versa.md) — related
 - [Neither box nor VR training led to significant improvement in simulated surgical (gastropexy) task performance](neither-program-improved-simulated-surgical-task.md) — related
 - [VR-trained group scored higher than the box-trained group only on VR intracorporeal suturing post-training](vr-group-higher-only-vr-intracorporeal-suturing.md) — related
 - [VR-training group outperforms controls on dVSS simulator objective scores for most tasks](dvss-objective-scores-training-group-outperforms.md) — related

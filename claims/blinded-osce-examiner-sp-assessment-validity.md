@@ -48,7 +48,6 @@ Procedural report from the quasi-experimental study's OSCE operation. Examiners 
 
 ## Related Claims
 - [Standard patients and examiners show moderate scoring consistency (ICC 0.718) on total scores in a dental OSCE doctor-patient communication and clinical examination station](sp-examiner-moderate-consistency-icc-0718-dental-osce.md) — related
-- [SP ratings and blinded third-party rater consensus show moderate-to-strong agreement](sp-tp-rater-agreement-moderate-strong.md) — related
 - [Trained SPs achieved moderate-to-substantial inter-rater reliability across history-taking subscales, with lowest agreement for Professionalism & Communication](sp-inter-rater-reliability-kappa.md) — related
 - [Inter-assessor agreement on OSCE scores is substantial, with a pooled intraclass correlation coefficient of 0.77](pt-osce-icc-assessors-substantial.md) — related
 - [Simulation-based assessment scoring shows strong inter-rater reliability (ICC 0.77–0.84) and internal consistency (Cronbach's alpha 0.83) across raters and scenarios](hfscoring-reliability-icc-alpha.md) — related

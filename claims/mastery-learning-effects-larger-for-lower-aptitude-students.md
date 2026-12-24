@@ -54,7 +54,7 @@ Thirteen evaluations reported examination effects separately for students of dif
 |---|---|---|---|
 | [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, ES = 0.61 SD low-aptitude vs 0.40 SD high-aptitude | this claim |
 | Guskey 1985 | q3 · quant-synthesis · r2 | i2 | [Achievement effects of group-based mastery learning are larger for elementary students tha](mastery-effects-larger-elementary.md) (qualifies); [In one synthesis, mastery learning effects were smaller in science than in mathematics, so](mastery-science-smaller-effects.md) (qualifies) |
-| Guskey 1982 | q2 · causal · r1 | i? | [Female students show stronger academic self-confidence, more positive attitudes, higher ac](sex-advantage-diminishes-under-mastery-learning.md) (supports) |
+| Guskey 1982 | q2 · causal · r1 | i? | [In an undergraduate education course, being female was related to higher final test scores in traditionally taught sections but hardly at all in mastery learning sections](sex-advantage-diminishes-under-mastery-learning.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -71,7 +71,7 @@ Both groups gain, so mastery gating does not trade the stronger students' learni
 - [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — the same synthesis, overall effect
 - [Group-based mastery learning programs yield positive achievement effects in every included study, but effect sizes vary so widely that an average was deemed inappropriate](group-mastery-positive-achievement-all-studies.md) — related
 - [Achievement effects of group-based mastery learning are larger for elementary students than for high school or college students](mastery-effects-larger-elementary.md) — related
-- [Female students show stronger academic self-confidence, more positive attitudes, higher achievement, and fewer absences, but this advantage diminishes almost completely under mastery learning](sex-advantage-diminishes-under-mastery-learning.md) — related
+- [In an undergraduate education course, being female was related to higher final test scores in traditionally taught sections but hardly at all in mastery learning sections](sex-advantage-diminishes-under-mastery-learning.md) — related
 - [Optimal CFLS b and f settings vary by learner aptitude: higher aptitude benefits from larger values](cfls-optimal-bf-vary-by-aptitude.md) — reports the opposite
 - [Out-of-class motivation showed a smaller group difference but greater within-class spread in the flipped class, attributed to client versus translator roles](flipped-translation-out-of-class-motivation-mixed.md) — related
 - [Fitted factor weights differ across achievement groups, with motivation weighted highest for high-achieving and aptitude for average-achieving students](achievement-group-specific-factor-weights.md) — related

@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: Table 6'
 
 ## Related Claims
 - [Students taught Elementary Algebra with e-books showed significantly higher mathematical critical thinking gains than students taught with conventional textbooks](ebooks-higher-critical-thinking-gain-than-textbooks.md) — related
-- [An adaptive AI-based STEM instructional program produced statistically significant differences favoring the experimental group across all deep learning dimensions in sixth-grade science](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — related
+- [Sixth-grade girls in one class using an adaptive AI-based STEM program scored higher on a deep learning test than a class taught traditionally, though with one class per condition the program cannot be separated from class differences](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — related
 - [A four-stage STEAM model for cycloidal curves produced significantly better post-test results than traditional frontal teaching in engineering mathematics](mann-whitney-experimental-outperformed-control-cycloidal-curves.md) — related
 - [Ten preschoolers in the home-based HBMR program scored higher in measurement, data analysis, and overall mathematical reasoning at post-test than at pre-test](hbmr-improves-preschool-mathematical-reasoning.md) — related
 - [A basic mathematical skills training program improves quantitative reasoning of preschool children at risk of mathematical disorder](basic-skills-program-improves-quantitative-reasoning-preschool.md) — related

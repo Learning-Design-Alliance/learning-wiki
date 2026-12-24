@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Mean scaffolding level differed across assignments (Kruskal–Wallis H = 336.9, p < .001), e.g. 3.58 for the pandas assignment a3 versus 2.91 for the search-algorithm assignment a1, and ranged from 3.27 for contextual questions to 3.72 for writing requests. [→ Suhyeon Lee 2026](#suhyeon-lee-2026)
+`q2 i?` Mean scaffolding level differed across assignments (Kruskal–Wallis H = 336.9, p < .001), e.g. 3.58 for the pandas assignment a3 versus 2.91 for the search-algorithm assignment a1, and among instructional requests ranged from 3.27 for contextual questions to 3.72 for writing requests, on a 0–4 scale where higher means more direct help; off-topic turns averaged 0.87. [→ Suhyeon Lee 2026](#suhyeon-lee-2026)
 
 ## Evidence
 

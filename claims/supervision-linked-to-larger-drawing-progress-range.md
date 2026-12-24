@@ -45,5 +45,5 @@ Comparison of the curves of progress of the two systems, one supervised and one 
 
 
 ## Related Claims
-- [Drawing ability scores rise from grade IB to grade 8A, but the data support group norms rather than a distinctive norm for each grade](drawing-group-norms-not-per-grade-norms.md) — related
+- [Drawing scores rose unevenly from grade 1B to 8A, and the author could suggest typical scores only for groups of grades, not for each grade](drawing-group-norms-not-per-grade-norms.md) — related
 - [Organized study of a subject leaves more definable terms than sporadic unsupervised study, per the author's interpretation](organized-study-yields-more-definable-terms.md) — related

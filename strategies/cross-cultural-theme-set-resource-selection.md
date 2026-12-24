@@ -39,7 +39,7 @@ The article recommends choosing supplemental resources that students can relate 
 
 ## Claims
 
-- [Multimodal theme-sets improve L2 students' comprehension of core concepts in unit surveys](../claims/multimodal-theme-sets-improve-l2-comprehension.md) [+W]
+- [L2 students in a composition class using multimodal theme-sets answered more unit survey questions correctly than L2 students in a class using only the course texts](../claims/multimodal-theme-sets-improve-l2-comprehension.md) [+W]
 - [Multimodal theme-sets increase L2 student engagement with assigned readings in mainstream composition courses](../claims/multimodal-theme-sets-increase-l2-reading-engagement.md) [+W]
 - [Native speakers in theme-set courses tend to ignore the primary text while engaging supplemental multimodal materials](../claims/native-speakers-skip-primary-text-with-theme-sets.md) [-W]
 - [Multimodal theme-sets foster more balanced, multicultural small-group and whole-class discussion](../claims/theme-sets-foster-balanced-multicultural-discussion.md) [+W]

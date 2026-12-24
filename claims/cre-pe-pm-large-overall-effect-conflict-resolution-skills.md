@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Conflict resolution, peace education and peer mediation programs have a large overall positive effect on students' conflict resolution skills (Hedge's g = 1.256)"
-description: "Conflict resolution, peace education and peer mediation programs have a large overall positive effect on students' conflict resolution skills (Hedge's g = 1.256)"
+title: "Across 23 Turkish studies with control groups, students given conflict resolution, peace education or peer mediation programs scored much higher on conflict resolution scales (Hedges' g = 1.256)"
+description: "Across 23 Turkish studies with control groups, students given conflict resolution, peace education or peer mediation programs scored much higher on conflict resolution scales (Hedges' g = 1.256)"
 id: cre-pe-pm-large-overall-effect-conflict-resolution-skills
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Conflict resolution, peace education and peer mediation programs have a large overall positive effect on students' conflict resolution skills (Hedge's g = 1.256)
+# Across 23 Turkish studies with control groups, students given conflict resolution, peace education or peer mediation programs scored much higher on conflict resolution scales (Hedges' g = 1.256)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
 > **Currency** · newest study 2017 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Across 23 Turkish studies, the pooled random-effects Hedge's g for the effect of CRE, PE and PM programs on students' conflict resolution skills is 1.256, classified as a quite large effect. [→ Fulya Turk 2017](#fulya-turk-2017)
+`q3 i3` Across 23 Turkish studies, the pooled random-effects Hedges' g comparing students in conflict resolution, peace education or peer mediation programs with control groups on conflict resolution scales is 1.256, classified as a quite large effect, with very high variation between studies (I² = 94.79). [→ Fulya Turk 2017](#fulya-turk-2017)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Fulya Turk. (2017). Evaluation of the Effects of Conflict Resolution, Peace Educ
 
 `q3 · i3` · `quant-synthesis · r2`
 
-Meta-analysis of 23 Turkish experimental and semi-experimental studies meeting inclusion criteria, using Hedge's g with a random-effects model. The pooled effect size (Hedge's g = 1.256) was "determined as 1,256", which the article classifies as "quite large" under the Thalheimer and Cook (2002) scheme.
+Meta-analysis of 23 Turkish studies with control groups (10 experimental, 13 semi-experimental), using Hedges' g with a random-effects model. The outcome was the score on one of four conflict resolution scales, and single-study effects ranged from about 0.01 to 4.74. The pooled effect size (Hedge's g = 1.256) was "determined as 1,256", which the article classifies as "quite large" under the Thalheimer and Cook (2002) scheme.
 
 > "The general effect size for the effect sizes of individual studies has been determined as 1,256. According to the effect size classification by Thalheimer and Cook (2002), this interval is an indication that the effect is quite large."
 

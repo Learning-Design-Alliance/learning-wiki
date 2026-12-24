@@ -45,6 +45,6 @@ Paired comparison of the appeal and educational value dimensions of the feedback
 
 
 ## Related Claims
-- [Computer game-based instruction produces significantly greater world history learning achievement than non-game-based instruction in Chinese senior high school students](cgbi-greater-world-history-achievement.md) — related
-- [Students are significantly more motivated overall by computer game-based instruction than by traditional instruction, with availability of learning materials as the driving dimension](cgbi-higher-motivation-availability.md) — reports the opposite
+- [A senior high school class taught World History with a computer game scored slightly higher on the posttest than a class taught without it (18.22 vs 16.92)](cgbi-greater-world-history-achievement.md) — related
+- [A class taught World History with a computer game rated its instruction slightly more motivating overall than a class taught without it, because of ease of use and graphics rather than appeal or educational value](cgbi-higher-motivation-availability.md) — reports the opposite
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — related

@@ -45,4 +45,4 @@ Repeated-measures ANOVA within the experimental group (n = 79). A significant "l
 ## Related Claims
 - [Vocational students' self-rated employability stayed above its pre-test level 4 months after a social and emotional competence programme, without rising further (no control group at follow-up)](employability-gains-maintained-follow-up.md) — related
 - [Learning gains from remote inquiry with virtual and video experiments remain relatively stable from post-test to eight-week follow-up, with a slight decline](remote-inquiry-gains-stable-at-follow-up.md) — a broader claim this one bears on
-- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — a broader claim this one bears on
+- [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](pr-knowledge-decline-at-3-months-above-baseline.md) — a broader claim this one bears on

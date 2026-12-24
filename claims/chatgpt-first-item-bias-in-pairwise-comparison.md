@@ -46,4 +46,3 @@ Observation from the comparative zero-shot experiments with ChatGPT3.5 on CMCQRD
 
 
 ## Related Claims
-- [Smaller local LLMs show a minor position bias toward option ordering and partially guessing-like error variation, but accuracy remains relatively stable across permutations and repeated sampling runs](minor-position-bias-and-partial-guessing-in-small-llms.md) — related

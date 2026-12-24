@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Longer face-to-face contact during a scientific event increases the likelihood that a researcher selects the other as a new potential collaboration partner
-description: Longer face-to-face contact during a scientific event increases the likelihood that a researcher selects the other as a new potential collaboration partner
+title: "Longer face-to-face contact at a scientific event is associated with a higher likelihood that a researcher names the other as a new potential collaboration partner"
+description: "Longer face-to-face contact at a scientific event is associated with a higher likelihood that a researcher names the other as a new potential collaboration partner"
 id: contact-duration-predicts-new-collaboration-partner-selection
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Longer face-to-face contact during a scientific event increases the likelihood that a researcher selects the other as a new potential collaboration partner
+# Longer face-to-face contact at a scientific event is associated with a higher likelihood that a researcher names the other as a new potential collaboration partner
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2021 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The duration of face-to-face contact had a positive significant effect on the initiation of new potential collaborations, with larger durations of contact yielding higher likelihoods (2.054 times for an hour of contact). [→ Eberle 2021](#eberle-2021)
+`q2 i?` Longer face-to-face contact significantly predicted naming the other person as a new potential collaborator after the workshop (2.054 times the likelihood for an hour of contact); contact time was observed, not assigned. [→ Eberle 2021](#eberle-2021)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Eberle, J., Stegmann, K., Barrat, A., Fischer, F., & Lund, K. (2021). Initiating
 
 `q2 · i?` · `associational · r2`
 
-Meta-analysis across 12 workshops of RSiena stochastic actor-oriented models on RFID-measured contact and questionnaire-reported potential collaborations; the article reports a positive significant effect of contact duration on identifying new potential collaboration partners, noting "2.054 times for an hour of face-to-face contact".
+Meta-analysis across 12 workshops of RSiena stochastic actor-oriented models on RFID-measured contact and questionnaire-reported potential collaborations; the longer two people had been in contact, the more likely one was to name the other as a new potential collaboration partner, at "2.054 times for an hour of face-to-face contact".
 
 > "the duration of face-to-face contact during the workshop has a positive significant effect of 0.0002 (SE = 0.0001; p <.001, k = 12) on the initiation of new potential collaborations"
 

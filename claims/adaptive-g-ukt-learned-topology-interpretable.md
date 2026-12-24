@@ -46,8 +46,8 @@ The article's distributional interpretability analysis, described as in-depth vi
 
 
 ## Related Claims
-- [Adaptive G-UKT reportedly establishes competitive state-of-the-art knowledge tracing performance, particularly under sparse observation regimes](adaptive-g-ukt-competitive-performance-sparse-regimes.md) — related
-- [Existing deep sequential knowledge tracing encoders treat concept nodes as isolated deterministic vectors, limiting handling of structural sparsity and epistemic uncertainty](kt-encoders-entity-isolated-deterministic-limits.md) — related
+- [Adaptive G-UKT had the highest AUC of the knowledge tracing models compared on four benchmark datasets, but only its gain on the dense dataset was large](adaptive-g-ukt-competitive-performance-sparse-regimes.md) — related
+- [The authors of one knowledge tracing model argue that most deep sequential models treat concepts as isolated and give point estimates, which limits them when data are sparse or noisy](kt-encoders-entity-isolated-deterministic-limits.md) — related
 - [Unsupervised hierarchical clustering of knowledge vectors recovers expert bundle structure without bundle labels](clustering-recovers-expert-bundles.md) — related
 - [Current AI tutoring systems misinterpret complex STEM engineering diagrams, omitting edges, misclassifying component connections, and flattening hierarchical topologies](ai-systems-misinterpret-stem-diagrams.md) — related
 - [DKT conditional-influence graphs recovered latent concept structure: perfect clustering of five synthetic concepts and a graph of eighth-grade Common Core concept relationships](dkt-influence-graphs-recover-concept-structure.md) — a narrower finding that bears on this claim

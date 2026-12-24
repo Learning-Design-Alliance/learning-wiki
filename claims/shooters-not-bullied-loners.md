@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Many shooters were not bullied, those who were rarely targeted their tormentors, and most were not loners; common targets were administrators, teachers, and rejecting peers. [→ Langman 2018](#langman-2018)
+`q2 i?` Many shooters were not bullied, those who were rarely targeted their tormentors, and many, if not most, were not loners; common targets were administrators, teachers, and rejecting peers. [→ Langman 2018](#langman-2018)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Langman, P., Petrosino, A., & Persson, H. (2018). Five misconceptions about scho
 
 `q2 · i?` · `review · r2`
 
-The brief reports Langman's research finding that many shooters were not bullied and bullied shooters rarely attacked their tormentors; the most common targets were administrators who had disciplined them, teachers who had failed them, and peers who had rejected them. Shooters often had friends, dated, and participated in school activities.
+The brief reports Langman's research finding that many shooters were not bullied and bullied shooters rarely attacked their tormentors; the most common targets were administrators who had disciplined them, teachers who had failed them, and peers who had rejected them. Shooters often had friends and had dated, and some took part in school sports or other activities.
 
 > "Langman's research, for example, found that many of the shooters were not bullied, and those who were bullied rarely aimed their attacks at the particular students who had picked on them"
 

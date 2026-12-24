@@ -47,5 +47,5 @@ Per-module paired comparisons in Table 2 of the 31 nurses' knowledge scores; the
 ## Related Claims
 - [A 3-h mixed interactive and didactic diabetic foot workshop significantly increased rural and remote health professionals' knowledge scores](diabetic-foot-workshop-knowledge-score-increase.md) — related
 - [Online and interprofessional wound care courses increased students' subjective knowledge, and the online courses were well accepted](online-interprofessional-courses-subjective-knowledge-gains.md) — related
-- [A 2-day foot ulcer simulation training workshop increased podiatrists' confidence and significantly improved their theoretical knowledge and practical skills](fust-workshop-improved-confidence-knowledge-skills.md) — related
+- [After a 2-day foot ulcer simulation workshop, podiatrists had more confidence and scored higher on theoretical knowledge and practical skills than before it](fust-workshop-improved-confidence-knowledge-skills.md) — related
 - [Nurses begin with low baseline knowledge of diabetic foot care, and educational qualifications may moderate post-training knowledge gains](low-baseline-nurse-knowledge-moderated-by-qualification.md) — related

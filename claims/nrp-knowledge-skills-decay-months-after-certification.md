@@ -13,16 +13,16 @@ recheck_by: 2027
 sources:
   - id: spénard-sarah-2022
     resource: "https://doi.org/10.1038/s41372-022-01411-8"
-    title: "Spénard Sarah, Postlow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8"
-    author: Spénard Sarah, Postlow Fabiana, Curran Vernon
+    title: "Spénard Sarah, Postolow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8"
+    author: Spénard Sarah, Postolow Fabiana, Curran Vernon
     q: 2
     i: "?"
     kind: review
     rigour: 2
   - id: spénard-sarah-2022-2
     resource: "https://doi.org/10.1038/s41372-022-01411-8"
-    title: "Spénard Sarah, Postlow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8"
-    author: Spénard Sarah, Postlow Fabiana, Curran Vernon
+    title: "Spénard Sarah, Postolow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8"
+    author: Spénard Sarah, Postolow Fabiana, Curran Vernon
     q: 2
     i: "?"
     kind: review
@@ -42,7 +42,7 @@ sources:
 
 ### Spénard Sarah 2022
 
-Spénard Sarah, Postlow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8
+Spénard Sarah, Postolow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8
 
 `q2 · i?` · `review · r2`
 
@@ -52,7 +52,7 @@ In the randomized pretest-posttest control group study of the ANAKIN computerize
 
 ### Spénard Sarah 2022 (2)
 
-Spénard Sarah, Postlow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8
+Spénard Sarah, Postolow Fabiana, Curran Vernon. (2022). E-learning use in the review of neonatal resuscitation program in physicians: a scoping review. Journal of Perinatology. https://doi.org/10.1038/s41372-022-01411-8
 
 `q2 · i?` · `review · r2`
 
@@ -64,27 +64,27 @@ In the randomized controlled trial of booster modalities (N = 44 family medicine
 
 
 ## Related Claims
-- [Hands-on booster practice produced significantly fewer life-supporting skill errors than video booster or control at follow-up](hands-on-booster-fewer-life-supporting-errors.md) — related
+- [Family medicine residents given a supervised hands-on booster made fewer life-supporting skill errors at follow-up than the video-booster and control groups combined](hands-on-booster-fewer-life-supporting-errors.md) — related
 - [There is not enough evidence that e-learning interventions prevent neonatal resuscitation knowledge and performance decay in already-certified providers](insufficient-evidence-elearning-prevents-nrp-decay.md) — related
 - [Just-in-time e-learning boosters immediately before procedures improved neonatal intubation knowledge and some performance measures](jit-elearning-booster-improves-intubation-knowledge-performance.md) — related
 - [Self-reported confidence increased after e-learning boosters but did not relate to knowledge or performance](confidence-increases-unrelated-to-nrp-performance.md) — related
-- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skills decayed within 4–6 months without maintenance](hbb-simulation-reduced-mortality-skill-decay.md) — related
+- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skill decay was found 4–6 months after training](hbb-simulation-reduced-mortality-skill-decay.md) — related
 - [Frequent brief on-site Helping Babies Breathe simulation training was associated with a significant decrease in 24-hour neonatal mortality in a Tanzanian before–after study](hbb-simulation-training-reduced-24h-neonatal-mortality.md) — related
 - [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
 - [Airway management skills decay significantly after training in both simulation-based and non-simulation based groups, with between-group differences no longer evident at follow-up](airway-skill-decay-both-training-groups.md) — related
 - [Simulation-based mock code training was associated with increased pediatric resuscitation survival rates, from 33% to 50% within one year](mock-code-training-pediatric-survival-increase.md) — related
-- [Both groups retained cardiac cycle knowledge equally well at the six-month follow-up assessment](dramatization-six-month-retention-equal-groups.md) — related
+- [Six months after receiving both a lecture and a dramatization on the cardiac cycle, in opposite orders, two groups of medical students showed no significant loss from their immediate posttest scores](dramatization-six-month-retention-equal-groups.md) — related
 - [Low-dose, high-frequency ALS training yields higher overall simulation-based resuscitation performance scores at 12 months than annual full-day training](ldhf-als-higher-overall-performance-12-months.md) — related
 - [Self-perceived competence is heterogeneous across pediatric scenarios, with high confidence for seizures, anaphylaxis, and hypoglycemia but markedly lower confidence for neonatal care, pediatric polytrauma, and resuscitation](heterogeneous-self-perceived-competence-pediatric-scenarios.md) — related
 - [A one-day cadaveric neurosurgical workshop significantly increases general and pediatric surgeons' immediate self-rated confidence across most life-saving cranial trauma procedural steps](neurosave-immediate-confidence-gains.md) — related
 - [77% of healthcare providers retained simulated neonatal resuscitation skills one year after in situ low-dose high-frequency simulation training](ldhf-simulation-one-year-skills-retention-77-percent.md) — related
-- [Rapid cycle deliberate practice improves neonatal resuscitation performance and confidence compared with standard training](rcdp-improves-neonatal-resuscitation-performance.md) — related
+- [In studies cited by a review of neonatal intubation training, residents taught with rapid cycle deliberate practice performed better in neonatal resuscitation than a control group and reported greater confidence](rcdp-improves-neonatal-resuscitation-performance.md) — related
 - [Mean simulated resuscitation skills scores dropped 10.2 percentage points from baseline to one year despite frequent in situ simulation training](mean-skills-score-drop-10-points-one-year.md) — related
 - [Providers' HBB knowledge scores rose significantly from pre-training to immediately post-training after HBB training, in one uncontrolled pre-post study](hbb-training-increases-provider-knowledge-immediately.md) — related
 - [Providers' hands-on resuscitation skills (OSCE B) scores declined significantly from immediately post-training to 4 and 9 months after training in one uncontrolled pre-post study](osce-b-skills-decline-after-training.md) — a narrower finding that bears on this claim
 - [Quarterly follow-up training does not sustain providers' HBB knowledge at 9 months](quarterly-followup-insufficient-knowledge-retention.md) — a narrower finding that bears on this claim
 - [Having an HBB trained provider at birth is not significantly associated with lower in-facility neonatal mortality](trained-provider-no-significant-mortality-reduction.md) — related
-- [No significant performance differences between students trained every 3 months and every 6 months](no-difference-3-versus-6-month-cpr-training.md) — related
+- [CPR performance did not differ significantly between students trained every 3 months and every 6 months](no-difference-3-versus-6-month-cpr-training.md) — related
 - [Performance deteriorated over time in both teaching approaches, with two-month scores significantly lower than two-week post-intervention results](performance-deterioration-both-approaches.md) — a narrower finding that bears on this claim
 - [Checklist-assessed clinical performance was significantly higher at the six-month POST assessment than at the initial PRE assessment across all six simulation scenarios](simulation-checklist-gains-six-months.md) — related
 - [Guess rates fell after training and rose again at 3 months, while self-reported confidence improved across groups](guess-rates-confidence-shift-after-elearning.md) — related

@@ -46,7 +46,7 @@ Control-variable coefficients from the final GUI path model for mathematics; gen
 
 ## Related Claims
 - [Bullying at age 9 predicts psychological difficulties at age 13, and difficulties at 13 predict lower mathematics and literacy scores at age 15](bullying-predicts-difficulties-which-predict-achievement.md) — related
-- [Self-Awareness and Self-Management remain significantly and positively associated with Year 7 reading and numeracy after controlling for Year 5 achievement and sociodemographic covariates](sel-competencies-predict-attainment-covariate-adjusted.md) — related
+- [Self-reported Self-Awareness and Self-Management in Year 6 remain significantly and positively associated with Year 7 reading and numeracy after controlling for Year 5 achievement and sociodemographic covariates](sel-competencies-predict-attainment-covariate-adjusted.md) — related
 - [Executive functioning and early numeracy skills assessed in kindergarten directly predict mathematical performance in second grade, jointly explaining 57.3% of its variance](ef-and-early-numeracy-directly-predict-grade-2-math.md) — related
 - [Parental education positively predicts spatial ability in high school students](parental-education-predicts-spatial-ability-adolescents.md) — related
 - [Psychological difficulties at age 13 partially mediate the effect of bullying at age 9 on later literacy achievement](psychological-difficulties-partially-mediate-bullying-literacy-achievement.md) — related

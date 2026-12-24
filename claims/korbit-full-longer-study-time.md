@@ -64,6 +64,6 @@ Same comparison: the study-time difference was "statistically signiﬁcant at 95
 
 
 ## Related Claims
-- [Korbit (full) showed higher course completion rates than both Korbit (no feedback) and the MOOC platform](korbit-full-higher-completion-rates.md) — related
+- [Korbit (full) had a higher course completion rate than the MOOC platform (40.9% vs 18.5%); its advantage over Korbit without feedback (29.4%) did not reach the .05 level](korbit-full-higher-completion-rates.md) — related
 - [Korbit (full) learning gains were around 92% higher than Korbit (no feedback) on raw gains, while the normalized-gain difference was smaller and not statistically significant](korbit-full-vs-no-feedback-raw-gains.md) — related
 - [Full Korbit ITS yielded higher returning-student and referral percentages than the xMOOC-like reduced ITS](korbit-full-its-returning-and-referral-rates-vs-xmooc-its.md) — related

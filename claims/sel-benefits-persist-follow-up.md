@@ -53,7 +53,7 @@ Students who participate in social-emotional learning (SEL) programs retain gain
 
 `q3 i1` A randomized-controlled trial of an enriched Head Start preschool SEL/language curriculum found significant intervention-group advantages on 7 of 11 measures of well-being (small-to-moderate effects, d=.21 to .33) when participants were followed up as young adults, 17 years after the preschool intervention ended. [→ Bierman et al. 2026](#bierman-et-al-2026)
 
-`q3 i1` Two meta-analyses examining longer-term effects found sustained positive impacts, with effect sizes ranging from 0.13 to 0.33 at follow-up on behavioral, academic, mental health, and life outcomes. [→ Greenberg 2023](#greenberg-2023)
+`q3 i1` Two meta-analyses examining longer-term effects found sustained positive impacts; in the one by Taylor and colleagues, effect sizes ranged from 0.13 to 0.33 at follow-up on behavioral, academic, mental health, and life outcomes. [→ Greenberg 2023](#greenberg-2023)
 
 ## Evidence
 
@@ -111,7 +111,7 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [Too few studies exist to draw robust conclusions on moderating factors (age, gender, screen size, dosage, SAMR-based activities) or on whether benefits persist beyond the post-test](mobile-device-moderators-insufficient-evidence.md) — related
 - [SEL can be improved by both short-term targeted interventions and longer-term strategies to improve school contextual factors](sel-improvable-short-and-long-term.md) — related
 - [Research on summer programs addresses their implementation, design, and efficacy for literacy, math, and social-emotional learning outcomes](summer-programs-research-implementation-design-efficacy.md) — related
-- [Teachers used Forms to support social-emotional learning through daily well-being check-ins and anonymous voice](forms-sel-checkins-anonymity.md) — a narrower finding that bears on this claim
+- [Individual teachers described using online forms for social-emotional support, through a daily well-being question and a survey that showed which students no classmate chose to work with](forms-sel-checkins-anonymity.md) — a narrower finding that bears on this claim
 - [Students reported statistically significant pre-post improvements in attitudes about learning after the summer ed-tech programs](summer-edtech-attitude-gains-significant.md) — a narrower finding that bears on this claim
 - [Social and emotional competence can be enhanced through explicit instruction, teaching practices, and curriculum integration](sel-classroom-approaches-three-types.md) — related
 - [The evidence base for school mindfulness interventions is promising but too variable for definitive practice recommendations](mbi-evidence-base-variability-limitation.md) — related
@@ -122,7 +122,7 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [A 2017 meta-analysis found SEL program participation associated with a 6% increase in high school and an 11% increase in college graduation rates](sel-meta-analysis-graduation-increases.md) — related
 - [Social and emotional learning programs promote competencies, reduce behavior problems, and improve engagement and achievement, with sustained longer-term benefits](sel-programs-improve-behavior-engagement-achievement.md) — a broader claim this one bears on
 - [SEL programs reduce disruptive behavior problems and emotional distress and foster prosocial behavior](sel-programs-reduce-behavior-problems-distress.md) — related
-- [SEL interventions improve attitudes, self-regulation, behaviour, and academic performance across reported effect-size ranges](sel-interventions-improve-school-outcomes.md) — related
+- [A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large](sel-interventions-improve-school-outcomes.md) — related
 - [School belonging has powerful long- and short-term implications for students' positive psychological and academic outcomes](school-belonging-implications-psychological-academic-outcomes.md) — related
 - [Social and personal skills interventions were highly effective, with only 2 of 6 studies (33%) reporting a small and statistically insignificant change.](social-personal-skills-interventions-highly-effective-4-of-6.md) — related
 - [Family-based interventions improved self-regulation in 5 of 9 studies (56%) and had longer follow-up durations than other intervention types.](family-based-interventions-improved-sr-5-of-9.md) — related

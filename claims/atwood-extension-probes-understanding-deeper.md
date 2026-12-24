@@ -47,5 +47,5 @@ The author's interpretive claim from the conclusions, with no empirical data rep
 ## Related Claims
 - [Energy conservation plus the identity a = (1/2)d(v²)/dx yields the falling rope's velocity and acceleration in a form suitable for beginning students](rope-energy-method-beginning-students.md) — related
 - [Novices and experts differ in problem representation: novices segment the problem and use surface analogies, while experts apply general underlying principles](novices-segment-experts-generalize-problem-representation.md) — a broader claim this one bears on
-- [The analogy group's distribution of correct answers differed radically from the traditional group's, suggesting student-centered methodologies may favor academic performance in Higher Education.](analogy-group-radically-different-curve-performance.md) — related
+- [Medical students taught wound healing with analogies in small groups did not score significantly differently from students taught in the traditional way](analogy-group-radically-different-curve-performance.md) — related
 - [Invention Tasks Prepare Future Learning](invention-tasks-prepare-future-learning.md) — related

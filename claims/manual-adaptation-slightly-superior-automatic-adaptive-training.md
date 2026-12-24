@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Manual adaptation is slightly superior to automatic adaptation in adaptive training of manual control
-description: Manual adaptation is slightly superior to automatic adaptation in adaptive training of manual control
+title: "Manual adaptation is judged slightly superior to automatic adaptation in training manual control because two of the three conditions with significant transfer were manual, but the two were not compared directly"
+description: "Manual adaptation is judged slightly superior to automatic adaptation in training manual control because two of the three conditions with significant transfer were manual, but the two were not compared directly"
 id: manual-adaptation-slightly-superior-automatic-adaptive-training
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Manual adaptation is slightly superior to automatic adaptation in adaptive training of manual control
+# Manual adaptation is judged slightly superior to automatic adaptation in training manual control because two of the three conditions with significant transfer were manual, but the two were not compared directly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 1972 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Manually controlled adaptation of task difficulty produced slightly better trainee performance than machine-controlled automatic adaptation. [→ Norman 1972](#norman-1972)
+`q2 i?` Two of three manually adapted conditions and one of three automatically adapted conditions needed significantly fewer transfer trials than an untrained control group; manual and automatic adaptation were not tested against each other. [→ Norman 1972](#norman-1972)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Norman, D. A.; And Others. (1972). Adaptive Training of Manual Control: 1. Compa
 
 `q2 · i?` · `causal · r1`
 
-Experimental comparison of eight independent groups of eight subjects each under different training methods on a single-axis tracking task. The report states that "manual adaptation is slightly superior to automatic adaptation" while noting this could reflect differences in performance measurement levels.
+Experimental comparison of eight randomly assigned groups of eight subjects each on a single-axis tracking task, with 40 subjects who failed to finish replaced. Transfer relative to the untrained control was 68.8%, 52.5% and 27.8% in the manual groups and 63.9%, 49.1% and 47.5% in the automatic groups. The report states that "manual adaptation is slightly superior to automatic adaptation" while noting this could reflect differences in performance measurement levels.
 
 > "Principal results show that manual adaptation is slightly superior to automatic adaptation, although this could be a function of the difference in performance measurement levels."
 
@@ -47,7 +47,7 @@ Experimental comparison of eight independent groups of eight subjects each under
 ## Related Claims
 
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
-- [Gain-effective time constant product is slightly superior to forcing function amplitude as an adaptive variable](gain-time-constant-product-superior-forcing-function-amplitude.md) — related
+- [Adapting difficulty by gain-effective time constant product gave significant transfer under both manual and automatic adjustment, while adapting forcing function amplitude did so only under manual adjustment](gain-time-constant-product-superior-forcing-function-amplitude.md) — related
 - [Transfer task performance is the critical measure of what adaptive training accomplishes](transfer-task-measures-adaptive-training-effectiveness.md) — related
 - [System compensation as implemented is not a satisfactory adaptive variable](system-compensation-unsatisfactory-adaptive-variable.md) — related
 - [K-12 educators value product-improvement research more, and individual-adaptation research less, than higher education educators](k12-product-functionality-goal-difference.md) — related

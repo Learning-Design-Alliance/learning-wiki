@@ -17,7 +17,7 @@ sources:
 # Translate and culturally adapt an assessment instrument following the ISPOR Task Force process with originator approval
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 causal, 1 associational), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 causal, 1 associational), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article reports a concrete translation workflow for adapting the Dutch MAAS 2.0 assessment sheet into German, carried out "Based on the criteria of the ISPOR Task Force for Translation and Cultural Adaptation". The steps were: obtain permission from the original author, create two independent translations by the project team, develop a consensus version with cultural adaptation, and obtain the originator's approval of the consensus version.

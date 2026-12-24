@@ -43,5 +43,5 @@ Narrative synthesis attributing this finding to a meta-analysis the review cites
 
 
 ## Related Claims
-- [Sociocultural factors, learner motivation, self-efficacy and perceptions of the classroom environment influence FLCA learning outcomes and oral performance](flca-influences-outcomes-four-factors.md) — related
+- [In a case study of two Japanese learners, accounts of classroom anxiety pointed to sociocultural factors, motivation, self-efficacy and perceptions of the classroom as influences on oral performance](flca-influences-outcomes-four-factors.md) — related
 - [Sociocultural factors including stereotype threat, teacher interactions, and parental perceptions are discussed as likely sources of later-emerging gender differences in math](sociocultural-sources-of-gender-differences-in-math.md) — related

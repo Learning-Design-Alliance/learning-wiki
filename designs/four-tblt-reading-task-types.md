@@ -17,7 +17,7 @@ sources:
 # Four task types for task-based reading instruction
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The study designed four task types based on the students' book texts, identical for both groups in text but differing in activity. Task 1 was "Read and think" (deciding whether a visual aids comprehension), Task 2 "Read, note and discuss" (creating a visual to accompany a text), Task 3 "Read and discuss" (partner discussion of a visual's usefulness), and Task 4 "Read and write" (summarizing main points). Twenty tasks in four types were given across the sessions, one per session, and each performance was scored.
@@ -38,7 +38,7 @@ The study designed four task types based on the students' book texts, identical 
 - L2 reading comprehension
 
 ### Claims
-- [Read Note Discuss Task Type Highest Reading Performance](../claims/read-note-discuss-task-type-highest-reading-performance.md) [+M]
+- [Read Note Discuss Task Type Highest Reading Performance](../claims/read-note-discuss-task-type-highest-reading-performance.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

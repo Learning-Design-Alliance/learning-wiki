@@ -13,7 +13,7 @@ source_checked: 2026-12-22
 sources:
   - id: jing-li-2023
     resource: "https://doi.org/10.48550/arXiv.2308.02003"
-    title: "Jing Li, Alexandru Maries and Chandralekha Singh. (2023). Helping students apply superposition principle in problems involving spherical, cylindrical and planar charge distributions. Originally published 2019. [doi:10.48550/arXiv.2308.02003](https://doi.org/10.48550/arXiv.2308.02003)"
+    title: "Jing Li, Alexandru Maries and Chandralekha Singh. (2023). Helping students apply superposition principle in problems involving spherical, cylindrical and planar charge distributions. [doi:10.48550/arXiv.2308.02003](https://doi.org/10.48550/arXiv.2308.02003)"
     author: Jing Li, Alexandru Maries and Chandralekha Singh
     q: 2
     i: "?"
@@ -21,7 +21,7 @@ sources:
     rigour: 2
   - id: jing-li-2023-2
     resource: "https://doi.org/10.48550/arXiv.2308.02003"
-    title: "Jing Li, Alexandru Maries and Chandralekha Singh. (2023). Helping students apply superposition principle in problems involving spherical, cylindrical and planar charge distributions. Originally published 2019. [doi:10.48550/arXiv.2308.02003](https://doi.org/10.48550/arXiv.2308.02003)"
+    title: "Jing Li, Alexandru Maries and Chandralekha Singh. (2023). Helping students apply superposition principle in problems involving spherical, cylindrical and planar charge distributions. [doi:10.48550/arXiv.2308.02003](https://doi.org/10.48550/arXiv.2308.02003)"
     author: Jing Li, Alexandru Maries and Chandralekha Singh
     q: 2
     i: "?"
@@ -38,13 +38,13 @@ sources:
 
 ## Subclaims
 `q2 i?` Tutorial-group students significantly outperformed comparison-group students on the post-test after comparable pre-test performance. [→ Jing Li 2023](#jing-li-2023)
-`q2 i?` Tutorial-group students improved from an average of 27% on the pre-test to 81% on the post-test, while comparison students improved from 24% to 35%. [→ Jing Li 2023 (2)](#jing-li-2023-2)
+`q2 i?` In the one tutorial section that took both tests, the average was 27% on the pre-test and 81% on a three-question post-test, while the comparison section went from 24% to 35% on the full six-question post-test. [→ Jing Li 2023 (2)](#jing-li-2023-2)
 
 ## Evidence
 
 ### Jing Li 2023
 
-Jing Li, Alexandru Maries and Chandralekha Singh. (2023). Helping students apply superposition principle in problems involving spherical, cylindrical and planar charge distributions. Originally published 2019. [doi:10.48550/arXiv.2308.02003](https://doi.org/10.48550/arXiv.2308.02003)
+Jing Li, Alexandru Maries and Chandralekha Singh. (2023). Helping students apply superposition principle in problems involving spherical, cylindrical and planar charge distributions. [doi:10.48550/arXiv.2308.02003](https://doi.org/10.48550/arXiv.2308.02003)
 
 `q2 · i?` · `causal · r2`
 
@@ -54,11 +54,11 @@ Quasi-experimental comparison across sections of a calculus-based introductory E
 
 ### Jing Li 2023 (2)
 
-Jing Li, Alexandru Maries and Chandralekha Singh. (2023). Helping students apply superposition principle in problems involving spherical, cylindrical and planar charge distributions. Originally published 2019. [doi:10.48550/arXiv.2308.02003](https://doi.org/10.48550/arXiv.2308.02003)
+Jing Li, Alexandru Maries and Chandralekha Singh. (2023). Helping students apply superposition principle in problems involving spherical, cylindrical and planar charge distributions. [doi:10.48550/arXiv.2308.02003](https://doi.org/10.48550/arXiv.2308.02003)
 
 `q2 · i?` · `causal · r2`
 
-Pre/post-test percentage scores reported in the supplementary results section for tutorial and comparison groups. The article reports the tutorial group "improved from an average of 27% to 81%" versus 24% to 35% for the comparison group; these are descriptive percentages with no effect size printed.
+Pre/post-test percentage scores reported in the supplementary results section for tutorial and comparison groups. The article reports the tutorial group "improved from an average of 27% to 81%" versus 24% to 35% for the comparison group; these are descriptive percentages with no effect size printed. The tutorial figures come from one section (n=57) that answered only the first three post-test questions; the other two tutorial sections took no pre-test and averaged 70% and 90% on the full post-test.
 
 > "Students in the comparison group showed a slight improvement from 24% on the pre-test to 35% on the post-test on average, whereas for the tutorial group, students improved from an average of 27% to 81%."
 
@@ -68,7 +68,7 @@ Pre/post-test percentage scores reported in the supplementary results section fo
 ## Related Claims
 - [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no untreated comparison)](electrostatics-tutorials-pre-post-gains.md) — a broader claim this one bears on
 - [Students who used the tutorials significantly outperformed Honors students and upper-level undergraduates, but not first-year graduate students, on a cumulative test](tutorial-group-outperforms-honors-upperlevel-not-grads.md) — related
-- [The tutorials helped students who performed poorly (0-33%) on the pre-test after traditional instruction](tutorials-help-low-pretest-scorers.md) — related
+- [Students who scored 0-33% before research-based electrostatics tutorials scored far higher on the post-test (no untreated comparison)](tutorials-help-low-pretest-scorers.md) — related
 - [Upper-level E&M students do not perform significantly better than introductory students on the symmetry and Gauss's law concept test](upper-level-em-no-significant-gain.md) — related
 - [A common student difficulty is adding the magnitudes of electric field contributions without considering direction when combining Gauss's law with superposition](adding-magnitudes-ignoring-direction-difficulty.md) — related
 - [Graduate students significantly outperform undergraduates overall on the test but show similar misconceptions on Problems 13 and 17](graduate-students-75-percent-similar-misconceptions.md) — related

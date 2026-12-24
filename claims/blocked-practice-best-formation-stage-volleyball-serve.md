@@ -66,7 +66,7 @@ Formation-stage test of the frontal underhand serve across the three practice gr
 ## Related Claims
 - [A background interference effect exists in real volleyball teaching and affects beginners in the sport](background-interference-effect-verified-volleyball-teaching.md) — related
 - [Random (high contextual interference) practice impairs acquisition performance relative to blocked practice, with the interference present from the first trial](ci-random-practice-slows-acquisition.md) — related
-- [High and low CI practice do not differ significantly in overall relatively permanent gains (Δ pre-retention)](ci-no-long-term-gain-difference.md) — related
+- [High and low contextual interference (CI) practice do not differ significantly in overall relatively permanent gains (Δ pre-retention) in PE and sports skills](ci-no-long-term-gain-difference.md) — related
 - [Low (blocked) and high (random/serial) contextual interference practice do not differ significantly in acute skill gains (Δ pre-post) in PE and sports contexts](ci-no-acquisition-advantage-difference.md) — related
 - [Mixed (medium-interference) practice produced the best volleyball serve performance in the skill retention stage](mixed-practice-best-retention-stage-volleyball-serve.md) — related
 - [Random (high-interference) practice produced the best volleyball serve performance in the skill transfer stage](random-practice-best-transfer-stage-volleyball-serve.md) — related

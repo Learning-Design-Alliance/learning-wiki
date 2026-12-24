@@ -48,4 +48,4 @@ The article's background review, summarising Kuo et al. (2022), says validation 
 - [Achievement Emotions](../learner-variables/achievement-emotions.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Emotion Labeling Improves Regulation](emotion-labeling-improves-regulation.md) — related
+- [Putting fear into words during exposure reduces later physiological fear more than reappraisal, distraction or exposure alone, but not reported fear](emotion-labeling-improves-regulation.md) — related

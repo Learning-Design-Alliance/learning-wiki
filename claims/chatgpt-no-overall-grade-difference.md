@@ -47,4 +47,3 @@ Comparison of overall course achievement (50% midterm exams, 50% practical assig
 ## Related Claims
 - [ChatGPT usage for practical assignments did not statistically significantly affect lab work scores in a first-year object-oriented programming course](chatgpt-no-lab-work-score-difference.md) — related
 - [ChatGPT usage did not statistically significantly affect midterm exam results in the novice programming course](chatgpt-no-midterm-score-difference.md) — related
-- [Final-test score distributions concentrated differently by group: the ChatGPT class peaked at interval 79-83 (32.26% of students) while the control class peaked at 56-61 (25.81%)](frequency-distribution-experimental-79-83-control-56-61.md) — related

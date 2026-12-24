@@ -48,4 +48,4 @@ Analysis of explanation characteristics in the three explaining conditions; the 
 - [Inducing social presence in a chat-based writing condition did not improve comprehension compared with oral, standard written, or retrieval conditions](social-presence-chat-writing-no-comprehension-benefit.md) — related
 - [Oral explanations contained more concepts and elaborations than chat-based written explanations](oral-explanations-more-concepts-and-elaborations-than-chat.md) — related
 - [Oral explanations contain more personal references and more concepts than written explanations, but not more elaborations](oral-explanations-more-references-concepts.md) — related
-- [The modality effect on inference-based questions is serially mediated by personal references and comprehensiveness of explanations](serial-mediation-social-presence-comprehensiveness.md) — related
+- [For a difficult text, the advantage of oral over written explaining on inference questions was statistically mediated by more personal references and then more concepts in the explanations](serial-mediation-social-presence-comprehensiveness.md) — related

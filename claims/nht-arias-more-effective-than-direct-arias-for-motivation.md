@@ -45,5 +45,5 @@ Quasi-experimental pretest-posttest nonequivalent control group study with 78 el
 
 
 ## Related Claims
-- [The direct ARIAS learning strategy improves students’ motivation, with most students reaching the high or very high categories after learning](direct-arias-improves-motivation.md) — reports the opposite
+- [Students’ self-rated motivation was higher after a semester of direct ARIAS instruction than before it, with most students in the high or very high categories](direct-arias-improves-motivation.md) — reports the opposite
 - [The NHT-ARIAS learning strategy improves students’ motivation, with most students reaching the high normalized-gain category](nht-arias-improves-motivation-high-gain.md) — related

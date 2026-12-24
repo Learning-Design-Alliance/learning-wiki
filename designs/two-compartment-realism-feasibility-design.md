@@ -17,7 +17,7 @@ sources:
 # Two-compartment module design balancing realism with feasibility: reserve anatomically detailed layers for critical tasks and simpler layers for repetitive practice
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 In the TURB training module, the bladder is built as two compartments with different fidelity levels. The lower compartment carries the trigone, two ureteric orifices, and four tumors in a three-layer wall (mucosa, muscle, serosa) and is "primarily dedicated to essential training and structured examination"; the upper compartment carries four more tumors in a two-layer wall for repetitive practice at lower production cost. Per the article, "The structural difference between the two parts (three-layered lower vs. two-layered upper) balances realism with feasibility, reserving anatomically detailed sections for critical tasks."
@@ -41,7 +41,7 @@ In the TURB training module, the bladder is built as two compartments with diffe
 - Repetitive resection practice across varied tumor sizes and positions
 
 ### Claims
-- [Turb Simulator Adjusted Content Validity](../claims/turb-simulator-adjusted-content-validity.md) [+M]
+- [Turb Simulator Adjusted Content Validity](../claims/turb-simulator-adjusted-content-validity.md) [+W]
 
 ## Related Designs
 - Samed Tur Trainer Simulator

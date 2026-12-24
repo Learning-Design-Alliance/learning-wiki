@@ -26,7 +26,7 @@ A researcher-developed pre/post EFL grammar assessment battery measuring recogni
 - [Cross-linguistic consciousness-raising significantly improves EFL learners' recognition of adverb-position errors](../claims/cross-linguistic-cr-improves-adverb-error-recognition.md) [+M]
 - [Cross-linguistic consciousness-raising significantly improves EFL learners' proper use of subject-verb agreement in translation](../claims/cross-linguistic-cr-improves-sva-translation.md) [+M]
 - [Cross-linguistic consciousness-raising significantly improves EFL learners' proper use of adverb position in translation](../claims/cross-linguistic-cr-improves-adverb-translation.md) [+M]
-- [Cross-linguistic consciousness-raising significantly reduces written errors in adverb position in learners' writing production](../claims/cross-linguistic-cr-reduces-adverb-writing-errors.md) [+M]
+- [Intermediate English learners taught by comparing Persian and English grammar gained more on adverb position in writing than learners taught traditionally, though the difference in gains was not tested](../claims/cross-linguistic-cr-reduces-adverb-writing-errors.md) [+M]
 
 ## Related Products and Programmes
 -

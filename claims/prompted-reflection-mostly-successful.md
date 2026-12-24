@@ -47,4 +47,4 @@ On a scalar potential exam follow-up asking about large-r behavior, 72% of stude
 ## Related Claims
 - [Students rarely spontaneously checked units or limiting behavior of their solutions, though they endorsed such checks when prompted](reflection-checks-rarely-spontaneous.md) — related
 - [Students often bypass articulating assumptions when a ready-made mathematical model is available](assumptions-bypassed-with-ready-mathematical-model.md) — related
-- [A simulated learning companion using menu-based dialogue in an ITS encourages student reflection and articulation, enhancing learning](menu-based-learning-companion-encourages-reflection-articulation.md) — related
+- [The developers of a simulated learning companion with menu-based dialogue argue that it encourages students to reflect on and articulate what they are learning](menu-based-learning-companion-encourages-reflection-articulation.md) — related

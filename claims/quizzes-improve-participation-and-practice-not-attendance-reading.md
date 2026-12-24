@@ -85,7 +85,7 @@ In the same within-subject study, attendance showed no omnibus effect (F = 2.47,
 ## Related Claims
 - [Quiz scores did not significantly differ between the 5-question and 10-question quiz conditions](quiz-scores-did-not-differ-5q-vs-10q.md) — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — related
-- [The number of quiz questions (five vs. ten) does not moderate the improvement in exam performance](quiz-question-number-does-not-moderate-testing-effect.md) — related
+- [Exam scores after five-question and ten-question quizzes did not differ significantly in one small college course](quiz-question-number-does-not-moderate-testing-effect.md) — related
 - [Active learning conditions more often include quizzes, homework, and learning/exam preparation than lecture conditions](active-learning-conditions-more-other-pedagogical-features.md) — related
 - [Response cards markedly increase student responding and quiz scores compared with hand raising](response-cards-increase-responding-and-quiz-scores.md) — related
 - [Students working mostly from home and primarily taking quizzes (cluster C5) do not show improved performance](home-quiz-use-no-performance-gain.md) — related

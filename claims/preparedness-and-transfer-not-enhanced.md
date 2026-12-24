@@ -50,4 +50,4 @@ Descriptive pre-post survey results; the discussion states "scores indicate that
 - [Participants rated the cross-border simulation training more positively after attending than before](post-training-rating-more-positive.md) — related
 - [VR simulation training fostered active engagement and a greater sense of preparedness for clinical practice among medical students](vr-training-fostered-engagement-preparedness.md) — related
 - [Self-reported preparedness and familiarity rose by an average of 75% from before to after peer-led SMA clinical outcome assessment workshops among 79 Canadian clinical evaluators, in an uncontrolled pre-post survey](sma-coa-workshops-75-percent-preparedness-increase.md) — related
-- [Perceived realism and transferability to clinical practice influenced residents' motivation to use VR simulation](realism-transferability-shape-vr-motivation.md) — related
+- [First-year residents interviewed described realism and transferability to clinical practice as important to their motivation to use VR simulation](realism-transferability-shape-vr-motivation.md) — related

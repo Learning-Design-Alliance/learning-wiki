@@ -45,7 +45,7 @@ Meta‐analysis of 10 studies (16 comparisons; 1437 participants) found effect s
 
 
 ## Related Claims
-- [Hybrid training produces a larger effect on nurses' skills than onsite training](hybrid-training-larger-skill-effects-than-onsite.md) — related
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](hybrid-training-larger-skill-effects-than-onsite.md) — related
 - [Knowledge outcomes do not differ between immediate post‐intervention and follow‐up for online or hybrid training](knowledge-no-difference-assessment-points.md) — related
 - [CNTPs improve nurses' traits including psychological empowerment, job productivity, professional development and the affective dimension, though some effects fade at follow‐up](cntps-improve-nurse-traits-narrative.md) — related
 - [Communication channel does not moderate tailored intervention effects: print, computer, and automated phone delivery do not differ significantly](communication-channel-no-difference-tailored-effects.md) — related

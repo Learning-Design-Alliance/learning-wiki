@@ -45,5 +45,5 @@ Quasi-experimental study of two third-semester units at IAIN Lhokseumawe (experi
 
 
 ## Related Claims
-- [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
-- [The CIRC technique significantly affected students' reading descriptive text achievement compared with the classical method (t-observed 4.539 > t-table 1.671, df = 58)](circ-significant-reading-descriptive-text-achievement.md) — related
+- [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
+- [Junior high school students taught with CIRC scored higher on a descriptive-text reading post-test than students taught with the classical method, but they had also started ahead on the pre-test](circ-significant-reading-descriptive-text-achievement.md) — related

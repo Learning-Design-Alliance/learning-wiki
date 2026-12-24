@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` According to Hanson et al.'s decision (D) study, doubling the MPI from four to eight stations increases inter-interview reliability from 0.56 to above 0.70, within accepted limits, while remaining more feasible than the ten-station MMI. [→ Pieris Dilshan 2018](#pieris-dilshan-2018)
+`q2 i?` According to Hanson et al.'s decision (D) study, doubling the MPI from four to eight stations increases inter-interview reliability from 0.56 to above 0.70, within accepted limits; the author of this article argues that eight stations would still be more feasible than the ten-station MMI. [→ Pieris Dilshan 2018](#pieris-dilshan-2018)
 
 ## Evidence
 
@@ -49,4 +49,4 @@ The article's proposed-modifications section cites the D study finding that "hav
 - [The MPI's inter-interview reliability of 0.56 falls below accepted standards of 0.70–0.90, supporting only moderate confidence in consistent candidate discrimination](mpi-inter-interview-reliability-0-56-below-standards.md) — related
 - [A G study found only 17% of MPI score variance reflects true differences between applicants, with 52% from the combined station-and-applicant effect](mpi-score-variance-context-specificity-g-study.md) — related
 - [Low between-station correlations (r = 0.06–0.27) suggest the MPI's four stations insufficiently sample assessed constructs and do not overcome context specificity](mpi-between-station-correlations-insufficient-sampling.md) — related
-- [High within-station correlations (r = 0.70–0.86) among the four MPI Likert ratings at all four stations support the presence of halo error](mpi-within-station-correlations-halo-error.md) — related
+- [High within-station correlations (r = 0.70–0.86) among the four MPI Likert ratings at all four stations are consistent with halo error](mpi-within-station-correlations-halo-error.md) — related

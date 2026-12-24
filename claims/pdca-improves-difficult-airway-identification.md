@@ -47,4 +47,3 @@ Before-and-after comparison in Table 4 (4/13 vs 13/14 cases, Fisher's exact test
 ## Related Claims
 - [Multiple attempts rate decreased significantly after PDCA implementation while overall ETI success rate did not differ significantly](pdca-multiple-attempts-down-overall-success-unchanged.md) — related
 - [PDCA implementation significantly reduced oesophageal intubation and laryngeal oedema/vocal cord injury rates](pdca-reduces-key-etl-complications.md) — related
-- [No significant difference in successful intubation rate or esophageal intubation rate before and after simulation training](simulation-no-significant-success-rate-change.md) — related

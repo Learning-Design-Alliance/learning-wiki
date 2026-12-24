@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adding equations to tree diagrams reduced cognitive load but did not improve learning outcomes
-description: Adding equations to tree diagrams reduced cognitive load but did not improve learning outcomes
+title: "Learners given tree diagrams with equations rated their cognitive load lower than learners given tree diagrams alone, but did not learn more"
+description: "Learners given tree diagrams with equations rated their cognitive load lower than learners given tree diagrams alone, but did not learn more"
 id: adding-equations-to-diagrams-reduced-load-not-outcomes
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s11251-008-9056-7"
     title: "Bas Kolloffel, Tessa H. S. Eysink, Ton de Jong, Pascal Wilhelm. (2009). The effects of representational format on learning combinatorics from an interactive computer simulation. Instr Sci 37:503–517. https://doi.org/10.1007/s11251-008-9056-7"
     author: Bas Kolloffel, Tessa H. S. Eysink, Ton de Jong, Pascal Wilhelm
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Adding equations to tree diagrams reduced cognitive load but did not improve learning outcomes
+# Learners given tree diagrams with equations rated their cognitive load lower than learners given tree diagrams alone, but did not learn more
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2009 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The Diagram + Arithmetic condition showed a significant reduction of intrinsic, extraneous, and germane cognitive load relative to Diagram alone, without better learning outcomes. [→ Bas Kolloffel 2009](#bas-kolloffel-2009)
+`q2 i?` The Diagram + Arithmetic condition reported significantly lower intrinsic, extraneous, and germane cognitive load than the Diagram condition, without better learning outcomes. [→ Bas Kolloffel 2009](#bas-kolloffel-2009)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Bas Kolloffel, Tessa H. S. Eysink, Ton de Jong, Pascal Wilhelm. (2009). The effects of representational format on learning combinatorics from an interactive computer simulation. Instr Sci 37:503–517. https://doi.org/10.1007/s11251-008-9056-7
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Summary of ANOVA results from the five-condition experiment; the quote reports "a signiﬁcant reduction of intrinsic, extraneous, and germane cognitive load" for Diagram + Arithmetic with no learning gain. No effect size was printed.
+Summary of ANOVA results from the five-condition experiment; the quote reports "a signiﬁcant reduction of intrinsic, extraneous, and germane cognitive load" for Diagram + Arithmetic with no learning gain. Load was self-rated on 9-point scales, and no significant difference in overall load is reported between these two conditions. The article does not say how pupils were assigned to conditions. No effect size was printed.
 
 > "It was also found that the addition of equations to the tree diagrams (Dia­gram + Arithmetic condition) led to a signiﬁcant reduction of intrinsic, extraneous, and germane cognitive load, but not to better learning outcomes."
 
@@ -49,7 +49,7 @@ Summary of ANOVA results from the five-condition experiment; the quote reports "
 - [Working Memory](../learner-variables/working-memory.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Learning with tree diagrams increased experienced cognitive load across intrinsic, extraneous, germane, and overall measures](tree-diagrams-increase-cognitive-load.md) — related
+- [Learners given tree diagrams rated their intrinsic, extraneous, germane, and overall cognitive load higher than learners given text with equations](tree-diagrams-increase-cognitive-load.md) — related
 - [Germane cognitive load is reformulated as redistributing working memory resources from extraneous to intrinsic processing rather than adding to total load](germane-load-redistributive-function-reformulation.md) — related
 - [Cognitive Load Reduction Improves Learning](cognitive-load-reduction-improves-learning.md) — related
 - [Reducing extraneous load can also remove affordances for germane processes](extraneous-load-reduction-may-remove-germane-affordances.md) — related

@@ -68,5 +68,5 @@ Cross-exam comparison of Relevance Index values (Exam 1 RI = 0.6, Exam 2 RI = 0.
 - [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
 - [The positive practice–exam score relationship holds when accounting for education level, though no individual education level differs significantly from the A Levels baseline](doing-exam-score-adjusting-education.md) — a broader claim this one bears on
 - [Offering scaled extra credit is associated with higher completion of supplemental math assignments and reduced PEER/WA completion disparities](scaled-extra-credit-higher-math-completion-reduced-disparity.md) — related
-- [AI-generated homework hints were positively associated with exam performance only when exam questions closely matched the homework content](ai-hints-aligned-exam-performance-only.md) — related
+- [Use of AI-generated homework hints was positively associated with scores on the one exam of three that shared questions with the homework, and not on the other two](ai-hints-aligned-exam-performance-only.md) — related
 - [Older age at Bachelor graduation positively predicts non-continuation, with relevance growing across quantiles of drop-out propensity](age-at-graduation-positive-dropout-effect.md) — related

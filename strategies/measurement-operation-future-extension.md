@@ -17,7 +17,7 @@ sources:
 # Extend the game with a state-measurement operation to introduce simple quantum algorithms
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 In the limitations and future improvements section, the authors propose a concrete extension: "An additional operation that could be introduced to the game is a state measurement operation which measures the state of one or more qudits, individually, at any point in the quantum circuit." This mechanic would add an extra layer of complexity and enable introducing simple quantum algorithms such as superdense coding, quantum teleportation, or entanglement swapping in the gameplay.
@@ -40,7 +40,7 @@ In the limitations and future improvements section, the authors propose a concre
 
 ## Claims
 
-- [Students playing the quantum guessing game developed progressively more sophisticated measurement and guessing strategies](../claims/students-develop-strategies-quantum-guessing-game.md) [+W]
+- [In informal classroom observations, students playing the quantum guessing game moved to more sophisticated measurement and guessing strategies after a couple of rounds](../claims/students-develop-strategies-quantum-guessing-game.md) [+W]
 
 ## Related Strategies
 

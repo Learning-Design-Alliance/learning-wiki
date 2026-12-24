@@ -46,7 +46,7 @@ In vivo classroom experiment comparing an Explanation Condition of the Geometry 
 
 ## Related Claims
 - [Self-explaining worked examples improve declarative knowledge of CDR strategies more than solving problems](worked-examples-improve-cdr-declarative-knowledge.md) — a narrower finding that bears on this claim
-- [Students using a worked-example revised probability textbook improved more in probabilistic reasoning than students using the standard textbook](worked-example-textbook-improves-probability-learning.md) — related
+- [A probability textbook revised with worked examples raised probabilistic reasoning more than the standard textbook, mainly for students with weaker proportional reasoning](worked-example-textbook-improves-probability-learning.md) — related
 - [Self-explanation support produced no significant difference in Answer-item post-test performance even though the explanation condition completed only half as many problems](answer-items-no-difference-self-explanation-tutor.md) — related
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — a broader claim this one bears on
 - [Self-explanation effects hold on far-transfer but not near-transfer questions in a geometry classroom study](self-explanation-far-transfer-geometry-classroom.md) — related
@@ -56,7 +56,7 @@ In vivo classroom experiment comparing an Explanation Condition of the Geometry 
 - [Galperin-based geometry instruction enabled poorly performing sixth graders to identify geometric items correctly, with 93% giving conceptual explanations](galperin-geometry-concept-teaching-experiment.md) — related
 - [RelLab's frame-switching simulation supports student reasoning beyond static event diagrams and improved concept-question performance](rellab-frame-switching-supports-reasoning.md) — related
 - [A worked-example intervention in regular high-school science classrooms yields significant and practically relevant gains in procedural and conceptual knowledge of USS and OMR, including near and far transfer, relative to a conventional-task control group](worked-examples-improve-uss-omr-knowledge.md) — related
-- [Adding self-explanation prompts to tutored practice produced greater explanation ability and conceptual transfer without extra instructional time](self-explanation-prompts-improve-transfer.md) — related
+- [Adding self-explanation prompts to tutored practice, without extra time, was reported to produce greater explanation ability and conceptual transfer (Aleven & Koedinger, 2002)](self-explanation-prompts-improve-transfer.md) — related
 - [Self-explanation prompts did not improve learning more than solving additional practice problems at equal time on task](self-explanation-no-benefit-over-extra-practice.md) — reports the opposite
 - [Children rarely gave conceptual rationales in their self-explanations, which the author offers as a reason self-explanation did not improve conceptual knowledge](self-explanations-rarely-conceptual.md) — related
 - [In Experiment 1, geometry students required to explain their steps with a Cognitive Tutor improved significantly more from pretest to post-test than students in a Problem-Solving condition](self-explanation-cognitive-tutor-experiment1-gains.md) — possibly the same claim (merge candidate)

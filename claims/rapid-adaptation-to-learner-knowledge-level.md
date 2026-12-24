@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The student model rapidly adapts to a child's knowledge level, reaching the first key skill after about 148 tasks"
-description: "The student model rapidly adapts to a child's knowledge level, reaching the first key skill after about 148 tasks"
+title: "Children using an adaptive maths trainer that started everyone at the easiest skill solved about 148 tasks on average before reaching their first difficult skill"
+description: "Children using an adaptive maths trainer that started everyone at the easiest skill solved about 148 tasks on average before reaching their first difficult skill"
 id: rapid-adaptation-to-learner-knowledge-level
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s40593-013-0003-7"
     title: "Käser, T., Busetto, A.G., Solenthaler, B., Baschera, G.-M., Kohn, J., Kucian, K., von Aster, M., Gross, M. (2013). Modelling and Optimizing Mathematics Learning in Children. International Journal of Artificial Intelligence in Education. https://doi.org/10.1007/s40593-013-0003-7"
     author: Käser, T., Busetto, A.G., Solenthaler, B., Baschera, G.-M., Kohn, J., Kucian, K., von Aster, M., Gross, M.
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# The student model rapidly adapts to a child's knowledge level, reaching the first key skill after about 148 tasks
+# Children using an adaptive maths trainer that started everyone at the easiest skill solved about 148 tasks on average before reaching their first difficult skill
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2016**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Participants hit their first key skill after solving on average 148.3 tasks (SD 122.6), about 2.1 complete sessions. [→ Käser 2013](#kaser-2013)
+`q1 i?` Participants reached their first key skill (one they had to step back from to an easier skill before passing) after solving on average 148.3 tasks (SD 122.6, range 17–534), or 2.1 complete sessions. [→ Käser 2013](#kaser-2013)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Käser, T., Busetto, A.G., Solenthaler, B., Baschera, G.-M., Kohn, J., Kucian, K., von Aster, M., Gross, M. (2013). Modelling and Optimizing Mathematics Learning in Children. International Journal of Artificial Intelligence in Education. https://doi.org/10.1007/s40593-013-0003-7
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Controller-adaptability analysis of the 63-participant training logs: all participants started at the lowest skill, and adaptation time was measured to the first key skill; 52.4% of children hit their first key skill already in the number range 0–10. No effect size printed.
+Controller-adaptability analysis of the 63-participant training logs: all participants started at the lowest skill, and adaptation time was measured to the first key skill; 52.4% of children hit their first key skill already in the number range 0–10. The authors read this as rapid adaptation, but no other system or starting point was compared. No effect size printed.
 
 > "On average, the participants reached their tKU after solving 148.3 tasks (SD 122.6, min 17, max 534)."
 

@@ -46,7 +46,7 @@ IPA interview finding from Participant 8, who has autism: the chemistry course's
 
 ## Related Claims
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
-- [A substantial fraction of students reported increased interest in physics and ability to connect physics to their life science majors and careers](life-science-examples-increase-interest-and-relevance.md) — related
+- [After a physics course built around life science examples, 9 of 15 interviewed students could give specific, physically correct examples linking physics to their interests](life-science-examples-increase-interest-and-relevance.md) — related
 - [Adolescents' physics and chemistry ability self-concept and task values from seventh to twelfth grade fall into seven distinct motivational trajectories rather than a single declining pattern](seven-physics-chemistry-motivation-trajectories.md) — related
 - [Students with disabilities report that STEM course practices create barriers to effectively engaging with class content](stem-course-barriers-engaging-content-disabilities.md) — a broader claim this one bears on
 - [Astronomy's inherent interest keeps young people engaged in science while they learn fundamentals of mathematics, statistics, physics and chemistry](astronomy-inherent-interest-retains-science-students.md) — related

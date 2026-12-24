@@ -49,7 +49,7 @@ Observational report from the first piloting in Summer Term 2014, where six nurs
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Lack of curriculum integration and unharmonized timetables are key structural barriers to implementing Sim-IPE](sim-ipe-curriculum-scheduling-barriers.md) — related
+- [Staff and students at a Ugandan medical school saw missing curriculum integration and unharmonized timetables as key barriers to interprofessional simulation (Sim-IPE)](sim-ipe-curriculum-scheduling-barriers.md) — related
 - [A compacted academic timetable without SSL slots contributes to student nurses' underutilisation of self-directed simulation learning](compacted-timetable-underutilisation-ssl.md) — related
 - [Nursing interns at clinical teaching bases participate at roughly half the rate in self-organized activities (31.1% extracurricular, 28.0% study groups) as in timetabled class discussions (64.2%)](participation-scheduled-vs-self-organized-nursing-interns.md) — related
 - [Restricted clinical simulation laboratory operating hours limit student nurses' access to self-directed simulation learning in their free time](restricted-lab-hours-limit-ssl-access.md) — related

@@ -47,7 +47,7 @@ Jones JS, Milton F, Mostazir M, Adlam ALR. (2020). The academic outcomes of work
 
 `q3 · i?` · `causal · r2`
 
-Mixed-model analysis of the RCT's 3-month follow-up found the metacognitive-plus-Cogmed group improved more on the AWMA composite than Cogmed alone: "improvements on the AWMA were significantly greater in the MetaCogmed group compared to the Cogmed group at the 3 month outcome (p = 0.030)".
+Mixed-model analysis of the RCT's 3-month follow-up found the metacognitive-plus-Cogmed group improved more on the AWMA composite than Cogmed alone: "improvements on the AWMA were significantly greater in the MetaCogmed group compared to the Cogmed group at the 3 month outcome (p = 0.030)". In the parallel analysis of covariance the same difference was borderline (p = 0.06), and neither training group was ahead of the control group in maths or reading at 3 months.
 
 > "Furthermore, improvements on the AWMA were significantly greater in the MetaCogmed group compared to the Cogmed group at the 3 month outcome (p = 0.030)."
 

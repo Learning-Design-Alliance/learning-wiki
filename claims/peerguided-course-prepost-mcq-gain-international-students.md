@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.3205/zma001203"
     title: "Huhn D, Al Halabi K, Alhalabi O, Armstrong C, Castell Morley A, Herzog W, Nikendei C. (2018). Interactive peer-guided examination preparation course for second-year international full-time medical students: quantitative and qualitative evaluation. GMS Journal for Medical Education 35(5). [doi:10.3205/zma001203](https://doi.org/10.3205/zma001203)"
     author: Huhn D, Al Halabi K, Alhalabi O, Armstrong C, Castell Morley A, Herzog W, Nikendei C.
-    q: 2
+    q: 1
     i: 3
     kind: design
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # Second-year international medical students in a peer-guided exam preparation course scored significantly higher on a repeated-question post-test than on weekly pre-tests
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2` · `i3` large
+> **Evidence** · 1 study · design `r2` · `q1` · `i3` large
 > **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i3` In a paired pre-post comparison of identical multiple-choice questions, twelve international students improved from 55.9% correct on pre-tests to 78.7% on the post-test (t(11)=-8.48, p<.001, d=1.95). [→ Huhn D 2018](#huhn-d-2018)
+`q1 i3` In a paired pre-post comparison of identical multiple-choice questions, twelve international students improved from 55.9% correct on pre-tests to 78.7% on the post-test (t(11)=-8.48, p<.001, d=1.95). [→ Huhn D 2018](#huhn-d-2018)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Huhn D, Al Halabi K, Alhalabi O, Armstrong C, Castell Morley A, Herzog W, Nikendei C. (2018). Interactive peer-guided examination preparation course for second-year international full-time medical students: quantitative and qualitative evaluation. GMS Journal for Medical Education 35(5). [doi:10.3205/zma001203](https://doi.org/10.3205/zma001203)
 
-`q2 · i3` · `design · r2`
+`q1 · i3` · `design · r2`
 
-Prospective single-group evaluation of the peer-guided tutorial: paired t-test comparing weekly five-question pre-tests with an end-of-semester post-test re-using the same 60 questions. Mean correct answers rose from "55.9% (SD=11.9%)" to "78.7% (SD=11.5%)", with d=1.95.
+Prospective single-group evaluation of the peer-guided tutorial: paired t-test comparing weekly five-question pre-tests with an end-of-semester post-test re-using the same 60 questions. Mean correct answers rose from "55.9% (SD=11.9%)" to "78.7% (SD=11.5%)", with d=1.95. There was no control group, and the authors note that the gain may reflect other study for the upcoming examination.
 
 > "On average, students showed 55.9% (SD=11.9%) right answers over all pre-tests and 78.7% (SD=11.5%) in the related items of the post-test. The paired t-test showed that pre- and post-results differed significantly from each other (t(11)=–8.48, p<.001, d=1.95)."
 

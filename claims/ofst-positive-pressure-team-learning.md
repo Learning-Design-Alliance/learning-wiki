@@ -64,6 +64,5 @@ Same N = 68 survey, Table 2–1, on responses to disagreement in interprofession
 
 
 ## Related Claims
-- [A prototype virtual Room of Error pilot with 14 interprofessional students was positively received, with all participants reporting benefit from interprofessional exchange and 86% finding the hazards relevant](virtual-roe-prototype-pilot-positive-reception.md) — related
 - [Prior physical Room of Error evaluations found participants detected fewer than half of embedded hazards, with interprofessional group interaction enhancing error detection](physical-roe-hazard-detection-under-half.md) — related
 - [Most surveyed students were satisfied with interprofessional OFST and supported extending it to other colleges or disciplines](ofst-satisfaction-and-extension-support.md) — related

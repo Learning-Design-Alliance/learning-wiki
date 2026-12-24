@@ -12,15 +12,15 @@ newest_evidence: 2014
 sources:
   - id: jabbour-2014
     resource: "https://doi.org/10.15388/infedu.2014.01"
-    title: "Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://informatica.vu.lt/journal/informatics-in-education [doi:10.15388/infedu.2014.01](https://doi.org/10.15388/infedu.2014.01)"
+    title: "Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://eric.ed.gov/?id=EJ1064345 [doi:10.15388/infedu.2014.01](https://doi.org/10.15388/infedu.2014.01)"
     author: Khayrazad Kari Jabbour
     q: 2
     i: "?"
     kind: causal
     rigour: 1
   - id: jabbour-2014-2
-    resource: "https://informatica.vu.lt/journal/informatics-in-education"
-    title: "Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://informatica.vu.lt/journal/informatics-in-education"
+    resource: "https://eric.ed.gov/?id=EJ1064345"
+    title: "Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://eric.ed.gov/?id=EJ1064345"
     author: Khayrazad Kari Jabbour
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Jabbour 2014
 
-Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://informatica.vu.lt/journal/informatics-in-education [doi:10.15388/infedu.2014.01](https://doi.org/10.15388/infedu.2014.01)
+Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://eric.ed.gov/?id=EJ1064345 [doi:10.15388/infedu.2014.01](https://doi.org/10.15388/infedu.2014.01)
 
 `q2 · i?` · `causal · r1`
 
@@ -52,7 +52,7 @@ Pre-post matched attitude surveys of the experimental section analysed with the 
 
 ### Jabbour 2014 (2)
 
-Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://informatica.vu.lt/journal/informatics-in-education
+Khayrazad Kari Jabbour. (2014). An Analysis of the Effect of Mobile Learning on Lebanese Higher Education. Informatics in Education, 13(1), 1–15. https://eric.ed.gov/?id=EJ1064345
 
 `q2 · i?` · `causal · r1`
 
@@ -64,10 +64,10 @@ The same Wilcoxon analysis printed non-significant P-values of 0.182 for liking 
 
 
 ## Related Claims
-- [Regular classroom use of mobile devices with 3G was associated with higher total course achievement scores than the lecture-only section](mobile-3g-use-higher-achievement-scores.md) — related
+- [A course section using 3G mobile devices averaged higher total course scores (84 against 78) than a parallel section without them](mobile-3g-use-higher-achievement-scores.md) — related
 - [Mobile-3G classroom use produced off-task use, network difficulties and classroom-design problems, and network troubles were linked to reduced student liking](mobile-classroom-issues-off-task-network-design.md) — related
 - [Mobile-3G classroom use increased communication between students and between instructor and students, including course-related instant messaging during lectures](mobile-use-increases-student-instructor-interactions.md) — related
-- [Mobile-3G use in class was observed to increase student engagement and involvement in learning activities](mobile-use-increases-classroom-engagement.md) — related
+- [Students in a course section using 3G mobile devices were observed to be more active and involved than students in a parallel section without them](mobile-use-increases-classroom-engagement.md) — related
 - [Student compliance with weekly online self-tests decreased over the course of the test sequence](online-self-test-compliance-declines-over-time.md) — related
 - [Pre/post survey showed only a small, non-significant positive change in students' views of science](small-nonsignificant-tssi-change-inclusive-astronomy.md) — related
 - [Within the chatbot group, confidence, success expectancy, attainment value, social influence and relatedness rose significantly over six weeks (r = 0.42–0.64)](chatbot-group-within-group-belief-gains.md) — related

@@ -47,7 +47,7 @@ Quasi-experimental pretest–posttest comparison using Wilcoxon tests on the exp
 ## Related Claims
 - [Service-learning does not produce statistically significant changes in PETE students' academic self-efficacy](sl-academic-self-efficacy-no-significant-change.md) — related
 - [Service-learning produces a small-effect improvement in PETE students' resolutive self-efficacy](sl-resolutive-self-efficacy-improvement.md) — a narrower finding that bears on this claim
-- [Service-learning produces a medium-effect improvement in PETE students' social self-realisation](sl-social-self-realisation-improvement.md) — a narrower finding that bears on this claim
+- [Physical education student teachers' self-rated social self-realisation rose over a service-learning course (d=0.51), while a non-randomised traditional-teaching group showed no significant change](sl-social-self-realisation-improvement.md) — a narrower finding that bears on this claim
 - [Service-learning does not produce statistically significant changes in PETE students' self-esteem](sl-self-esteem-no-significant-change.md) — a narrower finding that bears on this claim
 - [Control-group improvement was limited to compliance with social norms, so that gain cannot be attributed to service learning](control-group-only-social-norms-improved.md) — related
 - [Service learning had a limited influence on PETE students' subjective happiness, with significant improvement only on the item comparing happiness with peers](sl-limited-effect-subjective-happiness-pete.md) — related

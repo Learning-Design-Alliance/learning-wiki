@@ -48,7 +48,7 @@ The PBL group received "PBL combined with comparative nursing rounds teaching", 
 ## Related Claims
 - [PBL teaching produced significantly higher post-intervention self-directed learning ability scores than traditional teaching among nursing interns (P = 0.005)](pbl-higher-self-directed-learning-nursing-interns.md) — related
 - [PBL teaching produced significantly higher post-intervention critical thinking ability scores than traditional teaching among nursing interns (P = 0.002)](pbl-higher-critical-thinking-nursing-interns.md) — related
-- [PBL teaching produced significantly higher post-test assessment scores than traditional teaching among nursing interns (P = 0.006)](pbl-higher-post-test-assessment-scores-nursing-interns.md) — related
+- [Nursing interns randomised to PBL combined with comparative nursing rounds scored higher on post-test assessments than interns taught with lectures (80.4 vs 77.4 out of 100, P = 0.006)](pbl-higher-post-test-assessment-scores-nursing-interns.md) — related
 - [Nursing interns in the PBL group reported significantly higher teaching satisfaction than the traditional teaching group (P = 0.003)](pbl-higher-teaching-satisfaction-nursing-interns.md) — related
 - [Self-rated general self-efficacy scores rose modestly from before to after the BOPPPS-PBL course among newly recruited nurses in one uncontrolled pre-post study](boppps-pbl-course-self-efficacy-increase.md) — related
 - [Game-based learning in a mental health nursing internship significantly improves nursing students' academic self-efficacy, with large within-group effects sustained at one-month follow-up](gbl-improves-academic-self-efficacy-nursing.md) — related

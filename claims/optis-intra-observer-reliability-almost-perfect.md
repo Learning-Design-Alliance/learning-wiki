@@ -66,4 +66,3 @@ Video-based piloting with the six-point rating scale on the same doubly-rated le
 
 ## Related Claims
 - [Content validity of OPTIS was established through five consecutive rounds of expert feedback involving 18 experts](optis-content-validity-expert-rounds.md) — related
-- [The six-point rating scale achieved slightly better inter-observer reliability than the five-point scale in real-time piloting](optis-six-point-scale-better-real-time-reliability.md) — related

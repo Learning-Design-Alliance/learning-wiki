@@ -45,7 +45,7 @@ Pre-post questionnaire results from the same sample of 98 university students of
 
 
 ## Related Claims
-- [A brief BLS training session with real-time feedback improves future schoolteachers' CPR knowledge, raising self-declared ability to perform CPR from 58% to 100%](brief-bls-training-improves-teacher-cpr-knowledge.md) — related
+- [After a brief BLS training session with real-time feedback, more future schoolteachers knew the correct compression-to-ventilation ratio (62% before, 99% after) and all said they knew how to perform CPR (58% before)](brief-bls-training-improves-teacher-cpr-knowledge.md) — related
 - [Accuracy on case-analysis emergency questions rose significantly from pre-test to post-test after KSS training, in one group with no comparison group, including defibrillation knowledge rising from 52.6% to 95.4%](kss-training-improves-case-analysis-accuracy.md) — related
 - [BLS and ALS knowledge scores rose significantly from pre-test to post-test after KSS training in one uncontrolled pre-post study, with BLS rising 15 points](kss-training-improves-bls-als-scores.md) — related
 - [Confidence in using a defibrillator rose significantly from 38.8% to 67.9% from pre-test to post-test in one group with no comparison group](defibrillator-confidence-increase.md) — related

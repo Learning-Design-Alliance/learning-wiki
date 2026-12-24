@@ -45,7 +45,7 @@ Exploratory randomized comparison of 50 postgraduate reproductive medicine stude
 
 
 ## Related Claims
-- [Step-by-step teaching yields a significantly higher total clinical competence score than traditional teaching in postgraduate reproductive ultrasound training](sbs-improves-total-clinical-competence-score.md) — related
+- [Step-by-step teaching yields a higher teacher-rated work-ability score (attitude, expression, communication, team spirit, problem analysis) than traditional teaching in postgraduate reproductive ultrasound training](sbs-improves-total-clinical-competence-score.md) — related
 - [Step-by-step teaching improves work attitude, team spirit and analytical ability, but not expression or communication skills, in postgraduate reproductive ultrasound trainees](sbs-mixed-effects-clinical-competence-subdomains.md) — related
 - [Students taught with step-by-step teaching rate their instructors' teaching ability and teaching methods significantly higher than traditionally taught students do](sbs-students-rate-teaching-ability-methods-higher.md) — related
 - [Overall training satisfaction is descriptively higher under step-by-step teaching (96.0% vs. 72.0%) but not statistically significant](sbs-overall-satisfaction-not-significant.md) — related

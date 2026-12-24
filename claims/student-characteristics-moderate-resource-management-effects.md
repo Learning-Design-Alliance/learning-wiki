@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SRL training programs targeting older students and students with lower prior academic achievement show larger effects on resource management strategies
-description: SRL training programs targeting older students and students with lower prior academic achievement show larger effects on resource management strategies
+title: "SRL training programs targeting older students and underachieving students show larger effects on self-reported resource management strategies"
+description: "SRL training programs targeting older students and underachieving students show larger effects on self-reported resource management strategies"
 id: student-characteristics-moderate-resource-management-effects
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# SRL training programs targeting older students and students with lower prior academic achievement show larger effects on resource management strategies
+# SRL training programs targeting older students and underachieving students show larger effects on self-reported resource management strategies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
 > **Currency** · newest study 2021 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Larger effect sizes for resource management strategies were found in programs targeting older students and students with lower prior academic achievement. [→ Theobald 2021](#theobald-2021)
+`q3 i?` Larger effect sizes for resource management strategies were found in programs targeting older students and students with lower prior academic achievement; these outcomes were mostly self-reported, and neither characteristic predicted the effect on academic performance. [→ Theobald 2021](#theobald-2021)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Theobald, M. (2021). Self-Regulated Learning Training Programs Enhance Universit
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Moderator analysis of student characteristics across the included studies: "training programs that targeted older students and students with lower prior academic achievement showed larger effect sizes for resource management strategies."
+Moderator analysis of student characteristics across the included studies (meta-regression coefficients of .044 per year of age, p = .013, and .279 for programs aimed at underachieving students, p = .008; resource management was measured mostly by self-report questionnaires): "training programs that targeted older students and students with lower prior academic achievement showed larger effect sizes for resource management strategies."
 
 > "training programs that targeted older students and students with lower prior academic achievement showed larger effect sizes for resource management strategies."
 
@@ -46,8 +46,8 @@ Moderator analysis of student characteristics across the included studies: "trai
 
 
 ## Related Claims
-- [Feedback in course design predicts larger SRL training effects for metacognitive strategies, resource management strategies, and motivation](feedback-moderates-srl-training-effects.md) — related
-- [Extended SRL training programs enhance university students' academic performance, SRL strategies, and motivation (overall g = .38)](srl-training-university-students-overall-g38.md) — related
+- [Teacher feedback in SRL training programs predicts larger effects on self-reported metacognitive strategies, resource management strategies, and motivation](feedback-moderates-srl-training-effects.md) — related
+- [Extended SRL training programs enhance university students' academic performance, self-reported SRL strategies, and motivation (overall g = .38)](srl-training-university-students-overall-g38.md) — related
 - [Provision of learning protocols predicts larger SRL training effects for resource management strategies](learning-protocols-moderate-resource-management-effects.md) — related
 - [The pooled effect of self-regulated learning does not differ significantly by strategy type (cognitive, metacognitive, resource management, motivational)](srl-effect-no-strategy-type-difference.md) — related
 - [SRL training effects vary by outcome category, largest for metacognitive strategies (g = .40) and smallest for cognitive strategies (g = .32)](srl-training-effects-by-outcome-category.md) — related

@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Across nursing, physical therapy, dentistry, and pharmacology, TBL outperformed traditional lectures on learning and knowledge retention in all but three studies. [→ Firouzabadi Maryam 2026](#firouzabadi-maryam-2026)
-`q2 i?` A single 8-hour TBL workshop markedly improved nervous system examination knowledge, with post-test scores rising from 13.39 ± 4.52 to 31.07 ± 3.20 (P < .001). [→ Firouzabadi Maryam 2026 (2)](#firouzabadi-maryam-2026-2)
+`q2 i?` In one quasi-experimental nursing study, nervous system examination knowledge rose from 13.39 ± 4.52 to 31.07 ± 3.20 (P < .001) after a single 8-hour TBL workshop, while the lecture group did not change significantly (15.15 to 17.22, P = .145). [→ Firouzabadi Maryam 2026 (2)](#firouzabadi-maryam-2026-2)
 
 ## Evidence
 
@@ -56,12 +56,12 @@ Firouzabadi Maryam, Imani-Goghary Zahra, NosratAbadi Iman, Nasab Mahsa Ehsani, A
 
 `q2 · i?` · `review · r3`
 
-Quasi-experimental nursing study reported in the review: after a single 8-hour TBL workshop, post-test scores rose from 13.39 ± 4.52 to 31.07 ± 3.20 (P < .001); the review notes the lecture group showed no noticeable change.
+Quasi-experimental nursing study reported in the review: after a single 8-hour TBL workshop, post-test scores rose from 13.39 ± 4.52 to 31.07 ± 3.20 (P < .001); the lecture group went from 15.15 ± 5.12 to 17.22 ± 3.69 (P = .145), and the groups differed after the intervention (P < .001).
 
 > "Hemmati et al. [25] observed a marked enhancement in knowledge of nervous system examination following a single 8-hour TBL workshop, with post-test scores rising from 13.39 ± 4.52 to 31.07 ± 3.20 (P < .001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: For Faramarzi 2025 the review's text says TBL beat seminar-based learning (P = .04), but its Table 1 shows post-test means of 13.075 (TBL) and 16.60 (seminar).
 
 ## Related Claims
 - [TBL produces significantly higher academic knowledge or clinical performance scores than LBL in nursing students across all seven trials reporting these outcomes](tbl-higher-academic-knowledge-clinical-performance-nursing.md) — related

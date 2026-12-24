@@ -42,7 +42,7 @@ The active experimentation stage uses "structured debriefing based on Ko and Cho
 ## Claims
 
 - [The Kolb-based VR program improves performance confidence more than e-book-based case simulation, with the control group's confidence declining](../claims/vr-experiential-simulation-improves-dka-performance-confidence.md) [+W]
-- [A Kolb-based VR simulation program produces significantly greater improvement in problem-solving ability than e-book-based case simulation among nursing students](../claims/vr-experiential-simulation-improves-dka-problem-solving.md) [+W]
+- [A Kolb-based VR simulation program raises nursing students' self-rated problem-solving ability more than e-book-based case simulation](../claims/vr-experiential-simulation-improves-dka-problem-solving.md) [+W]
 - [The VR group rated class evaluation, simulation design evaluation, and practice immersion significantly higher than the e-book control group](../claims/vr-group-higher-secondary-outcomes-dka-simulation.md) [+W]
 - [The review reports that embedded analytics, timely feedback, and structured reflection strengthen conceptual consolidation and learning gains](../claims/analytics-feedback-reflection-strengthen-learning-gains.md) [+M]
 

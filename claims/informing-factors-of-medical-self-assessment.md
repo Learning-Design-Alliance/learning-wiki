@@ -47,6 +47,6 @@ Systematic review of 39 studies using qualitative narrative synthesis to identif
 ## Related Claims
 - [Most of the 39 reviewed studies found positive effects of self-assessment on attitudes and skills, while a minority found no significant associations linked to contextual variables](sa-majority-positive-effects-review.md) — related
 - [Coupling self-assessment with external feedback and explicit benchmarks improves learners' self-assessment accuracy and dialogue quality](sa-feedback-benchmarks-improve-accuracy.md) — related
-- [Self-assessment alone may not significantly impact academic performance; effects depend on integration into a broader formative framework](sa-alone-insufficient-for-performance.md) — related
+- [A review of self-assessment in medical education found two studies with little association between self-assessment and academic performance, and advises combining it with feedback and reflection](sa-alone-insufficient-for-performance.md) — related
 - [Regular self-assessment enhances knowledge, clinical and surgical performance, and non-technical skills in medical learners](sa-enhances-learning-level-outcomes.md) — related
 - [Self-assessment during simulation training reduces needed repetitions and completion time, indicating behavioral change](sa-behavior-level-training-efficiency.md) — related

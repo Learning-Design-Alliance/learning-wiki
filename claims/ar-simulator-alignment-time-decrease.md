@@ -47,4 +47,4 @@ Paired two-sided Wilcoxon signed-rank tests in the same 23-participant cohort sh
 ## Related Claims
 - [Task completion time for nail insertion decreased significantly across simulation runs and remained stable during retention](ar-simulator-insertion-time-decrease-retention.md) — related
 - [Short-term skill retention after AR-guided training was stable for time and imaging metrics at a minimum one-day follow-up](ar-simulator-short-term-retention-stable.md) — related
-- [Number of simulated fluoroscopic images declined significantly for insertion and alignment across training runs](ar-simulator-fluoroscopic-image-count-decline.md) — related
+- [The number of simulated fluoroscopic images fell significantly across three training runs for nail insertion and alignment, but was no longer significantly below the first run at retention](ar-simulator-fluoroscopic-image-count-decline.md) — related

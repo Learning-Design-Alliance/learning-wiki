@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Only medium-level incongruity between individual knowledge and wiki information causes cognitive conflict that motivates equilibration
-description: Only medium-level incongruity between individual knowledge and wiki information causes cognitive conflict that motivates equilibration
+title: "A model of learning with wikis proposes that only medium-level incongruity between a person's knowledge and the wiki's information causes the cognitive conflict that motivates equilibration"
+description: "A model of learning with wikis proposes that only medium-level incongruity between a person's knowledge and the wiki's information causes the cognitive conflict that motivates equilibration"
 id: medium-incongruity-inverted-u-cognitive-conflict
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 3
 ---
 
-# Only medium-level incongruity between individual knowledge and wiki information causes cognitive conflict that motivates equilibration
+# A model of learning with wikis proposes that only medium-level incongruity between a person's knowledge and the wiki's information causes the cognitive conflict that motivates equilibration
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`

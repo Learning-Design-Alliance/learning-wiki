@@ -46,6 +46,6 @@ Self-evaluation questionnaire with 5-point Likert items completed by all 20 part
 
 
 ## Related Claims
-- [Learners value classroom listening practice and prefer video or equal weighting over audio-only materials](learners-prefer-video-over-audio-materials.md) — related
+- [Most of 36 surveyed learners of Spanish had no preference between audio and video for classroom listening practice; those who did chose video more often (31%) than audio (11%)](learners-prefer-video-over-audio-materials.md) — related
 - [Experienced learners reported lower confidence in recognizing complications after video-based teaching, which the authors attribute to videos showing only ideal scenarios](video-lower-complication-confidence-experienced.md) — related
 - [Computing students rate short AI-generated Markdown videos favorably across quality, comprehension, and accuracy dimensions](students-rate-ai-markdown-videos-favorably.md) — related

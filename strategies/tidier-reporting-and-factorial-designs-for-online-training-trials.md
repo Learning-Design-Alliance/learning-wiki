@@ -43,7 +43,7 @@ The review's future-work recommendations for strengthening the online training e
 ## Claims
 
 - [The evidence base on online versus alternative training for licensed health professionals is limited by small samples, high risk of bias, and imprecise effect estimates](../claims/online-training-evidence-base-limited-quality.md) [+W]
-- [Online training shows no difference from taught lectures for knowledge or practical skills in licensed health professionals, at very low evidence quality](../claims/online-vs-lecture-no-difference-hcp.md) [+W]
+- [Online training and taught lectures showed no significant difference in knowledge or practical skills among licensed health professionals, on very low quality evidence](../claims/online-vs-lecture-no-difference-hcp.md) [+W]
 - [Online training was more effective than written manuals for knowledge (SMD 0.99) but showed no difference for clinical behaviour, at very low evidence quality](../claims/online-vs-manual-knowledge-superior.md) [+W]
 - [Online training shows no difference from interactive workshops for knowledge, practical skills, clinical behaviour, self-efficacy, or satisfaction in licensed health professionals, at low or very low evidence quality](../claims/online-vs-workshop-no-difference-hcp.md) [+W]
 

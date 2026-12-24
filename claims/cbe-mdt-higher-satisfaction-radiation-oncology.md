@@ -1,7 +1,7 @@
 ---
 type: claim
-title: CBE-MDT teaching yields higher trainee satisfaction than traditional teaching
-description: CBE-MDT teaching yields higher trainee satisfaction than traditional teaching
+title: "A 2024 radiation oncology cohort taught with CBE-MDT reported higher satisfaction than a 2023 cohort taught traditionally"
+description: "A 2024 radiation oncology cohort taught with CBE-MDT reported higher satisfaction than a 2023 cohort taught traditionally"
 id: cbe-mdt-higher-satisfaction-radiation-oncology
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# CBE-MDT teaching yields higher trainee satisfaction than traditional teaching
+# A 2024 radiation oncology cohort taught with CBE-MDT reported higher satisfaction than a 2023 cohort taught traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Experimental-group trainees reported significantly higher satisfaction on a 25-item Likert-scale survey (95.92 ± 2.80 vs. 87.73 ± 3.35, p < 0.001). [→ Liu Min 2025](#liu-min-2025)
+`q2 i?` Trainees in the 2024 cohort, taught with CBE-MDT, reported significantly higher satisfaction than the 2023 cohort on a 25-item Likert-scale survey (95.92 ± 2.80 vs. 87.73 ± 3.35, p < 0.001). [→ Liu Min 2025](#liu-min-2025)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Liu Min, Dong Biao, Pang Xiaonan, Liu Bailong. (2025). Impact of Competency-Base
 
 `q2 · i?` · `causal · r1`
 
-Satisfaction survey of the same 128-trainee cohort comparison using a 25-item Likert-scale instrument; the article reports "mean 95.92 vs. 87.73, p < 0.001" and that all experimental participants scored ≥ 90 points versus 67% of controls.
+Satisfaction survey in a non-randomised comparison of two year cohorts (64 trainees in 2023 taught traditionally, 64 in 2024 taught with CBE-MDT), using a 25-item Likert-scale instrument; the article reports "mean 95.92 vs. 87.73, p < 0.001" and that all experimental participants scored ≥ 90 points versus 67% of controls.
 
 > "The experimental group reported significantly higher satisfaction scores (mean 95.92 vs. 87.73, p < 0.001) with a large practical difference."
 

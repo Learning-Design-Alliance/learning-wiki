@@ -47,4 +47,4 @@ ANCOVA test of the Gender*Group interaction on posttest spiritual intelligence s
 ## Related Claims
 - [Females in the experimental group enhanced spiritual intelligence more than female and male control groups](female-experimental-greatest-spiritual-intelligence-gain.md) — a narrower finding that bears on this claim
 - [No significant main effects of gender or class, and no significant class-by-group interaction, on spiritual intelligence gains](no-gender-class-main-effects-webquest-spiritual-intelligence.md) — related
-- [Using a WebQuest significantly enhances 4th graders' spiritual intelligence in favor of the experimental group](webquest-enhances-spiritual-intelligence-experimental.md) — related
+- [4th graders who used a WebQuest rated themselves higher on a spiritual intelligence scale than an untreated control group](webquest-enhances-spiritual-intelligence-experimental.md) — related

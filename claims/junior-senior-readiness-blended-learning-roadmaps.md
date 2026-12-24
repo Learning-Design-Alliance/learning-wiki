@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Applying learning roadmaps across universities showed junior students lack readiness for self-educational activity in blended learning, while senior students embrace blended learning principles yet prefer traditional forms
-description: Applying learning roadmaps across universities showed junior students lack readiness for self-educational activity in blended learning, while senior students embrace blended learning principles yet prefer traditional...
+title: "After using learning roadmaps at several universities, the authors concluded that junior students had almost no readiness for self-directed study in blended learning, while senior students welcomed blended learning yet still preferred traditional forms"
+description: "After using learning roadmaps at several universities, the authors concluded that junior students had almost no readiness for self-directed study in blended learning, while senior students welcomed blended learning yet still preferred traditional forms"
 id: junior-senior-readiness-blended-learning-roadmaps
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# Applying learning roadmaps across universities showed junior students lack readiness for self-educational activity in blended learning, while senior students embrace blended learning principles yet prefer traditional forms
+# After using learning roadmaps at several universities, the authors concluded that junior students had almost no readiness for self-directed study in blended learning, while senior students welcomed blended learning yet still preferred traditional forms
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Junior students have almost no readiness for self-educational academic activity in conditions of blended learning. [→ Andreeva et al. 2018](#andreeva-et-al-2018)
-`q1 i?` Senior students are eager to embrace blended learning principles yet nevertheless prefer traditional forms and methods of learning. [→ Andreeva et al. 2018 (2)](#andreeva-et-al-2018-2)
+`q1 i?` The authors concluded from experience that junior students have almost no readiness for self-educational academic activity in conditions of blended learning. [→ Andreeva et al. 2018](#andreeva-et-al-2018)
+`q1 i?` The authors concluded that senior students are eager to embrace blended learning principles yet nevertheless prefer traditional forms and methods of learning. [→ Andreeva et al. 2018 (2)](#andreeva-et-al-2018-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Nadezhda M. Andreeva, Ivan P. Artyukhov, Elena G. Myagkova, Nikolay I. Pak, Zham
 
 `q1 · i?` · `causal · r1`
 
-A second experience-based conclusion from the same multi-university application: senior students in the history of computer science course were allowed to select the form of classes convenient for them, and the authors conclude they embraced blended learning principles while preferring traditional forms. No measure or statistic is printed.
+A second experience-based conclusion from the same multi-university application: senior students in the history of computer science course were allowed to select the form of classes convenient for them, and the authors conclude they embraced blended learning principles while preferring traditional forms. The only related figures are course choices: most students opted for the teacher's route of lectures and seminars, and 5% planned to create a website.
 
 > "Senior students are eager to embrace the principles of blended learning, yet they nevertheless prefer the traditional forms and methods of learning;"
 

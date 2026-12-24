@@ -61,7 +61,7 @@ Structured discourse deepens conceptual understanding because articulating and d
 - [Knowledge-sharing discourse was the most common mode in KF discussions, while knowledge-building discourse was comparatively rare](../claims/knowledge-sharing-most-common-knowledge-building-rare.md) [-W]
 - [Students whose beliefs aligned with knowledge building showed more productive participation patterns on Knowledge Forum](../claims/kb-aligned-beliefs-productive-participation.md) [+W]
 - [A promising-ideas tool enabled children of about 8 years old to identify, communicate, respond to and build upon promising ideas in knowledge-building discourse](../claims/promising-ideas-tool-young-children.md) [+W]
-- [The intervention increased students' elaborated explanations and cumulative and exploratory talk](../claims/qt-increases-explanations-cumulative-exploratory-talk.md) [+W]
+- [After a year of a Quality Talk-based literary programme, primary students gave more elaborated explanations and engaged in more cumulative and exploratory talk than students in business-as-usual classes](../claims/qt-increases-explanations-cumulative-exploratory-talk.md) [+W]
 - [Group meta-discourse in Knowledge Forum is associated with higher individual learning among university students](../claims/meta-discourse-groups-higher-individual-learning.md) [+W]
 - [Cross-class super notes in Knowledge Forum prompt rise-above syntheses and serve as an epistemic ladder supporting deeper understanding](../claims/super-notes-epistemic-ladder-cross-class-knowledge-building.md) [+W]
 - [The more skilled adult partners displayed skilled counterargument, evidence use, frequent questioning, and meta-talk about the discourse](../claims/skilled-partner-discourse-moves.md) [+W]

@@ -47,4 +47,4 @@ Development report by the authors, not a controlled study. The authors state the
 ## Related Claims
 - [The wavefunction viewer reproduces the widely accepted degenerate HOMO and LUMO wavefunction distributions for benzene](benzene-homo-lumo-wavefunction-reproduction.md) — related
 - [Expert heuristic evaluation identified interface and content improvements before the student pilot](heuristic-evaluation-expert-feedback-improvements.md) — related
-- [Several teachers found the eBooks not user friendly, citing issues with images covering the text.](hero-elementary-ebooks-not-user-friendly-images-covering-text.md) — related
+- [Several teachers of second graders found a science programme's eBooks not user friendly because images covered the text](hero-elementary-ebooks-not-user-friendly-images-covering-text.md) — related

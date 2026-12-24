@@ -52,11 +52,11 @@ Interpretation of the two randomized experiments (combined n = 505): Experiment 
 - [Neither instructional sequence produced significant far-transfer effects in either experiment](no-significant-far-transfer-effect-either-sequence.md) — a narrower finding that bears on this claim
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — reports the opposite
 - [Example-first conditions outperformed problem-first conditions on an immediate circuit test](worked-example-problem-sequences.md) — reports the opposite
-- [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — related
+- [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — related
 - [Prior knowledge strongly predicts post-test application and transfer scores in both topics](pretest-predicts-inquiry-outcomes.md) — related
 - [For introductory biology students with low topic-specific prior knowledge, problem-solving-first (PS-I) outperformed instruction-first (I-PS) on a near-transfer test](ps-i-beats-i-ps-near-transfer-low-prior-knowledge.md) — related
 - [No significant interaction between condition and pre-test knowledge on learning outcomes in either topic](no-condition-pretest-interaction-we-ps.md) — related
-- [PS-I outperforms I-PS on the interpersonal-relationship strategy in the near-transfer scenario (Client B)](ps-i-better-interpersonal-strategy-near-transfer.md) — a narrower finding that bears on this claim
+- [Problem-solving before instruction, with examples from students' own attempt, led to higher interpersonal-relationship strategy scores than instruction first in the near-transfer scenario (Client B), the only significant group difference found](ps-i-better-interpersonal-strategy-near-transfer.md) — a narrower finding that bears on this claim
 - [In Experiment 2 there was no advantage for either procedure at Stage 1, with both groups performing at a high level](no-advantage-either-procedure-stage1-experiment2.md) — related
 - [Experiment 1: no significant difference between sequences on transfer post-test questions](exp1-no-difference-transfer-questions.md) — related
 - [The article attributes problem-solving first advantages in the literature to relatively low element interactivity of conceptual tasks](literature-explained-by-low-element-interactivity.md) — related

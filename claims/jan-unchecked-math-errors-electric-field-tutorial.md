@@ -45,7 +45,7 @@ Analysis of the earliest usable videotaped tutorial hour, in which four students
 
 
 ## Related Claims
-- [Alternative explanations of Jan's tutorial difficulties — math facility, informal-reasoning skill, checking skill, formal expectations, and confidence — cannot account for her behavior without epistemology](epistemology-refutes-alternative-explanations.md) — related
+- [The authors of a one-student case study argue that math facility, informal-reasoning skill, checking skill, formal expectations and confidence cannot explain her tutorial difficulties without her epistemology](epistemology-refutes-alternative-explanations.md) — related
 - [Novice students often treat physics equations as mathematical grammar rather than integrating them with physical meaning, leading to predictable errors](novices-reason-from-mathematical-grammar.md) — a broader claim this one bears on
 - [In an electric-field quiz, more than half of nearly 200 algebra-based physics students answered as if E = F/q were pure mathematical grammar, giving –E/3 despite having been taught the field is independent of the test charge](electric-field-quiz-mathematical-grammar-interpretation.md) — related
 - [Introductory physics students misinterpret field equations by treating them as pure algebra, ignoring that the force depends on the test charge](students-treat-physics-equations-as-pure-math.md) — related

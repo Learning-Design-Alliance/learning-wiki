@@ -49,7 +49,7 @@ Descriptive process measures collected in the intervention condition, including 
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — a broader claim this one bears on
 - [Teachers, parents, and coaches report high satisfaction and strong coach-teacher alliance with First Step Next](fsn-high-satisfaction-alliance.md) — related
 - [Parent Coaching Outperforms Information Only](parent-coaching-outperforms-information-only.md) — related
-- [Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting pairs worked well together](teacher-reported-high-fidelity-peer-tutoring-implementation.md) — related
+- [Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting that pairs worked well together always or most of the time](teacher-reported-high-fidelity-peer-tutoring-implementation.md) — related
 - [Both interventions were implemented with high fidelity, good program coverage, high attendance, and low attrition](tier2-interventions-high-fidelity-implementation.md) — related
 - [Preschool First Step was implemented with high fidelity and was feasible and socially acceptable for children at risk for ASD and their teachers and parents](first-step-fidelity-feasibility-asd-risk.md) — related
 - [First Step was implemented with high fidelity and dosage for the at-risk-for-ASD subsample, indicating feasibility](first-step-fidelity-feasibility-asd-subsample.md) — related

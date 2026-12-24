@@ -47,7 +47,7 @@ This is the authors' interpretive recommendation in the Discussion, offered with
 ## Related Claims
 - [CHW trainees value realistic standardized patient scenarios as a key benefit of simulation-based MI training](chws-value-realistic-sp-scenarios-in-mi-simulation-training.md) — related
 - [Role play in CST is reported to increase empathy and provide safe practice, but students note artificiality and poor acting authenticity](role-play-benefits-and-artificiality-cst.md) — related
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
 - [Several medical students preferred a debrief after an AI patient consultation over in-session interruption, except where an error is severe or safety-critical](feedback-timing-post-session-debrief-preference.md) — related
 - [Infection-related anxiety did not differ significantly between the standardized-patient simulation and peer role-play groups, although the SP group's mean anxiety rose while the PRP group's fell.](infection-anxiety-no-between-group-difference.md) — related
 - [Among third-year nursing students, infection control performance after education was significantly higher in the simulation using standardized patient group (20.50 ± 3.03) than in the peer role-play group (14.81 ± 3.04).](sp-simulation-higher-infection-control-performance-than-prp.md) — related

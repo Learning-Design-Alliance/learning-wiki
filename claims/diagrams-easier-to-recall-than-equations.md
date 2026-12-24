@@ -67,6 +67,6 @@ Observation across all recall sessions of the heat engine diagram (Figure 1): th
 - [The most salient remembered feature of the solutions was that one equation was to be substituted into another, more prominent than how to derive the equations](substitution-most-salient-recalled-feature.md) — related
 - [Current AI tutoring systems misinterpret complex STEM engineering diagrams, omitting edges, misclassifying component connections, and flattening hierarchical topologies](ai-systems-misinterpret-stem-diagrams.md) — related
 - [After spaced recall with interviewer prompting, both students reported becoming much better at translating between diagrams and equations](spaced-recall-improves-diagram-equation-translation.md) — related
-- [Adding equations to tree diagrams reduced cognitive load but did not improve learning outcomes](adding-equations-to-diagrams-reduced-load-not-outcomes.md) — related
+- [Learners given tree diagrams with equations rated their cognitive load lower than learners given tree diagrams alone, but did not learn more](adding-equations-to-diagrams-reduced-load-not-outcomes.md) — related
 - [Consistent success at recalling physics solutions did not occur until after at least one unsuccessful spaced recall session, with improvement that was not monotonic](spaced-recall-success-after-unsuccessful-session.md) — related
 - [Spaced recall encouraged strategic memorization of parts of the solution (the diagram) combined with reasoning through the rest](strategic-memorization-with-diagram-reasoning.md) — related

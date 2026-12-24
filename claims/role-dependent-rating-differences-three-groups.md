@@ -45,5 +45,5 @@ Descriptive group-level comparison among residents, postgraduates, and faculty i
 
 
 ## Related Claims
-- [Contextual factors (learner level, discipline, format) moderate Angoff outcomes](angoff-contextual-moderators.md) — related
+- [Angoff standards tend to be more lenient for undergraduates and OSCEs, and stricter for postgraduates and in dentistry](angoff-contextual-moderators.md) — related
 - [Experimental tasks were rated higher than programming tasks on goal clarity, with no significant difference in feasibility at home](exp-goal-clarity-higher-than-pro.md) — related

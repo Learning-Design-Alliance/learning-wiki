@@ -86,7 +86,7 @@ Authors' interpretation of the Fig. 4 midterm-versus-final pattern, not a separa
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Interleaving disproportionately benefited students with below-average or up-to-0.96-SD-above-average midterm scores, though ceiling effects may contribute](interleaving-disproportionately-benefits-lower-midterm-scores.md) — related
+- [In a calculus course, the final exam advantage of the interleaved homework section was larger for students with lower midterm scores, though ceiling effects may contribute](interleaving-disproportionately-benefits-lower-midterm-scores.md) — related
 - [Interleaving benefits were not detected on high-stakes midterm exams taken after cramming](interleaving-no-midterm-benefit-cramming.md) — related
 - [Homework completion is positively associated with exam performance only for high-aptitude introductory physics students, and negatively associated for medium-low and low-aptitude students](homework-benefit-varies-by-aptitude.md) — a broader claim this one bears on
 - [Two analyses found no evidence that homework copying explains the negative homework benefit for lower-aptitude students](no-evidence-homework-copying-explains-negative-benefit.md) — related

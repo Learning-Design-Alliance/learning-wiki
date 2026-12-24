@@ -1,7 +1,7 @@
 ---
 type: claim
-title: MR training produces considerably lower social presence than real-life exercises, with slightly lower physical presence
-description: MR training produces considerably lower social presence than real-life exercises, with slightly lower physical presence
+title: "Medical first responders in mixed reality training reported considerably lower social presence, and slightly lower physical presence, than those in real-life exercises"
+description: "Medical first responders in mixed reality training reported considerably lower social presence, and slightly lower physical presence, than those in real-life exercises"
 id: mr-lower-social-presence-than-rle
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# MR training produces considerably lower social presence than real-life exercises, with slightly lower physical presence
+# Medical first responders in mixed reality training reported considerably lower social presence, and slightly lower physical presence, than those in real-life exercises
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -37,7 +37,7 @@ Baetzner, A. S., Gerwann, S., Uhl, J. C., Schuster, B., Sjöberg, D., Wenighofer
 
 `q2 · i?` · `design · r2`
 
-Descriptive presence questionnaire results (MPS-based) comparing MR (n=34) with RLE1 (n=4) and RLE2 (n=14) groups; no inferential statistics reported. The article states "the MR group reported lower social presence (M = 2.69)" versus RLE2 (M = 4.39).
+Descriptive presence questionnaire results (MPS-based) comparing MR (n=34) with RLE1 (n=4) and RLE2 (n=14) groups; no inferential statistics reported. The article states "the MR group reported lower social presence (M = 2.69)" versus RLE1 (M = 4.25) and RLE2 (M = 4.39) on a 1 to 5 scale; physical presence was 3.76 versus 4.38 and 4.32.
 
 > "The MR group reported slightly lower physical presence but con- siderably lower social presence than the RLE groups."
 

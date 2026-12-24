@@ -45,8 +45,8 @@ Null results from the same quasi-experiment: Table 2 prints image basic knowledg
 
 
 ## Related Claims
-- [CBL multimodal imaging teaching produced higher final theoretical examination and case analysis scores than traditional teaching](cbl-multimodal-higher-final-theory-and-case-analysis.md) — related
-- [CBL multimodal imaging teaching produced higher multimodal image analysis scores than traditional teaching in postgraduate ophthalmology residents](cbl-multimodal-higher-multimodal-image-analysis-scores.md) — related
+- [Postgraduate ophthalmology residents taught with case-based multimodal imaging scored higher on the final theory and case analysis examinations than an earlier, traditionally taught cohort](cbl-multimodal-higher-final-theory-and-case-analysis.md) — related
+- [Postgraduate ophthalmology residents taught with case-based multimodal imaging scored higher on multimodal image analysis than an earlier cohort taught one imaging mode at a time](cbl-multimodal-higher-multimodal-image-analysis-scores.md) — related
 - [A larger proportion of CBL multimodal students reached the top score ranges on image analysis, final theory and case analysis examinations](cbl-multimodal-higher-proportion-top-score-ranges.md) — related
 - [No significant difference between PBL-CBL and traditional groups in post-class basic knowledge or skills scores](pbl-cbl-no-difference-basic-knowledge-skills-scores.md) — related
 - [No significant difference between CBL-FC and LBL groups in theoretical knowledge after intervention](cbl-fc-no-gain-theoretical-knowledge.md) — related

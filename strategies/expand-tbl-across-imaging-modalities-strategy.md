@@ -17,7 +17,7 @@ sources:
 # Expand TBL across diagnostic imaging modalities including CT, musculoskeletal radiographs, and ultrasound
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The authors recommend integrating TBL across the diagnostic imaging curriculum beyond chest radiographs. They suggest that 'expanding TBL to computed tomography (CT) interpretation, musculoskeletal radiographs, or ultrasound curriculum alongside hands-on practice could provide structure for repeated practice and allow students to build self-efficacy.' Implementation should be approached stepwise across imaging modalities with iterative feedback.

@@ -45,6 +45,6 @@ Welch t-test comparing self-reported lecture percentage between instructors in g
 
 
 ## Related Claims
-- [Predominantly lecture-based courses are associated with less engagement, while class discussion and group work time are associated with more](lecture-decreases-discussion-groupwork-increase-engagement.md) — related
+- [Students who report more lecture time in a course report less engagement, while those who report more class discussion and group work report more](lecture-decreases-discussion-groupwork-increase-engagement.md) — related
 - [Faculty report spending significantly more time on lecture than any other classroom practice in their largest courses, though average lecture time is below 50%.](lecture-dominates-classroom-time.md) — related
 - [Greater emphasis on student evaluations of teaching is associated with more lecturing, especially where teaching assessment matters for review decisions](set-emphasis-associated-with-more-lecture.md) — related

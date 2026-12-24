@@ -45,7 +45,7 @@ Within-group paired t-tests in the intervention group (n = 56) from pre- to post
 
 
 ## Related Claims
-- [A 15-week gamification-based physical activity program improves college students' cardiorespiratory fitness more than traditional lectures](gamification-program-improves-crf-college-students.md) — a broader claim this one bears on
+- [Sport-science students in a 15-week gamified course that set weekly physical activity goals had higher cardiorespiratory fitness afterwards than classmates in traditional lectures (d = 0.94)](gamification-program-improves-crf-college-students.md) — a broader claim this one bears on
 - [Meeting physical activity recommendations every week of the program was associated with larger CRF improvement](meeting-pa-recommendations-all-weeks-larger-crf-gain.md) — related
 - [The PLUS intervention produced significant improvements in aerobic fitness (laps completed, final stage, and estimated CRF) relative to controls during first semester](plus-intervention-improves-aerobic-fitness.md) — related
 - [Cardiorespiratory endurance showed no significant pre-post change in either the control or the experimental group](cardiorespiratory-endurance-unchanged-both-groups.md) — reports the opposite

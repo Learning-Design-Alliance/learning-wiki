@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Blended simulation using virtual environments and simulated patients improved students' patient communication on placement"
-description: "Blended simulation using virtual environments and simulated patients improved students' patient communication on placement"
+title: "An editorial reports that students' communication with patients on radiotherapy placement improved after simulations using a virtual environment and simulated patients"
+description: "An editorial reports that students' communication with patients on radiotherapy placement improved after simulations using a virtual environment and simulated patients"
 id: blended-simulation-improved-patient-communication
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1002/jmrs.685"
     title: "Shiner N. (2023). Time for a simulation strategy? Journal of Medical Radiation Sciences. https://doi.org/10.1002/jmrs.685"
     author: Shiner N.
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
 ---
 
-# Blended simulation using virtual environments and simulated patients improved students' patient communication on placement
+# An editorial reports that students' communication with patients on radiotherapy placement improved after simulations using a virtual environment and simulated patients
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students showed statistically significant improvements in communicating with patients on clinical placement after simulations using a virtual environment and simulated patients in radiotherapy. [→ Shiner N 2023](#shiner-n-2023)
+`q1 i?` In a trial cited by the editorial (Ketterer et al.), students showed statistically significant improvements in communicating with patients on clinical placement after simulations using a virtual environment and simulated patients in radiotherapy. [→ Shiner N 2023](#shiner-n-2023)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Shiner N. (2023). Time for a simulation strategy? Journal of Medical Radiation Sciences. https://doi.org/10.1002/jmrs.685
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
 The editorial reports, citing Ketterer et al.'s randomised controlled trial of simulated versus traditional therapeutic radiography placements, statistically significant improvements in students' ability to communicate with patients on clinical placement. No effect size is printed.
 

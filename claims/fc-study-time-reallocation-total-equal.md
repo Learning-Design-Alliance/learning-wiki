@@ -46,7 +46,7 @@ Self-reported study times recorded through the course's online studying platform
 
 ## Related Claims
 - [ChatGPT-guided PBL shifted study time toward pre-class preparation without increasing total learning time](chatgpt-pbl-shifts-study-time-total-unchanged.md) — related
-- [Total cumulative study time is comparable between AI-assisted CBL+FC and lecture-based groups despite more intensive pre-class preparation](ai-assisted-cbl-fc-comparable-total-study-time.md) — possibly the same claim (merge candidate)
+- [Residents in AI-assisted CBL+FC and lecture-based groups reported comparable total study time, with more pre-class preparation offset by less post-class review](ai-assisted-cbl-fc-comparable-total-study-time.md) — possibly the same claim (merge candidate)
 - [Engage-to-Unlock redistributed effort across tasks: participants spent more time writing and less time evaluating, without increasing overall task duration](engage-to-unlock-redistributes-effort-across-tasks.md) — a broader claim this one bears on
 - [Flipped classroom residents more often recognize acute pulmonary embolism and provide circulatory support with heparin during crisis simulation, with no group differences on the other four checkpoints](fc-crisis-response-checkpoints-partial.md) — related
 - [Flipped classroom preparation before anesthesia crisis management simulation yields higher overall ANTS non-technical skills scores than conventional lecture](fc-higher-overall-ants-scores-anesthesia-simulation.md) — related

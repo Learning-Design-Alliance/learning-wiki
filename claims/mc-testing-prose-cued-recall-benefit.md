@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.3758/bf03194051"
     title: "Marsh, E. J., Roediger, H. L., III, Bjork, R. A., & Bjork, E. L. (2007). The memorial consequences of multiple-choice testing. Psychonomic Bulletin & Review, 14(2), 194-199. https://doi.org/10.3758/bf03194051"
     author: "Marsh, E. J., Roediger, H. L., III, Bjork, R. A., & Bjork, E. L."
-    q: 3
+    q: 2
     i: "?"
     kind: review
     rigour: 3
@@ -32,11 +32,11 @@ sources:
 # Multiple-choice testing improves later cued recall of prose facts, a benefit that persists though reduced after a one-week delay
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`–`q3`
+> **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
 > **Currency** · newest study 2007 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students answered more cued recall questions correctly when the fact had been previously tested by multiple choice than when it had not, even without feedback. [→ Marsh 2007](#marsh-2007)
+`q2 i?` Students answered more cued recall questions correctly when the fact had been previously tested by multiple choice than when it had not, even without feedback. [→ Marsh 2007](#marsh-2007)
 `q2 i?` When the final test was delayed one week, the testing effect was reduced but still significant. [→ Marsh 2007 (2)](#marsh-2007-2)
 
 ## Evidence
@@ -45,7 +45,7 @@ sources:
 
 Marsh, E. J., Roediger, H. L., III, Bjork, R. A., & Bjork, E. L. (2007). The memorial consequences of multiple-choice testing. Psychonomic Bulletin & Review, 14(2), 194-199. https://doi.org/10.3758/bf03194051
 
-`q3 · i?` · `review · r3`
+`q2 · i?` · `review · r3`
 
 In Roediger and Marsh (2005) as described in this review, subjects read nonfiction passages; facts were tested on an initial multiple-choice test without feedback or not tested, then all subjects took a final cued recall test five minutes later, with tested facts at "M 63%" versus 40%; no standardized effect size is printed.
 
@@ -70,7 +70,7 @@ A delayed-final-test experiment by Fazio, Marsh, and Roediger (2006), cited in t
 - [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) — related
 - [Feedback on a multiple-choice test sharply reduces lure intrusions on a later cued recall test, with immediate and delayed schedules equally effective](feedback-reduces-lure-intrusions.md) — related
 - [Taking initial multiple-choice tests without feedback can lead students to later produce the incorrect lure answers they selected, even when an overall retrieval practice benefit occurs](multiple-choice-lures-can-be-learned-as-false-knowledge.md) — related
-- [Feedback neutralizes the effect of prior study on final cued recall performance](feedback-neutralizes-prior-study-effects.md) — related
+- [Feedback on a multiple-choice test removes the effect of prior study on later lure intrusions, and delayed feedback also removes it for correct cued recall responses](feedback-neutralizes-prior-study-effects.md) — related
 - [A review reports that in three cued-recall studies pretesting helps paired-associate learning only when correct-answer feedback is immediate, but helps trivia-fact learning even when feedback is delayed up to 24 hours](feedback-timing-moderates-pretesting.md) — related
 - [Pretesting enhances learning](pretesting-enhances-learning.md) — related
 - [Pretesting before instruction enhances learning of subsequently presented material even when pretest answers are wrong, with multiple-choice pretesting more effective than cued-recall pretesting](pretesting-enhances-learning-mc-beats-cued-recall.md) — a broader claim this one bears on

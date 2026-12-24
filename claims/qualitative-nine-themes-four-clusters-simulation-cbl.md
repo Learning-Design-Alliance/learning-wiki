@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Interviews with intervention-group interns yield 9 core themes in four clusters about how situational simulation with CBL supported learning
-description: Interviews with intervention-group interns yield 9 core themes in four clusters about how situational simulation with CBL supported learning
+title: "Interns trained in CPR with simulation and case-based learning said that taking different team roles, correcting one another's errors and working in realistic scenarios helped them learn"
+description: "Interns trained in CPR with simulation and case-based learning said that taking different team roles, correcting one another's errors and working in realistic scenarios helped them learn"
 id: qualitative-nine-themes-four-clusters-simulation-cbl
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Interviews with intervention-group interns yield 9 core themes in four clusters about how situational simulation with CBL supported learning
+# Interns trained in CPR with simulation and case-based learning said that taking different team roles, correcting one another's errors and working in realistic scenarios helped them learn
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Inductive thematic analysis of semi-structured interviews with 12 intervention participants identified 9 core themes grouped into four clusters: social interactive, contextualized, and active construction of knowledge, and cultivation of clinical core competencies and professional qualities. [→ Zhang Li-dan 2026](#zhang-li-dan-2026)
+`q2 i?` Inductive thematic analysis of semi-structured interviews with 12 intervention participants identified 9 core themes grouped into four clusters: social interactive, contextualized, and active construction of knowledge, and cultivation of clinical core competencies and professional qualities. All 12 described complementary team roles as filling gaps in their knowledge, and 10 of 12 each named interactive error correction and closeness to real clinical scenarios. [→ Zhang Li-dan 2026](#zhang-li-dan-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Zhang Li-dan, Wang Li, Chen Zhuang-gui, Wu He-yan, Nie Xing, Li Zhen, Zhang Chao
 
 `q2 · i?` · `qualitative · r3`
 
-Qualitative arm of the mixed-methods sequential explanatory design: semi-structured interviews with 12 intervention-group interns, coded independently in NVivo 12.0 with member checking. The analysis identified "a total of 9 core themes" across the four named clusters; no effect sizes apply.
+Qualitative arm of the mixed-methods sequential explanatory design: semi-structured interviews (mean 4 minutes) with 12 intervention-group interns, coded independently in NVivo 12.0 with member checking. The analysis identified "a total of 9 core themes" across the four named clusters; no effect sizes apply.
 
 > "Data saturation was reached after semi-structured interviews with 12 participants (mean duration 4 ± 2 min). The findings are presented as four theme clusters were identified, including social interactive construction of knowledge (2 sub-themes), contextualized construction of knowledge (2 sub-themes), active construction of knowledge (2 sub-themes), and cultivation of clinical core competencies and professional qualities (3 sub-themes), with a total of 9 core themes"
 

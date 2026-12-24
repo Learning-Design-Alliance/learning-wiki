@@ -8,12 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-02
 evidence_strength: moderate
-newest_evidence: 2011
+newest_evidence: 2013
 sources:
-  - id: jason-paul-siko-2011
-    resource: "https://doi.org/10.1080/07380569.2012.734430"
-    title: "Jason Paul Siko. (2011). Homemade PowerPoint Games. http://it.coe.uga.edu/wwild/pptgames [doi:10.1080/07380569.2012.734430](https://doi.org/10.1080/07380569.2012.734430)"
-    author: Jason Paul Siko
+  - id: siko-2013
+    resource: "https://eric.ed.gov/?id=EJ1007072"
+    title: "Siko, J. P. (2013). Are They Climbing the Pyramid? Rating Student-Generated Questions in a Game Design Project. Canadian Journal of Learning and Technology. https://eric.ed.gov/?id=EJ1007072"
+    author: Siko, J. P.
     q: 2
     i: "?"
     kind: associational
@@ -24,16 +24,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Groups creating games for both units wrote a greater percentage of higher-order questions than first-time groups, but the difference was not statistically significant. [→ Jason Paul Siko 2011](#jason-paul-siko-2011)
+`q2 i?` Groups creating games for both units wrote a greater percentage of higher-order questions than first-time groups, but the difference was not statistically significant. [→ Siko 2013](#siko-2013)
 
 ## Evidence
 
-### Jason Paul Siko 2011
+### Siko 2013
 
-Jason Paul Siko. (2011). Homemade PowerPoint Games. http://it.coe.uga.edu/wwild/pptgames [doi:10.1080/07380569.2012.734430](https://doi.org/10.1080/07380569.2012.734430)
+Siko, J. P. (2013). Are They Climbing the Pyramid? Rating Student-Generated Questions in a Game Design Project. Canadian Journal of Learning and Technology. https://eric.ed.gov/?id=EJ1007072
 
 `q2 · i?` · `associational · r?`
 

@@ -46,7 +46,7 @@ For institutions seeking to adopt similar short-term research experiences, the a
 - [SIREN participation increased students' sense of belonging in STEM at the college and beyond](../claims/siren-increased-sense-of-belonging-stem.md) [+W]
 - [Post-program perceptions of the SIREN program were significantly higher than the neutral midpoint across all 15 post-only survey items](../claims/siren-post-survey-endorsement-above-midpoint.md) [+W]
 - [SIREN participants showed large pre-to-post gains across all 12 assessed skill domains, with Cohen's d ranging from 1.10 to 2.52](../claims/siren-pre-post-skill-gains-large-effects.md) [+W]
-- [Open-ended student feedback on SIREN yielded four major themes: hands-on learning, collaboration and mentorship, program structure, and personal growth](../claims/siren-qualitative-four-themes.md) [+W]
+- [Students in a three-week undergraduate research program named hands-on work, teamwork and supportive mentoring as its strengths, and asked for more time and more detailed workshop instruction](../claims/siren-qualitative-four-themes.md) [+W]
 
 ## Related Strategies
 

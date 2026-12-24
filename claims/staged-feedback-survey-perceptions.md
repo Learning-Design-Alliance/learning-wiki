@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In a self-selected survey, students favored delayed disclosure and agency, but 39.3% found the system too indirect and 42.9% reported repetition"
-description: "In a self-selected survey, students favored delayed disclosure and agency, but 39.3% found the system too indirect and 42.9% reported repetition"
+title: "In a self-selected survey, most students said a staged-feedback system left design decisions to them and did not reveal too much too early, but 39.3% found it too indirect and 42.9% reported repetition"
+description: "In a self-selected survey, most students said a staged-feedback system left design decisions to them and did not reveal too much too early, but 39.3% found it too indirect and 42.9% reported repetition"
 id: staged-feedback-survey-perceptions
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# In a self-selected survey, students favored delayed disclosure and agency, but 39.3% found the system too indirect and 42.9% reported repetition
+# In a self-selected survey, most students said a staged-feedback system left design decisions to them and did not reveal too much too early, but 39.3% found it too indirect and 42.9% reported repetition
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`

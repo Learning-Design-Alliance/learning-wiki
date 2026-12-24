@@ -51,6 +51,6 @@ Robust one-way ANCOVA on posttest scores of 120 Iranian EFL learners randomly as
 - [Collaborative pre-task planning produces better essay structural organization and clarity than individual planning](collaborative-planning-beats-individual-planning.md) — related
 - [Feedback-mediated planning groups (FMIP and FMCP) outperform non-feedback planning groups, and do not differ significantly from each other](teacher-feedback-during-planning-boosts-essay-quality.md) — a narrower finding that bears on this claim
 - [Pretest scores strongly predict posttest essay performance in the planning experiment](pretest-covariate-strong-effect-essay-posttest.md) — related
-- [Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — related
+- [EFL students taught paper-and-pencil concept mapping before writing raised their argumentative essay scores significantly on five writing aspects, while the randomly assigned control group did not](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — related
 - [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](essay-quality-improves-from-initial-to-revised.md) — related
 - [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — a broader claim this one bears on

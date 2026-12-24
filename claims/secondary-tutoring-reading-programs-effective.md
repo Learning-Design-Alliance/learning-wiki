@@ -1,7 +1,7 @@
 ---
 type: claim
-title: One-to-one and small-group tutoring programs improve reading outcomes for secondary struggling readers
-description: One-to-one and small-group tutoring programs improve reading outcomes for secondary struggling readers
+title: "Tutoring programs improve reading outcomes for secondary struggling readers on average, with a significant effect for one-to-one tutoring but not for small-group tutoring"
+description: "Tutoring programs improve reading outcomes for secondary struggling readers on average, with a significant effect for one-to-one tutoring but not for small-group tutoring"
 id: secondary-tutoring-reading-programs-effective
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# One-to-one and small-group tutoring programs improve reading outcomes for secondary struggling readers
+# Tutoring programs improve reading outcomes for secondary struggling readers on average, with a significant effect for one-to-one tutoring but not for small-group tutoring
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i1` small
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Tutoring programs provided by teachers or paraprofessionals yielded a weighted mean effect size of 0.24 (p < .001) on reading outcomes for secondary students. [→ Baye et al. 2019](#baye-et-al-2019)
+`q3 i1` Tutoring programs provided by teachers or paraprofessionals yielded a weighted mean effect size of 0.24 (p < .001) on reading outcomes for secondary students: 0.28 (p < .001) for one-to-one programs and 0.14 (not significant) for small-group programs. [→ Baye et al. 2019](#baye-et-al-2019)
 
 ## Evidence
 

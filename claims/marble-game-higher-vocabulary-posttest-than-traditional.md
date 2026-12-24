@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Vocabulary instruction with the educational marble game produced significantly higher adjusted post-test scores than traditional instruction in a German second-foreign-language course
-description: Vocabulary instruction with the educational marble game produced significantly higher adjusted post-test scores than traditional instruction in a German second-foreign-language course
+title: "In a beginners' German course, students taught food vocabulary with a marble game scored higher on a vocabulary test, after adjustment for pre-test scores, than students taught traditionally"
+description: "In a beginners' German course, students taught food vocabulary with a marble game scored higher on a vocabulary test, after adjustment for pre-test scores, than students taught traditionally"
 id: marble-game-higher-vocabulary-posttest-than-traditional
 status: review
 generated:
@@ -12,8 +12,8 @@ newest_evidence: 2013
 source_checked: 2026-11-05
 sources:
   - id: coşkun-2013
-    resource: "https://dergipark.org.tr/en/pub/ejer"
-    title: "Coşkun, H. (2013). The importance of educational marble games in teaching German. Egitim Arastirmalari – Eurasian Journal of Educational Research, 53, 151-174. https://dergipark.org.tr/en/pub/ejer"
+    resource: "https://eric.ed.gov/?id=EJ1060389"
+    title: "Coşkun, H. (2013). The importance of educational marble games in teaching German. Egitim Arastirmalari – Eurasian Journal of Educational Research, 53, 151-174. https://eric.ed.gov/?id=EJ1060389"
     author: Coşkun, H.
     q: 2
     i: "?"
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Vocabulary instruction with the educational marble game produced significantly higher adjusted post-test scores than traditional instruction in a German second-foreign-language course
+# In a beginners' German course, students taught food vocabulary with a marble game scored higher on a vocabulary test, after adjustment for pre-test scores, than students taught traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -34,11 +34,11 @@ sources:
 
 ### Coşkun 2013
 
-Coşkun, H. (2013). The importance of educational marble games in teaching German. Egitim Arastirmalari – Eurasian Journal of Educational Research, 53, 151-174. https://dergipark.org.tr/en/pub/ejer
+Coşkun, H. (2013). The importance of educational marble games in teaching German. Egitim Arastirmalari – Eurasian Journal of Educational Research, 53, 151-174. https://eric.ed.gov/?id=EJ1060389
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental study of 64 sophomore students (34 experimental, 30 control) electing German at Hacettepe University; pre-tests used as covariates. The article reports "a significant difference between the post-test means" with F(1,61) = 25.503, p < .001; adjusted means were 22.27 versus 18.65. No effect size is printed.
+Quasi-experimental study of 64 sophomore students (34 experimental, 30 control) electing German at Hacettepe University, grouped by halves of the class roster rather than at random. The marble-game group already scored higher before the lessons (5.50 versus 2.43), so pre-tests were used as covariates; 16 of the 80 students were left out of the analysis. The article reports "a significant difference between the post-test means" with F(1,61) = 25.503, p < .001; adjusted means were 22.27 versus 18.65. No effect size is printed.
 
 > "According to the ANCOVA results, when the pre -test scores are used as a covariate variable, there is a significant difference between the post-test means of the students in different groups [(F 1, 61) = 25,503, p< .001 ]."
 
@@ -54,5 +54,5 @@ Quasi-experimental study of 64 sophomore students (34 experimental, 30 control) 
 - [Task-based language assessment quizzes produced significantly higher posttest vocabulary scores than traditional assessment quizzes in a quasi-experimental Iranian EFL study](tbla-washback-higher-vocabulary-posttest.md) — related
 - [CoBl students showed greater learning achievement than traditional-instruction control students (p = .001)](cobl-beats-traditional-achievement.md) — a narrower finding that bears on this claim
 - [Interactive learning technologies produced greater gains in foreign language communicative competence than traditional instruction in a 54-student quasi-experiment](interactive-technologies-greater-flcc-gains-kfu.md) — related
-- [Scaffolding instruction produces significantly higher learning achievement than traditional instruction in undergraduate emergency language courses.](scaffolding-higher-achievement-emergency-language.md) — related
+- [Undergraduates taught an emergency language course with scaffolding scored higher on the post-test than those taught by traditional lectures](scaffolding-higher-achievement-emergency-language.md) — related
 - [EFL learners in a game-based online class scored higher on end-of-term language achievement than a traditionally taught class in an 8-week quasi-experiment](gbl-improves-efl-language-achievement-quasi-experiment.md) — related

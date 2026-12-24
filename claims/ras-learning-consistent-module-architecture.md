@@ -46,6 +46,6 @@ Observational analysis of module allegiance matrices (MAM) from all 524 recordin
 
 ## Related Claims
 - [Motor-cognitive integration in the beta band decreases as RAS performance level improves](motor-cognitive-beta-integration-performance.md) — related
-- [Longer practice gaps reduce recruitment of motor and visual modules, so RAS learning gains deteriorate with irregular practice](practice-gap-reduces-module-recruitment.md) — related
+- [In novices learning robot-assisted surgery, longer gaps between practice sessions were associated with lower recruitment of motor and visual brain modules](practice-gap-reduces-module-recruitment.md) — related
 - [Integration between motor, cognitive and visual modules decreases with practice time at specific frequency bands during RAS skill acquisition](module-integration-decreases-practice-time.md) — related
 - [EEG-derived temporal flexibility and search information in specific Brodmann areas and frequency bands are associated with simulator task performance](eeg-flexibility-search-information-associated-performance.md) — related

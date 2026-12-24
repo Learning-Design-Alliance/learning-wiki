@@ -46,7 +46,7 @@ Reliable Change Index classification computed separately for each sourcing varia
 
 ## Related Claims
 - [Task topic order was associated with sourcing performance and with individual change during the intervention](topic-order-associated-with-sourcing-performance.md) — related
-- [A teacher-led sourcing intervention increased upper secondary students' use of source features in search queries during online inquiry](sourcing-intervention-improves-search-queries.md) — related
+- [Upper secondary students taught a teacher-led sourcing unit used source features in search queries more often at post-test than a non-randomised comparison group](sourcing-intervention-improves-search-queries.md) — related
 - [The intervention improved students' sourcing in credibility judgments and in written products relative to controls](sourcing-intervention-improves-credibility-judgments-written-products.md) — related
 - [Students with the weakest pre-intervention sourcing skills showed the clearest positive change during the intervention](weakest-sourcing-skills-benefited-most.md) — related
 - [At the individual level, most students showed no reliable change in credibility evaluation skills, while 9–18% showed reliable positive change depending on the skill](individual-level-rci-credibility-change.md) — related

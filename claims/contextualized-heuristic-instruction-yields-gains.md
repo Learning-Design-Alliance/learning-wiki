@@ -64,7 +64,7 @@ The review describes the Reciprocal Teaching intervention (modeling, guiding, gr
 
 
 ## Related Claims
-- [Active training improved problem-solving performance, while traditional and heuristic methods did not differ from each other](active-training-best-for-problem-solving.md) — reports the opposite
+- [Students taught with a hands-on active method scored higher on problem solving than classes taught with traditional or heuristic methods, which did not differ from each other, in a three-class quasi-experiment](active-training-best-for-problem-solving.md) — reports the opposite
 - [General heuristics act as weak methods that yield weak results in complex domains, with a power-generality tradeoff](weak-methods-power-generality-tradeoff.md) — reports the opposite
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — a broader claim this one bears on
 - [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) — related

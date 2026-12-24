@@ -17,7 +17,7 @@ sources:
 # Explicitly integrate ChatGPT into take-home assessments rather than banning or detecting it
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends consciously involving ChatGPT in take-home exams instead of only avoiding or detecting its use, arguing that "the required involvement of ChatGPT seemingly improved the integrity of the take-home assessment". Instructors pose higher-order questions as usual, mandate ChatGPT as one primary source among others, and evaluate the prompt handling, the commentary on AI responses, and the concluding statement.
@@ -41,7 +41,7 @@ The article recommends consciously involving ChatGPT in take-home exams instead 
 
 ## Claims
 
-- [Requiring ChatGPT use in a take-home exam showed no noticeable overlap in answers across 13 groups given the same questions](../claims/ai-integrated-exam-no-overlap-across-groups.md) [+W]
+- [When 13 student groups were required to use and document ChatGPT on the same two take-home questions, the instructor saw no noticeable overlap in their answers](../claims/ai-integrated-exam-no-overlap-across-groups.md) [+W]
 
 ## Related Strategies
 

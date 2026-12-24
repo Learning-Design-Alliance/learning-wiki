@@ -48,4 +48,4 @@ The review reports, citing Birjandi and Tabatabaei (2009), that in Iran, where b
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [Computer-assisted elaborative feedback with partner exchange sharpened Japanese EFL majors' reading skills](computer-assisted-feedback-reading-skills.md) — related
+- [A review reports that computer-assisted elaborative feedback with partner exchange helped Japanese EFL majors sharpen their reading skills](computer-assisted-feedback-reading-skills.md) — related

@@ -47,7 +47,7 @@ In the provider analysis of the interview study, "the teacher was the principal 
 ## Related Claims
 - [Teachers' attitudes towards oral corrective feedback are guided mainly by considerations of students' feelings, which override cognitive and other components](student-feelings-guide-ocf-attitudes.md) — related
 - [Instructors focused OCF on pronunciation and grammar errors and withheld correction unless errors impeded communication](ocf-focused-pronunciation-grammar-communication-impeding.md) — related
-- [Instructors favored delayed over immediate oral corrective feedback, believing immediate correction intimidates students](teachers-favor-delayed-ocf-over-immediate.md) — related
+- [In a case study of six university EFL teachers, five said they delay oral corrective feedback rather than interrupt students, believing interruption could intimidate them](teachers-favor-delayed-ocf-over-immediate.md) — related
 - [EFL instructors were unaware of most OCF strategy types and did not consider students' cognition when deciding on corrective feedback](teachers-unaware-ocf-strategies-cognition-absent.md) — related
 - [College EFL instructors in a Mexican case study showed more positive attitudes towards implicit oral corrective feedback strategies (recast, body language) than explicit ones](efl-teachers-prefer-implicit-ocf-strategies.md) — related
 - [Teachers adjusted their OCF provision in response to learner reactions, providing feedback when accepted and stopping when it was challenged or ignored](teachers-adjust-ocf-to-learner-reactions.md) — related

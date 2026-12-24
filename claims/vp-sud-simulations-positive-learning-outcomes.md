@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual patient simulations for SUD training report positive learning outcomes across the 12 included studies
-description: Virtual patient simulations for SUD training report positive learning outcomes across the 12 included studies
+title: "Most of 12 studies of virtual patient simulations for substance use training report learning gains, largely self-reported and often without a control group"
+description: "Most of 12 studies of virtual patient simulations for substance use training report learning gains, largely self-reported and often without a control group"
 id: vp-sud-simulations-positive-learning-outcomes
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Virtual patient simulations for SUD training report positive learning outcomes across the 12 included studies
+# Most of 12 studies of virtual patient simulations for substance use training report learning gains, largely self-reported and often without a control group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Most virtual SUD patient simulations target screening, brief intervention, or referral skills and report positive learning outcomes. [→ Morvannou Adèle 2024](#morvannou-adele-2024)
+`q2 i?` Most virtual SUD patient simulations target screening, brief intervention, or referral skills, and most report gains in knowledge, skills or confidence; one of the four randomized trials found no difference from no training. [→ Morvannou Adèle 2024](#morvannou-adele-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Morvannou Adèle, Allami Youssef, Jobin Emilie Y. (2024). Virtual patients with 
 
 `q2 · i?` · `review · r2`
 
-Scoping review of 12 peer-reviewed studies published 2010–2024 on virtual patient simulations with substance use disorders; the abstract reports that simulations "report positive learning outcomes" across varied health professional disciplines.
+Scoping review of 12 peer-reviewed studies published 2010–2024 on virtual patient simulations with substance use disorders; the abstract reports that simulations "report positive learning outcomes" across varied health professional disciplines. Four studies were randomized trials and six were one-group pre-test/post-test designs; all but two assessed learning with self-reported questionnaires, by the review's account. In one randomized trial of 120 physicians, neither virtual patient program differed from no training on a test of substance abuse competence.
 
 > "Most simulations aim to develop screening, brief interventions or referring skill, they target a variety of health professionals’ disciplines and report positive learning outcomes."
 

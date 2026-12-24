@@ -46,4 +46,4 @@ Artifact analysis of the same 13 youth weavers' first and last projects. The aut
 
 ## Related Claims
 - [76% of youth weavers shifted their practice to experiment with embedding shapes into their designs from first to last project](76-percent-youth-shift-to-embedding-shapes-weaving.md) — related
-- [Twelve of thirteen youth did some experimenting or leveling up in their planned or implemented designs](twelve-of-thirteen-youth-experimented-or-leveled-up.md) — related
+- [In a six-session weaving workshop, twelve of thirteen middle schoolers tried more complex shapes or weaving sequences in their later designs](twelve-of-thirteen-youth-experimented-or-leveled-up.md) — related

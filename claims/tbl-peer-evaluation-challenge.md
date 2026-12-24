@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students found peer evaluation the most challenging aspect of TBL, citing difficulty of honest review and relationship-dependent fairness.
-description: Students found peer evaluation the most challenging aspect of TBL, citing difficulty of honest review and relationship-dependent fairness.
+title: "In focus groups, medical students described peer evaluation as the most challenging aspect of TBL, citing difficulty of honest review and relationship-dependent fairness"
+description: "In focus groups, medical students described peer evaluation as the most challenging aspect of TBL, citing difficulty of honest review and relationship-dependent fairness"
 id: tbl-peer-evaluation-challenge
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Students found peer evaluation the most challenging aspect of TBL, citing difficulty of honest review and relationship-dependent fairness.
+# In focus groups, medical students described peer evaluation as the most challenging aspect of TBL, citing difficulty of honest review and relationship-dependent fairness
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students unanimously found peer evaluation the most challenging aspect of TBL. [→ Jabeen Kauser 2026](#jabeen-kauser-2026)
+`q2 i?` In focus groups with 15 students, peer evaluation emerged as the most challenging aspect of TBL, and participants agreed that reviewing a peer honestly is difficult. [→ Jabeen Kauser 2026](#jabeen-kauser-2026)
 `q2 i?` Survey respondents reported it easy to award scores to peers (76.6% agreement), which the authors attribute to mechanical ease versus social-emotional difficulty. [→ Jabeen Kauser 2026](#jabeen-kauser-2026)
 
 ## Evidence
@@ -38,7 +38,7 @@ Jabeen Kauser, Rehman Javeria, Fatima Syeda Sadia, Ahmed Imran, Ghias Kulsoom. (
 
 `q2 · i?` · `associational · r1`
 
-FGD participants questioned "how can we assess each other?" and noted reviews may depend on personal relationships. The authors contrast this with the 76.6% survey agreement that awarding scores was easy, suggesting the survey item indexed mechanical ease while FGDs surfaced social-emotional difficulty.
+FGD participants questioned "how can we assess each other?" and one student noted that reviews may depend on personal relationships. The authors contrast this with the 76.6% survey agreement that awarding scores was easy, suggesting the survey item indexed mechanical ease while FGDs surfaced social-emotional difficulty.
 
 > "Students found peer evaluation as the most challenging aspect of the TBL."
 

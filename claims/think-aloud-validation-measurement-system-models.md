@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Think-aloud interviews validate the framework's focus on measurement system models"
-description: "Think-aloud interviews validate the framework's focus on measurement system models"
+title: "In think-aloud interviews, eight physics students built, revised and questioned models of their measurement equipment, which the authors take as support for treating measurement systems as a focus of modeling"
+description: "In think-aloud interviews, eight physics students built, revised and questioned models of their measurement equipment, which the authors take as support for treating measurement systems as a focus of modeling"
 id: think-aloud-validation-measurement-system-models
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1088/1361-6404/aae3ce"
     title: "Dimitri R. Dounas-Frazer and H. J. Lewandowski. (2018). The Modeling Framework for Experimental Physics: Description, development, and applications. [doi:10.1088/1361-6404/aae3ce](https://doi.org/10.1088/1361-6404/aae3ce)"
     author: Dimitri R. Dounas-Frazer and H. J. Lewandowski
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
 ---
 
-# Think-aloud interviews validate the framework's focus on measurement system models
+# In think-aloud interviews, eight physics students built, revised and questioned models of their measurement equipment, which the authors take as support for treating measurement systems as a focus of modeling
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In think-aloud interviews, students' engagement with measurement apparatus included constructing models, revising models, interpreting output, and identifying equipment limitations, validating the framework's focus on measurement system models. [→ Dimitri R. Dounas-Frazer and H. J. Lewandowski 2018](#dimitri-r-dounas-frazer-and-h-j-lewandowski-2018)
+`q1 i?` In think-aloud interviews, eight students' engagement with measurement apparatus included constructing models, revising models, interpreting output, and identifying equipment limitations, which the authors take as validation of the framework's focus on measurement system models. [→ Dimitri R. Dounas-Frazer and H. J. Lewandowski 2018](#dimitri-r-dounas-frazer-and-h-j-lewandowski-2018)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Dimitri R. Dounas-Frazer and H. J. Lewandowski. (2018). The Modeling Framework for Experimental Physics: Description, development, and applications. [doi:10.1088/1361-6404/aae3ce](https://doi.org/10.1088/1361-6404/aae3ce)
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Think-aloud interview study of eight students testing LED power output. The article reports that "student engagement with the measurement apparatus (i.e., a photodetector and oscilloscope) included constructing models, revising models, interpreting output, and identifying limitations of the equipment."
 

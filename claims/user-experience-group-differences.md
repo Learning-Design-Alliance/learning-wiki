@@ -46,5 +46,5 @@ Phase 1 descriptive comparison across conditions found "higher levels of perceiv
 
 ## Related Claims
 - [Both TeachQuest and RJP increased teaching interest and perceived fit immediately after the intervention, with RJP also increasing self-efficacy](digital-interventions-increase-teaching-interest-fit.md) — related
-- [Changes in motivation outcomes were non-linear over six weeks, with TeachQuest sustaining interest and RJP maintaining self-efficacy](nonlinear-motivation-change-six-weeks.md) — related
+- [Undergraduates' motivation to teach changed non-linearly over six weeks: a realistic job preview held its gains in interest and self-efficacy, while a persuasive game's gain in interest slipped slightly](nonlinear-motivation-change-six-weeks.md) — related
 - [Demographic covariates showed modest baseline differences by age, ethnicity, and gender but no difference in rate of change](demographic-covariates-baseline-no-change-rate-difference.md) — related

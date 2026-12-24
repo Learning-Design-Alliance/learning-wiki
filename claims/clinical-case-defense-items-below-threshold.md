@@ -45,5 +45,5 @@ Descriptive and one-sample t-test analysis of the ad hoc checklist records for t
 
 
 ## Related Claims
-- [In the practice portfolio, only \"Discussion on basic care and literature\" was statistically below the 0.7 quality threshold](portfolio-items-below-threshold.md) — related
+- [In second-year nursing students' practice portfolios, only "Discussion on basic care and literature" scored statistically below the 0.7 quality threshold](portfolio-items-below-threshold.md) — related
 - [The electronic record system recorded the largest number of items below the quality threshold, with three items statistically below 0.7](electronic-records-most-items-below-threshold.md) — related

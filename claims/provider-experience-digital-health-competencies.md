@@ -47,4 +47,4 @@ The authors' viewpoint argument for the provider experience aim. The body text a
 ## Related Claims
 - [Patient experience competencies prioritize patient-centered technology use, digital literacy, privacy awareness, and empowering patients through technology](patient-experience-digital-health-competencies.md) — related
 - [The authors conclude real-time AI feedback reduces extraneous cognitive load and mitigates fear of failure with expensive laboratory equipment](ai-feedback-reduces-cognitive-load-and-fear-of-failure.md) — related
-- [Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
+- [In interviews, a few of ten AI-trained primary teachers raised concerns about infrastructure, reliability, age appropriateness, teacher competence, and students' over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related

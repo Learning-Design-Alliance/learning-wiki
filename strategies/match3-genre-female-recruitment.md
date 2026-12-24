@@ -39,7 +39,7 @@ When the goal is recruiting girls into coding and physics, build the educational
 
 ## Claims
 
-- [Playtesting showed Quantum 3 players learned baryon composition passively, predicting how to form baryons they had not previously seen](../claims/quantum3-passive-baryon-learning-playtests.md) [+W]
+- [The makers of the physics game Quantum 3 reported that festival playtesters memorized baryon formulas and predicted how to form baryons they had not seen](../claims/quantum3-passive-baryon-learning-playtests.md) [+W]
 - [Playtesting showed children were highly motivated to replay Quantum 3 levels to earn all three stars, which the authors link to learning the material better](../claims/quantum3-star-replay-motivation.md) [+W]
 
 ## Related Strategies

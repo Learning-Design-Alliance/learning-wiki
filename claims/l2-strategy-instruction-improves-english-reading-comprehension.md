@@ -46,7 +46,7 @@ Repeated measure ANOVA on pre/post English reading test scores of control and ex
 
 ## Related Claims
 - [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — possibly the same claim (merge candidate)
-- [Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students](strategy-instruction-significant-prepost-gain-efl.md) — related
+- [Ethiopian EFL university students taught reading strategies gained significantly from pre-test to post-test but did not significantly outscore a class taught conventionally](strategy-instruction-significant-prepost-gain-efl.md) — related
 - [ESL students taught concept mapping show significantly greater pretest-to-posttest achievement gains than students taught an alternative learning strategy](concept-mapping-greater-achievement-gains-esl.md) — related
 - [L2 reading strategy instruction raised self-reported English reading strategy awareness and use far more than regular instruction](l2-strategy-instruction-raises-english-strategy-questionnaire-scores.md) — related
 - [Teacher-student interactive semantic mapping produced higher EFL reading comprehension posttest scores than teacher-initiated and student-mediated semantic mapping](interactive-semantic-mapping-outperforms-teacher-initiated-and-student-mediated.md) — related

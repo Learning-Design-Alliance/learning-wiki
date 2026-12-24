@@ -74,7 +74,7 @@ A meta-analysis of the single-session expressive-writing literature (the paradig
 | [O'Meara and Lovett 2026](https://doi.org/10.1080/10615806.2025.2552857) | q4 · quant-synthesis · r3 | i0 · negligible effect, r=.06 (n.s.) on performance after outlier removal; r=−.05/−.10 on anxiety | this claim |
 | [Conijn 2022](https://doi.org/10.1111/jcal.12651) | q2 · associational · r2 | i? | [Test anxiety is negatively associated with exam performance, and no moderation by proctori](test-anxiety-negative-exam-performance.md) (qualifies) |
 | [Barroso et al. 2021](https://doi.org/10.1037/bul0000307) | q3 · quant-synthesis · r2 | i2 · medium effect, r=-.28 | [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28)](math-anxiety-degrades-performance.md) (qualifies) |
-| [Kircanski et al. 2012](https://doi.org/10.1177/0956797612443830) | q3 · causal · r2 | i2 · medium-to-large effect, d=0.64–0.85 at 1-week follow-up | [Emotion Labeling Improves Regulation](emotion-labeling-improves-regulation.md) (supports) |
+| [Kircanski et al. 2012](https://doi.org/10.1177/0956797612443830) | q3 · causal · r2 | i2 · medium-to-large effect, d=0.64–0.85 at 1-week follow-up | [Putting fear into words during exposure reduces later physiological fear more than reappraisal, distraction or exposure alone, but not reported fear](emotion-labeling-improves-regulation.md) (supports) |
 | [François PARLANT 2025](https://doi.org/10.35542/osf.io/bmh7k_v1) | q1 · theoretical · r2 | i? | [Micro-interventions work by targeting the cognitive appraisal sequence: altering primary a](micro-intervention-targets-cognitive-appraisal-sequence.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -102,7 +102,7 @@ A meta-analysis of the single-session expressive-writing literature (the paradig
 - [Belonging interventions improve outcomes.](belonging-interventions-improve-outcomes.md) — brief pre-assessment psychological interventions with similar logic
 - [Active learning improves exam performance.](active-learning-improves-exam-performance.md) — an alternative lever on the same exam-performance outcome
 - [Expressive Writing Improves Health Outcomes](expressive-writing-improves-health-outcomes.md) — a broader claim this one bears on
-- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](self-affirmation-improves-outcomes.md) — related
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — related
 - [Writing To Learn Improves Understanding](writing-to-learn-improves-understanding.md) — related
 - [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](growth-mindset-improves-achievement.md) — related
 - [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](math-anxiety-degrades-performance.md) — related

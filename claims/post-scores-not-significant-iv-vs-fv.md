@@ -45,5 +45,5 @@ Linear mixed model analysis of post scores in the 56-participant RCT found the I
 
 
 ## Related Claims
-- [Interactive photorealistic 3D visualization produces a significantly greater pre-to-post learning effect than flyover video across THA tasks](iv-greater-learning-effect-than-flyover-video.md) — related
+- [Interactive photorealistic 3D visualization led to larger pre-to-post gains than flyover video on simulated hip replacement tasks, though post-test scores alone did not differ significantly](iv-greater-learning-effect-than-flyover-video.md) — related
 - [Group A (textual code) showed larger pre-to-post knowledge test gains (+5 vs +3.3) while group B (visual metaphors) scored slightly higher post-intervention (7 vs 6.7)](text-objects-larger-knowledge-gain-visual-metaphors-higher-post-score.md) — related

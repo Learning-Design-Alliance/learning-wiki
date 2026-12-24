@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The games' knowledge gains are attributed to the single game element of rules and goals, with competition intentionally omitted over anxiety concerns"
-description: "The games' knowledge gains are attributed to the single game element of rules and goals, with competition intentionally omitted over anxiety concerns"
+title: "The authors of a pharmacology games study attribute its knowledge gains to rules and goals alone, having left out competition over anxiety concerns, but tested no other game element"
+description: "The authors of a pharmacology games study attribute its knowledge gains to rules and goals alone, having left out competition over anxiety concerns, but tested no other game element"
 id: rules-and-goals-element-attributed-gains-competition-omitted
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The games' knowledge gains are attributed to the single game element of rules and goals, with competition intentionally omitted over anxiety concerns
+# The authors of a pharmacology games study attribute its knowledge gains to rules and goals alone, having left out competition over anxiety concerns, but tested no other game element
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
@@ -37,7 +37,7 @@ Aloum L, Ibrahim H, Rajasekaran SK, Alefishat E. (2025). Open-Access Web-Based G
 
 `q1 · i?` · `causal · r1`
 
-Author interpretation in the Discussion, not a tested result: the games were designed to isolate the rules-and-goals element to reduce confounding from competition, narratives, or collaboration. The anxiety rationale is attributed to cited literature, including a randomized crossover study warning against competitive gamification.
+Author interpretation in the Discussion, not a tested result: students chose each week whether to play, and no version with other game elements was compared. The games were designed to isolate the rules-and-goals element to reduce confounding from competition, narratives, or collaboration. The anxiety rationale is attributed to cited literature, including a randomized crossover study warning against competitive gamification.
 
 > "By focusing solely on structured challenges with immediate feedback, we could more confidently attribute the observed gains in retention and engagement to goal-oriented game elements."
 

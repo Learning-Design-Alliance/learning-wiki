@@ -45,7 +45,7 @@ Linear regression on knowledge scores and Poisson regression on inappropriate th
 
 
 ## Related Claims
-- [Students in problem-based learning curricula outperform students in traditional curricula on the European Prescribing Exam](pbl-curriculum-higher-prescribing-exam-scores.md) — possibly the same claim (merge candidate)
+- [Across 16 European medical schools, students in problem-based curricula scored higher on a prescribing exam than students in traditional curricula, a difference the study could not separate from other school differences](pbl-curriculum-higher-prescribing-exam-scores.md) — possibly the same claim (merge candidate)
 - [Students in an integrated PBL pharmacology/CPT programme had significantly higher prescribing knowledge scores than students in a traditional programme](pbl-programme-higher-prescribing-knowledge.md) — a narrower finding that bears on this claim
 - [PBL students reported greater prescribing confidence and preparedness and completed more drug prescriptions during training, but confidence did not correlate with assessed skill](pbl-confidence-preparedness.md) — related
 - [Students who wrote more than 10 prescriptions as undergraduates and those with higher prescribing confidence had significantly lower rates of inappropriate drug prescribing](prescribing-experience-and-confidence-reduce-errors.md) — related

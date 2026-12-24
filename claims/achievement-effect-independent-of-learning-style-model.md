@@ -46,9 +46,9 @@ Categorical moderator analysis comparing the 4MAT, Perceptual, Dunn & Dunn and K
 
 ## Related Claims
 - [The effect of learning-styles-tailored instruction on academic achievement does not differ significantly by course type](achievement-effect-independent-of-course-type.md) — related
-- [Instruction tailored to students' learning styles shows a large pooled random-effects effect on academic achievement (d = 1.029) across 29 Turkish experimental studies](learning-styles-instruction-large-pooled-achievement-effect.md) — a broader claim this one bears on
+- [Instruction tailored to students' learning styles shows a large pooled random-effects effect on academic achievement (d = 1.029) across 29 Turkish studies, most of them quasi-experimental](learning-styles-instruction-large-pooled-achievement-effect.md) — a broader claim this one bears on
 - [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — reports the opposite
 - [Correlational meta-analyses of learning styles and achievement average r = 0.24 but do not test or support the matching hypothesis](learning-style-achievement-correlations-r24.md) — related
 - [Learning-styles-tailored instruction shows a large pooled effect on students' attitudes toward courses (d = 1.113)](learning-styles-instruction-large-pooled-attitude-effect.md) — related
-- [Learning-styles-tailored instruction shows a large pooled effect on retention, with inconsistent printed values (d = 1.763 in Table 7; d = 1.290 in the abstract and discussion)](learning-styles-instruction-large-pooled-retention-effect.md) — related
+- [Learning-styles-tailored instruction shows a large pooled effect on retention (d = 1.290) across 10 Turkish studies](learning-styles-instruction-large-pooled-retention-effect.md) — related
 - [There is an interaction effect between cooperative learning model and Kolb learning style on learning results in Basics of Political Science](interaction-cooperative-model-learning-style-outcomes.md) — related

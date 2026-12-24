@@ -47,5 +47,5 @@ Qualitative component of the mixed-methods design, applying thematic coding to r
 ## Related Claims
 - [IT undergraduates taught with Challenge-Based Learning combined with the 4C/ID model scored higher on a Smart Campus network-security case than non-randomised groups taught traditionally (d = 0.50)](cbl-4cid-improves-case1-performance-kazakhstan.md) — related
 - [The placement acted as a safe space fostering self-efficacy, intellectual humility, and uncertainty tolerance](anatomy-ems-safe-space-personal-development.md) — related
-- [4C/ID shifts instruction from fragmented teaching toward integrated, holistic learning of complex professional skills](4cid-integrated-holistic-complex-skill-teaching.md) — a broader claim this one bears on
+- [A review names as the main advantage of 4C/ID the possibility of moving from fragmented teaching toward integrated, holistic learning of complex professional skills](4cid-integrated-holistic-complex-skill-teaching.md) — a broader claim this one bears on
 - [Uncertainty in challenging tasks was linked to meta-reflexive deliberation about improving one's own learning](task-uncertainty-triggers-meta-reflexivity.md) — related

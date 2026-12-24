@@ -46,4 +46,4 @@ Stage 2 questionnaire (n = 200) with 10-point Likert items on motivation; most s
 
 ## Related Claims
 - [Trainees strongly supported a standardised laparoscopic curriculum and identified motivators including assessments, defined expectations, competitions and live-operating incentives](trainee-support-standardised-curriculum.md) — related
-- [The competitive Game Show increased students' tutoring engagement relative to baseline](game-show-increases-tutoring-engagement.md) — related
+- [A competitive Game Show led students to answer their simulated tutee more often and more deeply, but they tutored fewer problems in less time and learned no more](game-show-increases-tutoring-engagement.md) — related

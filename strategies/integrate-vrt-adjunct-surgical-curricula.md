@@ -44,7 +44,7 @@ The article concludes that virtual reality training could provide a useful train
 - [Virtual reality training reduces intraoperative error counts compared with no additional training in laparoscopic cholecystectomy](../claims/vrt-reduces-intraoperative-errors-versus-nat.md) [+M]
 - [Virtual reality training reduces time to completion of laparoscopic cholecystectomy tasks compared with no additional training](../claims/vrt-reduces-time-to-completion-versus-nat.md) [+W]
 - [Adjunctive VR classroom training produces higher validated robotic skills scores than self-directed simulator learning alone in novice trainees](../claims/vr-classroom-training-higher-rosats-novices.md) [+W]
-- [In thyroid surgery training, simulation and virtual-reality training improved technical performance and task completion time, and simulators were rated as realistic](../claims/simulation-vr-improves-thyroid-surgery-technical-performance.md) [+W]
+- [In thyroid surgery training, virtual-reality simulation gave faster task completion and higher technical-skill scores than textbook learning in one small randomised trial, and simulators were rated as realistic](../claims/simulation-vr-improves-thyroid-surgery-technical-performance.md) [+W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice

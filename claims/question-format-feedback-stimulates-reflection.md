@@ -46,5 +46,5 @@ Independent t-tests in Study 2 compared 21 medical educators' ratings of comment
 
 ## Related Claims
 - [No difference found on the focus dimension between comments perceived as stimulating and not stimulating reflection](feedback-focus-dimension-no-difference.md) — related
-- [Feedback comments phrased in a positive tone are marginally more likely to be perceived as stimulating reflection](positive-tone-feedback-stimulates-reflection.md) — related
+- [Medical educators tended to judge positively toned feedback comments as more stimulating of reflection, but the difference was only marginal (p < .10)](positive-tone-feedback-stimulates-reflection.md) — related
 - [Students experience interaction differently across formats: synchronous immediate feedback versus asynchronous delayed, more reflective questioning](sync-immediate-feedback-async-reflection-theme.md) — related

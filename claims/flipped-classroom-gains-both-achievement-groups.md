@@ -48,7 +48,7 @@ Within-group paired comparisons of 26 high performers and 29 low performers, spl
 - [Belonging](../learner-variables/belonging.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Student sense of community of inquiry in flipped classrooms increases significantly in teaching, social, and cognitive presence](flipped-classroom-coi-all-three-presences-increase.md) — related
+- [Medical students' ratings of teaching, social and cognitive presence rose from the first to the last week of one flipped course with no comparison group](flipped-classroom-coi-all-three-presences-increase.md) — related
 - [No differences in community of inquiry perceptions between higher- and lower-performing students in pre- or post-course surveys](no-achiever-group-differences-coi-perceptions.md) — related
 - [Sense of teaching presence increases significantly among lower-performing students but not among higher-performing students in flipped classrooms](teaching-presence-gain-lower-performers-only.md) — related
-- [Student perceptions of the student-centeredness of flipped classrooms increase significantly over a semester](flipped-classroom-student-centeredness-perceptions-increase.md) — a broader claim this one bears on
+- [Medical students rated a flipped course as more student-centred in the last week of the semester than in the first, in one course with no comparison group](flipped-classroom-student-centeredness-perceptions-increase.md) — a broader claim this one bears on

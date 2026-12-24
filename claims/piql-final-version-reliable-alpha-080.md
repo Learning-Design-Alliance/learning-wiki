@@ -99,7 +99,7 @@ Reliability measured by Cronbach's alpha across the iterative instrument version
 - [In the spring 2015 pilot, 19 of 27 teacher-survey measures met the 0.80 reliability threshold and all but one met 0.70; the Early Childhood Discipline measure was removed](teacher-survey-pilot-reliability-19-of-27.md) — related
 - [Expert validation interviews support that PIQL items represent reasoning experts expect students to develop in introductory physics](piql-expert-validation.md) — related
 - [CU's upper-division assessments meet standard Classical Test Theory validation criteria, with overall scores of 45-55% enabling discrimination](cu-assessments-ctt-validation-statistics.md) — related
-- [GERQN v3.0 meets classical test theory benchmarks for reliability and test-retest stability](gerqn-single-factor-validation-statistics.md) — related
+- [The GERQN v3.0, a test of quantitative reasoning in algebra-based physics, has internal consistency near the recommended 0.7 (Cronbach's alpha 0.67 to 0.73)](gerqn-single-factor-validation-statistics.md) — related
 - [QCCS Item 15 v2.2, with an added 'CANNOT be written as a single-qubit ket' option, performed adequately with strong discrimination](qccs-item15-v2-2-adequate-performance.md) — a narrower finding that bears on this claim
 - [QCCS Item 15 v2.0 showed unacceptably low discrimination despite excellent difficulty, with non-monotonic performance across overall score](qccs-item15-v2-low-discrimination-non-monotonic.md) — a narrower finding that bears on this claim
 - [All QCCS v2.2 items fall within acceptable CTT ranges, with difficulties between 0.2 and 0.9 and point-biserial discriminations between 0.26 and 0.51](qccs-ctt-item-difficulty-discrimination-ranges.md) — related

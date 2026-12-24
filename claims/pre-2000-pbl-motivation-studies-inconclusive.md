@@ -45,4 +45,4 @@ The review's narrative synthesis of the 1980–2000 PBL-motivation literature re
 
 
 ## Related Claims
-- [Feedback targeting reading self-efficacy had a positive effect on motivation, while error-focused feedback and rewards had mixed effects on long-term interest and engagement](feedback-motivation-self-efficacy-positive-rewards-mixed.md) — related
+- [In a review that found only four studies of oral reading feedback and motivation, feedback on reading self-efficacy had a positive effect in one study, while error-focused feedback and rewards had mixed effects on long-term interest and engagement](feedback-motivation-self-efficacy-positive-rewards-mixed.md) — related

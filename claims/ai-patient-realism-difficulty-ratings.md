@@ -68,7 +68,7 @@ Descriptive distribution of first-case difficulty ratings on a 5-point scale (n=
 ## Related Claims
 - [Undergraduate and graduate students differed significantly on four questionnaire items (Q1, Q5, Q9, Q14), with undergraduates rating realism, difficulty fit, clinical-reasoning benefit, and cost reduction differently from graduates](undergraduate-graduate-rating-differences-vr.md) — related
 - [AI-generated virtual patients exhibit limitations including inauthentic conversational flow, excessive agreeableness, role departure, and clinical inaccuracy](ai-virtual-patient-limitations-flow-agreeableness-role-departure.md) — reports the opposite
-- [LLM integration into virtual patient scenarios enables realistic, context-sensitive medical interviews in a metaverse environment](llm-virtual-patient-realistic-interviews.md) — related
+- [Developers of a metaverse examination prototype report that LLM-driven virtual patients can hold context-sensitive medical interviews; it has not been tested with learners](llm-virtual-patient-realistic-interviews.md) — related
 - [Students valued VSP convenience but rated realism and feedback value below human standardized patients](vsp-student-feedback-convenience-high-realism-low.md) — reports the opposite
 - [Medical students experienced strong immersion in VR simulation due to realistic environments, but reduced interactivity constrained authenticity](vr-immersion-strong-but-interactivity-limited.md) — related
 - [Residents most valued repeatable practice convenience (82.9%) and targeted feedback (71.4%), while insufficient emotional realism was the most cited limitation (60.0%)](qualitative-themes-vsp-acceptability.md) — reports the opposite

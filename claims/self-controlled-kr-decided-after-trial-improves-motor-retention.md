@@ -87,7 +87,7 @@ Self versus yoked post hoc comparisons on retention AE: "both the Self-After and
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Carter 2014](https://doi.org/10.3389/fpsyg.2014.01325) | q3 · causal · r1 | i? | this claim |
-| [Gómez Argüelles 2019](https://doi.org/10.15446/profile.v21n1.69508) | q2 · qualitative · r3 | i? | [Instructors favored delayed over immediate oral corrective feedback, believing immediate c](teachers-favor-delayed-ocf-over-immediate.md) (qualifies) |
+| [Gómez Argüelles 2019](https://doi.org/10.15446/profile.v21n1.69508) | q2 · qualitative · r3 | i? | [In a case study of six university EFL teachers, five said they delay oral corrective feedback rather than interrupt students, believing interruption could intimidate them](teachers-favor-delayed-ocf-over-immediate.md) (qualifies) |
 | [Zhiqi Gao 2026](https://doi.org/10.48550/arxiv.2606.17512) | q2 · qualitative · r3 | i? | [Several medical students preferred a debrief after an AI patient consultation over in-sess](feedback-timing-post-session-debrief-preference.md) (qualifies) |
 | [Rienties 2026](https://doi.org/10.1016/j.caeai.2026.100607) | q2 · design · r3 | i? | [Distance students prefer an institution-embedded assistant offering 24/7 immediate, contex](aida-preferred-24-7-context-specific-feedback.md) (qualifies) |
 <!-- synthesis:end -->

@@ -41,7 +41,7 @@ A concrete teaching move: alongside the standard Galileo narrative, introduce th
 ## Claims
 
 - [Discussing Riccioli encouraged physics students and opened skeptical non-science-major astronomy students up to science](../claims/riccioli-discussion-student-reactions.md) [+W]
-- [Students who learn about scientists who got wrong answers come to see scientific answers as elusive rather than found in the back of a book](../claims/wrong-answer-scientists-teach-answers-are-elusive.md) [+M]
+- [A physics teacher argues that teaching about scientists who got wrong answers can show students that scientific answers are elusive rather than found in the back of a book](../claims/wrong-answer-scientists-teach-answers-are-elusive.md) [+W]
 - [Students who do not understand how elusive scientific answers are may dismiss science and see lab problems as signs of failure](../claims/answer-focus-misconceptions-about-science.md) [+W]
 
 ## Related Strategies

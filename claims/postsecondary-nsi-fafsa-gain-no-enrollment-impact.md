@@ -114,4 +114,4 @@ Same quasi-experimental comparison. Despite FAFSA gains, the NSI "did not increa
 - [The postsecondary enrollment NSI's first-year impact on college enrollment did not persist into schools' second year](postsecondary-nsi-college-impact-not-persistent.md) — related
 - [The study also examines persistence in college over the first two postsecondary years](kipp-study-examines-college-persistence-two-years.md) — related
 - [Find the Fit did not affect the share of students completing the FAFSA early](find-the-fit-no-effect-early-fafsa-completion.md) — related
-- [State accountability systems that rank schools on FAFSA completion are perceived to penalize schools whose students pursue non-college pathways](fafsa-ranking-penalizes-noncollege-pathways.md) — related
+- [Some school staff say that state systems ranking schools on FAFSA completion penalize schools whose students pursue non-college pathways](fafsa-ranking-penalizes-noncollege-pathways.md) — related

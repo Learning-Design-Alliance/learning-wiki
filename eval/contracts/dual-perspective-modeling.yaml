@@ -322,7 +322,7 @@ actions:
       quote: Learners manipulate a physical or digital model of the same system from outside
     evidence:
     - claim: concrete-materials-shift-student-responses
-      marker: +M
+      marker: +W
       anchor: Sequence and conditional policy
       contrast: descriptive
       scope:
@@ -330,7 +330,7 @@ actions:
         in:
         - concept
     - claim: bidimensional-schemes-hinder-phase-learning
-      marker: -M
+      marker: -W
       anchor: Sequence and conditional policy
       contrast: descriptive
       scope:
@@ -417,7 +417,7 @@ actions:
         - both
     next_observation: Ask paired questions on both time scales.
   online-oriented-model:
-    status: evidence-supported
+    status: untested
     roles:
     - instructional
     - informational
@@ -435,15 +435,6 @@ actions:
       anchor: Fitting the design to a situation
       quote: Use a narrated oriented-globe video or digital model with written predictions before and after, and written mapping
         prompts
-    evidence:
-    - claim: pre-service-teachers-positive-evaluation-oriented-globe-lesson
-      marker: +W
-      anchor: Fitting the design to a situation
-      contrast: descriptive
-      scope:
-        slot: setting
-        in:
-        - online-self-paced
     next_observation: Collect written predictions before and after and a written mapping response.
   observer-position-transfer-check:
     status: untested

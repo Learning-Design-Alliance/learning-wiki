@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1109/tale.2014.7062618"
     title: "Frank V. Kowalski and Susan E. Kowalski. (2014). Embedded Formative Assessment in the Undergraduate Engineering Classroom. [doi:10.1109/tale.2014.7062618](https://doi.org/10.1109/tale.2014.7062618)"
     author: Frank V. Kowalski and Susan E. Kowalski
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # Open-format formative assessment questions reveal student misconceptions and gaps in calculus fluency in an undergraduate electromagnetics course
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2014 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Graphical open-format responses from sixty students immediately exposed method choice, inability to express the infinitesimal charge, ignored dot products, and missing symmetry arguments after Gauss's law instruction. [→ Frank V. Kowalski and Susan E. Kowalski 2014](#frank-v-kowalski-and-susan-e-kowalski-2014)
+`q1 i?` Graphical open-format responses from sixty students immediately exposed method choice, inability to express the infinitesimal charge, ignored dot products, and missing symmetry arguments after Gauss's law instruction. [→ Frank V. Kowalski and Susan E. Kowalski 2014](#frank-v-kowalski-and-susan-e-kowalski-2014)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Frank V. Kowalski and Susan E. Kowalski. (2014). Embedded Formative Assessment in the Undergraduate Engineering Classroom. [doi:10.1109/tale.2014.7062618](https://doi.org/10.1109/tale.2014.7062618)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 In-class open-format question in an intermediate electromagnetics course for third-year engineering physics majors; sixty students constructed digital-ink responses on Tablet PCs submitted via InkSurvey. The authors report "students’ lack of fluency in calculus" and ignored dot products as surprises revealed by the sketches.
 

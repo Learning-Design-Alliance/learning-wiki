@@ -47,5 +47,5 @@ Two-way ANOVA on problem-solving gains in the quasi-experiment: the learning-mod
 ## Related Claims
 - [Higher mathematical prior knowledge was associated with greater increases in problem-solving, communication, and self-proficiency within the TAI class](higher-mpk-greater-gains.md) — related
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — possibly the same claim (merge candidate)
-- [There is an interaction between learning approach and MPK on SRL but no interaction on MLTA](interaction-approach-mpk-srl-not-mlta.md) — related
+- [The effect of metacognitive versus conventional teaching depended on mathematical prior knowledge for self-regulated learning, but not for mathematical logical thinking](interaction-approach-mpk-srl-not-mlta.md) — related
 - [There is an interaction between learning (SMM vs PK) and school rank in enhancing mathematical reasoning ability, with high-rank schools benefiting most from SMM](learning-school-rank-interaction-kpm.md) — related

@@ -66,7 +66,7 @@ Same quasi-experimental nursing study; the review reports attitude scores improv
 ## Related Claims
 - [A 13-week multifaceted course for therapy and physiotherapy students produced statistically significant mean increases in perceived knowledge (14.15) and actual knowledge (3.56)](allied-health-course-knowledge-gains.md) — related
 - [Multifaceted EBP interventions combining lectures, computer sessions, small-group discussions, journal clubs, and assignments were more likely to improve knowledge, skills, and attitudes than single interventions or no intervention](multifaceted-ebp-interventions-improve-competence.md) — a broader claim this one bears on
-- [Theory-based EBP teaching improved EBP skills, with fluctuations over time and mixed results for distinguishing credibility of online sources](ebp-skills-gains-fluctuations.md) — related
+- [Health students' self-reported evidence-based practice skills were higher after theory-based teaching, but the gains rose and fell over time](ebp-skills-gains-fluctuations.md) — related
 - [Theory-based EBP teaching produced significant knowledge gains in two nursing studies and one medical-study summative assessment](theory-based-ebp-teaching-knowledge-gains.md) — related
 - [EBP interventions significantly increased nursing students' EBP efficacy scores from a mean of 2.30 ('a little confident') to 3.05 ('confident')](nursing-ebp-efficacy-scores-increased.md) — a narrower finding that bears on this claim
 - [A multifaceted EBM course for pharmacy students significantly improved overall EBM test scores (11.4 vs. 12.6, P<0.0001)](pharmacy-ebm-workshop-test-score-gain.md) — related

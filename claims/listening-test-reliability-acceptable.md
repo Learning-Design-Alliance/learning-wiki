@@ -46,7 +46,6 @@ Reliability analysis of the four listening comprehension tasks administered to t
 
 
 ## Related Claims
-- [The reliability of the IELTS-based proficiency test used for participant selection was supported by a Cronbach's Alpha of 0.81](ielts-proficiency-test-alpha-081.md) — related
 - [The scale's internal consistency is acceptable, with Cronbach's alpha of 0.89 for the full scale and 0.70–0.85 for its four style factors](psss-cronbach-alpha-reliability.md) — related
 - [Questionnaire constructs showed acceptable to strong internal consistency (α = 0.740 to 0.945)](questionnaire-constructs-internal-consistency.md) — related
 - [The post-interaction reflection instrument showed satisfactory internal consistency (Cronbach's α = .863)](ai-reflection-instrument-alpha-863.md) — related

@@ -48,4 +48,4 @@ Authors' analysis of the experimental group's post-test results (Table 5): despi
 - [One month of constructive-feedback remedial teaching cut experimental-group writing errors by 52% to 78% per student](cfb-remedial-teaching-error-reduction-52-78.md) — related
 - [Learner errors arise from interlingual transfer, intralingual overgeneralization, cultural interference, and communicative strategies](error-sources-interlingual-intralingual-cultural.md) — a broader claim this one bears on
 - [Errors serve as valuable feedback for teachers and learners, but unhandled errors risk fossilization](errors-as-feedback-fossilization-risk.md) — related
-- [Preposition accuracy gains from written corrective feedback are retained two weeks after treatment](wcf-gains-retained-delayed-posttest.md) — reports the opposite
+- [Students given written corrective feedback with an oral grammar tutorial still used prepositions more accurately than a comparison group two weeks later](wcf-gains-retained-delayed-posttest.md) — reports the opposite

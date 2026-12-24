@@ -49,5 +49,5 @@ Quantitative synthesis of 35 independent studies, each converted to a correlatio
 - [Studies using a standardised mathematics measure yield significantly larger VSWM–mathematics effect sizes](standardised-math-measure-larger-effect-sizes.md) — a narrower finding that bears on this claim
 - [Standardised and non-standardised VSWM measures perform equally in relating VSWM to mathematics performance](standardised-vswm-measure-no-advantage.md) — a narrower finding that bears on this claim
 - [Type of VSWM assessed (simultaneous, sequential, or both) shows only a marginally non-significant influence on effect sizes](vswm-type-marginally-non-significant.md) — related
-- [Type of mathematics assessed (Numerical Operations vs Mathematical Reasoning) does not significantly influence effect sizes](math-type-no-significant-influence.md) — related
+- [The link between visuospatial working memory and maths performance did not differ significantly between calculation and mathematical reasoning tasks, though only two studies tested reasoning alone](math-type-no-significant-influence.md) — related
 - [Executive functions and working memory correlate moderately to strongly with mathematics achievement (r = .28 to .40), from preschool through elementary school](executive-functions-and-working-memory-correlate-with-math-achievement.md) — related

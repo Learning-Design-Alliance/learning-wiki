@@ -48,9 +48,9 @@ A 4 (Condition) × 2 (sleep1, sleep2) mixed ANOVA on sleep-related difference sc
 - [Anodal tDCS at either left or right PMd during repetitive practice improves online acquisition of novel motor sequences relative to sham conditions](anodal-tdcs-pmd-improves-online-motor-acquisition.md) — related
 - [Consolidation trajectories differ by schedule: IP-Sham is stable over 6 h then improves after sleep, while RP-Sham forgets in the first 6 h](ip-stable-then-sleep-gain-rp-forgets.md) — related
 - [During training, real stimulation at either PMd yields superior performance on almost all blocks, and RP-sham reduces total time faster than IP-sham](condition-block-interaction-training-blocks.md) — related
-- [Stimulation at PMd during repetitive practice fails to induce the early (6-h) time-dependent consolidation typical of interleaved practice](pmd-tdcs-no-early-6h-consolidation.md) — related
+- [Stimulation at PMd during repetitive practice of motor sequences did not produce the 6-hour improvement seen after interleaved practice](pmd-tdcs-no-early-6h-consolidation.md) — related
 - [Interleaved practice produces better long-term retention than repetitive practice via offline gains at 6 h and 24 h](ip-better-retention-than-rp.md) — related
 - [Repetitive practice yields faster online acquisition than interleaved practice for motor sequence learning](rp-better-acquisition-than-ip.md) — related
-- [Forgetting after repetitive practice is extremely rapid, appearing within roughly 3–5 minutes after training ends](rapid-forgetting-after-repetitive-practice.md) — related
+- [After repetitive practice of motor sequences, performance slowed within about 3–5 minutes of training ending, which the authors read as very rapid forgetting](rapid-forgetting-after-repetitive-practice.md) — related
 - [Repetitive delivery of similar teaching sessions consolidated peer teachers' anatomical knowledge](anatomy-ems-repetition-consolidates-knowledge.md) — related
 - [Interleaved practice produces superior long-term retention and transfer compared with blocked practice, despite blocked practice yielding faster gains during training](interleaving-beats-blocking-long-term.md) — related

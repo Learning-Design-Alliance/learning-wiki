@@ -39,7 +39,7 @@ The article recommends that competency-based curricula include direct observatio
 ## Claims
 
 - [Most fourth-year Canadian Otolaryngology residents are not competent in performing the bedside head impulse test as judged by two expert examiners](../claims/pgy4-otl-residents-not-competent-bhit.md) [+W]
-- [MCQ scores correlated moderately with observed bHIT ability while video interpretation did not, so neither can substitute for direct observation](../claims/indirect-assessment-does-not-substitute-bhit-observation.md) [+W]
+- [Among 30 senior otolaryngology residents, MCQ scores correlated moderately with observed bedside head impulse test (bHIT) skill and video-interpretation scores did not, and the authors advise assessing the skill by direct observation](../claims/indirect-assessment-does-not-substitute-bhit-observation.md) [+W]
 - [Post-CBD residents performed worse on the bHIT and MCQ than the pre-CBD cohort, with no improvement in video interpretation](../claims/bhit-performance-worse-after-cbd.md) [+W]
 - [Residents were weakest at unpredictability of thrusts, positioning, and amplitude when performing the bHIT](../claims/bhit-weakest-components-unpredictability-positioning-amplitude.md) [+W]
 - [Inter-rater reliability of the modified OCAT for bHIT competence judgments was only fair to moderate](../claims/bhit-ocat-inter-rater-reliability-fair.md) [+W]

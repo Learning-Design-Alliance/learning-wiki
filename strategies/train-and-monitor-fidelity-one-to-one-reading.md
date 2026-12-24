@@ -17,7 +17,7 @@ sources:
 # Train delivery staff and monitor fidelity to the explicit session schedule during one-to-one reading interventions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The evaluation found the intervention was delivered by teaching assistants after two days of training, but that adherence needed oversight: "There is a tendency for some staff to stray away from the explicit schedule and this is likely to reduce the programme's impact". The report concludes that regular monitoring will increase fidelity but may also increase cost, and that full training and support is required for all relevant staff.

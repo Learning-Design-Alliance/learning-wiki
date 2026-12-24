@@ -41,7 +41,7 @@ The article's program arranges each teaching section across four components: cla
 
 ### Claims
 
-- [Alternating simulation scenarios with bedside teaching lets students practice less harmful examinations on real patients and invasive or rejected items on simulators, ensuring patient safety](../claims/alternating-simulation-bedside-patient-safety.md) [+W]
+- [One internal medicine course had students practise less harmful examinations on real patients and invasive or often-refused ones on simulators, with the aim of protecting patients](../claims/alternating-simulation-bedside-patient-safety.md) [+W]
 - [Simulation Based Education Improves Outcomes](../claims/simulation-based-education-improves-outcomes.md) [+W]
 
 ## Sequence

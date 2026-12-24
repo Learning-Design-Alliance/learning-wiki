@@ -38,7 +38,7 @@ The authors recommend repeated, distributed delivery of this brief simulation: "
 
 ## Claims
 
-- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skills decayed within 4–6 months without maintenance](../claims/hbb-simulation-reduced-mortality-skill-decay.md) [+M]
+- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skill decay was found 4–6 months after training](../claims/hbb-simulation-reduced-mortality-skill-decay.md) [+M]
 - [In situ simulation improved teamwork behaviours in 12 of 14 domains during the simulation phase, but benefits returned to baseline when the program was discontinued](../claims/in-situ-simulation-teamwork-gains-lost-without-continuation.md) [+M]
 - [The 2025 framework recommends simulation-based training as a means of maintaining procedural knowledge and skills](../claims/shm-2025-recommends-simulation-based-training-procedural-maintenance.md) [+W]
 

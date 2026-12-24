@@ -17,7 +17,7 @@ sources:
 # A 4-day simulation-based course combining short lectures, workshops, scenario-based simulation and structured debriefing prepares first-year doctors for managing critically ill patients
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The mandatory course runs 4 days across the first two months of clinical practice, combining short lectures, workshops and SBT scenarios of around 20 minutes followed by feedback or three-phase debriefing (description, analysis, application). Teams of five doctors role-play first-year doctor, senior doctor and nurses. The article reports that "The balance between theory and praxis and the time for reflection generates optimal outcome from the course".
@@ -43,7 +43,7 @@ The mandatory course runs 4 days across the first two months of clinical practic
 - use of the ABCDE, SBAR and ACCEPT algorithms
 
 ### Claims
-- [Sbt Increases Preparedness First Year Doctors](../claims/sbt-increases-preparedness-first-year-doctors.md) [+M]
+- [Sbt Increases Preparedness First Year Doctors](../claims/sbt-increases-preparedness-first-year-doctors.md) [+W]
 - [Algorithms Transferred To Clinical Praxis](../claims/algorithms-transferred-to-clinical-praxis.md) [+M]
 
 ## Sequence

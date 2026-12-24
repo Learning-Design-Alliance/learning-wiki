@@ -67,4 +67,3 @@ School-type comparison of ACT score trends during Era 3 (Chapter 4 heading and a
 ## Related Claims
 - [ACT participation is positively selected across schools: higher-achieving schools have higher participation rates](positive-across-school-selection-act-participation.md) — related
 - [Racial achievement gaps in Chicago increased in all three eras, with African American students falling behind all other groups, especially in Era 3](cps-racial-gaps-increased-african-american-students.md) — reports the opposite
-- [Enrollment in the tutor training program increased steadily across cohorts, with 27 graduates completing and 56 trainees enrolled](tutor-program-enrollment-increasing-cohorts.md) — related

@@ -49,7 +49,7 @@ Thematic analysis of four open-ended follow-up questions from the 81 experimenta
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](ivr-motion-sickness-negligible-minority-discomfort.md) — related
 - [Motion sickness remains a disagreeable side effect of IVR serious games for a minority of participants](ivr-sgs-motion-sickness-side-effect.md) — related
 - [Focus group participants reported the virtual tour felt game-like and immersive and helped them understand the manufacturing process](vt-focus-group-motivation-immersion-comprehension.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Students reported a learning curve with VR headsets and motion sickness as drawbacks of virtual field trips](vft-learning-curve-motion-sickness.md) — related
 - [Most adults who read brochures and watched a video inside VR were dissatisfied with the interface, while users of the contextual VR game gave mostly positive feedback](noncontextual-interface-dissatisfaction-feedback.md) — related
 - [Adolescents' risk perception was higher after an immersive VR drive through extreme rainfall than before it, and willingness to modify behaviors (p=0.004) and reflection on safe decision-making (p=0.042) differed by gender](vr-driving-experience-increased-adolescent-risk-perception.md) — related

@@ -69,7 +69,7 @@ Random-effects pooling of two studies (420 participants) reporting critical thin
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — reports the opposite
+- [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](blended-boppps-favorable-subjective-outcomes.md) — reports the opposite
 - [Subgroup analyses show some blended BOPPPS effects are not significant for specific specialties and platforms](blended-boppps-subgroup-null-results.md) — related
 - [BOPPPS teaching improves analytical ability compared with traditional teaching](boppps-improves-analytical-ability.md) — related
 - [BOPPPS teaching improves clinical thinking ability compared with traditional teaching](boppps-improves-clinical-thinking-ability.md) — related

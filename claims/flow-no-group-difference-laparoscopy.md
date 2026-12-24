@@ -45,5 +45,5 @@ Flow was self-rated immediately after the session using Pleasure and Concentrati
 
 
 ## Related Claims
-- [A gamified exergaming intervention improves the time transformation and autotelic experience flow dimensions, but not overall dispositional flow](gamified-exergaming-flow-dimensions-time-transformation-autotelic.md) — related
+- [Pupils' reported time transformation rose with gamified exergaming and fell with traditional dance teaching, and autotelic experience fell only with traditional teaching; overall flow did not differ](gamified-exergaming-flow-dimensions-time-transformation-autotelic.md) — related
 - [Both groups reported overall flow above the scale midpoint and did not differ from each other; only the game group was significantly above it on action-awareness merging and time distortion](flow-subdimensions-significant-only-in-game-group.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Sustained deployment surfaced four behavioral archetypes — self-directed, tutor-reliant, late engager, and passive consumer — including patterns invisible to the reactive teaching system
-description: Sustained deployment surfaced four behavioral archetypes — self-directed, tutor-reliant, late engager, and passive consumer — including patterns invisible to the reactive teaching system
+title: "A one-semester tutoring system pilot with five graduate students showed four patterns of use (self-directed, tutor-reliant, late engager and passive consumer), one of them detected only by the analytics agent"
+description: "A one-semester tutoring system pilot with five graduate students showed four patterns of use (self-directed, tutor-reliant, late engager and passive consumer), one of them detected only by the analytics agent"
 id: itas-behavioral-archetypes
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2604.24807"
     title: "Iizalaarab Elhaimeur and Nikos Chrisochoides. (2026). From Prototype to Classroom: An Intelligent Tutoring System for Quantum Education. https://arxiv.org/abs/2604.24807 [doi:10.48550/arxiv.2604.24807](https://doi.org/10.48550/arxiv.2604.24807)"
     author: Iizalaarab Elhaimeur and Nikos Chrisochoides
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://arxiv.org/abs/2604.24807"
     title: "Iizalaarab Elhaimeur and Nikos Chrisochoides. (2026). From Prototype to Classroom: An Intelligent Tutoring System for Quantum Education. https://arxiv.org/abs/2604.24807"
     author: Iizalaarab Elhaimeur and Nikos Chrisochoides
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Sustained deployment surfaced four behavioral archetypes — self-directed, tutor-reliant, late engager, and passive consumer — including patterns invisible to the reactive teaching system
+# A one-semester tutoring system pilot with five graduate students showed four patterns of use (self-directed, tutor-reliant, late engager and passive consumer), one of them detected only by the analytics agent
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Longitudinal deployment data revealed four behavioral archetypes, including a late engager with a non-linear trajectory and a passive consumer detectable only through the analytics layer. [→ Iizalaarab Elhaimeur and Nikos Chrisochoides 2026](#iizalaarab-elhaimeur-and-nikos-chrisochoides-2026)
-`q2 i?` A mid-semester re-engagement was observed when Module 5 was introduced, suggesting new content can recover students who had paused the self-paced track. [→ Iizalaarab Elhaimeur and Nikos Chrisochoides 2026 (2)](#iizalaarab-elhaimeur-and-nikos-chrisochoides-2026-2)
+`q1 i?` One semester of deployment data from five graduate students revealed four behavioral archetypes, including a late engager with a non-linear trajectory and a passive consumer detectable only through the analytics layer. [→ Iizalaarab Elhaimeur and Nikos Chrisochoides 2026](#iizalaarab-elhaimeur-and-nikos-chrisochoides-2026)
+`q1 i?` A mid-semester re-engagement was observed when Module 5 was introduced, suggesting new content can recover students who had paused the self-paced track. [→ Iizalaarab Elhaimeur and Nikos Chrisochoides 2026 (2)](#iizalaarab-elhaimeur-and-nikos-chrisochoides-2026-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Iizalaarab Elhaimeur and Nikos Chrisochoides. (2026). From Prototype to Classroom: An Intelligent Tutoring System for Quantum Education. https://arxiv.org/abs/2604.24807 [doi:10.48550/arxiv.2604.24807](https://doi.org/10.48550/arxiv.2604.24807)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Qualitative archetype analysis of pilot deployment data across video playback, code execution, chat, checkpoint, and session events. The article describes the self-directed, tutor-reliant, late engager, and passive consumer archetypes; the passive consumer never signals confusion and was detected only by the analytics agent.
+Qualitative archetype analysis of pilot deployment data from five graduate students across video playback, code execution, chat, checkpoint, and session events. The article describes the self-directed, tutor-reliant, late engager, and passive consumer archetypes; the passive consumer never signals confusion and was detected only by the analytics agent.
 
 > "A controlled demonstration cannot produce a late engager. A single-session test cannot produce a passive consumer detectable only through longitudinal data."
 
@@ -54,7 +54,7 @@ Qualitative archetype analysis of pilot deployment data across video playback, c
 
 Iizalaarab Elhaimeur and Nikos Chrisochoides. (2026). From Prototype to Classroom: An Intelligent Tutoring System for Quantum Education. https://arxiv.org/abs/2604.24807
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Aggregate observation from the pilot deployment's module-level engagement distribution. The re-engagement when Module 5 was introduced is reported descriptively as a pattern emerging only from sustained deployment; no effect size is printed.
 

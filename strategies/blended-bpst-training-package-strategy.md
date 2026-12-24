@@ -38,7 +38,7 @@ The article's blended package combined the animated e-learning video with "an in
 
 ## Claims
 
-- [Blended learning (animated e-learning video plus structured face-to-face training) reduced OASIS incidence by 74% versus baseline and by 52% versus e-learning alone](../claims/blended-learning-reduced-oasis-74-percent.md) [+M]
+- [Obstetric anal sphincter injuries were 74% less frequent after birth attendants had blended training (animated video plus face-to-face) than at baseline, and 52% less frequent than after the video alone](../claims/blended-learning-reduced-oasis-74-percent.md) [+W]
 - [The e-learning video's effect on OASIS was significant only among parous women, whereas blended learning was significant for both primiparous and parous women](../claims/training-effect-moderated-by-parity.md) [+M]
 
 ## Related Patterns

@@ -48,4 +48,4 @@ Discussion of a six-week quasi-experimental app-use study with 128 Primary Educa
 - [Students predominantly identified motivation as the perceived benefit of the Papua app's self-evaluation function](papua-self-evaluation-boosts-intrinsic-motivation.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
 - [College EFL learners hold positive attitudes and high satisfaction toward ASR-based oral English training apps](positive-perceptions-asr-oral-training-apps.md) — related
-- [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](flca-linked-with-oral-performance-japanese-efl.md) — related
+- [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](flca-linked-with-oral-performance-japanese-efl.md) — related

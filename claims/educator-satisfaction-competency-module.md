@@ -64,7 +64,7 @@ Same satisfaction survey: "teachers note greater effectiveness, particularly in 
 - [Digital Literacy](../learner-variables/digital-literacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The vast majority of EFL learners perceive debate instruction as effective for developing critical thinking skills](students-perceive-debate-effective-for-ct.md) — possibly the same claim (merge candidate)
+- [Most EFL learners taught through debate said it helped them increase their critical thinking skills](students-perceive-debate-effective-for-ct.md) — possibly the same claim (merge candidate)
 - [Participants rate both digital and in-person laparoscopy training positively and similarly, but a majority across both groups would still prefer to be trained in-person](training-modality-satisfaction-high-preference-in-person.md) — related
 - [Students judged the module's time scope appropriate and prior knowledge sufficient, but rated content difficulty as slightly too high](time-difficulty-ratings-radiotherapy-module.md) — related
 - [Instructors judged the open projects a good introduction to experimentation but noted students under-analyzed their data and mentoring difficulty](instructors-report-upsides-and-mentoring-difficulty.md) — related

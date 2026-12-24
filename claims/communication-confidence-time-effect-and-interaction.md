@@ -70,7 +70,7 @@ The same repeated measures ANOVA on communication confidence reported a "signifi
 - [Empathy showed no significant post-test group difference but a significant group-by-time interaction, with the experimental group catching up from a lower baseline](empathy-group-by-time-interaction-catch-up.md) — related
 - [Repeated measures ANOVA confirms significant within-group improvement over time in both intervention groups but not control](repeated-anova-within-group-improvement.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
-- [Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores](time-by-group-interaction-problem-solving-plan.md) — related
+- [In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second](time-by-group-interaction-problem-solving-plan.md) — related
 - [Both groups improved from pre- to post-intervention, with a larger within-group effect in the intervention group](ebp-within-group-gains-both-groups.md) — related
 - [A significant mastery-by-time interaction emerged for substance use knowledge in repeated measures ANOVA](mastery-by-time-interaction-substance-use-knowledge.md) — related
 - [Medical students' self-rated communication confidence rose over time after in-person, VR and combined training, with no significant differences between groups](confidence-improved-all-groups-no-differences.md) — reports the opposite

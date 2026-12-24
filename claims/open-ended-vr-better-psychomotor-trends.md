@@ -48,6 +48,6 @@ Between-subjects user study with 26 students in an introductory Mechanical Engin
 ## Related Claims
 - [The augmented-cues VR group completed the first real trial significantly faster than the no-training control group, while the conventional VR group's advantage was not statistically significant](atv-first-trial-faster-than-real-only-control.md) — related
 - [The augmented-cues VR group made significantly fewer real-task error penalties than the conventional-cues VR group](atv-fewer-error-penalties-than-nc.md) — related
-- [A learning-curve offset method estimates augmented-cues VR training as equivalent to 0.93 real tyre-change sessions versus 0.37 for conventional VR training](equivalent-training-sessions-learning-curve-offset.md) — related
+- [A learning-curve offset method credits augmented-cues VR training with 0.93 and conventional VR training with 0.37 of a real tyre-change session, though overall completion times did not differ significantly between groups](equivalent-training-sessions-learning-curve-offset.md) — related
 - [VR users complete the autonomous assembly assignment significantly faster and with fewer errors than desktop users](vr-faster-fewer-errors-assignment.md) — related
 - [Participants completed the IVR skeleton-assembly task averaging 6 min 57 s, 2.5 uses of supplementary material, and 12.5 mistakes](ivr-task-performance-metrics.md) — related

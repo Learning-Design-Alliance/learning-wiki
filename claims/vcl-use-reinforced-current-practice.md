@@ -48,5 +48,5 @@ Observational findings from the follow-on study of five practising chemistry tea
 - [Teachers with ownership adapted the VCL easily while teachers lacking ownership reduced the problem to a cookbook approach](vcl-ownership-versus-cookbook-approach.md) — a narrower finding that bears on this claim
 - [University teachers' design work is generally focused in one of two ways: student-centred or teacher-centred](teacher-design-work-student-or-teacher-centred.md) — a broader claim this one bears on
 - [Some teachers declined to use the VCL citing organisational difficulties and curriculum fit](teachers-declined-vcl-organisational-curriculum.md) — related
-- [Teachers valued the VCL for removing the physicality of practical work and raising the cognitive level of problem-solving](vcl-removes-physicality-raises-cognition.md) — related
+- [A chemistry teacher said a virtual laboratory let students spend more time thinking and problem-solving by removing the physical steps of practical work](vcl-removes-physicality-raises-cognition.md) — related
 - [The VCL's open infrastructure leaves all variables to students' experimental design](vcl-open-infrastructure-student-design.md) — related

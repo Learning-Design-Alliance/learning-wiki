@@ -47,6 +47,5 @@ Descriptive result across the 94-participant sample: the article reports the bes
 ## Related Claims
 - [Brief written rubric-based assessments may have limited sensitivity to detect incremental effects of serious-game add-ons due to potential ceiling effects](brief-rubric-assessment-limited-sensitivity-ceiling.md) — related
 - [Ignoring ceiling effects in bounded-scale outcomes can mask intervention effects in a standard average-treatment-effect approach](endpoint-inflation-masks-intervention-effects.md) — a broader claim this one bears on
-- [Survey items show good discrimination overall, but several items exhibit ceiling effects that limit measuring change over time](survey-item-discrimination-and-ceiling-effects.md) — related
 - [Modeling and Simulation Practices showed no measurable growth, attributed to a ceiling effect from students' high prior knowledge](msp-no-growth-ceiling-effect.md) — related
 - [After accounting for ceiling effects in mathematics, measurable improvement appeared only in the intervention group](math-ceiling-adjusted-intervention-only-gains.md) — related

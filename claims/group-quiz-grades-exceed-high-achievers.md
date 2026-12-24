@@ -64,6 +64,6 @@ Comparison (n=8 groups) of group quiz grades with the daily top performer's indi
 
 
 ## Related Claims
-- [Playing the Kahoot® quiz twice per teaching session further enhanced team-based quiz performance](repeated-kahoot-quiz-enhances-team-scores.md) — related
+- [Teams that played the same Kahoot® quiz at the start and end of a histology session had the highest quiz scores](repeated-kahoot-quiz-enhances-team-scores.md) — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — a broader claim this one bears on
 - [Students in small-group learning sections earned higher final exam class averages than students in individual work-based sections of a fourth-year university biology course](sgl-higher-final-exam-averages-biology.md) — related

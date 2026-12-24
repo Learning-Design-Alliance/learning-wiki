@@ -13,7 +13,7 @@ source_checked: 2026-12-10
 sources:
   - id: haldolaarachchige-2021
     resource: "https://doi.org/10.48550/arXiv.2101.00993"
-    title: "Haldolaarachchige, N., & Hettiarachchilage, K. (2021). A Set of Virtual Experiments of Fluids, Waves, Thermodynamics, Optics, and Modern Physics for Virtual Teaching of Introductory Physics. Preprint. Originally published 2020. [doi:10.48550/arXiv.2101.00993](https://doi.org/10.48550/arXiv.2101.00993)"
+    title: "Haldolaarachchige, N., & Hettiarachchilage, K. (2021). A Set of Virtual Experiments of Fluids, Waves, Thermodynamics, Optics, and Modern Physics for Virtual Teaching of Introductory Physics. Preprint. [doi:10.48550/arXiv.2101.00993](https://doi.org/10.48550/arXiv.2101.00993)"
     author: "Haldolaarachchige, N., & Hettiarachchilage, K."
     q: 1
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Haldolaarachchige 2021
 
-Haldolaarachchige, N., & Hettiarachchilage, K. (2021). A Set of Virtual Experiments of Fluids, Waves, Thermodynamics, Optics, and Modern Physics for Virtual Teaching of Introductory Physics. Preprint. Originally published 2020. [doi:10.48550/arXiv.2101.00993](https://doi.org/10.48550/arXiv.2101.00993)
+Haldolaarachchige, N., & Hettiarachchilage, K. (2021). A Set of Virtual Experiments of Fluids, Waves, Thermodynamics, Optics, and Modern Physics for Virtual Teaching of Introductory Physics. Preprint. [doi:10.48550/arXiv.2101.00993](https://doi.org/10.48550/arXiv.2101.00993)
 
 `q1 · i?` · `design · r1`
 

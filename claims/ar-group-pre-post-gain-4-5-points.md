@@ -45,4 +45,4 @@ Within-group pre/post comparison of the experimental group (5th A, 25 students) 
 
 
 ## Related Claims
-- [The control group's mean score rose 3.2 points from pre-test (3.2) to post-test (6.4) under traditional teaching](control-group-pre-post-gain-3-2-points.md) — related
+- [A fifth-grade class taught a social science topic traditionally gained less from pre-test to post-test (3.2 to 6.4) than a class taught it with augmented reality (3.4 to 7.9)](control-group-pre-post-gain-3-2-points.md) — related

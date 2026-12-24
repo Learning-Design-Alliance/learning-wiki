@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "All EyelearnMR students achieved full marks on the examination-technique portion of the assessment compared with 70.8% of control students"
-description: "All EyelearnMR students achieved full marks on the examination-technique portion of the assessment compared with 70.8% of control students"
+title: "All EyelearnMR students achieved full marks on the examination-technique questions of a video-based test compared with 70.8% of control students"
+description: "All EyelearnMR students achieved full marks on the examination-technique questions of a video-based test compared with 70.8% of control students"
 id: eyelearnmr-full-marks-technique-portion
 status: review
 generated:
@@ -15,21 +15,21 @@ sources:
     resource: "https://doi.org/10.2196/71338"
     title: "Tan CJM, Yong WWD, Lin HHA, Oh J, Yong HSR, Khew FMJ, Shen L, Gao Y, Kow WCA, Tham YC, Liu D, Cheng CY, Ngiam KY, Yuen YS, Manotosh R, Khoo ET, Koh TCV, Tan WTC. (2026). Application of Mixed Reality for Ophthalmic Clinical Skills and Diagnosis: Prospective Study. JMIR Medical Education. https://doi.org/10.2196/71338"
     author: Tan CJM, Yong WWD, Lin HHA, Oh J, Yong HSR, Khew FMJ, Shen L, Gao Y, Kow WCA, Tham YC, Liu D, Cheng CY, Ngiam KY, Yuen YS, Manotosh R, Khoo ET, Koh TCV, Tan WTC
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# All EyelearnMR students achieved full marks on the examination-technique portion of the assessment compared with 70.8% of control students
+# All EyelearnMR students achieved full marks on the examination-technique questions of a video-based test compared with 70.8% of control students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Tan CJM 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-05)
 
 ## Subclaims
-`q3 i?` 100% (30/30) of EyelearnMR students scored full marks (3/3) on the technique portion versus 70.8% (17/24) of control students, a statistically significant difference (P=.002, Fisher exact test); no effect size is printed for this finding. [→ Tan CJM 2026](#tan-cjm-2026)
+`q2 i?` 100% (30/30) of EyelearnMR students scored full marks (3/3) on the technique portion versus 70.8% (17/24) of control students, a statistically significant difference (P=.002, Fisher exact test); no effect size is printed for this finding. [→ Tan CJM 2026](#tan-cjm-2026)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Tan CJM, Yong WWD, Lin HHA, Oh J, Yong HSR, Khew FMJ, Shen L, Gao Y, Kow WCA, Tham YC, Liu D, Cheng CY, Ngiam KY, Yuen YS, Manotosh R, Khoo ET, Koh TCV, Tan WTC. (2026). Application of Mixed Reality for Ophthalmic Clinical Skills and Diagnosis: Prospective Study. JMIR Medical Education. https://doi.org/10.2196/71338
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Fisher exact test subgroup analysis (Table 1) from the same quasi-randomized study of 54 students. The article reports "100% (30/30) of the students in the EyelearnMR group scored full marks (3/3) for the technique portion" versus 70.8% (17/24) in control, P=.002; no effect size is printed.
+Fisher exact test subgroup analysis (Table 1) from the same quasi-randomized study of 54 students. The article reports "100% (30/30) of the students in the EyelearnMR group scored full marks (3/3) for the technique portion" versus 70.8% (17/24) in control, P=.002; no effect size is printed. Technique was tested with multiple-choice questions, not by observing an examination, and the groups did not differ on the examination (P=.13) or pathology (P=.33) portions.
 
 > "A total of 100% (30/30) of the students in the EyelearnMR group scored full marks (3/3) for the technique portion, compared to 70.8% (17/24) of the students in the control group (P=.002)."
 

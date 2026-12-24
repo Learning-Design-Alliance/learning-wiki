@@ -48,6 +48,6 @@ Pre/post quasi-experiment in one elementary school; classes were assigned to con
 ## Related Claims
 - [Experimental-group students earned higher end-of-semester science report card grades than control-group students](kahoot-report-card-grade-advantage.md) — related
 - [Students across competitive-preference levels reported enjoying the Kahoot activities consistently throughout the semester, with no detectable wear-out effect](kahoot-enjoyment-stable-across-groups-and-time.md) — related
-- [Scenario simulation game-based instruction produced significantly greater improvement in carbon footprint knowledge than e-textbook instruction in fifth graders](game-based-instruction-beats-etextbook-science-outcomes.md) — related
+- [A fifth-grade class taught with a scenario simulation game gained more carbon footprint knowledge than a similar class using an e-textbook](game-based-instruction-beats-etextbook-science-outcomes.md) — related
 - [In a Thai university EFL course, students revising with Kahoot achieved higher adjusted post-test grammar and vocabulary scores than students revising with paper quizzes](kahoot-higher-posttest-performance-than-paper-quizzes.md) — related
 - [Formative assessment during listening instruction produced a significantly higher post-test score than traditional instruction in Iranian EFL learners](formative-assessment-improves-efl-listening-posttest.md) — related

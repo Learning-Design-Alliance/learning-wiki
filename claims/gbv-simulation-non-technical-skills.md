@@ -47,7 +47,7 @@ Content analysis of student interviews (Category 3, Subcategory 3.3) on learning
 
 ## Related Claims
 - [Students identified presupposing, failure to generate trust, and lack of contextual analysis as aspects of their GBV scenario performance to improve](gbv-simulation-aspects-for-improvement.md) — related
-- [Simulated GBV video consultations increased nursing students' awareness of the GBV problem and the nursing role in detecting and addressing it](gbv-simulation-awareness-role-learning.md) — related
+- [Nursing students said that simulated GBV video consultations made them more aware of the GBV problem and of the nursing role in detecting and addressing it](gbv-simulation-awareness-role-learning.md) — related
 - [Students identified socio-emotional skills, interview technique, holistic approach, and not presupposing as skills requiring continued training for real GBV cases](gbv-simulation-skills-to-continue-training.md) — related
 - [Panelists identified communication and relationship-building as a core collaboration domain spanning multi-modal communication, active listening, and relational trust](smh-collab-communication-relationship-domain.md) — related
 - [Students report that EI supports interpersonal relationships and teamwork through empathy, active listening, and conflict management](ei-teamwork-empathy-conflict-management.md) — related

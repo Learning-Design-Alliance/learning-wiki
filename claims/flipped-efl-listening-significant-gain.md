@@ -88,7 +88,7 @@ The article's summary of the B2 First listening results: only the flipped group 
 - [Pre-service teachers' scores on an Oxford listening test of pronunciation perception rose after a flipped classroom course (no control result reported)](flipped-efl-pronunciation-perception-gain.md) — related
 - [Egyptian EFL students' listening comprehension scores rose from pre-test to post-test in a one-group pre-posttest study of the flipped classroom model](flipped-classroom-improves-efl-listening-comprehension.md) — related
 - [Prior EFL flipped-classroom studies report positive but partly non-significant performance effects](prior-flipped-efl-studies-mixed-performance-evidence.md) — related
-- [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
-- [Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).](flipped-vs-nonflipped-grammar-posttest.md) — related
+- [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult beginners in English](flipped-vs-nonflipped-grammar-posttest.md) — related
 - [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [EFL students taught with online pre-reading (Format B) had higher reading comprehension scores than a non-randomised group taught with in-class pre-reading (Format A)](format-b-online-prereading-outperformed-format-a.md) — related

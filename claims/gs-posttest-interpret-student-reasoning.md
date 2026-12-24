@@ -47,4 +47,4 @@ Anonymous take-home exam data from the electric circuits unit's question-intent 
 ## Related Claims
 - [Non-physics-background graduate students mostly fail the 5-bulbs circuits pretest while physics-background graduate students mostly succeed](gs-5-bulbs-pretest-background-gap.md) — related
 - [Graduate students typically reach 100% performance on certain post-test circuits content questions more difficult than the 5-bulbs question](gs-circuits-posttest-full-performance.md) — related
-- [Programs should facilitate cognitive disequilibrium so students question ethnocentric views and consider other cultural perspectives](programs-facilitate-cognitive-disequilibrium-ethnocentric-views.md) — related
+- [Graduate leadership programs should facilitate cognitive disequilibrium so that students question their ethnocentric views and consider other cultural perspectives](programs-facilitate-cognitive-disequilibrium-ethnocentric-views.md) — related

@@ -49,4 +49,4 @@ Tukey post-hoc comparisons between the two experimental groups showed significan
 - [The program significantly improved pupils' use of language learning strategies versus control](childrens-literature-program-improves-language-learning-strategies.md) — related
 - [The program significantly improved linguistic life skills (oral interpersonal communication) versus control](childrens-literature-program-improves-oral-communication.md) — related
 - [The program significantly improved personal and social life skills versus control](childrens-literature-program-improves-personal-social-skills.md) — related
-- [Pupils' life skills and language learning strategies improved significantly from pre-test to post-test within both experimental groups](within-group-pre-post-gains-life-skills-strategies.md) — related
+- [Two classes of Egyptian fifth graders scored higher on life skills measures and a learning strategies questionnaire after an eight-week English programme using stories and songs](within-group-pre-post-gains-life-skills-strategies.md) — related

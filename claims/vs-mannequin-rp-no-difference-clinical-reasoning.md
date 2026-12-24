@@ -42,7 +42,7 @@ Random-effects meta-analysis of 9 RCTs assessing clinical reasoning. Pooled SMD=
 > "the pooled effect size did not reflect a significant difference between VSs and mannequins or RPs on the outcome of procedural skills (SMD=0.29; 95% CI –0.26 to 0.85; I2=88%; P<.01)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The discussion once says virtual simulations were 'more effective' for nursing procedural skills; abstract, results (SMD = -0.55) and conclusion all say less effective, so this is a slip in the article.
 
 ## Related Claims
 - [Virtual simulations and mannequins or real persons show no significant difference in improving procedural skills, with a conclusive trial sequential analysis result](vs-mannequin-rp-no-difference-procedural-skills.md) — related

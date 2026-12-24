@@ -1,7 +1,7 @@
 ---
 type: claim
-title: GenAI learning outcomes depend more on use quality (capability, reflective engagement, retained agency) than on frequency of use
-description: GenAI learning outcomes depend more on use quality (capability, reflective engagement, retained agency) than on frequency of use
+title: "In a mini review of mostly cross-sectional studies, reported GenAI outcomes are associated more with quality of use (capability, reflective engagement, retained agency) than with frequency of use"
+description: "In a mini review of mostly cross-sectional studies, reported GenAI outcomes are associated more with quality of use (capability, reflective engagement, retained agency) than with frequency of use"
 id: genai-use-quality-over-frequency
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# GenAI learning outcomes depend more on use quality (capability, reflective engagement, retained agency) than on frequency of use
+# In a mini review of mostly cross-sectional studies, reported GenAI outcomes are associated more with quality of use (capability, reflective engagement, retained agency) than with frequency of use
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
@@ -69,4 +69,4 @@ The review reports, citing Wang et al. (2026), that "reflective use was associat
 - [GenAI's effects on higher-order thinking are mixed: support for reflection and idea expansion alongside cognitive offloading and no overall innovativeness gain](genai-higher-order-thinking-mixed.md) — a narrower finding that bears on this claim
 - [Perceived policy clarity amplifies both the protective association of reflective use and the risk association of unreflective use with impostor syndrome](policy-clarity-amplifies-use-style-effects.md) — a narrower finding that bears on this claim
 - [Structural paths did not differ significantly across AI usage-frequency groups, though exploratory coefficients varied numerically](no-significant-path-differences-across-usage-frequency-groups.md) — related
-- [Metacognitive self-regulation mediates the relationships between all three AI interaction mechanisms and both higher-order outcomes](msr-mediation-ai-interaction-outcomes.md) — related
+- [In a one-time survey, metacognitive self-regulation statistically accounts for a small part of the links between three ways of using AI and self-rated critical thinking and problem-solving](msr-mediation-ai-interaction-outcomes.md) — related

@@ -46,5 +46,4 @@ Questionnaires on synthesizing information, thinking logically, and analyzing pr
 
 ## Related Claims
 - [Nearly 96% of surveyed pharmaceutical analysis students reported that the chemical structure teaching method aroused their interest](cst-survey-burden-interest.md) — related
-- [About 75% of students endorsed promoting integrated PBL, with >80% satisfaction and perceived gains in independent learning and problem-solving](integrated-pbl-student-satisfaction-feedback.md) — related
 - [PBL shows significant pooled advantages over LBL on learning attitude, problem-solving skill, self-directed learning skill and collaborative skill](pbl-attitude-skills-outcomes-china.md) — a broader claim this one bears on

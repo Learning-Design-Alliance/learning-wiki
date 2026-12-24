@@ -46,7 +46,7 @@ ANCOVA (Table 3) in the RCT comparing training methods with pre-test score as co
 
 ## Related Claims
 - [Both simulator-based and traditional training significantly improved residents' routine mid-trimester fetal ultrasound performance in a randomized controlled trial](sbme-and-traditional-training-both-improve-obstetric-ultrasound-scores.md) — related
-- [Simulation-based training transferred to real clinical settings: the simulator group improved on assessments with pregnant volunteers from 53.5 ± 8.8 to 74.1 ± 12.0](sbme-transfers-to-real-clinical-obstetric-ultrasound-performance.md) — related
+- [Residents trained only on a simulator scored higher when scanning real pregnant volunteers (53.5 to 74.1), a larger gain than residents trained on volunteers (53.3 to 62.9)](sbme-transfers-to-real-clinical-obstetric-ultrasound-performance.md) — related
 - [Residents scored significantly higher on simulator assessments than on assessments with pregnant volunteers at both pre-test and post-test](simulator-scores-higher-than-real-patient-scores.md) — related
 - [Obstetric ultrasound residents' simulator assessment scores correlated strongly and positively with their scores on assessments with pregnant volunteers](simulator-assessment-scores-correlate-with-real-patient-performance.md) — related
 - [Meta-analysis finds a favorable effect of high-fidelity ultrasound simulation training on accuracy of fetal biometry in obstetric ultrasound](simulation-favorable-effect-fetal-biometry-accuracy.md) — a broader claim this one bears on

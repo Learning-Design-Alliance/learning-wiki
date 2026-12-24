@@ -47,5 +47,5 @@ Discussion conclusion drawn from the three-semester follow-up of the same 61 stu
 ## Related Claims
 - [In the fourth semester the simulation advantage appeared in only three of eight skills, with no significant difference in the others](fourth-semester-partial-skill-differences.md) — a narrower finding that bears on this claim
 - [Group, time, and group-by-time interaction all significantly influenced normal vaginal birth skill scores over three semesters](gee-group-time-interaction-birth-skills.md) — possibly the same claim (merge candidate)
-- [Far more simulation-trained students reached good or excellent skill levels than controls](simulation-group-good-excellent-skill-levels.md) — related
+- [More simulation-trained midwifery students than controls were rated good or excellent at vaginal birth skills, with the widest gap in the first semester assessed](simulation-group-good-excellent-skill-levels.md) — related
 - [Simulation-trained providers scored significantly higher than theory-only providers on all three OSCEs at immediate, 3-month and 6-month assessments (p < 0.05)](osce-skills-significantly-better-in-simulation-group.md) — related

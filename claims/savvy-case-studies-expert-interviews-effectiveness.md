@@ -47,4 +47,4 @@ Qualitative evaluation described in the introduction: two case studies conducted
 
 ## Related Claims
 - [Expert review identified six cross-case themes, including cognitive load concerns (four experts) and resource demands (all five)](expert-review-six-cross-case-themes.md) — related
-- [96.9% of participating experts reported the video-assessment-remediation workflow provides a more effective learning experience than instructional videos alone](969-percent-experts-prefer-remediation-workflow.md) — related
+- [In a small rating study, 96.9% of 32 STEM instructors judged a video, assessment and remediation workflow more effective for learning than instructional videos alone](969-percent-experts-prefer-remediation-workflow.md) — related

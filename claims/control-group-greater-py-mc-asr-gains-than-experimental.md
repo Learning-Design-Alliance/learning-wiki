@@ -64,7 +64,7 @@ Same delta-ASR comparison with printed magnitudes: differences for MC and BEQ we
 
 
 ## Related Claims
-- [Students taught the mole concept with mastery learning instructional strategy performed better (mean score 15.50) than controls taught conventionally (mean score 7.04) in a quasi-experimental Nigerian study.](mastery-learning-better-mole-concept-achievement-nigeria.md) — related
+- [Students taught the mole concept with a mastery learning strategy gained more (mean gain 15.50) than controls taught conventionally (mean gain 7.04) in a quasi-experimental Nigerian study.](mastery-learning-better-mole-concept-achievement-nigeria.md) — related
 - [The ASR experimental group significantly outperformed the control group on speed fluency at post-intervention and showed significant within-subjects improvement, while the control group did not](asr-flipped-speed-fluency.md) — related
 - [In a flipped EFL course, ASR-assisted pre-class oral practice led the experimental group to significantly outscore the control group on all three lexical diversity metrics (G-index, vocd-D, MTLD) at post-intervention](asr-flipped-lexical-diversity-between-groups.md) — related
 - [ASR-assisted pre-class oral practice produced no significant difference between groups, and no significant within-subjects change, in lexical accuracy (lexical errors per AS-unit)](asr-flipped-lexical-accuracy-null.md) — related

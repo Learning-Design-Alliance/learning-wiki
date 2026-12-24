@@ -48,5 +48,5 @@ Cross-sectional validation study in which 25 candidates (4 novices, 8 intermedia
 ## Related Claims
 - [Intermediate and experienced operators differ on practical and overall scores but not on theoretical scores](osce-tus-intermediate-experienced-practical-only-difference.md) — related
 - [The UG-STAT thoracic ultrasound assessment tool is validated to discriminate between novice, intermediate and advanced users, but its 90% pass mark corresponds to advanced practice](ug-stat-validated-tool-pass-mark-limitation.md) — related
-- [A contrasting-groups pass/fail score of 71 points on the OSCE produced no false positives or false negatives](osce-tus-pass-fail-71-no-false-classifications.md) — a narrower finding that bears on this claim
+- [A contrasting-groups pass/fail score of 71 points on a thoracic ultrasound OSCE misclassified none of 4 novices and 13 experienced operators](osce-tus-pass-fail-71-no-false-classifications.md) — a narrower finding that bears on this claim
 - [The basic thoracic ultrasound OSCE shows high internal consistency reliability (Cronbach's alpha 0.87 across practical stations)](osce-tus-internal-consistency-alpha-087.md) — related

@@ -46,4 +46,4 @@ Study II post-test feedback questions across electrostatics, electric fields, an
 
 
 ## Related Claims
-- [Guided inquiry with wave simulations significantly improves AP physics students' wave characteristics content performance](guided-inquiry-simulation-wave-characteristics-gain.md) — related
+- [AP physics students' wave characteristics scores rose from pre-test to next-day post-test after guided inquiry with wave simulations, in one study without a comparison group](guided-inquiry-simulation-wave-characteristics-gain.md) — related

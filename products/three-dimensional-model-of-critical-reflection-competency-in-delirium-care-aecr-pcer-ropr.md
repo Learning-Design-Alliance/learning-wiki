@@ -23,7 +23,7 @@ A researcher-developed framework and 19-item self-report assessment model for ev
 
 ### Claims
 - [Exploratory factor analysis with 350 ICU nurses identified a three-factor structure (AECR, PCER, ROPR) explaining 57.34% of variance, with all 19 items loading strongly (0.633–0.853) and no substantial cross-loadings.](../claims/crcdc-efa-three-factor-structure.md) [+M]
-- [Exploratory Graph Analysis identified three distinct communities fully consistent with the theoretical three-factor model, supporting the structural validity and multidimensional nature of the CRCDCS.](../claims/crcdc-ega-network-structure.md) [+M]
+- [In a survey of Iranian ICU nurses, a scale of critical reflection in delirium care separated into three dimensions: analytical–evaluative, person-centred ethical, and risk-oriented preventive reflection](../claims/crcdc-ega-network-structure.md) [+W]
 
 ## Related Products and Programmes
 

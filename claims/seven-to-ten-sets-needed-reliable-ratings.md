@@ -46,6 +46,6 @@ The review cites data (attributed to Stalmeijer et al., 2010) that "at least 7�
 
 
 ## Related Claims
-- [Composition scores based on only two compositions are too unreliable for measurement, requiring roughly 17 compositions to match the Terman test's reliability](composition-reliability-requires-many-samples.md) — related
+- [Scores based on only two compositions were too unreliable to measure pupils' writing ability, with about 17 compositions estimated as needed for a reliability of 0.85](composition-reliability-requires-many-samples.md) — related
 - [Class graphs from the test are judged sufficiently reliable, while individual graphs are usefully suggestive but the least reliable conclusion](class-graphs-reliable-individual-graphs-suggestive.md) — related
 - [Unreliability in an outcome measure reduces the statistical power of treatment-control comparisons](unreliability-reduces-rct-statistical-power.md) — related

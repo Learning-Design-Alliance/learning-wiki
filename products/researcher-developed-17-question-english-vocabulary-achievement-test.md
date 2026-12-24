@@ -13,7 +13,7 @@ generated:
 # Researcher-developed 17-question English vocabulary achievement test
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A 17-item pre-test/post-test assessment developed by the researchers to measure kindergarten students' English vocabulary achievement.
@@ -22,7 +22,7 @@ A 17-item pre-test/post-test assessment developed by the researchers to measure 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Kindergarten students taught English vocabulary through authentic childhood games achieve significantly higher post-test scores than students taught through traditional methods](../claims/authentic-childhood-games-improve-english-vocabulary-success.md) [+M]
+- [Kindergarten students taught English vocabulary through authentic childhood games scored significantly higher on the post-test than students taught through traditional methods](../claims/authentic-childhood-games-improve-english-vocabulary-success.md) [+M]
 
 ## Related Products and Programmes
 -

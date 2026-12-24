@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Feedback type shifts engagement by question type: educator feedback yields more MCQ submissions while AI feedback trends toward more open-ended revisions, with no overall difference"
-description: "Feedback type shifts engagement by question type: educator feedback yields more MCQ submissions while AI feedback trends toward more open-ended revisions, with no overall difference"
+title: "Learners given educator feedback submit more attempts on multiple-choice items than learners given AI feedback, with no significant difference on open-ended items or overall"
+description: "Learners given educator feedback submit more attempts on multiple-choice items than learners given AI feedback, with no significant difference on open-ended items or overall"
 id: feedback-type-shifts-engagement-by-question-type
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Feedback type shifts engagement by question type: educator feedback yields more MCQ submissions while AI feedback trends toward more open-ended revisions, with no overall difference
+# Learners given educator feedback submit more attempts on multiple-choice items than learners given AI feedback, with no significant difference on open-ended items or overall
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i0` negligible
@@ -44,7 +44,7 @@ sources:
 
 ## Subclaims
 `q3 i?` Overall active-learning actions did not differ significantly between conditions (U = 4075.5, p = 0.0738). [→ Chloe Qianhui Zhao 2026](#chloe-qianhui-zhao-2026)
-`q3 i?` For multiple-choice items, baseline participants submitted more attempts than AI-condition participants (U = 5660.5, p = 0.02); for open-ended items the AI condition showed a trend toward more submissions (U = 4060.5, p = 0.066). [→ Chloe Qianhui Zhao 2026 (2)](#chloe-qianhui-zhao-2026-2)
+`q3 i?` For multiple-choice items, baseline participants submitted more attempts than AI-condition participants (U = 5660.5, p = 0.02); for open-ended items the AI condition's higher number of submissions was not a significant difference (U = 4060.5, p = 0.066). [→ Chloe Qianhui Zhao 2026 (2)](#chloe-qianhui-zhao-2026-2)
 `q3 i0` Total learning time did not differ significantly between groups (Cohen's d = −0.062). [→ Chloe Qianhui Zhao 2026 (3)](#chloe-qianhui-zhao-2026-3)
 
 ## Evidence
@@ -87,6 +87,6 @@ Time-on-task comparison in RQ2: median 21.13 minutes (baseline) vs. 25.44 minute
 - [The AI feedback system returns responses in under a second for MCQs and about six seconds for open-ended questions, and its reusable prompt is roughly 2.77 times more time-efficient to prepare than equivalent educator text](ai-feedback-response-time-and-authoring-efficiency.md) — related
 - [Feedback improves learning by a medium amount on average, but its effect varies widely with the information it carries, and a substantial share of feedback effects are negative](feedback-improves-learning.md) — a broader claim this one bears on
 - [Layered AI feedback led to significantly more tasks requiring three or more submissions, while total submissions, learning time and edit distance did not differ](layered-feedback-more-tasks-three-plus-submissions.md) — related
-- [Immediate post-feedback improvement is near zero on average and does not differ significantly across feedback conditions](baseline-post-feedback-gains-near-zero-no-condition-differences.md) — related
+- [Pass-rate change right after feedback was near zero on average, and the chance of improving did not differ significantly between AI hints, AI test cases and no AI feedback](baseline-post-feedback-gains-near-zero-no-condition-differences.md) — related
 - [Positive Feedback for APT engagement does not positively impact learning in collaborative discussions](apt-positive-feedback-no-learning-impact.md) — related
 - [Action on feedback differs by AI feedback type: metacognitive feedback yields the lowest revision rates, hybrid the highest, with no significant directive–hybrid difference](ai-feedback-type-revision-behaviour.md) — related

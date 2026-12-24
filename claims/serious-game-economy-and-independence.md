@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Serious-game training improved economy of time and motion and reduced the help needed from the supervising surgeon
-description: Serious-game training improved economy of time and motion and reduced the help needed from the supervising surgeon
+title: "Training with a chest-tube serious-game app improved ratings of economy of time and motion and reduced the help students needed, compared with an unrelated app module"
+description: "Training with a chest-tube serious-game app improved ratings of economy of time and motion and reduced the help students needed, compared with an unrelated app module"
 id: serious-game-economy-and-independence
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Serious-game training improved economy of time and motion and reduced the help needed from the supervising surgeon
+# Training with a chest-tube serious-game app improved ratings of economy of time and motion and reduced the help students needed, compared with an unrelated app module
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` The intervention group showed significantly improved economy of time and motion (median 4.0 vs 3.0; P=.004). [→ Haubruck P 2018](#haubruck-p-2018)
-`q3 i?` The intervention group needed significantly less help from the supervising surgeon (median 4.0 vs 2.0; P<.001). [→ Haubruck P 2018 (2)](#haubruck-p-2018-2)
+`q3 i?` The intervention group needed significantly less help from the supervising surgeon (median rating 4.0 vs 2.0 in the text, 4.0 vs 3.0 in the table, where higher means less help; P<.001). [→ Haubruck P 2018 (2)](#haubruck-p-2018-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Haubruck P, Nickel F, Ober J, Walker T, Bergdolt C, Friedrich M, Müller-Stich B
 
 `q3 · i?` · `causal · r2`
 
-OSATS subgroup analysis from the direct rating in the same RCT. The economy-of-time-and-motion step favored the intervention group, "4.0 [I50=1.0] vs control group: 3.0 [I50=1.0]; P=.004". Median procedure time was nearly identical (4:15 vs 4:17 min).
+OSATS subgroup analysis from the direct rating by a blinded rater in an RCT with 95 medical students, tested on a porcine model. The control group used the same app with an unrelated module (thoracocentesis) and was told to self-study chest tube insertion. The economy-of-time-and-motion step favored the intervention group, "4.0 [I50=1.0] vs control group: 3.0 [I50=1.0]; P=.004". Median procedure time was nearly identical (4:15 vs 4:17 min).
 
 > "Participants of the intervention group showed a significantly improved economy of time and motion (intervention group: 4.0 [I50=1.0] vs control group: 3.0 [I50=1.0]; P=.004)"
 
@@ -56,7 +56,7 @@ Haubruck P, Nickel F, Ober J, Walker T, Bergdolt C, Friedrich M, Müller-Stich B
 
 `q3 · i?` · `causal · r2`
 
-Amount-of-help OSATS step from the direct rating in the same RCT; the intervention group "needed significantly less help from the supervising surgeon" with P<.001. The authors link this to greater independency in performing the procedure.
+Amount-of-help OSATS step from the direct rating in the same RCT; the intervention group "needed significantly less help from the supervising surgeon" with P<.001. The control median is printed as 2.0 in the text and 3.0 in Table 2. The authors link this to greater independency in performing the procedure.
 
 > "needed significantly less help from the supervising surgeon (intervention group: 4.0 [I50=1.0] vs control group: 2.0 [I50=1.0]; P<.001)"
 

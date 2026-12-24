@@ -45,5 +45,5 @@ Follow-up correlation on pretest knowledge tests in the N = 121 sample: "a mediu
 
 
 ## Related Claims
-- [Some VSP history-taking behaviors correlated with clinical reasoning metrics](vsp-behaviors-correlate-clinical-reasoning.md) — related
+- [Some history-taking behaviours with a virtual standardised patient correlated weakly with clinical reasoning measures](vsp-behaviors-correlate-clinical-reasoning.md) — related
 - [Pretest conceptual and strategic knowledge are not associated with learning to diagnose accurately through reflection phases in low-to-medium expertise medical students](prior-knowledge-not-associated-reflection-learning-gains.md) — related

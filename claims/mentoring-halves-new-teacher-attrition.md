@@ -37,7 +37,7 @@ Darling-Hammond, L., DiNapoli, M., Jr., & Kini, T. (2023). The federal role in e
 
 `q2 · i?` · `review · r2`
 
-Research synthesis quoted in the report's fourth Marshall Plan recommendation area. The report adds that, per a 2016 analysis, only 16 states had dedicated funding for teacher induction programs.
+The sentence comes from the summary of the report's fourth recommendation. The body of the report words the finding differently: teachers who receive a set of supports (mentoring, seminars, coaching, observing expert teachers, classroom help and reduced workloads) stay in teaching at more than twice the rate of those who lack them. The report cites this research and does not describe its design, so the difference is an association. The report adds that, per a 2016 analysis, only 16 states had dedicated funding for teacher induction programs.
 
 > "Research shows that new teachers who receive little mentoring are twice as likely to leave the classroom as those who are well-mentored by expert veterans and receive induction supports."
 

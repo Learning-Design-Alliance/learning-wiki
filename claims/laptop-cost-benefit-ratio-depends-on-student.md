@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The effect sizes of off-task use and slide viewing on exam scores are similarly small, so the cost-benefit ratio depends on how each student uses the laptop
-description: The effect sizes of off-task use and slide viewing on exam scores are similarly small, so the cost-benefit ratio depends on how each student uses the laptop
+title: "Off-task laptop time and slide-viewing time are related to exam scores to a similarly small degree, in opposite directions, so whether a laptop goes with better or worse scores depends on how the student uses it"
+description: "Off-task laptop time and slide-viewing time are related to exam scores to a similarly small degree, in opposite directions, so whether a laptop goes with better or worse scores depends on how the student uses it"
 id: laptop-cost-benefit-ratio-depends-on-student
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1371/journal.pone.0251792"
     title: "Day Alison J., Fenn Kimberly M., Ravizza Susan M. (2021). Is it worth it? The costs and benefits of bringing a laptop to a university class. PLoS ONE. https://doi.org/10.1371/journal.pone.0251792"
     author: Day Alison J., Fenn Kimberly M., Ravizza Susan M.
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
 ---
 
-# The effect sizes of off-task use and slide viewing on exam scores are similarly small, so the cost-benefit ratio depends on how each student uses the laptop
+# Off-task laptop time and slide-viewing time are related to exam scores to a similarly small degree, in opposite directions, so whether a laptop goes with better or worse scores depends on how the student uses it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The off-task–exam correlation (r = -0.23) and the slide-viewing–exam correlation (r = 0.25) do not statistically differ (z = 0.15, p = 0.88), each accounting for 5–6% of variance beyond intelligence. [→ Day Alison J. 2021](#day-alison-j-2021)
+`q2 i?` The off-task–exam correlation (r = -0.23) and the slide-viewing–exam correlation (r = 0.25) do not differ statistically in size (z = 0.15, p = 0.88), each accounting for 5–6% of variance beyond ACT/SAT scores, used as a proxy for general intelligence. [→ Day Alison J. 2021](#day-alison-j-2021)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Day Alison J., Fenn Kimberly M., Ravizza Susan M. (2021). Is it worth it? The costs and benefits of bringing a laptop to a university class. PLoS ONE. https://doi.org/10.1371/journal.pone.0251792
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Direct statistical comparison of the two correlations reported in Results; the article states the off-task relationship "was similar to the effect size of the relationship between slide viewing and exam score, r = 0.25, z = 0.15, p = 0.88" and both were small, each accounting for 5–6% of variance.
+Observational study that tracked laptop use in one university psychology course; the two correlations with exam score were compared statistically; the article states the off-task relationship "was similar to the effect size of the relationship between slide viewing and exam score, r = 0.25, z = 0.15, p = 0.88" and both were small, each accounting for 5–6% of variance.
 
 > "The negative relationship of off-task activity to exam score, r = -0.23, was similar to the effect size of the relationship between slide viewing and exam score, r = 0.25, z = 0.15, p = 0.88. Both effect sizes were small according to Cohen [42]"
 

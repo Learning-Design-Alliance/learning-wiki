@@ -45,6 +45,6 @@ PULTS survey data from 41 students who completed the survey after the first set 
 
 
 ## Related Claims
-- [Playing the gamified security modules raised students' self-reported confidence and understanding of online security](gamified-security-games-confidence-understanding.md) — related
+- [After playing gamified security modules, most students said they felt more confident about avoiding security risks (90%) and better understood how to stay secure online (78%)](gamified-security-games-confidence-understanding.md) — related
 - [Online modules show significant pre-post knowledge gains in psychiatric trainees](online-modules-knowledge-gains-psychiatric-trainees.md) — related
 - [Post-session self-reported knowledge of the session topic increased significantly (64.4% reported increase, P < 0.001)](post-session-knowledge-increase-64-percent.md) — related

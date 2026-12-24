@@ -61,7 +61,7 @@ The dissertation reports, citing a large-scale log analysis of 6.9 million MOOC 
 - [No dose-response effect: video benefits do not systematically increase with intervention length](no-dose-response-video-duration.md) — related
 - [Median student engagement with MOOC videos falls sharply as video length increases beyond 6 minutes](video-length-mooc-engagement-declines.md) — possibly the same claim (merge candidate)
 - [mLearning students prefer video-based materials with each video under 5 minutes](mlearning-students-prefer-short-videos-under-5-minutes.md) — related
-- [Students pause the video after a few sequences to consult a segment menu and judge workload by segment count](students-pause-video-to-view-segment-menu.md) — related
+- [Most students using a segmented-video language tool paused after three or four segments to see the segment menu and gauge the work ahead, its developer reports](students-pause-video-to-view-segment-menu.md) — related
 - [Overall quality was similar across durations and across the 21-lecture held-out set unused during system development](bespoke-quality-stable-across-durations-and-held-out-lectures.md) — related
 - [Physiotherapists preferred digital learning materials of 6 to 15 minutes, longer than the under-6-minute guideline for educational videos](preferred-video-length-6-15-minutes-physiotherapists.md) — reports the opposite
 - [The e-learning module took longer to complete than the video, but paramedics judged its duration more adequate](elearning-longer-completion-adequate-duration.md) — a narrower finding that bears on this claim
@@ -73,7 +73,7 @@ The dissertation reports, citing a large-scale log analysis of 6.9 million MOOC 
 - [Tutorly's video segmentation by learning goal achieved 73.7% overall accuracy within a five-second margin, with accuracy decreasing for longer videos](tutorly-segmentation-accuracy-73-7.md) — related
 - [Video duration and word count show the strongest negative linear correlations with viewer engagement in a lecture-video dataset](duration-word-count-negative-correlation-engagement.md) — related
 - [LOESS curves reveal non-linear feature–engagement patterns: shorter videos and moderate speaking speed and scene values are associated with higher retention](loess-nonlinear-video-feature-engagement-patterns.md) — a narrower finding that bears on this claim
-- [Time-on-task rose from 31.8 minutes under traditional video to 54.5 minutes with the AI tutor (71.1%), measured sequentially within the same group](ai-tutor-increased-engagement-duration-71-percent.md) — related
+- [Learners spent 54.5 minutes on a video lecture with an AI tutor, against 31.8 minutes on the plain video they had all watched first](ai-tutor-increased-engagement-duration-71-percent.md) — related
 - [Learner engagement with educational videos falls steeply with duration: about 100% for videos shorter than 6 minutes, about 50% at 9–12 minutes, about 20% at 12–40 minutes](video-engagement-declines-with-duration.md) — a broader claim this one bears on
 - [Evidence on optimal online lecture duration was lacking; the authors observed mini-lectures of about 20 minutes with intervening questions or exercises](mini-lectures-20-minutes-duration-evidence-lacking.md) — related
 - [Processing speed and the processing efficiency index increased with transcript segment length across the three largest word-count categories](pei-increases-with-segment-length.md) — related

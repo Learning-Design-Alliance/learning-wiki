@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Frame-of-reference rater training makes raters rate more stringently and shifts group grading toward the observers' reference"
-description: "Frame-of-reference rater training makes raters rate more stringently and shifts group grading toward the observers' reference"
+title: "Brief frame-of-reference rater training made raters grade more stringently, closer to observers' overall level, but did not improve rating accuracy"
+description: "Brief frame-of-reference rater training made raters grade more stringently, closer to observers' overall level, but did not improve rating accuracy"
 id: rater-training-increases-stringency-toward-observers
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Frame-of-reference rater training makes raters rate more stringently and shifts group grading toward the observers' reference
+# Brief frame-of-reference rater training made raters grade more stringently, closer to observers' overall level, but did not improve rating accuracy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Trained raters graded significantly more stringently than untrained raters (β=-0.94, P=0.01), and their median grade range was closer to the observers'. [→ Weitz G 2014](#weitz-g-2014)
+`q3 i?` Trained raters graded significantly more stringently than untrained raters (β=-0.94, P=0.01), and their overall grading was closer to the observers', but training had no detectable effect on the accuracy of individual ratings (β=-0.09, P=0.64). [→ Weitz G 2014](#weitz-g-2014)
 
 ## Evidence
 
@@ -55,7 +55,7 @@ Weitz G, Vinzentius C, Twesten C, Lehnert H, Bonnemeier H, König IR. (2014). Ef
 
 `q3 · i?` · `causal · r2`
 
-GEE model on real-life assessments shows trained raters were significantly more stringent (β=-0.94 ±0.36, P=0.01); the article notes this stringency was "significantly closer to the observers' gradings" and interprets it as a partial standardisation of the frame of reference.
+GEE model on real-life assessments shows trained raters were significantly more stringent (β=-0.94 ±0.36, P=0.01); the article notes this stringency was "significantly closer to the observers' gradings" and interprets it as a partial standardisation of the frame of reference. Training had no detectable effect on accuracy, the primary outcome (β=-0.09 ±0.20, P=0.64), and the range of grades did not differ between groups.
 
 > "In the generalised estimating equations model, the trained raters were more stringent than those without the training (β=-0.94 ±0.36, P=0.01)."
 

@@ -53,4 +53,3 @@ Mixed-design ANOVA on the Test Anxiety Inventory in the RCT comparing EXP and WL
 - [CBT significantly helped adolescents manage perceived parental expectations relative to waitlist control](cbt-manages-parental-expectations-adolescents.md) — related
 - [CBT significantly reduced procrastination among adolescents facing academic problems relative to waitlist control](cbt-reduces-procrastination-adolescents-rct.md) — related
 - [CBT significantly reduced self-handicapping behaviour among adolescents relative to waitlist control](cbt-reduces-self-handicapping-adolescents-rct.md) — related
-- [A 14-week CBT-MBSR program substantially reduced academic test anxiety among TVET students compared with a waitlist control, with effects sustained at two-month follow-up](cbt-mbsr-reduced-test-anxiety-tvet-rct.md) — related

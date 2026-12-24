@@ -47,5 +47,5 @@ The authors' summary of the between-group post-simulation comparisons on the kno
 ## Related Claims
 - [Both peer-led and instructor-led debriefing groups made significant knowledge gains from pre-test to post-test](knowledge-gains-both-debriefing-groups.md) — related
 - [Nursing students in the peer-led debriefing group showed better simulation performance than those in the instructor-led group](peer-led-better-simulation-performance.md) — reports the opposite
-- [Peer-led debriefing improves undergraduate medical students' non-technical skills in simulated crises as effectively as instructor-led debriefing](peer-led-debriefing-as-effective-as-instructor-led.md) — related
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
+- [Medical students' non-technical skills in simulated crises rose after both peer-led and instructor-led debriefing, with no significant difference between them](peer-led-debriefing-as-effective-as-instructor-led.md) — related
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related

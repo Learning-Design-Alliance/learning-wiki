@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Comparisons of virtual patients with other digital education (video-recorded lecture, static Web course, electronic module, video recordings) showed no significant differences in knowledge outcomes, and skills comparisons were mostly non-significant. [→ Kononowicz A A 2019](#kononowicz-a-a-2019)
+`q3 i?` Two comparisons of virtual patients with other digital education (a video-recorded lecture and a static Web course) showed no significant differences in knowledge outcomes; of three skills comparisons, those with an electronic module and with video recordings were also non-significant, and one favoured virtual patients. [→ Kononowicz A A 2019](#kononowicz-a-a-2019)
 
 ## Evidence
 
@@ -52,7 +52,7 @@ Narrative synthesis of the few trials comparing virtual patients with other digi
 - [Virtual patients show larger advantages over passive traditional learning (lectures, reading) than over active learning](vp-passive-versus-active-comparison.md) — related
 - [Virtual patient blended learning shows a moderate but non-significant pooled skills effect versus traditional education alone (SMD=0.60, CI crossing zero)](vp-blended-skills-mixed.md) — related
 - [Video review enhances practical skill performance in both modalities and eliminates the hands-on versus virtual simulation difference](video-review-eliminates-modality-performance-gap.md) — related
-- [Video review raises learning interest under virtual simulation but not under hands-on activity](video-review-raises-interest-only-in-virtual-simulation.md) — related
+- [Video review raised students' self-reported interest overall; the gain was significant within virtual simulation but not within hands-on activity, and the interaction was not significant](video-review-raises-interest-only-in-virtual-simulation.md) — related
 - [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD 0.73 in Kononowicz et al. 2019, 0.62 in Vallée et al. 2020)](vp-blended-knowledge-advantage.md) — related
 - [Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — related
 - [Video is more effective for teaching skills than for transmitting knowledge](video-more-effective-for-skills-than-knowledge.md) — related
@@ -60,7 +60,7 @@ Narrative synthesis of the few trials comparing virtual patients with other digi
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — related
 - [Increasing the proportion of simulation within a nursing course shows mixed effects on competency outcomes (Hayden et al. trial)](more-vs-less-simulation-mixed.md) — related
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related
-- [Virtual simulation teaching enhances learning outcomes and deepens professional cognition through repeated practice, trial-and-error, and error-correction feedback](vs-advantages-learning-outcomes.md) — reports the opposite
+- [Nursing students report that virtual simulation helps them learn and deepens their understanding of nursing through repeated practice, safe trial and error, and corrective feedback](vs-advantages-learning-outcomes.md) — reports the opposite
 - [In anaesthesia education, e-learning shows no consistent benefit over traditional learning across trials](e-learning-no-consistent-benefit-anaesthesia.md) — a broader claim this one bears on
 - [In the Harris RCT, neither e-learning strategy improved substance abuse management outcomes versus no training](harris-rct-no-p-csat-difference.md) — related
 - [Digital clinical skills teaching produces higher student satisfaction and engagement across multiple modalities, despite mixed efficacy for skills](digital-clinical-skills-teaching-satisfaction-engagement.md) — related

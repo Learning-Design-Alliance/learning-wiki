@@ -64,5 +64,5 @@ In the same AIEB comparison, score variability fell "from 5.15 to 4.70 in the AI
 
 
 ## Related Claims
-- [Students receiving instructor feedback showed significantly greater improvements in lab assignment scores than students receiving AI-generated feedback, after controlling for initial knowledge](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — related
+- [Students revising a programming lab exam with instructor feedback raised their scores more than students revising with ChatGPT feedback, after controlling for midterm scores](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — related
 - [Revised accessibility-audit assignment scores did not differ significantly between students given AI-generated and instructor feedback](ai-feedback-comparable-short-term-accessibility-assignment.md) — related

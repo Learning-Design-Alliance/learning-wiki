@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The teachable agent reduced mental effort but not mental load: the groups did not differ significantly on mental load"
-description: "The teachable agent reduced mental effort but not mental load: the groups did not differ significantly on mental load"
+title: "Students who worked with the teachable agent reported lower mental effort than students who worked alone, while the difference in reported mental load was not significant"
+description: "Students who worked with the teachable agent reported lower mental effort than students who worked alone, while the difference in reported mental load was not significant"
 id: chat-melody-mental-effort-not-mental-load
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# The teachable agent reduced mental effort but not mental load: the groups did not differ significantly on mental load
+# Students who worked with the teachable agent reported lower mental effort than students who worked alone, while the difference in reported mental load was not significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`

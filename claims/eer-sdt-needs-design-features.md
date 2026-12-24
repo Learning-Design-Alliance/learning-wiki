@@ -59,7 +59,7 @@ The review synthesizes how Abdul Rahim et al. (2022) and Cantwell et al. (2022) 
 - [A perspective piece argues that well-designed games can promote persistence in practice and high-quality engagement, and speculates that where basic needs are met, outsourcing cognitive effort to LLMs may become less tempting](well-designed-games-foster-practice-and-intrinsic-motivation.md) — a broader claim this one bears on
 - [Teams that coordinate, communicate, and document intermediate results solve EER problems more successfully](eer-structured-teams-solve-better.md) — related
 - [HET's three principles conceptually align with SDT's autonomy support, structure, and involvement](het-sdt-teaching-practices-converge.md) — related
-- [E-learning fosters learner autonomy and self-directed learning by enabling students to control pace, time, and content](elearning-fosters-learner-autonomy-self-direction.md) — related
+- [Thai business-English students interviewed after a blended course said its e-learning let them control the time and pace of study and take responsibility for their own learning](elearning-fosters-learner-autonomy-self-direction.md) — related
 - [The article attributes Sim + LBL's effectiveness to cognitive and motivational processes consistent with Self-Determination Theory](sdt-explanation-sim-lbl-effectiveness.md) — related
 - [Game based learning activities meet four player-activity requirements—students' goals, autonomy, competence, and relatedness—to foster autonomous motivation](four-requirements-autonomous-motivation-dgbl.md) — related
 - [How Learning Works teaching principles and Self-Determination Theory needs characterize physics faculty's productive teaching ideas and motivations](hlw-sdt-characterize-faculty-teaching-ideas.md) — related

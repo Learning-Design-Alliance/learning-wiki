@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both groups retained cardiac cycle knowledge equally well at the six-month follow-up assessment
-description: Both groups retained cardiac cycle knowledge equally well at the six-month follow-up assessment
+title: "Six months after receiving both a lecture and a dramatization on the cardiac cycle, in opposite orders, two groups of medical students showed no significant loss from their immediate posttest scores"
+description: "Six months after receiving both a lecture and a dramatization on the cardiac cycle, in opposite orders, two groups of medical students showed no significant loss from their immediate posttest scores"
 id: dramatization-six-month-retention-equal-groups
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Both groups retained cardiac cycle knowledge equally well at the six-month follow-up assessment
+# Six months after receiving both a lecture and a dramatization on the cardiac cycle, in opposite orders, two groups of medical students showed no significant loss from their immediate posttest scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Groups A and B scored equally on the six-month follow-up assessment, and both groups' follow-up scores showed no significant decrease from immediate posttest. [→ Dowlati 2016](#dowlati-2016)
+`q3 i?` Groups A and B, who by then had both received the lecture and the dramatization, scored about the same on the six-month follow-up assessment, and both groups' follow-up scores showed no significant decrease from immediate posttest. [→ Dowlati 2016](#dowlati-2016)
 
 ## Evidence
 
@@ -37,15 +37,15 @@ Dowlati, E., Musick, D. W., Zhang, L., Thornton, K., & Carvalho, H. (2016). Use 
 
 `q3 · i?` · `causal · r2`
 
-Six months after instruction, all 42 students completed a third assessment of cardiac cycle retention. The article reports equal follow-up performance between groups; it also reports no significant decrease in scores from posttest to follow-up (p=0.24 for Group A, p=0.31 for Group B), with no effect sizes printed.
+Six months after instruction, all 42 students completed a third assessment of cardiac cycle retention. Group A had received the lecture the day after its dramatization, so the groups differed only in the order of instruction. The article reports equal follow-up performance between groups; it also reports no significant decrease in scores from posttest to follow-up (p=0.24 for Group A, p=0.31 for Group B), with no effect sizes printed.
 
 > "Both groups subsequently scored equally well on the six-month follow-up assessment (p<0.0001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The p value for the immediate posttest comparison is 0.48 in the abstract but appears as 0.65 in the results section, whose text is badly broken by the PDF extraction.
 
 ## Related Claims
-- [Dramatization alone produced immediate posttest scores equal to lecture followed by dramatization in first-year medical students](dramatization-alone-equals-lecture-plus-dramatization-posttest.md) — related
+- [First-year medical students taught by dramatization alone did not differ significantly on the immediate posttest from students taught by lecture followed by dramatization (88% vs 89%)](dramatization-alone-equals-lecture-plus-dramatization-posttest.md) — related
 - [Knowledge scores increased significantly from pretest to immediate posttest in both instruction-order groups](dramatization-pretest-posttest-gain-both-groups.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
 - [All three GPA-based groups retained significantly more science knowledge than the control group six months after instruction](gpa-science-retention-six-months-advantage.md) — related

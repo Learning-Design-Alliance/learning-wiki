@@ -41,9 +41,9 @@ The article presents a model for online research project tutoring (TPI) in which
 ### Claims
 
 - [Research project supervision styles can be differentiated by degree of supervisory control and degree of support, yielding five distinct styles](../claims/supervision-styles-control-support-axes.md) [+W]
-- [Tutors and trainee researchers most value supportive attitude, mastery of the research field, and accessibility in a research project supervisor](../claims/supervisor-desirable-characteristics-survey.md) [+W]
+- [Tutors and trainee researchers most often name a supportive attitude, mastery of the research field, being directive, and accessibility as desirable in a research project supervisor](../claims/supervisor-desirable-characteristics-survey.md) [+W]
 - [Implementation of the TPI procedure reached only one tutor-trainee pair out of nine potential tutors, though participants assessed it positively](../claims/tpi-implementation-low-participation-positive-assessment.md) [+W]
-- [The student-tutor relationship alone is judged insufficient: peer mixing and virtual communities are needed to counter isolation in online research supervision](../claims/virtual-communities-counter-supervision-isolation.md) [+W]
+- [Relying on the student-tutor relationship alone is judged sufficient but not advisable in online research supervision: students need contact with peers, which virtual communities make easier, to counter loneliness](../claims/virtual-communities-counter-supervision-isolation.md) [+W]
 
 ## Related Theories
 - 

@@ -48,7 +48,7 @@ The discussion attributes this discrepancy to prior studies (citing refs 26–27
 ## Related Claims
 - [Seminar students improved more on LSAT Logical Reasoning than control students (d = 0.71, 95% CI (0.37, 1.04), p < 0.001)](argument-visualization-seminar-lsat-gains.md) — related
 - [A 6-week LSAT Logic Games course produced greater improvement on a composite of four visuospatial reasoning assessments than a Reading Comprehension course](lsat-logic-games-transfer-composite-reasoning.md) — related
-- [Commercialized critical thinking measures have limited validity for nursing-specific contextual performance](commercialized-ct-measures-limited-validity.md) — related
+- [Authors of a nursing education meta-analysis argue that the CCTDI and CCTST capture only part of critical thinking and cannot show how students reason in specific patient situations](commercialized-ct-measures-limited-validity.md) — related
 - [Reading comprehension and critical thinking skill gains are positively correlated in EFL learners](reading-comprehension-critical-thinking-correlated.md) — related
 - [Overall critical thinking scores did not significantly change from pre-test to post-test in either group](integrated-training-no-critical-thinking-gain.md) — related
 - [Among peer leaders, questionnaire responses indicated critical thinking improvement for 62%, while 43% of peer leaders had higher CCTST scores at post-test than pre-test](peer-leader-perceived-versus-measured-critical-thinking.md) — related

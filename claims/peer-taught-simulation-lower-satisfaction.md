@@ -45,6 +45,6 @@ Attitude survey analyzed with Mann-Whitney U comparing the two clerkship cohorts
 
 
 ## Related Claims
-- [Peer-taught simulation leads to equivalent knowledge acquisition compared with physician-taught simulation in an emergency medicine clerkship](peer-taught-simulation-equivalent-knowledge-acquisition.md) — related
+- [Emergency medicine clerkship students taught simulation cases by peers, with one physician on hand, scored the same on a knowledge post-test as students taught by physicians (75% each)](peer-taught-simulation-equivalent-knowledge-acquisition.md) — related
 - [Experimental-group students rated satisfaction, learning enthusiasm, comprehension, interaction, and interest in nephrology more favorably than control students](boppps-rain-classroom-favorable-student-evaluations.md) — related
 - [Students in the BOPPPS-simulation group reported higher teaching satisfaction across all five surveyed domains](boppps-simulation-higher-teaching-satisfaction.md) — related

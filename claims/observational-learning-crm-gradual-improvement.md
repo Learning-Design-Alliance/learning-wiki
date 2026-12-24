@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Observational learning during simulation scenarios was associated with gradual improvement in CRM skills across successive teams in the course
-description: Observational learning during simulation scenarios was associated with gradual improvement in CRM skills across successive teams in the course
+title: "In a small crisis resource management course, teams that had watched earlier teams tended to score higher in successive simulation scenarios, though this trend was not tested statistically"
+description: "In a small crisis resource management course, teams that had watched earlier teams tended to score higher in successive simulation scenarios, though this trend was not tested statistically"
 id: observational-learning-crm-gradual-improvement
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Observational learning during simulation scenarios was associated with gradual improvement in CRM skills across successive teams in the course
+# In a small crisis resource management course, teams that had watched earlier teams tended to score higher in successive simulation scenarios, though this trend was not tested statistically
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
@@ -39,7 +39,7 @@ Parsons Jessica R. MD, MSMS; Crichlow Amanda MD, MSMS; Ponnuru Srikala MD; Shewo
 
 `q1 · i?` · `causal · r1`
 
-Exploratory analysis of CRM scores during Cases 2–5, in which only one team participated while the remaining three teams observed; these scores were not included in the pretest–posttest data analysis. The figure shows the gradual improvement pattern; no effect size or test statistic is printed.
+Exploratory analysis of CRM scores during Cases 2–5, in which only one team participated while the remaining three teams observed; these scores were not included in the pretest–posttest data analysis. The figure shows the gradual improvement pattern; no effect size or test statistic is printed. The course had 14 interns in four teams, and its pretest–posttest gains were not statistically significant.
 
 > "each team showed an overall gradual improvement in CRM skills compared to the preceding teams, suggesting that observational learning of CRM was effective in this setting."
 

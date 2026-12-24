@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Writing-containing active-learning treatments (writing-only and discussion+writing) yield higher exam essay performance than discussion-only treatment
-description: Writing-containing active-learning treatments (writing-only and discussion+writing) yield higher exam essay performance than discussion-only treatment
+title: "Students scored higher on exam essays about topics they had practised with individual writing, with or without discussion, than with peer discussion only"
+description: "Students scored higher on exam essays about topics they had practised with individual writing, with or without discussion, than with peer discussion only"
 id: writing-treatments-higher-exam-essay-than-discussion-only
 status: review
 generated:
@@ -14,21 +14,21 @@ sources:
     resource: "https://doi.org/10.1187/cbe.13-12-0242"
     title: "Linton, D. L., Pangle, W. M., Wyatt, K. H., Powell, K. N., & Sherwood, R. E. (2014). Identifying Key Features of Effective Active Learning: The Effects of Writing and Peer Discussion. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.13-12-0242"
     author: "Linton, D. L., Pangle, W. M., Wyatt, K. H., Powell, K. N., & Sherwood, R. E."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Writing-containing active-learning treatments (writing-only and discussion+writing) yield higher exam essay performance than discussion-only treatment
+# Students scored higher on exam essays about topics they had practised with individual writing, with or without discussion, than with peer discussion only
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Linton 2014: the intervention came bundled with another change (read from the study by two models, 2026-11-10)
 
 ## Subclaims
-`q3 i?` Students performed better on exam essay questions when the activity included a writing component (WO or DW) than when it was discussion-only (DO). [→ Linton 2014](#linton-2014)
+`q2 i?` Students performed better on exam essay questions when the activity included a writing component (WO or DW) than when it was discussion-only (DO). [→ Linton 2014](#linton-2014)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Linton, D. L., Pangle, W. M., Wyatt, K. H., Powell, K. N., & Sherwood, R. E. (2014). Identifying Key Features of Effective Active Learning: The Effects of Writing and Peer Discussion. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.13-12-0242
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-GLMM analysis of exam essay data from 346 consenting students in three sections, with treatment, instructor, and aptitude as independent variables. The article reports "The WO and DW treatments resulted in higher performance on written exam components than DO" (χ2 = 7.2, p = 0.027); no effect size is printed.
+GLMM analysis of exam essay data from 346 consenting students in three sections, among which the treatments were rotated weekly, with treatment, instructor, and aptitude as independent variables. The article reports "The WO and DW treatments resulted in higher performance on written exam components than DO" (χ2 = 7.2, p = 0.027); no effect size is printed. Which treatment worked best differed by instructor (treatment × instructor interaction, χ2 = 78.1, p < 0.0001).
 
 > "The treatments received during the lecture activity did have a significant effect on how well students performed on the exam writing (Figure 5; χ2 = 7.2, df = 2, p = 0.027). The WO and DW treatments resulted in higher performance on written exam components than DO."
 

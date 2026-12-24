@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The intervention significantly benefited 6th-grade students but showed no significant effects for 7th or 8th graders
-description: The intervention significantly benefited 6th-grade students but showed no significant effects for 7th or 8th graders
+title: "With ASSISTments, 6th graders scored slightly higher than matched comparison students (effect size 0.07), while 7th and 8th graders showed no significant difference"
+description: "With ASSISTments, 6th graders scored slightly higher than matched comparison students (effect size 0.07), while 7th and 8th graders showed no significant difference"
 id: assistments-grade-6-differential-impact
 status: review
 generated:
@@ -16,19 +16,19 @@ sources:
     title: "Feng, M., Li, L., Brezack, N., & Schneider, M. (2025). Scaling teachers' professional development for ASSISTments companion report: Implementation analysis of the ASSISTments intervention. WestEd. https://eric.ed.gov/?id=ED677784"
     author: "Feng, M., Li, L., Brezack, N., & Schneider, M."
     q: 2
-    i: 1
+    i: 0
     kind: causal
     rigour: 2
 ---
 
-# The intervention significantly benefited 6th-grade students but showed no significant effects for 7th or 8th graders
+# With ASSISTments, 6th graders scored slightly higher than matched comparison students (effect size 0.07), while 7th and 8th graders showed no significant difference
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
+> **Evidence** · 1 study · causal `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2025 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i1` 6th graders significantly outperformed their comparison group (p = 0.026; effect size = 0.07), whereas no significant differences were detected for 7th grade (p = 0.204) or 8th grade (p = 0.594). [→ Feng 2025](#feng-2025)
+`q2 i0` 6th graders significantly outperformed their comparison group (p = 0.026; effect size = 0.07), whereas no significant differences were detected for 7th grade (p = 0.204) or 8th grade (p = 0.594). [→ Feng 2025](#feng-2025)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Feng, M., Li, L., Brezack, N., & Schneider, M. (2025). Scaling teachers' professional development for ASSISTments companion report: Implementation analysis of the ASSISTments intervention. WestEd. https://eric.ed.gov/?id=ED677784
 
-`q2 · i1` · `causal · r2`
+`q2 · i0` · `causal · r2`
 
 Grade-level subgroup analysis of the quasi-experimental sample (predominantly 7th graders, N = 2,121; 6th graders N = 383; 8th graders N = 351). The article suggests the intervention "may be particularly beneficial when introduced earlier in middle school."
 

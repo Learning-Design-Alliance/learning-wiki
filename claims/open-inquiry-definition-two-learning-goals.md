@@ -46,4 +46,4 @@ Authors' analysis of the final definition produced in phase three. The article a
 
 
 ## Related Claims
-- [Teachers negotiating the meaning of \"inquiry\" through lesson-sharing moved through four phases to a shared definition: socially constructing evidence-based meaning of phenomena through intentionally sequenced events](four-phases-inquiry-meaning-negotiation.md) — related
+- [Four teachers sharing lessons moved through four phases in negotiating the meaning of "inquiry": ambiguous use, recognising gaps in their understanding, agreeing a shared definition, and using it to lead workshops](four-phases-inquiry-meaning-negotiation.md) — related

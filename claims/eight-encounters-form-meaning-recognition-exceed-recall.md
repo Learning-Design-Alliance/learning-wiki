@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1017/S0272263115000224"
     title: "Pellicer-Sánchez, Ana. (2016). Incidental L2 Vocabulary Acquisition From and While Reading: An Eye-Tracking Study. Studies in Second Language Acquisition, 38(1), 97-130. https://doi.org/10.1017/S0272263115000224"
     author: Pellicer-Sánchez, Ana
-    q: 3
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -23,12 +23,12 @@ sources:
 # After eight encounters in reading, L2 learners recognize the form and meaning of unknown words better than they can recall their meaning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After eight encounters, L2 participants recognized the form of target items significantly better than they recalled their meaning, and recognized meaning significantly better than they recalled it. [→ Pellicer-Sánchez 2016](#pellicer-sanchez-2016)
-`q3 i?` Descriptively, L2 readers recognized the form and meaning of 86% and 75% of target nonwords and recalled the meaning of 55%. [→ Pellicer-Sánchez 2016](#pellicer-sanchez-2016)
+`q1 i?` After eight encounters, L2 participants recognized the form of target items significantly better than they recalled their meaning, and recognized meaning significantly better than they recalled it. [→ Pellicer-Sánchez 2016](#pellicer-sanchez-2016)
+`q1 i?` Descriptively, L2 readers recognized the form and meaning of 86% and 75% of target nonwords and recalled the meaning of 55%. [→ Pellicer-Sánchez 2016](#pellicer-sanchez-2016)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Pellicer-Sánchez, Ana. (2016). Incidental L2 Vocabulary Acquisition From and While Reading: An Eye-Tracking Study. Studies in Second Language Acquisition, 38(1), 97-130. https://doi.org/10.1017/S0272263115000224
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 One-way within-groups ANOVA on the three vocabulary tests of 23 L2 participants after reading a story with six nonwords repeated eight times; Bonferroni post hoc tests showed "recognize the form of the target items significantly better than to recall their meaning". The abstract reports 86% form recognition, 75% meaning recognition, 55% meaning recall.
 

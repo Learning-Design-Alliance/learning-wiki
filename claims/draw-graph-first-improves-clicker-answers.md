@@ -70,7 +70,7 @@ Cross-semester comparison of clicker question responses (Fig. 3): spring semeste
 ## Related Claims
 
 - [Student scores on the tunneling energy question depend strongly on question format and context](tunneling-question-scores-context-dependent.md) — related
-- [Students who see the class-response bar graph before peer discussion are 30% more likely to switch from a less common to the most common answer than students who do not see it](bar-graph-display-biases-switch-to-most-common-answer.md) — related
-- [The biasing effect of seeing the bar graph is stronger for two-choice (true/false) questions (38%) than for four-choice multiple-choice questions (28%)](bar-graph-bias-stronger-true-false-than-multiple-choice.md) — related
+- [Students who see the class-response bar graph before peer discussion switch to the most common answer more often than students who do not see it](bar-graph-display-biases-switch-to-most-common-answer.md) — related
+- [Seeing the class bar graph before discussion raised switching to the most common answer for both true/false questions (38%) and four-choice questions (28%)](bar-graph-bias-stronger-true-false-than-multiple-choice.md) — related
 - [On a clicker question about gravitational force on falling bodies, half of students answered that equal speeds require equal pulls, while more than 80% answered the reversed horizontal version correctly](clicker-equal-pulls-framing-error.md) — related
 - [Introductory students answered a conceptual momentum question at roughly half the correct rate of an isomorphic quantitative problem, but performed equally on both when the quantitative question came first](conceptual-quantitative-momentum-gap-introductory.md) — related

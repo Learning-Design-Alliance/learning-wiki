@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adding visuals of the instructor to online video lectures impairs comprehension relative to audio-only and audio+text formats
-description: Adding visuals of the instructor to online video lectures impairs comprehension relative to audio-only and audio+text formats
+title: "In one randomised experiment, adding a video of the instructor to a 24-minute audio lecture lowered comprehension relative to audio alone and to audio with captions"
+description: "In one randomised experiment, adding a video of the instructor to a 24-minute audio lecture lowered comprehension relative to audio alone and to audio with captions"
 id: instructor-visuals-impair-lecture-comprehension
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Adding visuals of the instructor to online video lectures impairs comprehension relative to audio-only and audio+text formats
+# In one randomised experiment, adding a video of the instructor to a 24-minute audio lecture lowered comprehension relative to audio alone and to audio with captions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
@@ -38,7 +38,7 @@ Wilson, K. E., Martinez, M., Mills, C., D'Mello, S., Smilek, D., & Risko, E. F. 
 
 `q3 · i2` · `causal · r2`
 
-Experiment 1 randomly assigned 168 online participants to audio, audio+text, or audio+instructor conditions for a 24-minute biology lecture. The article reports that "comprehension was impaired in the audio+instructor format relative to the audio only format" with η2 = .04.
+Experiment 1 randomly assigned 168 online participants to audio, audio+text, or audio+instructor conditions for a 24-minute biology lecture. The article reports that "comprehension was impaired in the audio+instructor format relative to the audio only format" with η2 = .04, and the difference from audio+text was the same size. The instructor's effect on comprehension did not reach significance in Experiment 2 alone (p = 0.09), and format had no significant effect in Experiment 3 (p = 0.33).
 
 > "Lecture format significantly impacted lecture comprehension, F(2, 166) = 3.14, p = 0.05, η2 = .04, such that comprehension was impaired in the audio+instructor format relative to the audio only format"
 
@@ -46,10 +46,10 @@ Experiment 1 randomly assigned 168 online participants to audio, audio+text, or 
 
 
 ## Related Claims
-- [The comprehension cost of instructor visuals replicates across different instructors and lecture lengths in a combined analysis](instructor-comprehension-cost-replication.md) — related
-- [Learners prefer and believe they learn best from lectures with visuals of the instructor, despite objective comprehension costs](instructor-presence-effect-liking-learning-dissociation.md) — a broader claim this one bears on
-- [Audio-visual lecture clips produce better comprehension than audio-only clips, and the multimedia advantage holds at accelerated speed](audio-visual-outperforms-audio-only-at-speed.md) — related
-- [Textual slide content yields a small comprehension advantage over pictorial slide content in speeded audio-visual lectures, with no effect of speed](textual-beats-pictorial-slides-speeded-lectures.md) — related
+- [Across two randomised experiments combined, showing the instructor lowered lecture comprehension slightly relative to audio alone, though the second experiment was not significant by itself](instructor-comprehension-cost-replication.md) — related
+- [Learners enjoyed a captioned lecture most, and believed they learned best from it, when the instructor was visible, although their comprehension was no better](instructor-presence-effect-liking-learning-dissociation.md) — a broader claim this one bears on
+- [Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)](audio-visual-outperforms-audio-only-at-speed.md) — related
+- [Textual slides yield a small comprehension advantage over pictorial slides in narrated lecture clips played at 1x or 2x speed, with no significant effect of speed](textual-beats-pictorial-slides-speeded-lectures.md) — related
 - [Learners' judgments of learning track actual test performance in single-evaluation mode but not in joint-evaluation mode](jol-divergence-single-vs-joint-evaluation.md) — related
 - [Instructor visuals do not reduce mind wandering during video lectures](instructor-visuals-no-mind-wandering-reduction.md) — related
 - [Pupils using the audio-and-image (AI) mode significantly outperformed pupils using the audio-image-text (AIT) mode on the music theory post-test](ai-mode-outperformed-ait-mode-music-theory.md) — related

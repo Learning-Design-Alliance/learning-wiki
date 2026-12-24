@@ -46,5 +46,5 @@ Simple, partial and multiple correlation analysis (Table VII) averaging grades I
 
 
 ## Related Claims
-- [Adding the verbal group test to Stanford MA raises the multiple correlation with achievement from 0.54 to 0.605](group-test-adds-to-stanford-ma-prediction.md) — possibly the same claim (merge candidate)
+- [Adding a verbal group test to Stanford mental age raises the multiple correlation with achievement from 0.54 to 0.605 in grades IV to VI](group-test-adds-to-stanford-ma-prediction.md) — possibly the same claim (merge candidate)
 - [School-attitude ratings add almost nothing to mental age and group tests in predicting achievement; their residual unique correlation is 0.12](school-attitude-adds-little-beyond-intelligence-tests.md) — related

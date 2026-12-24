@@ -17,7 +17,7 @@ sources:
 # Use trained raters, a crossover design, and comparison of learning modalities when implementing checklist-based IO assessment
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 design), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 For future implementation of checklist-based assessment of IO access, the authors recommend raters with prior education in the checklist, a crossover design, and testing different learning modalities against each other. They further suggest that raters jointly observing and discussing cases of good and poor performance and agreeing on a score may ensure more uniform rating, and that training raters beforehand may decrease the likelihood of guessing and further increase inter-rater reliability for both non-expert and expert raters.
@@ -40,7 +40,6 @@ For future implementation of checklist-based assessment of IO access, the author
 
 - [The expert rater scored performances lower than the non-expert raters, suggesting peer-assessment may be problematic compared with assessment by a more experienced clinician](../claims/expert-rater-lower-peer-assessment-problematic.md) [+M]
 - [The weighted IO-access checklist showed substantial overall inter-rater reliability (Randolph's free-marginal multi-rater kappa 0.71)](../claims/io-checklist-reliable-kappa-071.md) [+M]
-- [The checklist assessment showed strong interrater reliability, contributing validation evidence](../claims/checklist-interrater-reliability-kappa-0875.md) [+M]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Prove (assess to standard): Performance-Based Assessment

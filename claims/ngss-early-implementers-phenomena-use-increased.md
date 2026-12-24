@@ -45,5 +45,5 @@ Evaluation-team survey data reported in the Early Implementers' Reaction subsect
 
 
 ## Related Claims
-- [Teachers' reported weekly use of the 5E instructional model for lesson planning rose from 13 percent to 42 percent over the Initiative](ngss-early-implementers-5e-use-increased.md) — related
+- [Teachers' reported weekly use of the 5E instructional model for lesson planning rose from 13 percent in 2014-15 to 42 percent in 2016-17 among participants in the California NGSS Early Implementers Initiative](ngss-early-implementers-5e-use-increased.md) — related
 - [Most surveyed teachers reported that TLC experiences deepened their understanding of the NGSS dimensions and 3D approaches](tlc-deepened-ngss-understanding.md) — related

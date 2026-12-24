@@ -49,7 +49,7 @@ This paradigm organizes design guidance around three recurring dilemmas, each wi
 - [Interdisciplinary collaboration is fundamentally relational; tools assist but relationships make or break it](../claims/collaboration-fundamentally-relational.md) [+W]
 - [GenAI reconfigures group knowledge development from individual to distributed, AI-co-constructed processes](../claims/genai-reconfigures-group-knowledge-development.md) [+W]
 - [Human-GAI paradigms are enacted patterns of engagement rather than fixed individual traits](../claims/gai-paradigms-enacted-patterns-not-fixed-traits.md) [+W]
-- [The editorial reports that successful collaborative making teams resolved coordination challenges through intertwined social-discursive and materially mediated processes](../claims/making-team-success-coordination-entanglement.md) [+W]
+- [In seventh-grade teams' collaborative making, talk and work with materials were intertwined, an editorial reports of a qualitative study](../claims/making-team-success-coordination-entanglement.md) [+W]
 - [Patterns of emergent leadership differed across disciplinary content areas, with some students leading in math but not history](../claims/leadership-patterns-vary-across-content-areas.md) [+W]
 - [The three major theories of artifact-people interaction operate at different levels: affordances individual, structuration societal, instrumental genesis small-group](../claims/three-theories-artifact-levels-comparison.md) [~W]
 - [Team leadership in the game emerged as shared and shifting, distributed to whoever held the needed information or first solved the task](../claims/shared-shifting-team-leadership-game.md) [+W]

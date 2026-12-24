@@ -66,7 +66,7 @@ The article's argued cross-context transfer risk, grounded in the observation th
 
 ## Related Claims
 - [Design thesis: AI in socio-emotional teacher development is acceptable and potentially valuable when it functions as relational infrastructure rather than a substitutive emotional agent, evaluated through relational densification](ai-relational-infrastructure-design-thesis.md) — related
-- [Populations most exposed to agentic AI risks are least served by AI literacy research: no scale has been tested for cross-cultural validity](equity-gap-ai-literacy-scales-cross-cultural-validity.md) — a broader claim this one bears on
+- [No AI literacy scale had been tested for cross-cultural validity by a 2024 systematic review, and one author argues that the people most exposed to agentic AI risks are therefore the least served](equity-gap-ai-literacy-scales-cross-cultural-validity.md) — a broader claim this one bears on
 - [Agentic engagement with lively data supports epistemically just crisis sensemaking](lively-data-and-agentic-positions-support-epistemically-just-crisis-sensemaking.md) — related
 - [AI-based analyses of student learning may perform unevenly across student populations, limiting comparability of findings across settings](ai-uneven-performance-across-student-populations.md) — related
 - [Runtime GenUI adaptation is too late, too costly, and accuracy-risky to be equitable at scale for learners needing non-default representations](runtime-genui-too-late-costly-inequitable.md) — related

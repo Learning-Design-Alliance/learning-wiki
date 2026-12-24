@@ -47,7 +47,7 @@ Systematic review frequency analysis across the three most frequently affected o
 
 ## Related Claims
 
-- [Structured tutoring was the most common practice element but was ineffective in about 25% of studies using it, illustrating popularity bias in common elements reviews](structured-tutoring-popularity-bias.md)
+- [Structured tutoring was the most common practice element, but about 25% of studies using it found no statistically significant improvement, so how common an element is does not show that it works](structured-tutoring-popularity-bias.md)
 - [The most common combination in effective OSTA interventions was professionals training caregivers in parental school involvement at home and homework support combined with positive reinforcement](common-element-combination-parent-training.md) — related
 - [Training parents to provide homework support was the most frequent common practice element in effective OSTA interventions for reading, and all 11 interventions using it were effective](homework-support-highest-fv-osta-reading.md) — related
 - [Parental involvement has a small to moderate, practically meaningful relationship with students' academic achievement](parental-involvement-small-to-moderate-achievement-relationship.md) — a broader claim this one bears on

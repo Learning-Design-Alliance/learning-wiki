@@ -47,4 +47,4 @@ Theoretical argument in the discussion: UMAT is "designed to be highly discrimin
 
 ## Related Claims
 - [Among admitted students selected via multiple compensating criteria, high-school GPA and admission test scores show no significant correlation, unlike among all test-takers](compensating-selection-decoupling-gpa-test-correlation.md) — related
-- [A literature-based curriculum-sampling admission test shows high, cohort-consistent operational predictive validity for first-year GPA (rc = .56) in undergraduate psychology applicants](curriculum-sampling-test-high-predictive-validity-fygpa.md) — reports the opposite
+- [A literature-based curriculum-sampling admission test shows high, cohort-consistent operational predictive validity for first-year GPA (rc = .56) in an undergraduate psychology program](curriculum-sampling-test-high-predictive-validity-fygpa.md) — reports the opposite

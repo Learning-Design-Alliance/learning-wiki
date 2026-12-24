@@ -17,7 +17,7 @@ sources:
 # Hybrid CBL-SST-simulator session design for preclinical endodontics
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A six-week weekly two-hour session structure integrating Case-Based Learning, Scene Simulation Teaching, and dental simulator practice. Each session moves through pre-class online case review, a 15-minute theory review, a 30-minute "Simulated clinical encounter (CBL and SST)", 40 minutes of standardized simulator operation, 20 minutes of feedback and evaluation, and a 15-minute summary ending with a written outpatient medical record assignment. Communication is practiced using the SEGUE framework during role-play.

@@ -45,5 +45,5 @@ Results section of a bounded case study of two undergraduates in a 7-week CBL co
 
 
 ## Related Claims
-- [The bilingual cultural map functioned as a boundary object supporting divergent interpretations across students, museum educators, and end-users without requiring semantic consensus](cultural-map-boundary-object-distributed-cognition.md) — related
+- [The authors of a two-student case study interpret their bilingual cultural map as a boundary object that students, museum educators and end-users can each read differently without needing to agree on its meaning](cultural-map-boundary-object-distributed-cognition.md) — related
 - [In one extreme case, two sixth-graders with a choice-rich, ungraded STEAM infrastructure extended a game-design challenge into a year-long self-directed project well beyond its designed scope](choice-rich-infrastructure-supports-productive-deviation-and-learning.md) — related

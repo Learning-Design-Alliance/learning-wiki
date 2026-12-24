@@ -1,7 +1,7 @@
 ---
 type: claim
-title: GRE scores correlate with time to degree in opposite directions for international and URM students
-description: GRE scores correlate with time to degree in opposite directions for international and URM students
+title: "Among biomedical doctoral students, higher quantitative GRE scores went with shorter time to degree for international students, while higher verbal scores went with longer time to degree for URM students"
+description: "Among biomedical doctoral students, higher quantitative GRE scores went with shorter time to degree for international students, while higher verbal scores went with longer time to degree for URM students"
 id: gre-scores-ttd-demographic-specific
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# GRE scores correlate with time to degree in opposite directions for international and URM students
+# Among biomedical doctoral students, higher quantitative GRE scores went with shorter time to degree for international students, while higher verbal scores went with longer time to degree for URM students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q2` · `i2` medium
@@ -46,7 +46,7 @@ Walters T, Abeyta A, Bean AJ, Wilson MA. (2022). The impact of holistic review o
 
 `q2 · i2` · `associational · r1`
 
-Scatterplot and Pearson correlation of GRE scores with time to degree in the retrospective GSBS cohort; the international-student quantitative correlation (Table 4, p = 0.0349, r = -0.2081) was one of two significant findings.
+Scatterplot and Pearson correlation of GRE scores with time to degree in the retrospective GSBS cohort; the international-student quantitative correlation (Table 4, p = 0.0349, r = -0.2081) was one of two significant findings. Neither GRE section correlated significantly with time to degree across all students.
 
 > "First, there was a negative correlation between quantitative GRE score and TTD for international students. These data suggest that the higher an international student scores on the quantitative portion of the GRE, the less time it will take for that student to complete the program."
 

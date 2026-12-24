@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "VR neurosurgical simulators show favourable visual realism but low haptic fidelity, with only 12% of participants in one study agreeing haptics were realistic"
-description: "VR neurosurgical simulators show favourable visual realism but low haptic fidelity, with only 12% of participants in one study agreeing haptics were realistic"
+title: "Users rate VR neurosurgical simulators favourably for visual realism but often low for haptic realism, with only 12% in one study agreeing the haptics matched real surgery"
+description: "Users rate VR neurosurgical simulators favourably for visual realism but often low for haptic realism, with only 12% in one study agreeing the haptics matched real surgery"
 id: vr-neurosurgical-simulators-low-haptic-fidelity
 status: review
 generated:
@@ -30,15 +30,15 @@ sources:
     rigour: 3
 ---
 
-# VR neurosurgical simulators show favourable visual realism but low haptic fidelity, with only 12% of participants in one study agreeing haptics were realistic
+# Users rate VR neurosurgical simulators favourably for visual realism but often low for haptic realism, with only 12% in one study agreeing the haptics matched real surgery
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q2`–`q3`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-13 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Participants of all six VR studies reported low haptic fidelity despite favourable visual realism ratings. [→ Chawla Shreya 2022](#chawla-shreya-2022)
-`q2 i?` In the VR aneurysm-clipping study, only 12% of participants agreed the haptic sensation was realistic. [→ Chawla Shreya 2022 (2)](#chawla-shreya-2022-2)
+`q3 i?` The review concludes that participants in all six VR studies reported low haptic fidelity despite favourable visual realism ratings, although its own results table shows good haptic ratings for drilling bone in one phantom-based system. [→ Chawla Shreya 2022](#chawla-shreya-2022)
+`q2 i?` In the VR aneurysm-clipping study, only 12% of the 17 residents agreed the haptic sensation was identical to that of real surgery. [→ Chawla Shreya 2022 (2)](#chawla-shreya-2022-2)
 
 ## Evidence
 
@@ -48,7 +48,7 @@ Chawla Shreya, Devi Sharmila, Calvachi Paola, Gormley William B., Rueda-Esteban 
 
 `q3 · i?` · `review · r3`
 
-The review's discussion of its six included VR studies: face-validity ratings favoured "the appearance of the VR models to real surgery", but "participants of all six VR studies reported low haptic fidelity"; no effect size printed.
+The review's discussion of its six included VR studies: face-validity ratings favoured "the appearance of the VR models to real surgery", but "participants of all six VR studies reported low haptic fidelity"; no effect size printed. The review's Table 2 is less uniform: residents rated the bone haptics of one phantom-based system 1.40 on a scale where 1 is best (skin haptics 3.40), and a third of users of another simulator found the haptic interaction satisfactory.
 
 > "Our study revealed favourable ratings for face validity comparing the appearance of the VR models to real surgery revealing the benefits of the model for anatomic understanding. However, participants of all six VR studies reported low haptic fidelity (Table 2)."
 
@@ -63,7 +63,7 @@ Sub-group analysis of Alaraj et al.'s ITACS immersive VR aneurysm-clipping simul
 > "Although the VR model was rated favourably for its use, it was limited by haptic realism as only 12% of participants agreed that it was realistic."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review contradicts itself: the discussion says all six VR studies reported low haptic fidelity, while the results say the phantom-based VR model "scored highly on haptic feedback" and Table 2 gives its bone haptics 1.40 (1 = best).
 
 ## Related Claims
 - [Neurosurgical simulation models across 18 included studies received favourable face validity ratings for visual realism, but haptic realism was a key limitation](neurosurgical-simulation-face-validity-visual-favourable-haptic-limited.md) — a broader claim this one bears on
@@ -90,6 +90,6 @@ Sub-group analysis of Alaraj et al.'s ITACS immersive VR aneurysm-clipping simul
 - [Novices and experts rate the simulator's anatomical realism highly (means 4.4–5.39 on a 6-point scale), except the haptic realism of the pinna](vr-otoscopy-simulator-face-validity-ratings.md) — related
 - [Experts rated the low-cost BG-PDT simulator highly for fidelity and endorsed simulation-based training in ICU residency curricula](bg-pdt-simulator-high-expert-satisfaction-fidelity.md) — related
 - [Physicians rated the simulator helpful for anatomical understanding (75%) and epiduroscopy training (85%), but realism was acceptable to only 40%](epidurosim-survey-helpful-but-moderate-realism.md) — a narrower finding that bears on this claim
-- [A VR hip arthroscopy simulator achieves acceptable realism ratings in all assessed domains except soft-tissue tactile feedback](vr-hip-arthroscopy-simulator-face-validity-realism.md) — a narrower finding that bears on this claim
+- [Surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue](vr-hip-arthroscopy-simulator-face-validity-realism.md) — a narrower finding that bears on this claim
 - [Experts identify lack of haptic feedback, limited pneumatic otoscopy, and few rare pathologies as the simulator's primary drawbacks](ototrain-qualitative-drawbacks.md) — related
 - [Virtual robotic-surgery simulators rate well for realism and usefulness as training tools, but varied training methodologies limit construct-validity assessment](simulator-face-content-validity-good-construct-limited.md) — related

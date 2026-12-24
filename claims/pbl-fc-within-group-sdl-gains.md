@@ -48,7 +48,7 @@ Within-group paired t-tests before and after the class (Table 3). The PBL-FC gro
 - [PBL-FC teaching produces significantly higher total self-directed learning ability scores than traditional lecture-based teaching in ophthalmology undergraduates](pbl-fc-higher-total-self-directed-learning.md) — related
 - [PBL-FC teaching raises all five self-directed learning sub-dimensions (learning awareness, strategies, behavior, evaluation, interpersonal relationships) relative to traditional teaching](pbl-fc-raises-all-sdl-subdimensions.md) — a broader claim this one bears on
 - [Both PBL-CBL and traditional teaching groups improve theoretical and skills scores after the course](both-groups-improve-scores-after-course.md) — reports the opposite
-- [PBL teaching significantly improves the critical thinking temperament dimensions of analysis, openness and justice in English-major sophomores](pbl-improves-analysis-openness-justice-temperament.md) — related
+- [English-major sophomores taught with PBL for 12 weeks rated themselves higher on the critical thinking dispositions of analysis, openness and justice than a conventionally taught class did](pbl-improves-analysis-openness-justice-temperament.md) — related
 - [Digital RPP improves critical thinking disposition more than traditional group practice](rpp-digital-platform-critical-thinking-gains.md) — related
 - [First-year medical students' self-assessed SDL competency total scores increased significantly from midpoint to endpoint of a PBL-based CRE course (d = 0.44)](cre-course-significant-self-assessed-sdl-gain.md) — related
 - [PBL produces greater gains in self-directed learning ability than SDL in nursing students](pbl-greater-sdla-gains-than-sdl-nursing.md) — related

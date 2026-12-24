@@ -45,7 +45,7 @@ The review reports, citing Jacovella et al., that "residents who underwent the 4
 
 
 ## Related Claims
-- [High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — a broader claim this one bears on
+- [In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — a broader claim this one bears on
 - [Significant gaps persist in perceived adequacy of rhinoplasty training exposure, with 72% of senior residents reporting adequate training versus only 13% of junior residents.](rhinoplasty-training-exposure-gap-senior-junior-residents.md) — related
 - [All five studies that assessed changes in resident knowledge reported increased knowledge about the specific rhinoplasty technique following the intervention.](rhinoplasty-education-interventions-increase-resident-knowledge.md) — related
 - [Simulation-based training is the most commonly employed method for rhinoplasty education, followed by computer-based modeling, cadaveric training, and video-assisted methods.](simulation-most-common-rhinoplasty-education-method.md) — related

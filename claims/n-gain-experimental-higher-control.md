@@ -47,4 +47,4 @@ N-gain analysis of the experimental and control groups' learning outcomes report
 ## Related Claims
 - [Gain score was higher in the experimental class (0.66) than the existing class (0.51), both in the medium category, with gains in every critical-thinking aspect](stim-hots-gain-score-066-vs-051-medium.md) — related
 - [PBL delivered through e-learning produced higher post-test creative thinking scores and a higher normalized gain than e-learning without PBL in grade 12 biology during COVID-19](pbl-elearning-higher-creative-thinking-posttest.md) — related
-- [Overall, the experimental group's posttest average was significantly higher than the control group's despite both groups declining from pretest to posttest.](wikipedia-corpus-overall-posttest-significant-advantage.md) — related
+- [After a semester of Wikipedia-corpus vocabulary lessons, learners' average posttest score was only 0.2 points above that of conventionally taught learners, and both groups scored below their pretest](wikipedia-corpus-overall-posttest-significant-advantage.md) — related

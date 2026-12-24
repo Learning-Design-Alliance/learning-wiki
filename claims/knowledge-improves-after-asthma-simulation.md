@@ -64,8 +64,8 @@ Mann–Whitney between-group comparisons of quiz scores in the same study. No st
 
 
 ## Related Claims
-- [High-fidelity simulation training produced larger immediate MCQ knowledge gains than interactive video-case training for acute asthma management in final-year medical students](hfs-larger-mcq-gains-than-ivc-acute-asthma.md) — related
-- [Knowledge gains from high-fidelity simulation training were more durable over two years than gains from interactive video-case training](hfs-better-two-year-knowledge-retention.md) — related
+- [Final-year medical students' immediate MCQ scores on acute asthma were close after high-fidelity simulation and interactive video-case training (14.5 vs 13.9 out of 20)](hfs-larger-mcq-gains-than-ivc-acute-asthma.md) — related
+- [Two years after training, the MCQ improvement over pre-test was larger with high-fidelity simulation than with video cases, but the decline since training did not differ significantly between groups](hfs-better-two-year-knowledge-retention.md) — related
 - [Groups were equivalent on baseline acute asthma knowledge before training, with no statistically significant pre-test difference](no-pretest-difference-hfs-ivc.md) — related
 - [Prior simulation exposure improves communication skills and medical humanistic care in subsequent asthma simulation training](prior-sbt-exposure-improves-communication-humanistic-care.md) — related
 - [Nursing student groups whose education included vSim showed larger knowledge gains than the HFS-only group in pediatric asthma care](vsim-groups-larger-knowledge-gains-than-hfs-only-asthma.md) — related

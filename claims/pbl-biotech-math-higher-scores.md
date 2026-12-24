@@ -67,7 +67,7 @@ Mann–Whitney pairwise comparisons followed the Kruskal–Wallis analysis, cont
 ## Related Claims
 - [The experimental and existing classes had similar pretest means, but the experimental-class posttest mean was higher (81 vs 72.55)](cel-badis-posttest-mean-advantage-similar-pretests.md) — related
 - [Senior secondary students taught Further Mathematics with problem-based learning scored significantly higher on a post-test teacher-made test than students taught with the traditional method](pbl-beats-traditional-method-tmt-further-mathematics.md) — related
-- [Nursing undergraduates in the smart-classroom blended group scored significantly higher on theoretical assessment, experimental assessment, and subjective questions than the lecture-based control group](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
+- [Nursing undergraduates in the smart-classroom blended class scored significantly higher than the lecture-taught class on the theory exam, through its subjective rather than its objective questions](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
 - [Pre-service teachers taught with the CEL-BaDiS model achieved a higher creative-thinking N-gain than the existing class on the simple food biotechnology topic](cel-badis-higher-creative-thinking-n-gain.md) — related
 - [A PBL-based biotechnology module with socioscientific cases produced significantly higher socioscientific decision-making skill scores than school biology textbooks in a quasi-experiment](pbl-biotech-module-higher-ssi-decision-scores.md) — related
 - [Post-test critical-thinking means differed (82.61 vs 74.66) after near-identical pretest means (50.18 vs 49.57)](stim-hots-posttest-means-8261-vs-7466.md) — related

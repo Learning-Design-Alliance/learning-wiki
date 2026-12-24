@@ -48,5 +48,5 @@ Pasfield-Neofitou, Huang, and Grant's two case studies on virtual embodiment and
 - [Identity](../learner-variables/identity.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Microgenetic case studies of students with disabilities suggest conceptual advantages from coordinating egocentric actions with distal avatar enactment](moves-nl-perspectival-coordination-case-studies.md) — related
+- [Case studies of two students with cognitive disabilities suggest conceptual advantages from coordinating their own movements with those of an on-screen avatar](moves-nl-perspectival-coordination-case-studies.md) — related
 - [Proposed benefits of virtual characters include increased motivation, stimulation of learning activities, and enhanced communication](virtual-character-proposed-benefits-taxonomy.md) — related

@@ -47,4 +47,4 @@ Descriptive comparison of course-evaluation percentages across semesters (Table 
 ## Related Claims
 - [In experiment 3 of a high-structure introductory biology course, exam scores increased by an average of 3.8% relative to lecture-based control terms](exp3-exam-scores-increase-3-8-percent.md) — related
 - [Failure rates in experiment 3 dropped from 48% to 25% relative to lecture-based control terms](exp3-dfw-rates-drop-48-to-25.md) — related
-- [Student satisfaction remained high in the blended format, with teaching evaluation scores above the program average in both groups](blended-teq-above-program-average.md) — related
+- [Students rated their instructor above the program average in both the face-to-face and the blended sections of a first-year composition course](blended-teq-above-program-average.md) — related

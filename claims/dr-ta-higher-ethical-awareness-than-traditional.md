@@ -1,7 +1,7 @@
 ---
 type: claim
-title: DR-TA through tales of virtue produced significantly higher ethical awareness than the traditional approach
-description: DR-TA through tales of virtue produced significantly higher ethical awareness than the traditional approach
+title: "Seventh graders taught with DR-TA rated their ethical awareness significantly higher than those taught the same tales of virtue with a traditional approach"
+description: "Seventh graders taught with DR-TA rated their ethical awareness significantly higher than those taught the same tales of virtue with a traditional approach"
 id: dr-ta-higher-ethical-awareness-than-traditional
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# DR-TA through tales of virtue produced significantly higher ethical awareness than the traditional approach
+# Seventh graders taught with DR-TA rated their ethical awareness significantly higher than those taught the same tales of virtue with a traditional approach
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The experimental group scored significantly higher than the control group in ethical awareness, F = 8.77, p = .004. [→ Chaemsai 2016](#chaemsai-2016)
+`q3 i?` The experimental group scored significantly higher than the control group on a self-report ethical awareness questionnaire, F = 8.77, p = .004. [→ Chaemsai 2016](#chaemsai-2016)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Chaemsai, R. & Rattanavich, S. (2016). The Directed Reading-Thinking Activity (D
 
 `q3 · i?` · `causal · r2`
 
-One-way MANOVA on the five-choice Likert ethical awareness questionnaire (reliability 0.92) in the randomized pretest-posttest study. Experimental posttest mean was 134.54 versus 130.34 in the control group, and the article reports the experimental group "scored significantly higher than control group in... ethical awareness".
+One-way MANOVA on the five-choice Likert ethical awareness questionnaire (reliability 0.92) in the randomized pretest-posttest study of two classes (100 students in all), one taught by each method. Experimental posttest mean was 134.54 versus 130.34 in the control group, and the article reports the experimental group "scored significantly higher than control group in... ethical awareness".
 
 > "The experimental group scored significantly higher than control group in English reading comprehension and ethical awareness. (F-statistic = 8.24**, p-value = .005 in English reading comprehension; and F-statistic =8.77**,p-value = 004 in ethical awareness)."
 

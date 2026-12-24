@@ -47,4 +47,4 @@ Cross-sectional and longitudinal analyses of relative monitoring accuracy (Pears
 
 ## Related Claims
 - [Aging does not materially reduce the relative accuracy (resolution) of judgments of learning during encoding, with cross-sectional evidence of no age declines and even age-related increases in aggregate JOL resolution across ages 18 to 81](aging-spares-jol-resolution-encoding.md) — related
-- [Children's ability to discriminate between correct and incorrect answers did not change over training regardless of group](discrimination-unchanged-after-training.md) — related
+- [Feedback training on monitoring did not change kindergarteners' ability to tell their correct from their incorrect answers between pretest and posttest](discrimination-unchanged-after-training.md) — related

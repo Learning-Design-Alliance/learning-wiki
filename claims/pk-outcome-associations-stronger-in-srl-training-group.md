@@ -47,4 +47,4 @@ Within-group Spearman rank-order correlations between PK and learning outcomes s
 
 ## Related Claims
 - [Prior domain knowledge moderated SRL training effects on rereading and high-cognition writing only: both decreased with increasing prior knowledge in the trained group but rose slightly in the control group](pk-moderates-srl-training-cognitive-processes.md) — related
-- [Effects of collaboration scripts combined with heuristic worked examples on mathematical argumentation skills depend on prior knowledge and working-memory capacity, consistent with a Matthew Effect](script-worked-example-fading-matthew-effect.md) — related
+- [Collaboration scripts combined with worked examples may help students with high prior knowledge more than the low-prior-knowledge students they are meant for, an editorial suggests](script-worked-example-fading-matthew-effect.md) — related

@@ -45,5 +45,4 @@ Self-reported learning-behavior item from the anonymous evaluation survey (43 an
 
 
 ## Related Claims
-- [Students rated the redesigned blended learning radiotherapy module positively across design, skills acquisition, seminar, and internship items](positive-student-evaluation-blended-radiotherapy-module.md) — related
 - [BOPPPS with virtual simulation yields significantly higher total internship performance scores than traditional teaching (d = 3.12)](boppps-virtual-simulation-higher-internship-performance.md) — related

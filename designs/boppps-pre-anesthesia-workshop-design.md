@@ -17,7 +17,7 @@ sources:
 # BOPPPS-based pre-anesthesia care workshop with pre-class preparation, scenario-based participatory learning, and real-time feedback
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A three-session workshop implementing all six BOPPPS stages for pre-anesthesia care; the model "was purposefully adapted to pre-anesthesia care, incorporating pre-class preparation, scenario-based participatory learning, and real-time formative feedback." Pre-class, a Telegram group received a bridge-in video, guiding questions, objectives, and a diagnostic quiz; in class, "a combination of simulation, role-play, group discussion, and problem-solving methods was employed", followed by group case-scenario post-assessment and an instructor summary.
@@ -42,7 +42,6 @@ A three-session workshop implementing all six BOPPPS stages for pre-anesthesia c
 ### Claims
 
 - [Boppps Skill Subscale Posttest Gains](../claims/boppps-skill-subscale-posttest-gains.md) [+M]
-- [Boppps High Satisfaction](../claims/boppps-high-satisfaction.md) [+M]
 - [Nurse anesthesia students taught with the BOPPPS model outperform traditionally taught peers on post-test knowledge and clinical skills in pre-anesthesia care](../claims/boppps-posttest-knowledge-skills-superiority.md) [+W]
 - [Traditionally taught control students showed no significant pre-to-post gains in patient preparation or drug preparation skills](../claims/control-group-limited-skill-gains.md) [-W]
 

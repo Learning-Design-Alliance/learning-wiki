@@ -15,8 +15,8 @@ sources:
     resource: "https://doi.org/10.17718/tojde.849878"
     title: "Aydin, M., Okmen, B., Sahin, S., & Kilic, A. (2021). The Meta-Analysis of the Studies About the Effects of Flipped Learning on Students' Achievement. Turkish Online Journal of Distance Education-TOJDE, 22(1), Article 3. https://eric.ed.gov/?id=EJ1283687. [doi:10.17718/tojde.849878](https://doi.org/10.17718/tojde.849878)"
     author: "Aydin, M., Okmen, B., Sahin, S., & Kilic, A."
-    q: 3
-    i: "?"
+    q: 4
+    i: 2
     kind: quant-synthesis
     rigour: 2
 ---
@@ -24,14 +24,14 @@ sources:
 # Flipped learning has a medium positive effect on students' academic achievement in Turkish experimental studies after publication-bias correction (Hedges's g = 0.713)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3`
+> **Evidence** · 1 study · quant-synthesis `r2` · `q4` · `i2` medium
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
-`q3 i?` After publication-bias correction, the effect of the flipped learning model on students' success is medium (Hedges's g = 0.713). [→ Aydin 2021](#aydin-2021)
+`q4 i2` After publication-bias correction, the effect of the flipped learning model on students' success is medium (Hedges's g = 0.713). [→ Aydin 2021](#aydin-2021)
 
-`q3 i2` Meta-analysis of 28 datasets from 25 Turkish studies (2014-2018) yields a medium effect of flipped learning on achievement, g = 0.713 after trim-and-fill correction. [→ Aydin 2021](#aydin-2021)
+`q4 i2` Meta-analysis of 28 datasets from 25 Turkish studies (2014-2018) yields a medium effect of flipped learning on achievement, g = 0.713 after trim-and-fill correction. [→ Aydin 2021](#aydin-2021)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ sources:
 
 Aydin, M., Okmen, B., Sahin, S., & Kilic, A. (2021). The Meta-Analysis of the Studies About the Effects of Flipped Learning on Students' Achievement. Turkish Online Journal of Distance Education-TOJDE, 22(1), Article 3. https://eric.ed.gov/?id=EJ1283687. [doi:10.17718/tojde.849878](https://doi.org/10.17718/tojde.849878)
 
-`q3 · i?` · `quant-synthesis · r2`
+`q4 · i2` · `quant-synthesis · r2`
 
 Meta-analysis of 25 Turkish studies (28 datasets) using CMA software and a random effects model; the final effect size of g = 0.713 was obtained after Duval and Tweedie's trim and fill correction, which the authors describe as "the medium level effect size".
 
@@ -58,8 +58,7 @@ Meta-analysis of 25 studies (28 datasets) using Comprehensive Meta-Analysis soft
 -->
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: The findings text swaps the pooled estimates: Table 3 gives fixed 0.895 and random 1.068, and the standard errors agree with the table.
 
 ## Related Claims
 

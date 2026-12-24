@@ -39,7 +39,7 @@ The article recommends integrating E-learning technologies into traditional GP r
 ## Claims
 
 - [E-learning enabled residents to learn autonomously in their own time and place, supported by push-notes and links](../claims/elearning-agency-autonomous-time-place.md) [+W]
-- [High-resolution clinical cases with feedback helped residents link theory to practice and recognize conditions in daily practice](../claims/elearning-cases-link-theory-practice.md) [+W]
+- [GP residents said that clinical cases with feedback in a dermatology e-learning programme helped them link theory to practice and that they recognized the cases in daily practice](../claims/elearning-cases-link-theory-practice.md) [+W]
 - [A dermatology E-learning programme produced a significant pre-to-post knowledge gain in GP residents (Cohen's d = 0.51)](../claims/elearning-significant-prepost-knowledge-gain-gp-residents.md) [+W]
 - [GP residents valued the E-learning programme's uniform format and constant availability as a starting point for learning](../claims/elearning-uniform-format-starting-point-residents.md) [+W]
 - [Post-knowledge test scores did not differ significantly between the E-learning group and the traditional teaching group](../claims/no-significant-posttest-difference-elearning-vs-traditional.md) [-W]

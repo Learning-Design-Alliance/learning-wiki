@@ -51,7 +51,7 @@ Repeated measures ANOVA on reading scores of 32 ninth grade students in a one-gr
 ## Related Claims
 - [Ninth grade Thai EFL students' English creative writing scores rose significantly across a one-group time series of CAI based on the TLS method, with no comparison group](cai-tls-improves-english-writing-thai-efl.md) — related
 - [CAI based on the TLS method significantly increases ninth grade Thai EFL students' interest in learning English](cai-tls-increases-interest-learning-english.md) — related
-- [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
+- [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [Seventh-grade Thai students taught with applied instruction through the genre-based approach achieved significantly higher English reading comprehension post-test scores than students taught with the teacher's manual](genre-based-approach-reading-comprehension-thai-grade7.md) — related
 - [DR-TA through tales of virtue produced significantly higher English reading comprehension than a traditional approach in Thai seventh-grade students](dr-ta-higher-english-reading-comprehension-than-traditional.md) — related
 - [Instruction through Telegram groups produces significantly higher intermediate EFL reading comprehension post-test scores than traditional classroom instruction](telegram-group-instruction-improves-reading-comprehension-posttest.md) — related

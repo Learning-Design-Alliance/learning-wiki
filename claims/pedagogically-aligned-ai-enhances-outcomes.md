@@ -64,7 +64,7 @@ The review contrasts naive AI with pedagogically aligned AI, attributing to [19,
 
 
 ## Related Claims
-- [Intelligent Tutoring Systems in VET foster declarative and procedural knowledge](its-vet-foster-declarative-procedural-knowledge.md) — a narrower finding that bears on this claim
+- [Studies of intelligent tutoring systems in vocational training report learning gains, but without comparison groups](its-vet-foster-declarative-procedural-knowledge.md) — a narrower finding that bears on this claim
 - [Positive LLM tutor perceptions do not necessarily translate to learning gains, creating an over-reliance risk](llm-scaffolding-over-reliance-paradox.md) — related
 - [How a user engages with AI matters more than whether: structured, deliberate engagement can mitigate or reverse offloading effects](engagement-style-matters-more-than-whether.md) — related
 - [In an immediate post-test design, participants with an unrestricted chatbot achieved significantly higher learning deltas than participants with a Socratic chatbot (d = 0.80) or an EEG-adaptive exercise system (d = 0.85)](unrestricted-chatbot-higher-learning-delta-than-socratic-and-adaptive.md) — reports the opposite

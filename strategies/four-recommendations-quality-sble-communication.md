@@ -42,7 +42,7 @@ The review's concluding recommendation set for training programs that use SBLEs 
 
 - [Debriefing was a central element of nearly all reviewed palliative/EOL communication SBLEs, but methods varied widely](../claims/debriefing-central-sble-palliative-communication.md) [~W]
 - [Pre-post evaluations in reviewed SBLE studies report significant gains in EOL knowledge and attitudes, but not uniformly across studies](../claims/pre-post-sble-gains-mixed.md) [+W]
-- [A simulation-based group showed stronger emotional and clinical preparedness and knowledge-to-practice conversion than a seminar-based comparison group](../claims/sble-group-stronger-than-seminar-eol-preparedness.md) [+W]
+- [In interviews after clinical placement, nursing students trained by simulation came across as better prepared for end-of-life care than students trained by seminar](../claims/sble-group-stronger-than-seminar-eol-preparedness.md) [+W]
 
 ## Related Strategies
 

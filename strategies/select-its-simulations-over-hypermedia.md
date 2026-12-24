@@ -47,7 +47,7 @@ When choosing digital tools for secondary mathematics and science, select tools 
 - [Adaptive educational hypermedia systems are reported effective at tailoring instruction for heterogeneous groups in higher education and K-12](../claims/aeh-effective-tailoring-heterogeneous-groups.md) [~W]
 - [Two K-12 beginners said an AI programming tutor kept them engaged because it adapted to their pace and prior knowledge](../claims/ai-tutor-pace-adaptation-strengthened-engagement.md) [+W]
 - [Intelligent tutoring systems have been shown to improve upon typical classroom instruction](../claims/its-improve-upon-typical-classroom-instruction.md) [+W]
-- [Provision of teacher training on digital tool use significantly moderates the effect of digital tools on learning](../claims/teacher-training-moderates-digital-tool-effect.md) [~W]
+- [Digital tools show larger effects on secondary mathematics and science learning in studies where teachers were trained to use them (g = 0.84) than in studies without reported training (g = 0.56)](../claims/teacher-training-moderates-digital-tool-effect.md) [~W]
 
 ## Related Strategies
 

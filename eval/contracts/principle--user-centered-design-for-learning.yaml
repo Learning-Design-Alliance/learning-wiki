@@ -320,7 +320,7 @@ actions:
         - phone
         - mixed
     - claim: technical-issues-barrier-playlist-implementation
-      marker: -M
+      marker: -W
       anchor: Default design, while the relationship is untested
       contrast: causal
       scope:

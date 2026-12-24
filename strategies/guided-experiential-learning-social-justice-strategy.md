@@ -46,7 +46,7 @@ The article recommends experiential learning as the vehicle for social justice e
 
 - [Students translated a reflected insight into active experimentation by matching female Afghan patients with all-female care teams](../claims/all-female-team-triage-adaptation.md) [+W]
 - [The clinic's experiential learning venue expanded healthcare access for vulnerable populations while supporting student learning](../claims/refugee-clinic-access-and-learning-outcome.md) [+W]
-- [Student reflections at the clinic consistently show assumptions challenged and replaced with cultural awareness](../claims/refugee-clinic-reflections-cultural-awareness.md) [+W]
+- [Faculty at a student-faculty refugee clinic report that nursing students' reflective journals often describe assumptions being challenged and replaced with cultural awareness](../claims/refugee-clinic-reflections-cultural-awareness.md) [+W]
 
 ## Related Strategies
 

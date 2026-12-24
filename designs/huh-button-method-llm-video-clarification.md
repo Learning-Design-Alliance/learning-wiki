@@ -17,7 +17,7 @@ sources:
 # The Huh? button method: LLM-generated rephrased explanations triggered during recorded video lectures
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article names and describes a method for augmenting recorded lectures: a viewer signals misunderstanding by pressing a button or saying a keyword, the video stops, and the LLM rephrases the last spoken content. As the article states, "The video will stop and the last phrases of the video will get rephrased and explained by a LLM which has access to the transcription of the video." It merges the low interruption threshold of digital experiences with the rephrasing typical of face-to-face explanation.
@@ -38,7 +38,7 @@ The article names and describes a method for augmenting recorded lectures: a vie
 
 ### Claims
 
-- [Pre-producing LLM explanations enables significant caching and a negligible operational carbon footprint](../claims/preproduced-explanations-caching-carbon-reduction.md) [+W]
+- [Pre-producing LLM explanations for educational videos lets every viewer reuse them, which its developers argue keeps the carbon footprint of operation negligible](../claims/preproduced-explanations-caching-carbon-reduction.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

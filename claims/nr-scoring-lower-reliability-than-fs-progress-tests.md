@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` Cronbach's alpha was significantly lower for NR than FS scores in nine of ten year-test groups, with mean year-test group alphas of 0.62 (NR) versus 0.74 (FS). [→ Ravesloot C. J. 2015](#ravesloot-c-j-2015)
+`q3 i?` Cronbach's alpha was lower for NR than FS scores in nine of ten year-test groups, significantly so in eight, and higher in the tenth, with mean year-test group alphas of 0.62 (NR) versus 0.74 (FS). [→ Ravesloot C. J. 2015](#ravesloot-c-j-2015)
 
 ## Evidence
 

@@ -17,7 +17,7 @@ sources:
 # Modular fair-game prototype: three separately designed modules plus a track for teaching electromagnetic induction and energy conservation
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The project reproduces the traditional 'High Striker' fair game as a design-and-build activity whose "main goal is to design and build an electromagnetic propulsion system actuated by a mechanical interaction that allows a sphere to move along a track". Implementation is required to be modular so each component can be designed, built, and implemented separately for better follow-up and feedback, yielding three modules plus the track. Modules map onto specific physics content: electromagnetic induction for the shooting module and energy conservation for the track.
@@ -38,7 +38,6 @@ The project reproduces the traditional 'High Striker' fair game as a design-and-
 - energy conservation and collisions
 
 ### Claims
-- [Pbl Active Role Electromagnetism Course](../claims/pbl-active-role-electromagnetism-course.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

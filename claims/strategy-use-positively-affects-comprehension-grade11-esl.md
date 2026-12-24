@@ -50,5 +50,5 @@ Author's conclusion drawn from the quasi-experiment comparing strategy-use frequ
 ## Related Claims
 - [Grade 11 ESL learners who received explicit reading strategy instruction achieved statistically and practically significantly higher reading comprehension scores than control-group learners](strategy-instruction-improves-grade11-esl-reading-comprehension.md) — related
 - [Metacognitive strategy use correlates with comprehension non-monotonically across grades, which the model attributes to unconscious self-regulation in experienced learners](metacognitive-strategy-correlation-nonmonotonic-grades.md) — reports the opposite
-- [Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students](strategy-instruction-significant-prepost-gain-efl.md) — related
-- [Explicit metacognitive strategy instruction improves ESL reading comprehension performance](metacognitive-strategy-instruction-improves-esl-reading-comprehension.md) — related
+- [Ethiopian EFL university students taught reading strategies gained significantly from pre-test to post-test but did not significantly outscore a class taught conventionally](strategy-instruction-significant-prepost-gain-efl.md) — related
+- [ESL undergraduates taught metacognitive strategies for twelve weeks gained in reading comprehension, while a non-randomised comparison group did not](metacognitive-strategy-instruction-improves-esl-reading-comprehension.md) — related

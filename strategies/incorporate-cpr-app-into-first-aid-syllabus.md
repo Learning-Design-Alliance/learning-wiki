@@ -38,7 +38,7 @@ A concrete implementation step drawn from the trial's finding that familiarizati
 
 ## Claims
 
-- [App-guided laypersons significantly delayed the call for help and first chest compression compared with unassisted controls in a simulated cardiac arrest](../claims/app-use-delays-call-and-first-compression.md) [-M]
+- [In a simulated cardiac arrest, pupils allowed or required to use a CPR app called for help and began chest compressions later than pupils without the app](../claims/app-use-delays-call-and-first-compression.md) [-M]
 - [Assessment of consciousness, airway obstruction and breathing, and body and arm positioning did not differ significantly between app and control groups](../claims/assessment-and-positioning-no-group-differences.md) [~M]
 - [Only half of the facultative-group participants chose to use the app, and the authors attribute actual use to differences in familiarization](../claims/half-facultative-used-app-familiarization.md) [+M]
 - [Hands-off time during chest compressions was longer with facultative app use but not significantly different with mandatory app use](../claims/hands-off-during-compression-group-differences.md) [~M]

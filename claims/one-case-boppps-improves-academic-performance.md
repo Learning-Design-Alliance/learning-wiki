@@ -50,7 +50,7 @@ Quasi-experiment comparing two parallel cohorts (138 per group) at one Chinese m
 - [BOPPPS-CBL instruction produces significantly higher post-training total test scores than traditional lecture-based teaching in pediatric dentistry clerkship](boppps-cbl-higher-pt-test-total-scores.md) — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher final examination scores and a distribution shift toward higher grade intervals](boppps-flipped-higher-final-exam-scores.md) — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher regular academic grades in pediatric dentistry than traditional instruction](boppps-flipped-higher-regular-grades-pediatric-dentistry.md) — related
-- [Experimental group achieved superior theoretical and practical assessment scores compared to control group](flipped-boppps-superior-final-assessment-scores.md) — related
+- [Surgical trainees taught with a flipped classroom plus BOPPPS earned higher theoretical and practical grades than an earlier cohort given traditional rotation training](flipped-boppps-superior-final-assessment-scores.md) — related
 - [Fifth-year medical students taught with BOPPPS combined with Rain Classroom scored significantly higher on a nephrology final examination than students taught by traditional lecture](boppps-rain-classroom-higher-nephrology-exam-scores.md) — related
 - [The “One Case to the End” model based on BOPPPS raises nursing students' professional values across all four NPVS dimensions](one-case-boppps-raises-professional-values.md) — related
 - [The “One Case to the End” model based on BOPPPS raises nursing students' critical thinking across all seven CTS dimensions](one-case-boppps-raises-critical-thinking.md) — related

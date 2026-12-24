@@ -67,7 +67,7 @@ Recommendation item scored 0 to 10 in the deferred-phase questionnaire. Means we
 - [Post-training satisfaction and self-confidence ratings were significantly higher for VR training than traditional training](vr-training-higher-satisfaction-self-confidence.md) — related
 - [All students with access to the PBL modules considered them useful for learning medical statistics, and total satisfaction with the course was significantly higher in the hPBL group](pbl-modules-satisfaction-usefulness-medical-statistics.md) — related
 - [Nursing students using the NSTIS-based simulation rated overall classroom teaching effectiveness higher than students using printed materials](nstis-higher-teaching-effect-questionnaire-total.md) — related
-- [Blended ALS training with e-learning produced knowledge post-test scores statistically equivalent to traditional face-to-face training](blended-als-knowledge-posttest-equivalent.md) — related
+- [Blended ALS training with e-learning and traditional face-to-face training led to knowledge post-test scores that did not differ significantly](blended-als-knowledge-posttest-equivalent.md) — related
 - [Remote and face-to-face trainees reported equally high satisfaction with learning and equally positive evaluations of the MTU training](equal-satisfaction-remote-face-to-face-mtu.md) — reports the opposite
 - [Blended learning differs from face-to-face learning in satisfaction with structure rationality and promotion of self-learning, but not on six other satisfaction items](bl-ecg-satisfaction-structure-self-learning.md) — related
 - [Instructors reported significantly higher satisfaction teaching the blended approach than the traditional 4-step approach](blended-approach-higher-instructor-satisfaction.md) — related

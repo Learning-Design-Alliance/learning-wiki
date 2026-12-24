@@ -243,7 +243,7 @@ actions:
         in the partner discipline and drop the rest.
     evidence:
     - claim: biological-authenticity-criterion-interdisciplinary-problems
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: descriptive
       scope:
@@ -333,7 +333,7 @@ actions:
         knowledge.
     evidence:
     - claim: mesosystem-cross-course-connections-amplify-relevance-maria
-      marker: +M
+      marker: +W
       anchor: Choosing configurations from evidence
       contrast: descriptive
       scope:

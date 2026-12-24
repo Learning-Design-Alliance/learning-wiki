@@ -66,7 +66,6 @@ Results section of the RCT: the omnibus mixed-design repeated measures ANOVA sho
 
 ## Related Claims
 - [The CBT group's academic stress scores dropped significantly from pretest to posttest, while the waitlisted group's scores did not differ significantly](cbt-group-pretest-posttest-stress-reduction.md) — related
-- [A 14-week CBT-MBSR program substantially reduced academic test anxiety among TVET students compared with a waitlist control, with effects sustained at two-month follow-up](cbt-mbsr-reduced-test-anxiety-tvet-rct.md) — related
 - [CBCS produced a significant posttest reduction in PSS scores versus waitlist control](cbcs-significant-posttest-pss-reduction-vs-waitlist.md) — related
 - [CBT significantly reduced procrastination among adolescents facing academic problems relative to waitlist control](cbt-reduces-procrastination-adolescents-rct.md) — related
 - [Treatment-by-group interaction effects in the MANCOVA were significant across all three outcomes, suggesting tailored CBT-MBSR strategies were especially effective](cbt-mbsr-treatment-group-interaction-effects.md) — related

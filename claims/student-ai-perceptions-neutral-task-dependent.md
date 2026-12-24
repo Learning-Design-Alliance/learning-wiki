@@ -67,7 +67,7 @@ Systematic literature review (PRISMA framework) synthesizing recent studies of A
 - [RLHF rapidly shapes model outputs toward rater-endorsed norms, improving surface compliance while leaving principle-level generalization unresolved](rlhf-surface-compliance-gap.md) — related
 - [Skills gained from GenAI integration vary with teaching methodology, tool choice, and assessment methods, with student performance varying by engagement level](genai-skills-vary-by-methodology-engagement.md) — related
 - [Graduate students initially feared GenAI use constituted cheating but came to view it as a collaborative tool compatible with academic integrity when used responsibly](genai-collaboration-shifts-student-integrity-perceptions.md) — related
-- [Gamification effectiveness varies by task type, population and cultural context, limiting generalization](gamification-effectiveness-context-dependent-limitation.md) — related
+- [Review authors caution that gamification's effectiveness can vary with the type of task, the population and the cultural context](gamification-effectiveness-context-dependent-limitation.md) — related
 - [Students shift from viewing AI as a shortcut toward viewing it as a learning tool whose value depends on how it is used](ai-shortcut-to-learning-tool-shift.md) — related
 - [The nature and quality of assessment instruments used influences the type of learning that takes place, per the University of Eswatini study](eswatini-assessment-instruments-shape-learning-type.md) — related
 - [Teacher attitudes toward gamification are context-dependent, ranging from professional-competency gains to concerns about classroom control and exam scores](teacher-attitudes-gamification-context-dependent.md) — related

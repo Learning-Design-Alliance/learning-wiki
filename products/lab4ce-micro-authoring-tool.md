@@ -13,7 +13,7 @@ generated:
 # Lab4CE micro authoring tool
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 associational), `q1` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Lab4CE is a micro-authoring tool developed by Julien Broisin and colleagues for designing and specifying configurable remote computer-science experiments.

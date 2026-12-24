@@ -48,4 +48,4 @@ Within-group trajectory in the retrospective controlled study: "anxiety levels i
 ## Related Claims
 - [Self-efficacy (GSES) scores were significantly higher in the intervention group at 1 month after on-call initiation](sps-cbl-higher-gses-one-month.md) — related
 - [GAD-7 scores were lower in the intervention group at 1 and 3 months after on-call initiation](sps-cbl-lower-gad7-early-followup.md) — reports the opposite
-- [Junior pediatric surgeons who received SPS plus online CBL had significantly lower SAS scores than the control group at 1 month after on-call initiation](sps-cbl-lower-sas-one-month.md) — reports the opposite
+- [Junior pediatric surgeons who had standardized patient simulation plus online case-based learning rated their anxiety lower than earlier trainees 1 month after starting on-call work, but not significantly so at 3 or 6 months](sps-cbl-lower-sas-one-month.md) — reports the opposite

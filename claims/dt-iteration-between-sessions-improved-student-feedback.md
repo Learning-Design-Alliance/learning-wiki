@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Iterative redesign between flipped sessions, informed by questionnaire feedback, shifted student perceptions toward a more supportive teacher role and higher participation
-description: Iterative redesign between flipped sessions, informed by questionnaire feedback, shifted student perceptions toward a more supportive teacher role and higher participation
+title: "After a flipped session was redesigned from questionnaire feedback, students described a more supportive teacher role and more involvement in informal discussion"
+description: "After a flipped session was redesigned from questionnaire feedback, students described a more supportive teacher role and more involvement in informal discussion"
 id: dt-iteration-between-sessions-improved-student-feedback
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-024-05373-7"
     title: "Guo Yan, Wang Xiaomei, Gao Yang, Yin Haiyan, Ma Qun, Chen Ting. (2024). Flipped online teaching of histology and embryology with design thinking: design, practice and reflection. BMC Medical Education. https://doi.org/10.1186/s12909-024-05373-7"
     author: Guo Yan, Wang Xiaomei, Gao Yang, Yin Haiyan, Ma Qun, Chen Ting
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# Iterative redesign between flipped sessions, informed by questionnaire feedback, shifted student perceptions toward a more supportive teacher role and higher participation
+# After a flipped session was redesigned from questionnaire feedback, students described a more supportive teacher role and more involvement in informal discussion
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After the respiratory system session, the team adjusted the female reproductive system design to reduce difficulty and add explanations; informal discussion afterward showed more positive student responses. [→ Guo Yan 2024](#guo-yan-2024)
+`q1 i?` After the respiratory system session, the team adjusted the female reproductive system design to reduce difficulty and add explanations; informal discussion afterward showed more positive student responses. [→ Guo Yan 2024](#guo-yan-2024)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Guo Yan, Wang Xiaomei, Gao Yang, Yin Haiyan, Ma Qun, Chen Ting. (2024). Flipped online teaching of histology and embryology with design thinking: design, practice and reflection. BMC Medical Education. https://doi.org/10.1186/s12909-024-05373-7
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
-Test-phase iteration in the EDIPT cycle: questionnaire results triggered a redesign that "did not depend on students as thoroughly as it had the last time". Informal discussion quotes show students shifting from "Teacher almost let go" to perceiving teacher support and group feedback.
+Test-phase iteration in the EDIPT cycle: questionnaire results triggered a redesign that "did not depend on students as thoroughly as it had the last time". The two sessions covered different chapters and there was no comparison group. Informal discussion quotes show students shifting from "Teacher almost let go" to perceiving teacher support and group feedback.
 
 > "Three days after the questionnaires, the teaching team adjusted the flipped classroom teaching design scheme for the Female Reproductive System course according to the questionnaire results, and arranged the pre-class tasks one week prior to the class, which differed from the previous class."
 

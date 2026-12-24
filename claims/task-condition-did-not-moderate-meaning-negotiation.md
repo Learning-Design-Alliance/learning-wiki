@@ -48,5 +48,5 @@ Chi-square analysis of negotiation frequencies across the same 36-learner counte
 - [Time (two years) shows no significant effect on children's overall amount of meaning negotiation](no-time-effect-overall-nom.md) — related
 - [Task condition (decision-making vs. opinion-exchange) did not significantly moderate negotiation strategy use](task-condition-did-not-moderate-strategy-use.md) — related
 - [Unfocused communicative tasks elicit significantly more meaning negotiation than focused tasks among intermediate EFL learners](unfocused-tasks-elicited-more-meaning-negotiation.md) — related
-- [Unfocused tasks elicit significantly more confirmation checks and clarification requests than focused tasks](unfocused-tasks-more-confirmation-and-clarification-strategies.md) — related
+- [EFL learners made more confirmation checks and clarification requests in unfocused tasks than in focused tasks, and the mix of negotiation strategies differed by task type](unfocused-tasks-more-confirmation-and-clarification-strategies.md) — related
 - [Task topic (science vs debate) showed no statistically significant effect on conversation informativeness](task-topic-no-effect-informativeness.md) — related

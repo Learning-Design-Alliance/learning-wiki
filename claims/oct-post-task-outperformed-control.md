@@ -50,7 +50,7 @@ Independent sample t-test comparing post-task CEFR-based scores of 38 experiment
 ## Related Claims
 - [61% of the experimental class (23 of 38 students) showed substantial improvement in spoken proficiency](oct-61-percent-improved.md) — related
 - [Task performance varied significantly across the nine oral communicative tasks on all speaking components](oct-anova-task-variance.md) — related
-- [Immediate task repetition benefits oral performance, including fluency, self-correction and reduced anxiety](immediate-repetition-benefits-oral-performance.md) — related
+- [Studies of task repetition in second-language speaking report better fluency, and repeating a task may prompt self-correction and ease anxiety](immediate-repetition-benefits-oral-performance.md) — related
 - [Experimental group outperformed control group on oral presentation of text](sct-tblt-oral-presentation-outperformed.md) — related
 - [The program significantly improved linguistic life skills (oral interpersonal communication) versus control](childrens-literature-program-improves-oral-communication.md) — related
 - [EFL teacher trainees' oral achievement scores in fluency, pronunciation and total grades rose after self-study with text-to-speech websites, in one uncontrolled pre-post study](tts-self-study-improved-pronunciation-scores.md) — related

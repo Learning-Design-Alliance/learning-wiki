@@ -29,7 +29,7 @@ In a lesson it usually comes straight after a short input phase (for example a [
 
 - The movement must map onto the content just taught, such as steps for counts or poses for stages of a process. Unrelated exercise is a different element, see [Exercise Breaks](../elements/exercise-breaks.md). A review reports that [integrated physical tasks outperformed bodily exercise unrelated to the learning content](../claims/task-integration-improves-embodied-learning-outcomes.md) [+M].
 - The content needs a short input phase first, so students have something to rehearse.
-- Design it as a whole-class, creative, curriculum-based activity. Co-development participants [saw embedded movement as feasible and acceptable when designed this way](../claims/movement-feasible-whole-class-design.md) [+M].
+- Design it as a whole-class, creative, curriculum-based activity. Co-development participants [saw embedded movement as feasible and acceptable when designed this way](../claims/movement-feasible-whole-class-design.md) [+W].
 - Give a clear rule for what each movement or station means, and rehearse the routine before the content-heavy version.
 - Leave enough physical space for the whole class to move safely. See [Classroom Space and Procedural Design](../principles/classroom-space-and-procedural-design.md).
 
@@ -70,13 +70,13 @@ In a lesson it usually comes straight after a short input phase (for example a [
 - [Integrated physical tasks gave higher performance than unrelated bodily exercise](../claims/task-integration-improves-embodied-learning-outcomes.md) [+M]. This is a narrative review finding and supports tying the movement to the content.
 - [Integrating task-relevant physical activity into lessons was linked to improved achievement and health outcomes](../claims/integrated-pa-lessons-improve-achievement.md) [+M]. This is reported in a review.
 - [A movement-and-language programme was reported to produce sustained academic improvements, particularly for the lowest achievers](../claims/move4words-academic-improvements-lowest-achievers.md) [+M]. This too is a review report.
-- [Teachers perceived that combining movement with academic content consolidates learning](../claims/pal-movement-academic-consolidates-learning-perceived.md) [+M], especially for practice-friendly concepts such as multiplication tables.
+- [Teachers perceived that combining movement with academic content consolidates learning](../claims/pal-movement-academic-consolidates-learning-perceived.md) [+W], especially for practice-friendly concepts such as multiplication tables.
 - [Embodying scientific concepts through choreography deepened students' reported understanding](../claims/embodied-choreography-deepened-science-concept-understanding.md) [+M].
 - [Embodied dance improvisation supported physics engagement and sense-making](../claims/embodied-dance-improvisation-supports-physics-engagement-and-sensemaking.md) [+M] in a small qualitative study of high-school girls with prior dance training.
 - [Embodied Nerf-gun activities raised students' self-reported understanding of neural communication concepts](../claims/embodied-nerf-activities-increase-self-reported-understanding-neural-communication.md) [+M]. This is self-report in a pre-post seminar design.
 - [Bodily activation with gestures and poses deepened student teachers' understanding of physics concepts](../claims/bodily-activation-deepened-physics-understanding-digital-performance.md) [+W]. This is a very small case experiment.
 - Connecting abstract math content to bodily experience is expected to optimise comprehension and memory [+W]. This is a design rationale, not a result.
-- [Embedding movement in routine lessons was perceived as feasible and acceptable when whole-class, creative and curriculum-based](../claims/movement-feasible-whole-class-design.md) [+M].
+- [Embedding movement in routine lessons was perceived as feasible and acceptable when whole-class, creative and curriculum-based](../claims/movement-feasible-whole-class-design.md) [+W].
 - [Some science students reported no learning benefit from movement-based teaching](../claims/some-science-students-no-benefit-from-movement.md) [~M].
 - [Young children watching movement videos showed no greater knowledge recall than seated viewers](../claims/movement-videos-no-knowledge-gain-young-children.md) [~M].
 

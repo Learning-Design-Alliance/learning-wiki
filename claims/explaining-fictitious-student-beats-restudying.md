@@ -46,9 +46,9 @@ The review attributes to Hoogerheide et al. (2019b) that explainers "performed b
 
 ## Related Claims
 - [The modality of oral explaining (audio + video vs. audio only) does not substantially affect learning outcomes in learning by digital explaining](modality-of-oral-explaining-no-substantial-difference.md) — related
-- [Restudy fostered surface-level knowledge compared to learning by digital explaining](restudy-fosters-surface-level-knowledge.md) — related
+- [Restudying lecture slides led to better surface-level knowledge on an immediate test than explaining the lecture in a digital message](restudy-fosters-surface-level-knowledge.md) — related
 - [Learning benefits of providing instructional explanations appear for oral but not written explanations, challenging the retrieval practice hypothesis](modality-challenge-oral-written-explanations.md) — related
-- [Learning by digital explaining was superior (Experiment 1) or at least equivalent (Experiment 2) to restudy concerning deep-level knowledge](digital-explaining-superior-or-equivalent-deep-knowledge.md) — related
+- [Explaining a lecture in a digital message beat restudy on deep-level knowledge in one experiment but not in a larger second one, and the two combined showed no reliable benefit](digital-explaining-superior-or-equivalent-deep-knowledge.md) — related
 - [Rereading Is A Low Utility Study Strategy](rereading-is-a-low-utility-study-strategy.md) — related
 - [High levels of induced social presence during non-interactive teaching can impair learning relative to restudy (a double-edged sword)](social-presence-double-edged-sword-noninteractive-teaching.md) — related
 - [Non-interactive teaching yields higher immediate scientific knowledge than restudy in secondary physics classrooms](non-interactive-teaching-immediate-knowledge-advantage.md) — related

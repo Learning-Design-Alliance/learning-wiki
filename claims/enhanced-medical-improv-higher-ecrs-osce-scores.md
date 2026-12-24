@@ -67,7 +67,7 @@ Omnibus ANOVA across the three groups (standard, enhanced, no medical improv) on
 - [The ECRS correlates significantly but weakly with a modified ACIRS checklist, with 41% of students categorized at the same level on both scales](ecrs-modest-correlation-modified-acirs.md) — related
 - [The ECRS shows 84% interrater agreement, an ICC of .527, and internal consistency of Cronbach alpha .948](ecrs-reliability-agreement-icc-alpha.md) — related
 - [Extreme mismatches between modified ACIRS and ECRS scores appear driven by medical-knowledge checklist performance rather than empathetic communication](acirs-ecrs-mismatch-driven-by-medical-knowledge.md) — related
-- [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — a broader claim this one bears on
+- [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](simulation-higher-osce-scores-zhang.md) — a broader claim this one bears on
 - [Physiotherapy students who learned OSCE-based medical communication techniques scored significantly higher on total MC skills than both untrained students and practicing physiotherapists](osce-mc-training-higher-mc-skills.md) — related
 - [OSCE performance did not differ significantly between AI-VSP and SP groups](ai-vsp-sp-osce-scores-similar.md) — related
 - [SEGUE-based simulation training with either AI-VSPs or traditional SPs: medical students' communication scores rose significantly from pre-test to post-test in within-group comparisons](segue-simulation-training-improves-communication-scores.md) — related

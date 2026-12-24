@@ -37,7 +37,7 @@ Swanson, H. L., Lussier, C. M., & Orosco, M. J. (2013). Cognitive Strategies, Wo
 
 `q3 · i?` · `causal · r2`
 
-Wave 4 intent-to-treat analysis; the article reports "a significant advantage occurred for the verbal + visual condition for children without MD" at high WMC (sentence continues past truncation point).
+Wave 4 intent-to-treat analysis; the article reports "a significant advantage occurred for the verbal + visual condition for children without MD" at high WMC, compared with the other conditions (verbal + visual > visual-only = verbal-only = control).
 
 > "In addition, a significant advantage occurred for the verbal + visual condition for children without MD when"
 

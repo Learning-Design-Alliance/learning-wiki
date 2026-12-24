@@ -48,6 +48,6 @@ Based on prospective observational studies (1-12 years follow-up), including a m
 - [PA improves cognitive function in clinical populations with cognitive impairment (ADHD, schizophrenia, MS, Parkinson's, stroke), with moderate evidence](pa-improves-cognition-clinical-populations.md) — related
 - [Higher Mediterranean diet adherence is associated with lower risk of cognitive impairment in older adults without dementia](mediterranean-diet-adherence-lower-cognitive-impairment-risk.md) — related
 - [Higher fish intake is associated with lower risk of cognitive impairment in older adults](fish-intake-lower-cognitive-impairment-risk.md) — related
-- [Computer-assisted errorless learning memory training produced significant within-group improvements in general cognition, dementia rating, and prospective memory in patients with early Alzheimer's disease](celp-within-group-cognitive-gains-early-alzheimers.md) — related
+- [Patients with early Alzheimer's disease scored higher on two general cognitive tests after computer-assisted errorless learning memory training, but their gains did not differ significantly from a waiting-list group's](celp-within-group-cognitive-gains-early-alzheimers.md) — related
 - [Higher Mediterranean diet adherence is associated with higher cognitive test scores, with dose-response associations](mediterranean-diet-adherence-higher-cognitive-scores.md) — related
 - [The aMED–cognition associations persist after adjustment for education level](amed-cognition-robust-to-education-adjustment.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI-assisted inquiry produced larger decision-making gains than inquiry-only and traditional instruction in secondary climate-change education
-description: AI-assisted inquiry produced larger decision-making gains than inquiry-only and traditional instruction in secondary climate-change education
+title: "Secondary classes taught climate change with AI-assisted inquiry gained more in decision-making scores than classes taught by inquiry without AI or by traditional instruction"
+description: "Secondary classes taught climate change with AI-assisted inquiry gained more in decision-making scores than classes taught by inquiry without AI or by traditional instruction"
 id: ai-assisted-inquiry-largest-decision-making-gains-climate
 status: review
 generated:
@@ -16,19 +16,19 @@ sources:
     title: "Dimitrios Gousopoulos. (2026). Can AI-Assisted Inquiry Enhance Students' Decision-Making Skills in Socio-Scientific Issues? A Three-Group Experimental Study on Climate Change. International Journal of Advanced Multidisciplinary Research and Studies. https://doi.org/10.62225/2583049X.2026.6.3.6516"
     author: Dimitrios Gousopoulos
     q: 2
-    i: "?"
+    i: 2
     kind: causal
     rigour: "?"
 ---
 
-# AI-assisted inquiry produced larger decision-making gains than inquiry-only and traditional instruction in secondary climate-change education
+# Secondary classes taught climate change with AI-assisted inquiry gained more in decision-making scores than classes taught by inquiry without AI or by traditional instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Secondary students in the AI-assisted inquiry group improved more in decision-making reasoning than students in inquiry-only and traditional instruction groups. [→ Dimitrios Gousopoulos 2026](#dimitrios-gousopoulos-2026)
+`q2 i2` Secondary students in the AI-assisted inquiry group gained more in rubric-scored decision-making than students in the inquiry-only group (d = 0.69) and the traditional instruction group (d = 1.88); inquiry without AI also beat traditional instruction (d = 1.18). [→ Dimitrios Gousopoulos 2026](#dimitrios-gousopoulos-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Dimitrios Gousopoulos. (2026). Can AI-Assisted Inquiry Enhance Students' Decision-Making Skills in Socio-Scientific Issues? A Three-Group Experimental Study on Climate Change. International Journal of Advanced Multidisciplinary Research and Studies. https://doi.org/10.62225/2583049X.2026.6.3.6516
 
-`q2 · quasi-experiment` · `i?` · `causal · r?`
+`q2 · quasi-experiment` · `i2 · d=0.69 against inquiry-only; d=1.88 against traditional instruction` · `causal · r?`
 
 Quasi-experimental three-group pretest-posttest study with 270 secondary students (90 per group), with intact classes, not individual students, assigned to the conditions, comparing AI-assisted inquiry, inquiry without AI, and traditional instruction on climate-change decision-making. The study reports that "The AI-assisted group improved most, ahead of inquiry-only and of traditional instruction."
 

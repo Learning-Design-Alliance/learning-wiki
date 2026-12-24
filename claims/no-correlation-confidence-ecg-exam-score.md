@@ -47,5 +47,5 @@ Correlational analysis of the 52 enrolled students' baseline survey confidence r
 ## Related Claims
 - [Higher self-rated confidence in interpreting IOC correlates with better quiz performance, especially for normal IOC and BDI](confidence-correlates-ioc-quiz-performance.md) — reports the opposite
 - [Self-perceived competency correlates moderately with self-reported practice behavior, while objective knowledge correlates negatively with practice behavior](scs-cpbs-positive-okto-cpbs-negative-correlation.md) — related
-- [Repeated 5-minute reversed-classroom workshops produced significantly greater ECG interpretation score gains than a single 2-hour lecture course over 5 weeks](reversed-classroom-workshops-beat-lecture-ecg.md) — related
+- [Students at a hospital using repeated 5-minute reversed-classroom ECG workshops gained more in ECG interpretation scores over 5 weeks than students at two hospitals giving a single 2-hour lecture course](reversed-classroom-workshops-beat-lecture-ecg.md) — related
 - [Baseline interest in cardiology and self-reported ECG confidence did not correlate with ECG test improvement](interest-and-confidence-not-correlated-with-improvement.md) — related

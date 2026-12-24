@@ -47,7 +47,7 @@ Questionnaire statements S5 and S6 (33 respondents): "the majority 79% believes 
 ## Related Claims
 - [Students believe the experience of executing a real experiment cannot be substituted by taking measurements from a video-recorded experiment](real-experiment-experience-not-substituted-by-video.md) — related
 - [A video-executed laboratory lesson enabled discussion of more issues than traditional execution, but few students found it more beneficial](video-lesson-more-discussion-issues-less-benefit.md) — a narrower finding that bears on this claim
-- [Students overwhelmingly support VR as a supplementary anatomy learning tool but a majority do not see it fully replacing physical labs](students-support-vr-supplement-not-replacement.md) — related
+- [In a survey, 93% of medical students supported adding VR anatomy scenarios to the curriculum, while 51% agreed that VR could fully replace physical labs](students-support-vr-supplement-not-replacement.md) — related
 - [Medical students reported familiarity and confidence after virtual labs, but the labs did not fully replace hands-on experimental learning](virtual-labs-cannot-replace-hands-on-learning.md) — related
 - [Students view AI videos as appropriate for simple, visualizable, and supplemental learning contexts but inappropriate for complex, subjective, or interactive ones](students-contextualize-ai-video-appropriateness.md) — related
 - [Students rarely prepared an experimental situation for their videos (22%) although an experiment was shown in 64% of them](experiments-shown-but-rarely-prepared.md) — related

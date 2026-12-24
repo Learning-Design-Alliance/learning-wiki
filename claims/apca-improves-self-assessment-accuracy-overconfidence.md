@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In one 2×2 experiment with 120 undergraduates, an Assessment-Performance Calibration Activity (APCA) gave the most accurate self-assessment and least overconfidence, and adding a feedback-literacy script did not improve calibration further"
-description: In one 2×2 experiment with 120 undergraduates, an Assessment-Performance Calibration Activity (APCA) gave the most accurate self-assessment and least overconfidence, and adding a feedback-literacy script did not improve calibration further
+title: "In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performance Calibration Activity (APCA) had the lowest self-assessment error and overconfidence, but the group given APCA plus a feedback-literacy script did no better than ordinary AI use"
+description: "In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performance Calibration Activity (APCA) had the lowest self-assessment error and overconfidence, but the group given APCA plus a feedback-literacy script did no better than ordinary AI use"
 id: apca-improves-self-assessment-accuracy-overconfidence
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# In one 2×2 experiment with 120 undergraduates, an Assessment-Performance Calibration Activity (APCA) gave the most accurate self-assessment and least overconfidence, and adding a feedback-literacy script did not improve calibration further
+# In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performance Calibration Activity (APCA) had the lowest self-assessment error and overconfidence, but the group given APCA plus a feedback-literacy script did no better than ordinary AI use
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -38,8 +38,8 @@ sources:
 <!-- title before 2026-10-15: APCA improved self-assessment accuracy and reduced overconfidence, and the combined intervention did not outperform APCA alone on calibration -->
 
 ## Subclaims
-`q3 i?` The APCA group showed the lowest self-assessment error at T1 and T3, and the combined group did not consistently outperform the APCA-only group. [→ Dai 2026](#dai-2026)
-`q3 i?` The APCA group had the lowest overconfidence rate (5.0%) versus higher rates in the other groups. [→ Dai 2026 (2)](#dai-2026-2)
+`q3 i?` The APCA group showed the lowest self-assessment error at T1 and T3, and the combined group did not consistently outperform the APCA-only group; the APCA group had also started with lower error. [→ Dai 2026](#dai-2026)
+`q3 i?` The APCA group had the lowest overconfidence rate (5.0%), against 23.3% with regular AI use, 32.5% with the script alone and 30.0% with both. [→ Dai 2026 (2)](#dai-2026-2)
 
 ## Evidence
 
@@ -49,7 +49,7 @@ Dai (2026). Rethinking AI-assisted writing instruction: feedback literacy script
 
 `q3 · i?` · `causal · r2`
 
-Self-assessment accuracy analysis in the 2×2 experiment using baseline-adjusted models controlling for T0 SAA, because the APCA group started with lower raw error. No effect size value is printed for this contrast.
+Descriptive trends in self-assessment error in the 2×2 experiment. The APCA group started with lower raw error, so the author planned baseline-adjusted models, but the article prints no adjusted estimate, test or effect size for this contrast.
 
 > "In particular, the APCA group showed the lowest error at both T1 and T3, whereas the combined group did not consistently outperform the APCA-only group."
 
@@ -59,11 +59,12 @@ Dai (2026). Rethinking AI-assisted writing instruction: feedback literacy script
 
 `q3 · i?` · `causal · r2`
 
-Descriptive statistics across the four groups (Table 1) show the APCA group's lowest mean absolute error and overconfidence rate; the regular AI, FRAC, and combined groups showed higher error and overconfidence rates. Values are descriptive.
+Descriptive statistics across the four groups (Table 1) show the APCA group's lowest mean absolute error and overconfidence rate; mean absolute error was 2.25 with APCA, 4.17 with regular AI use, 4.40 with FRAC and 4.57 with both. Values are descriptive.
 
 > "The APCA group had the lowest mean absolute error (M = 2.25, SD = 1.87) and the lowest overconfidence rate (5.0%)."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The article's figures disagree: feedback uptake is 0.68 (FRAC) and 0.65 (combined) in Table 1 but 0.62 and 0.75 in the text, deep-revision shares also differ (28/45/32/48% against 25/40/35/55%), and the baseline-adjusted accuracy results are never printed.
 
 ## Related Claims
 

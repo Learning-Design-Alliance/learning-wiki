@@ -39,7 +39,7 @@ The article recommends specific reporting practices for future service-learning 
 
 ## Claims
 
-- [Service-learning has a statistically significant positive effect on student learning outcomes (d = .332)](../claims/service-learning-positive-effect-learning-outcomes.md) [+W]
+- [Undergraduates in service-learning courses had better learning outcomes than comparison students across 11 quasi-experimental studies (d = .332)](../claims/service-learning-positive-effect-learning-outcomes.md) [+W]
 
 ## Related Strategies
 

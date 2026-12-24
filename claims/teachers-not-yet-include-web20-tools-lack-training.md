@@ -48,5 +48,4 @@ Analysis of open-ended questionnaire answers (Q3.f) and group discussion in the 
 ## Related Claims
 - [Most surveyed marketing educators use GAI as a tool, followed by teammate and tutor, and 64% incorporate AI in their courses](marketing-educators-gai-use-tool-most-common.md) — related
 - [Most teachers participate in informal professional development activities, which generate more satisfaction than formal in-service days](informal-pd-more-satisfying-than-in-service.md) — related
-- [Students respond positively to e-mail exchanges, guest speaker interviews, and video projects aimed at cross-cultural awareness](positive-student-response-cross-cultural-activities.md) — related
-- [Forums were perceived as serial monologues with mandatory participation and were rarely a preferred tool](forums-serial-monologues-mandatory-participation.md) — related
+- [Trainees were divided on course forums: some found them motivating, others took part only because they had to, and few named them as a favourite tool](forums-serial-monologues-mandatory-participation.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Concept map teaching significantly raised Form Two students' structured-question History scores compared with conventional teaching"
-description: "Concept map teaching significantly raised Form Two students' structured-question History scores compared with conventional teaching"
+title: "Form Two students taught History with concept maps scored higher on structured questions than students taught conventionally at another school"
+description: "Form Two students taught History with concept maps scored higher on structured questions than students taught conventionally at another school"
 id: concept-maps-raise-structured-question-history-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Concept map teaching significantly raised Form Two students' structured-question History scores compared with conventional teaching
+# Form Two students taught History with concept maps scored higher on structured questions than students taught conventionally at another school
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -37,18 +37,18 @@ Nair, S. M. & Narayanasamy, M. (2017). The Effects of Utilising the Concept Maps
 
 `q2 · i?` · `causal · r2`
 
-Post-test ANCOVA for structured questions in the same quasi-experiment with pre-test scores as covariates. The concept-map group's scores were "significantly higher than the control group (F= 342.41; df= 1; p =0.000)".
+Post-test ANCOVA for structured questions in the same quasi-experiment with pre-test scores as covariates, with 36 students taught with concept maps at one school and 34 taught conventionally at another. The concept-map group's scores were "significantly higher than the control group (F= 342.41; df= 1; p =0.000)".
 
 > "The ANCOVA test results shown in Table 3 reveal that the scores of the experimental group are significantly higher than the control group (F= 342.41; df= 1; p =0.000)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The effects are implausibly large: overall post-test means of 36.22 (SD 4.30) and 19.79 (SD 4.54) out of 50 after six weeks, over 3 SD apart. School and method cannot be separated.
 
 ## Related Claims
 - [Concept map teaching significantly raised Form Two students' interest in learning History compared with conventional teaching](concept-maps-raise-interest-in-history.md) — related
-- [Concept map teaching significantly raised Form Two students' overall History achievement compared with conventional teaching](concept-maps-raise-overall-history-achievement.md) — a broader claim this one bears on
+- [Form Two students taught History with concept maps scored higher overall than students taught conventionally at another school](concept-maps-raise-overall-history-achievement.md) — a broader claim this one bears on
 - [SSII students taught trigonometry with concept mapping or cooperative learning achieved significantly higher post-test scores than students taught with conventional methods](concept-mapping-cooperative-learning-beat-conventional-trigonometry.md) — related
-- [Concept mapping teaching produced significantly higher biology achievement than lecture method among Nigerian Senior Secondary II students](concept-mapping-beats-lecture-biology-achievement.md) — related
+- [Nigerian Senior Secondary II students taught biology with concept mapping were reported to outperform those taught by lecture, but the printed statistics are inconsistent](concept-mapping-beats-lecture-biology-achievement.md) — related
 - [At pre-test the groups did not differ significantly on History achievement components but did differ significantly on interest](concept-map-history-pre-test-balance.md) — related
 - [Scheffe post-hoc comparisons ranked concept mapping highest, followed by cooperative learning, then conventional teaching, with all pairwise differences significant](scheffe-posthoc-concept-mapping-highest-trigonometry.md) — related
 - [Fifth-grade female students taught an English unit with e-Mind Maps scored significantly higher on the post achievement test than students taught with the traditional teacher-guide method](e-mind-maps-achievement-posttest-advantage.md) — related

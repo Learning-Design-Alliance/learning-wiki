@@ -69,7 +69,7 @@ Preregistered 2 × 2 mixed ANOVA (random 25% vs. random 75% groups) on final acc
 ## Related Claims
 - [In Experiment 1, overall final-test recall was lower in the blocked 50% group than in the random 25% group (d = 0.40), an exploratory between-groups difference.](blocked-list-structure-worse-final-recall.md) — related
 - [In spaced practice with post-feedback memory ratings, restudied Swahili–English pairs were recalled better than covertly or overtly retrieved pairs on a delayed final cued-recall test.](restudy-beat-retrieval-with-memory-ratings-spaced-practice.md) — related
-- [Transfer across response formats is incomplete: practicing terms benefited definition recall, but practicing definitions showed no overt-over-covert advantage on a term test](transfer-across-term-definition-formats-mixed.md) — related
+- [Retrieval practice transfers weakly across formats: practicing definitions gave no overt-over-covert advantage on a term test, and practicing terms did not raise definition recall above restudy](transfer-across-term-definition-formats-mixed.md) — related
 - [Overt retrieval practice produces higher delayed recall of definitions than covert retrieval practice for learners studying declarative concepts](overt-beats-covert-retrieval-definitions.md) — reports the opposite
 - [Overt retrieval also outperforms covert retrieval for key terms, but with a smaller advantage than for definitions](overt-beats-covert-retrieval-key-terms-smaller.md) — reports the opposite
 - [Overt student behavior is an unreliable proxy for covert cognitive engagement and instructional effectiveness](overt-behavior-unreliable-proxy-engagement.md) — related

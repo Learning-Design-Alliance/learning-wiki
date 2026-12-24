@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Example–problem pairs are more efficient than problem–example pairs for both gifted and nongifted primary school students
-description: Example–problem pairs are more efficient than problem–example pairs for both gifted and nongifted primary school students
+title: "Example–problem pairs led to similar test performance with less self-rated learning effort than problem–example pairs, for both gifted and nongifted primary school students"
+description: "Example–problem pairs led to similar test performance with less self-rated learning effort than problem–example pairs, for both gifted and nongifted primary school students"
 id: example-problem-pairs-more-efficient-both-gifted-nongifted
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Example–problem pairs are more efficient than problem–example pairs for both gifted and nongifted primary school students
+# Example–problem pairs led to similar test performance with less self-rated learning effort than problem–example pairs, for both gifted and nongifted primary school students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Studying example–problem pairs led to higher test performance with lower learning-phase effort investment than problem–example pairs, for gifted and nongifted students alike. [→ Coppens 2019](#coppens-2019)
+`q2 i?` Students who studied example–problem pairs reached a similar level of test performance with lower self-rated effort in the learning phase than students who studied problem–example pairs, for gifted and nongifted students alike. [→ Coppens 2019](#coppens-2019)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ Quasi-experiment with 126 Dutch primary students quasi-randomly matched by gende
 
 
 ## Related Claims
-- [Task sequence effects on mental effort reverse between learning phase and transfer test](effort-reversal-learning-versus-transfer-phase.md) — related
+- [Example–problem pairs lowered self-rated effort during learning but raised it on near transfer problems, compared with problem–example pairs](effort-reversal-learning-versus-transfer-phase.md) — related
 - [Starting with an example strongly benefits first practice problem performance, with a larger effect for gifted students](first-practice-problem-sequence-interaction.md) — related
 - [Example–problem pairs raise perceived competence but not perceived autonomy or enjoyment](example-problem-pairs-raise-perceived-competence.md) — related
 - [Example-first conditions outperformed problem-first conditions on an immediate circuit test](worked-example-problem-sequences.md) — a broader claim this one bears on

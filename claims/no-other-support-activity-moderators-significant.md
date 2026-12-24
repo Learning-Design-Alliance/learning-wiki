@@ -12,7 +12,7 @@ newest_evidence: 2022
 sources:
   - id: mok-2022
     resource: "https://doi.org/10.1016/j.edurev.2023.100552"
-    title: "Mok, S. Y., Rupp, D., & Holzberger, D. (2022). What kind of individual support activities in interventions foster pre-service and beginning teachers' self-efficacy? A meta-analysis. Preprint submitted for peer-review. https://doi.org/10.1016/j.edurev.2023.100552"
+    title: "Mok, S. Y., Rupp, D., & Holzberger, D. (2022). What kind of individual support activities in interventions foster pre-service and beginning teachers' self-efficacy? A meta-analysis. Educational Research Review, 40, 100552. https://doi.org/10.1016/j.edurev.2023.100552"
     author: "Mok, S. Y., Rupp, D., & Holzberger, D."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Mok 2022
 
-Mok, S. Y., Rupp, D., & Holzberger, D. (2022). What kind of individual support activities in interventions foster pre-service and beginning teachers' self-efficacy? A meta-analysis. Preprint submitted for peer-review. https://doi.org/10.1016/j.edurev.2023.100552
+Mok, S. Y., Rupp, D., & Holzberger, D. (2022). What kind of individual support activities in interventions foster pre-service and beginning teachers' self-efficacy? A meta-analysis. Educational Research Review, 40, 100552. https://doi.org/10.1016/j.edurev.2023.100552
 
 `q3 · i?` · `quant-synthesis · r?`
 
@@ -45,7 +45,7 @@ Meta-regression moderator analyses across the 28-study sample found no significa
 
 
 ## Related Claims
-- [Providing feedback on lesson plans amplifies the intervention effect on teacher self-efficacy (large effect, near-significant)](feedback-lesson-plans-amplifies-self-efficacy-effect.md) — possibly the same claim (merge candidate)
-- [Guided reflection was the most frequently applied individual support activity in the included interventions](guided-reflection-most-frequent-support-activity.md) — related
+- [Interventions with feedback on lesson plans had a larger effect on early-career teachers' self-efficacy than those without support, but the difference was not significant](feedback-lesson-plans-amplifies-self-efficacy-effect.md) — possibly the same claim (merge candidate)
+- [Guided reflection was the most common support activity in interventions for early-career teachers, but it was not linked to larger self-efficacy gains](guided-reflection-most-frequent-support-activity.md) — related
 - [Interventions with individual support activities improve pre-service and beginning teachers' self-efficacy with a medium-sized overall effect](interventions-medium-effect-teacher-self-efficacy.md) — related
 - [Nurses reported that actively self-reflecting, including on what they did well, was useful for developing Teach-Back skills and analysing technique effectiveness](guided-self-reflection-useful-for-teachback-skills.md) — related

@@ -48,4 +48,4 @@ Contrast experiment with 80 bachelor students at two Chinese colleges, chosen at
 - [Both digital and traditional media improve COVID-19 knowledge over no media, with digital media higher than the brochure](digital-media-higher-than-traditional-brochure.md) — related
 - [No significant knowledge-score difference between the VR-device group and the desktop group, with VR slightly lower and harder to complete](vr-vs-desktop-no-significant-difference-covid-system.md) — related
 - [Immediate factual knowledge gains are media-equivalent across immersive VR, desktop VR, and control conditions](immediate-factual-learning-media-equivalent.md) — reports the opposite
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related

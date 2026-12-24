@@ -45,8 +45,8 @@ Review's account of Yoon et al.'s (2021) study facilitating SRL in a three-week 
 
 
 ## Related Claims
-- [Better online learning outcomes in a flipped course tend to produce better in-class readiness, which further leads to better after-class performance and exam grades](spencer-2022-accumulative-fc-achievements.md) — related
-- [A DLS with multiple scaffolds improved achievement and SRL attitudes, with high-achieving students beating traditional teaching but not flipped classroom](multiple-scaffolds-dls-achievement-srl.md) — related
+- [In a flipped calculus course, students with better online learning outcomes tended to be better prepared in class and to do better after class and on exams](spencer-2022-accumulative-fc-achievements.md) — related
+- [In one three-class study, the class using a digital learning system with multiple scaffolds scored higher on achievement and self-regulated learning, and its high achievers outscored those taught traditionally but not those in a flipped classroom](multiple-scaffolds-dls-achievement-srl.md) — related
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a broader claim this one bears on
 - [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) — related
 - [Instructional design features of CE activities (peer interaction, feedback, self-assessments, flipped classroom) are positively associated with SRL strategies](ce-instructional-features-associated-srl.md) — related
@@ -56,7 +56,7 @@ Review's account of Yoon et al.'s (2021) study facilitating SRL in a three-week 
 - [Students in a flipped classroom group rated their instructional material motivation higher than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-motivation-imms.md) — related
 - [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — related
 - [Smart board-supported teaching of the 7th-grade unit 'electricity in our lives' produced higher post-test achievement than the 2005 Science and Technology curriculum](smart-board-higher-posttest-achievement-electricity-unit.md) — related
-- [Experimental-group students' self-regulated learning skills scores rose significantly from pre-test to post-test under the flipped classroom strategy](fcrs-pre-post-srls-gain.md) — related
+- [Students in a flipped classroom section rated their self-regulated learning skills higher after the course than before it, and higher than a traditionally taught section](fcrs-pre-post-srls-gain.md) — related
 - [Self-reflection prompts improve post-training theoretical knowledge in a brief online asynchronous training module (medium effect)](self-reflection-improves-knowledge-quiz-gains.md) — a narrower finding that bears on this claim
 - [Self-reflection prompts improve two specific procedural interviewing skills — specifying the problem behaviour and questioning its consequences — but not procedural skills overall](self-reflection-improves-specific-procedural-skills.md) — related
 - [Blended learning raises medical students' communication knowledge by roughly 17 points over a face-to-face lecture alone](blended-learning-raises-communication-knowledge-rct.md) — related

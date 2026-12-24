@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Explicit correction improves adult L2 learners' responses on corrected suffixation items during the feedback session"
-description: "Explicit correction improves adult L2 learners' responses on corrected suffixation items during the feedback session"
+title: "Adult learners of French whose errors were explicitly corrected did better on the corrected suffixation items than uncorrected learners, but showed no evidence of generalizing the rules to new items"
+description: "Adult learners of French whose errors were explicitly corrected did better on the corrected suffixation items than uncorrected learners, but showed no evidence of generalizing the rules to new items"
 id: explicit-correction-improves-feedback-session-responses
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1017/S0142716400005555"
     title: "Susanne Carroll, Merrill Swain, and Yves Roberge. (1992). The role of feedback in adult second language acquisition: Error correction and morphological generalizations. Applied Psycholinguistics, Volume 13, Issue 2. https://doi.org/10.1017/S0142716400005555"
     author: Susanne Carroll, Merrill Swain, and Yves Roberge
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: "?"
 ---
 
-# Explicit correction improves adult L2 learners' responses on corrected suffixation items during the feedback session
+# Adult learners of French whose errors were explicitly corrected did better on the corrected suffixation items than uncorrected learners, but showed no evidence of generalizing the rules to new items
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
+> **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 1992 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Experimental subjects who received correction gave feedback-session responses that differed in favor of the experimental groups relative to comparison subjects who were never corrected. [→ Susanne Carroll 1992](#susanne-carroll-1992)
+`q2 i?` Learners who received correction did better on the feedback items than comparison learners who were never corrected, but the groups did not differ in a way that showed learned generalizations when guessing responses to novel items. [→ Susanne Carroll 1992](#susanne-carroll-1992)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Susanne Carroll, Merrill Swain, and Yves Roberge. (1992). The role of feedback in adult second language acquisition: Error correction and morphological generalizations. Applied Psycholinguistics, Volume 13, Issue 2. https://doi.org/10.1017/S0142716400005555
 
-`q3 · i?` · `causal · r?`
+`q2 · i?` · `causal · r?`
 
-In the experimental study, 79 adult native speakers of English learning French were individually trained on two suffixation rules; experimental subjects received correction for erroneous responses. Analyses showed "differences in favor of the experimental groups" on feedback responses. No effect size is printed.
+In the experimental study, 79 adult native speakers of English learning French were individually trained on two suffixation rules; experimental subjects received correction for erroneous responses. Analyses showed "differences in favor of the experimental groups" on feedback responses, but guessing responses to novel stimuli "showed no evidence of learned generalizations". Only the abstract was available: it prints no effect size and does not say how learners were assigned to groups.
 
 > "Analyses of feedback responses indicated differences in favor of the experimental groups, but comparisons of guessing responses between experimental and comparison groups showed no evidence of learned generalizations."
 

@@ -45,5 +45,5 @@ Narrative review attribution: the review reports, citing Boulton et al. (1997), 
 
 
 ## Related Claims
-- [The catheterization domain score is significantly higher after procedural workshop training than after high-fidelity simulation training](catheterization-domain-higher-procedural-workshop-ecmo.md) — related
+- [Residents scored higher on the catheterization domain after a procedural workshop than after high-fidelity simulation, mainly because of better communication; cannulation time and total quality score did not differ](catheterization-domain-higher-procedural-workshop-ecmo.md) — related
 - [Procedural simulation workshop training is associated with better advanced communication performance than high-fidelity simulation training](procedural-workshop-better-advanced-communication-ecmo.md) — related

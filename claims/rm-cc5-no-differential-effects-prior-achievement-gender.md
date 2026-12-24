@@ -60,10 +60,10 @@ Confirmatory RQ2 subgroup analyses of the MCIS RCT: students divided into four G
 - [The exam playbook intervention showed no statistically significant treatment-effect differences by gender, race, class standing, or prior performance](exam-playbook-no-subgroup-treatment-differences.md) — related
 - [The simulation advantage and interest differences hold across subgroups of age, gender, school form, and grade](no-subgroup-differences-method-comparison.md) — related
 - [No significant gender differences in CTAT performance within either educational pathway](no-gender-differences-ctat-performance.md) — related
-- [The blended learning treatment effect on reading scores did not differ as a function of grade](core5-treatment-effect-uniform-across-grades.md) — related
+- [The reading advantage of schools that adopted a blended learning programme (Core5) over comparison schools did not differ by grade, kindergarten to fifth](core5-treatment-effect-uniform-across-grades.md) — related
 - [Small group size functions as a manipulable proxy for treatment intensity in early mathematics interventions, though its intensity advantage did not improve outcomes in this trial](group-size-as-treatment-intensity-proxy.md) — related
 - [Age and gender showed no significant effects on performance in the sample, though the authors call for exploration of their combined effect with a larger sample](age-gender-no-significant-effects-infant-sample.md) — related
-- [Blended learning treatment showed no significant reading achievement advantage over face-to-face instruction for sixth-grade ELA students](blended-learning-no-reading-achievement-advantage-middle-school.md) — related
+- [Two schools using blended learning in sixth-grade English showed no consistent reading achievement advantage over one face-to-face school](blended-learning-no-reading-achievement-advantage-middle-school.md) — related
 - [No significant difference in recall between video podcast and live lecture holds across topics, genders and prior academic performance subgroups](recall-equivalence-robust-across-subgroups.md) — related
 - [The peer assessment effect was homogeneous: no subgroup differences by gender, race, prior coursework, class year or aptitude](peer-assessment-effect-homogeneous-across-subgroups.md) — related
 - [Gender does not significantly moderate TRIAD treatment effects on first-grade mathematics achievement](gender-not-moderator-triad-first-grade.md) — related

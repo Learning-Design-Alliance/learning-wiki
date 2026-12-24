@@ -46,7 +46,7 @@ Observational photographic assessment of 17 randomly selected students during a 
 
 ## Related Claims
 - [Third-year dental students have good baseline knowledge of dental ergonomics before any teaching, with no difference between groups](baseline-ergonomics-knowledge-72-percent.md) — related
-- [Live lectures and videos produce similar learning outcomes in dental ergonomics, with no statistically significant difference between formats](live-lectures-videos-similar-ergonomics-outcomes.md) — related
+- [Live lectures and videos produced similar knowledge test scores in dental ergonomics, with no statistically significant difference between formats](live-lectures-videos-similar-ergonomics-outcomes.md) — related
 - [Ergonomic working posture quality varies by component: students succeeded best at clock position and shoulder rest, least at neck inclination and lumbar lordosis](ergonomic-posture-component-variation.md) — a narrower finding that bears on this claim
 - [Dental undergraduates' ergonomic knowledge scores rose from pre-test to post-test after a microscope-based experiential ergonomics course, in one single-group pre-post study (p < 0.001 for all three knowledge items)](dom-experiential-course-improved-ergonomic-knowledge.md) — related
 - [Teaching dental ergonomics significantly improves students' theoretical knowledge regardless of whether live lectures or videos come first](ergonomics-teaching-significant-knowledge-gain.md) — related

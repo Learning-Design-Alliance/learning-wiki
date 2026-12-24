@@ -47,5 +47,5 @@ Binomial test for equal proportions comparing total communicative signs (uses of
 - [Experimental group children outperformed controls in indexical gestures at post-test after performing fewer at pre-test](eg-indexical-gestures-outperformed-post-test.md) — related
 - [Only experimental group children performed ostensive gestures at post-test, with frequency statistically different from controls](eg-ostensive-gestures-post-test.md) — related
 - [After a blended HIV-testing educational programme, participating GPs had twice as many laboratory-documented HIV tests as control GPs, versus 50% more before the programme](blended-programme-doubled-lab-hiv-tests.md) — related
-- [Flipped classroom students are nearly twice as likely to meet physical activity recommendations as traditional-instruction students immediately post-course.](fc-doubles-odds-of-meeting-pa-guidelines.md) — related
+- [Flipped classroom students had 1.87 times the odds of reporting enough physical activity to meet guidelines, compared with traditional-instruction students, immediately after the course](fc-doubles-odds-of-meeting-pa-guidelines.md) — related
 - [Interleaved mathematics assignments nearly doubled final test performance compared with blocked assignments in seventh grade (72% vs. 38%, d = 1.05)](interleaved-math-practice-nearly-doubles-test-scores.md) — related

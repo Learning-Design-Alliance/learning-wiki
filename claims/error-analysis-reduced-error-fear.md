@@ -45,7 +45,7 @@ In the same semi-structured interviews, students reported that initial embarrass
 
 ## Related Claims
 - [Interviewed experimental-group students reported that error analysis-based learning improved their understanding of proportional reasoning concepts and skills](error-analysis-interview-understanding-gains.md) — related
-- [Teaching mathematics in English using CLIL improved pupils' motivation and reduced fear of the subject.](clil-maths-motivation-fear-reduction.md) — related
+- [Authors of a CLIL mathematics project say pupils became more motivated and less afraid of mathematics and English, but report no measure of either change](clil-maths-motivation-fear-reduction.md) — related
 - [Error-tolerant classroom culture training reduces students' fear of making errors in mathematics lessons](error-tolerant-culture-reduces-fear-of-errors.md) — related
 - [Adding error-analysis strategy instruction to error-tolerant culture training yields no additional benefit over culture training alone](no-differential-benefit-strategy-instruction.md) — related
 - [Fear of embarrassment and lack of psychological safety reduce nursing students' participation and retention in active learning activities](psychological-safety-barrier-active-learning-nursing.md) — related

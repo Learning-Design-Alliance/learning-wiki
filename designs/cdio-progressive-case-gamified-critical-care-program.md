@@ -43,7 +43,7 @@ A semester-long critical care nursing program in which progressive cases, microl
 - [Cdio Gamified Higher Cpr Performance Nursing](../claims/cdio-gamified-higher-cpr-performance-nursing.md) [+M]
 - [Cdio Gamified Higher Theoretical And Course Scores](../claims/cdio-gamified-higher-theoretical-and-course-scores.md) [+M]
 - [Cdio Gamified Higher Teaching Evaluation](../claims/cdio-gamified-higher-teaching-evaluation.md) [+M]
-- [Gamified Activities Engaging But Nervousness Common](../claims/gamified-activities-engaging-but-nervousness-common.md) [~M]
+- [Gamified Activities Engaging But Nervousness Common](../claims/gamified-activities-engaging-but-nervousness-common.md) [~W]
 
 ## Related Designs
 - 

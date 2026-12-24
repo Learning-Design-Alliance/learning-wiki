@@ -45,7 +45,7 @@ A three-cohort comparison of final examination scores among 1576 clinical medici
 
 
 ## Related Claims
-- [HBOPPPS raised subjective-question scores significantly, but objective-question scores did not improve over offline BOPPPS](hboppps-subjective-not-objective-score-gains.md) — related
+- [Medical students taught physiology with hybrid online and offline BOPPPS scored higher on essay questions than an earlier cohort taught offline BOPPPS, but not on objective questions](hboppps-subjective-not-objective-score-gains.md) — related
 - [The HBOPPPS cohort had a significantly higher rate of excellence and a significantly lower rate of poor or failure scores than the other two cohorts](hboppps-score-distribution-excellence-failure.md) — a narrower finding that bears on this claim
 - [BOPPPS-flipped classroom reform is linked to significantly higher final examination scores and a distribution shift toward higher grade intervals](boppps-flipped-higher-final-exam-scores.md) — a broader claim this one bears on
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — a broader claim this one bears on

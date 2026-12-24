@@ -186,7 +186,7 @@ actions:
       quote: Tell families to keep using the heritage language at home; never advise switching to the school language.
     evidence:
     - claim: spanish-home-use-does-not-limit-english-learning
-      marker: +M
+      marker: +W
       anchor: Default design, while the relationship is untested
       contrast: descriptive
       scope:
@@ -194,7 +194,7 @@ actions:
         in:
         - pre-k-12
     - claim: l1-maintenance-supports-l2-without-cost
-      marker: +M
+      marker: +W
       anchor: Default design, while the relationship is untested
       contrast: descriptive
       scope:

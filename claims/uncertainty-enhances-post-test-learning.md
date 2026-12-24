@@ -66,4 +66,4 @@ An ANCOVA on post-test scores adjusting for prior knowledge in the same randomiz
 ## Related Claims
 - [No significant group differences in motivation, accuracy, response time, or reading time between uncertain and certain groups](no-group-differences-secondary-measures.md) — related
 - [Post-test performance is positively associated with accuracy, response time, uncertainty, and motivation](post-test-associated-with-accuracy-response-time-uncertainty-motivation.md) — related
-- [Uncertainty is positively associated with learner motivation in game-like environments](uncertainty-positively-associated-motivation.md) — related
+- [Adding chance-based uncertainty to a quiz game did not significantly change learners' motivation](uncertainty-positively-associated-motivation.md) — related

@@ -47,4 +47,4 @@ Evaluation of the Virtual Physics System (ViPS), which combines pulley simulatio
 ## Related Claims
 - [DeepTutor's macro-adaptive learning-progressions selection produced 0.79 σ pretest-posttest gains in a small evaluation, versus very little learning without dynamic dialog selection](deeptutor-macro-adaptivity-gains.md) — related
 - [Retention of clinical reasoning skills one month after the exercise does not differ between virtual-patient and standardized-patient training, though scores slightly decline from posttest](vp-sp-retention-one-month-no-difference.md) — related
-- [Knowledge gains from high-fidelity simulation training were more durable over two years than gains from interactive video-case training](hfs-better-two-year-knowledge-retention.md) — related
+- [Two years after training, the MCQ improvement over pre-test was larger with high-fidelity simulation than with video cases, but the decline since training did not differ significantly between groups](hfs-better-two-year-knowledge-retention.md) — related

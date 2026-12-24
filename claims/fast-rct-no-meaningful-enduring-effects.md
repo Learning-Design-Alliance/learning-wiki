@@ -43,6 +43,7 @@ Cluster RCT with 60 Philadelphia elementary schools randomized to FAST or contro
 > "For the larger RCT, we found no meaningful, enduring effects (positive or negative) of FAST on any of the key outcomes included in the logic model underlying the intervention. Specifically, we found no statistically significant program effects of FAST on parental social support, parent-child relationship building, parent-school engagement, the home environment, student academic learning, or student social and behavioral development."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The report's summary understates its own tables: Exhibit 6 marks a negative vocabulary (PPVT-IV) effect for Cohort 1 in Grade 1 (appendix: -0.23 SD, p = .019) and the appendix prints a school-based involvement effect for Cohort 2 in kindergarten (0.24 SD, p = .012), while the prose says there was no significant effect on either.
 
 ## Learner Variables
 - [Social Supports](../learner-variables/social-supports.md) — outcome: instruction changes it
@@ -50,7 +51,7 @@ Cluster RCT with 60 Philadelphia elementary schools randomized to FAST or contro
 ## Related Claims
 
 - [Parent involvement is associated with higher academic achievement in meta-analyses of mostly correlational studies](parent-involvement-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
-- [Small isolated effects on family conflict (negative) and parent-teacher joining (positive) appeared but were not enduring and may be spurious](fast-isolated-small-effects-possibly-spurious.md) — a narrower finding that bears on this claim
+- [Being offered FAST was followed by slightly more reported family conflict in one cohort and slightly better parent-teacher joining in the other, but neither effect lasted or recurred and both may be spurious](fast-isolated-small-effects-possibly-spurious.md) — a narrower finding that bears on this claim
 - [The impact of FAST did not differ significantly by student subgroups or school characteristics in the RCT](fast-no-subgroup-differential-impact.md) — related
 - [FAST take-up was far below the projected 60 percent participation rate, with only about 20 percent typical participation per year](fast-takeup-far-below-projected.md) — related
 - [The study concluded FAST is unlikely to meaningfully contribute to turning around low-performing schools, though reading benefits may exist for participating families](fast-unlikely-school-turnaround-conclusion.md) — related

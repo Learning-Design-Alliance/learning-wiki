@@ -54,4 +54,4 @@ Randomized two-group experiment with 30 beginning L1-Persian EFL learners (15 pe
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — a broader claim this one bears on
 - [All three groups benefited from the instructional intervention, with both experimental groups benefiting the most](all-groups-benefited-experimental-most.md) — related
 - [Absence of any of the three model components slows EFL language development](missing-component-slows-development.md) — a broader claim this one bears on
-- [All output vocabulary tasks are more effective than a no-focus control task for EFL learners' receptive and productive vocabulary knowledge](output-tasks-beat-control-vocabulary-efl.md) — related
+- [EFL learners given any of four output vocabulary tasks scored higher on receptive vocabulary than a control class; for productive vocabulary the printed comparisons show this only for sentence writing](output-tasks-beat-control-vocabulary-efl.md) — related

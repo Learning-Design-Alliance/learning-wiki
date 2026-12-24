@@ -61,7 +61,7 @@ Summarization is one of the most consistently supported study strategies, but on
 - [Group A scored higher than the other groups on Knowledge Quality of collaborative summary notes, with effect sizes of at least 0.7](../claims/group-a-knowledge-quality-highest.md) [+W]
 - [Page readers tended to include more details in their summaries than Scroll readers (a marginal result, p = .056), while recall of main ideas did not differ significantly](../claims/page-presentation-summary-details-recall.md) [~W]
 - [Nearly half of sixth graders' written products from multiple texts show poor integration quality](../claims/poor-integration-quality-sixth-graders-written-products.md) [+W]
-- [Snippet selection contributes to integration quality over and above reading fluency and reading comprehension](../claims/snippet-selection-predicts-integration-above-reading-skills.md) [+W]
+- [Snippet selection predicts integration quality over and above reading fluency and reading comprehension](../claims/snippet-selection-predicts-integration-above-reading-skills.md) [+W]
 - [The 3-2-1 strategy shows no statistically significant effect on EFL students' ability to summarize the text](../claims/3-2-1-strategy-no-effect-on-summarization.md) [-M] — attached 2026-11-01 from Hashem Ahmed Alsamadani (2011), which proposed "The 3-2-1 reading strategy"; tests this page's relationship.
 
 ## The evidence by question

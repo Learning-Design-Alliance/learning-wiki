@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Writing teaching materials for secondary students produced larger conceptual-mastery gains than writing a paper for the lecturer in modern physics
-description: Writing teaching materials for secondary students produced larger conceptual-mastery gains than writing a paper for the lecturer in modern physics
+title: "Pre-service physics teachers who wrote teaching materials for secondary students gained more in modern physics concept mastery than physics students who wrote a paper for the lecturer"
+description: "Pre-service physics teachers who wrote teaching materials for secondary students gained more in modern physics concept mastery than physics students who wrote a paper for the lecturer"
 id: teaching-material-writing-larger-conceptual-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Writing teaching materials for secondary students produced larger conceptual-mastery gains than writing a paper for the lecturer in modern physics
+# Pre-service physics teachers who wrote teaching materials for secondary students gained more in modern physics concept mastery than physics students who wrote a paper for the lecturer
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
@@ -37,12 +37,12 @@ Sinaga, P. & Feranie, S. (2017). Enhancing Critical Thinking Skills and Writing 
 
 `q2 · i3` · `causal · r1`
 
-Quasi-experimental pretest-posttest non-equivalent control group study of 82 fourth-semester students; Table 1 shows experimental normalized gains of "0.69" and "0.59" versus control "0.19" and "0.36"; Table 2 reports Cohen's d = 0.93 for wave-particle properties and d = 0.76 for matter waves.
+Quasi-experimental pretest-posttest non-equivalent control group study of 82 fourth-semester students, comparing an intact Physics Education class (n = 46, teaching materials) with an intact Physics class (n = 36, paper for the lecturer), so the task and the study programme cannot be separated; Table 1 shows experimental normalized gains of "0.69" and "0.59" versus control "0.19" and "0.36"; Table 2 reports Cohen's d = 0.93 for wave-particle properties and d = 0.76 for matter waves.
 
 > "Wave particle properties  Control 50.28 26.24 0.19 Experimental  78.12 29.42 0.69 Matter waves Control 60.76 38.22 0.36 Experimental  74.86 37.57 0.59"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1 prints a control gain of 0.19 for wave-particle properties, but its own means (26.24 to 50.28) give about 0.33; the other three gains match their means.
 
 ## Related Claims
 - [Experimental class significantly outperformed control class in ability to write physics teaching materials on both topics](kruskal-wallis-significant-writing-difference.md) — related

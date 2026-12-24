@@ -48,7 +48,7 @@ Satisfaction survey responses from 437 workshop attendances; the 2023–2024 sur
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — related
 - [Students rated all student-facing design principles positively, with formative assessment and learning content rated highest (above 6 on a 7-point scale)](design-principles-rated-positively-survey.md) — related
 - [Subjects reported high satisfaction with the computer-based mapping training](high-satisfaction-concept-map-training.md) — related
-- [In an exploratory pilot (n=8), students rated LEA's usability, Chat Mode, Quiz Mode, learning outcomes, and trust mostly positively, with Chat Mode the strongest performer](lea-pilot-positive-usability-chat-quiz-trust.md) — related
+- [In an exploratory pilot (n=8), students rated an AI tutor's course-grounded Chat Mode and Quiz Mode more favourably than its Socratic Tutor Mode](lea-pilot-positive-usability-chat-quiz-trust.md) — related
 - [Workshop participation was sustained across 2 academic years, with an overall occupancy rate of 61.1%](sustained-participation-occupancy-rate.md) — related
 - [Participants rated the POCUS course near the maximum on all evaluation measures, exceeding the pre-set satisfaction threshold](pocus-course-high-satisfaction-ratings.md) — related
 - [Participants report very high satisfaction with the cadaveric workshop's content, quality, and materials](cadaveric-workshop-high-satisfaction.md) — related

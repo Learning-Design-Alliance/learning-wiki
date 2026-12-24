@@ -48,5 +48,5 @@ Percent-converted analysis of assessment report aspects shown in Figure 1(A), fr
 ## Related Claims
 - [In local-wisdom-based remedial development, implementation scores highest (71.54%) and originality lowest](remedial-aspects-implementation-highest-originality-lowest.md) — related
 - [A local-wisdom-based social studies learning model is judged feasible by expert panels, with CVR > 0 on every assessed item](local-wisdom-model-expert-feasibility-cvr.md) — related
-- [Student teachers' local-wisdom-based assessment development reaches the Good category while remedial development reaches only Sufficient](assessment-good-remedial-sufficient-local-wisdom.md) — related
+- [Biology student teachers scored about the same on designing assessments and remedial teaching based on local wisdom, though the two were rated Good and Sufficient against different cut-offs](assessment-good-remedial-sufficient-local-wisdom.md) — related
 - [Student teachers show no significant difference in ability to develop local-wisdom-based assessment versus remedial designs](student-teachers-equal-ability-local-wisdom-assessment-remedial.md) — related

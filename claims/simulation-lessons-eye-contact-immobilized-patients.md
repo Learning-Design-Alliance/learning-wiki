@@ -45,7 +45,7 @@ Theme from the application-to-practice category of the focus-group analysis. One
 
 
 ## Related Claims
-- [Four months after the simulation, interns reported applying lessons about communication content — setting expectations on process and timing and providing frequent updates — to clinical practice](simulation-lessons-communication-content.md) — related
+- [Four months after playing patients or family members in a simulation, emergency medicine interns named setting expectations on process and timing and giving frequent updates as lessons to apply in practice](simulation-lessons-communication-content.md) — related
 - [Simulated communication skills training using augmented reality with real-time feedback increases nursing students' eye contact and empathy versus traditional training](ar-communication-training-eye-contact-empathy.md) — related
 - [Interns framed good patient care as patient advocacy, responsiveness to patient and family needs and concerns, and cognizance of time and waits](simulation-lessons-advocacy-responsiveness-time.md) — related
 - [The expert leader established eye contact with team members more frequently during direct orders](fpa-expert-eye-contact-during-direct-orders.md) — related

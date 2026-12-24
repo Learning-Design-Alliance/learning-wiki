@@ -64,7 +64,7 @@ Same 300-student experiment: after training, students read a science text and an
 
 
 ## Related Claims
-- [iSTART training improved high school students' self-explanation quality at posttest](istart-improved-self-explanation-quality.md) — related
+- [iSTART training improved the quality of high school students' prompted self-explanations at posttest compared with no training](istart-improved-self-explanation-quality.md) — related
 - [Deterministic interaction patterns relate to delayed retention self-explanation quality but not posttest performance](hurst-relates-to-retention-not-posttest.md) — related
 - [iSTART training showed no effect on posttest comprehension when participants were prompted to self-explain](istart-no-effect-posttest-comprehension.md) — related
 - [Students who interact more deterministically within iSTART-ME generate higher quality self-explanations during training](deterministic-interaction-patterns-higher-training-self-explanation-quality.md) — related

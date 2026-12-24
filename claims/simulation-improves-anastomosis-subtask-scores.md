@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulation improves trainee scores on individual technical subtasks of coronary anastomosis
-description: Simulation improves trainee scores on individual technical subtasks of coronary anastomosis
+title: "Trainees' scores on individual technical subtasks of coronary anastomosis were higher after simulation training than before it"
+description: "Trainees' scores on individual technical subtasks of coronary anastomosis were higher after simulation training than before it"
 id: simulation-improves-anastomosis-subtask-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Simulation improves trainee scores on individual technical subtasks of coronary anastomosis
+# Trainees' scores on individual technical subtasks of coronary anastomosis were higher after simulation training than before it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q2`
@@ -37,7 +37,7 @@ O'Dwyer M, Fleming CA, Ahern S, Barrett S, Raftery NB, Ní Dhonnchú T, Doddakul
 
 `q2 · i?` · `quant-synthesis · r3`
 
-Subanalysis of OSAT component scores for individual anastomosis steps (Fig. S1), subclassified as described in the data-extraction methods. The article reports significant improvement in all listed subtasks, with heterogeneity present in many of them; no effect sizes are printed.
+Subanalysis of OSAT component scores for individual anastomosis steps (Fig. S1), subclassified as described in the data-extraction methods. Scores before and after simulation were compared, without a control group. The article reports significant improvement in all listed subtasks, with heterogeneity present in many of them; no effect sizes are printed.
 
 > "Simulation was associated with significant improvement in all trainee scores in arteriotomy, graft orientation, bite/depth of bite, spacing, use of castro/needle holder, use of forceps, needle angles, needle transfer, suture management, knot tying, hand mechanics, use of both hands, economy of time and configuration of anastomosis."
 

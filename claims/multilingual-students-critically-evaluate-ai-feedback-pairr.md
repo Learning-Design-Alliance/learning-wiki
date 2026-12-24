@@ -49,10 +49,10 @@ Case-study analysis of three multilingual international students (Pengxi, Haoyu,
 - [Overreliance on AWE may lower learners' critical thinking and creativity](awe-overreliance-lowers-critical-thinking-creativity.md) — related
 - [Students did not consistently detect scientific errors in ChatGPT responses, and students with stronger prior knowledge evaluated AI responses more critically](prior-knowledge-supports-critical-ai-evaluation.md) — related
 - [After PAIRR, most students prefer combined peer and AI feedback over either source alone](pairr-builds-confidence-in-ai-while-affirming-human-feedback.md) — related
-- [Synchronous AI suggestions shape subsequent writing, offering new ideas but risking influence over the writer's voice and argument](synchronous-suggestions-shape-subsequent-writing.md) — related
+- [Writers reported that suggestions from a synchronous AI agent shaped what they wrote next, giving new ideas but risking their own voice and argument](synchronous-suggestions-shape-subsequent-writing.md) — related
 - [Students encountered usability obstacles: text-recognition errors, feedback-generation delays, and overly complex vocabulary](ai-helper-usability-obstacles.md) — related
 - [AI and peer feedback differed in complementary ways: AI gave general, rubric-driven, actionable feedback while peers gave more specific, contextual feedback](ai-and-peer-feedback-complementary.md) — related
 - [One focal student exhibited a critical-pragmatic humanistic AI literacy, conceptualizing AI as a manipulable tool and evaluating it by rhetorical efficiency](zhimo-critical-pragmatic-humanistic-ai-literacy.md) — a narrower finding that bears on this claim
-- [Comparative evaluation of AI output taught students that AI is not infallible and reinforced critical reading](ai-comparative-evaluation-critical-reading.md) — related
+- [Four doctoral students who compared AI output with their own observations reported learning that AI is not infallible](ai-comparative-evaluation-critical-reading.md) — related
 - [Script&Shift rated marginally higher than chat on maintaining original voice, with no significant difference on the AI-did-not-replace-my-writing item](voice-preservation-marginal-no-difference-replacement.md) — related
 - [Interviews with 20 students suggested that structured prompting helped students improve confidence, clarify mathematical concepts, and recognize the need to critically evaluate chatbot-generated responses.](structured-prompting-interview-confidence-critical-evaluation.md) — related

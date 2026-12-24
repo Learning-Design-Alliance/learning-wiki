@@ -41,7 +41,7 @@ The paper translates its findings into a design space for interest-based AI tuto
 ## Claims
 
 - [Tutors integrated interests either peripherally (inserted into prepared content at specific points) or centrally (interest as the lesson's organizing frame), with central integration used in most sessions](../claims/central-versus-peripheral-interest-integration.md) [+W]
-- [Analogical bridges were the most frequently used mechanism of interest integration, with illustrative examples and contextualizing scenarios also employed](../claims/interest-integration-mechanisms-frequency.md) [+W]
+- [Tutors asked to teach through a student's interest used analogies most often (38 of 71 instances), then illustrative examples (23) and scenarios (10)](../claims/interest-integration-mechanisms-frequency.md) [+W]
 - [Students and tutors perceived interest integration positively — students found lessons more casual, familiar, and engaging, while tutors valued the resulting interactivity](../claims/positive-perceptions-interest-integration.md) [+W]
 - [Tutors struggled to design interest-based content when unfamiliar with the hobby, broadening interests or producing forced examples, and wanted more student involvement](../claims/tutor-challenges-low-interest-knowledge.md) [~W]
 

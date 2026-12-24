@@ -1,7 +1,7 @@
 ---
 type: claim
-title: ER-VIPE with co-debriefing significantly lowered burnout relative to computer-based SIMBIE without debriefing, while the VR-based ER-VIPE arm showed no significant burnout differences
-description: ER-VIPE with co-debriefing significantly lowered burnout relative to computer-based SIMBIE without debriefing, while the VR-based ER-VIPE arm showed no significant burnout differences
+title: "Health professions students who had a film, an online course and computer simulation with co-debriefing reported lower burnout at follow-up than those who had the simulation alone, while the virtual reality version did not differ from the simulation alone"
+description: "Health professions students who had a film, an online course and computer simulation with co-debriefing reported lower burnout at follow-up than those who had the simulation alone, while the virtual reality version did not differ from the simulation alone"
 id: ervipe-burnout-reduction-versus-control
 status: review
 generated:
@@ -11,34 +11,34 @@ evidence_strength: moderate
 newest_evidence: 2025
 source_checked: 2026-12-05
 sources:
-  - id: lesselroth-blake-2025
+  - id: srikasem-2025
     resource: "https://doi.org/10.2196/70726"
-    title: "Lesselroth Blake, Nooripour Roghieh, Srikasem Sirikanyawan MSc, Seephom Sunisa PhD, Viriyopase Atthaphon PhD, Phutrakool Phanupong PhD, Khowinthaseth Sirhavich MD, Narajeenron Khuansiri MD, MSc, CHSE, MHPE, ER-VIPE Study Group. (2025). Comparing the Effectiveness of Multimodal Learning Using Computer-Based and Immersive Virtual Reality Simulation–Based Interprofessional Education With Co-Debriefing, Medical Movies, and Massive Online Open Courses for Mitigating Stress and Long-Term Burnout in Medical Training: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/70726"
-    author: Lesselroth Blake, Nooripour Roghieh, Srikasem Sirikanyawan MSc, Seephom Sunisa PhD, Viriyopase Atthaphon PhD, Phutrakool Phanupong PhD, Khowinthaseth Sirhavich MD, Narajeenron Khuansiri MD, MSc, CHSE, MHPE, ER-VIPE Study Group
-    q: 3
+    title: "Srikasem, S., Seephom, S., Viriyopase, A., Phutrakool, P., Khowinthaseth, S., Narajeenron, K., & ER-VIPE Study Group. (2025). Comparing the Effectiveness of Multimodal Learning Using Computer-Based and Immersive Virtual Reality Simulation–Based Interprofessional Education With Co-Debriefing, Medical Movies, and Massive Online Open Courses for Mitigating Stress and Long-Term Burnout in Medical Training: Quasi-Experimental Study. JMIR Medical Education, 11, e70726. https://doi.org/10.2196/70726"
+    author: "Srikasem, S., Seephom, S., Viriyopase, A., Phutrakool, P., Khowinthaseth, S., Narajeenron, K., & ER-VIPE Study Group"
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# ER-VIPE with co-debriefing significantly lowered burnout relative to computer-based SIMBIE without debriefing, while the VR-based ER-VIPE arm showed no significant burnout differences
+# Health professions students who had a film, an online course and computer simulation with co-debriefing reported lower burnout at follow-up than those who had the simulation alone, while the virtual reality version did not differ from the simulation alone
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Group B had a significantly lower burnout score than Group A (mean difference=–2.02; P=.02), but Group C did not differ significantly from Groups A or B. [→ Lesselroth Blake 2025](#lesselroth-blake-2025)
+`q2 i?` The group given a medical film, an online course and computer-based simulation with co-debriefing (Group B) reported lower burnout than the group given the simulation without debriefing (Group A): mean difference –1.86, P=.01, in the intention-to-treat analysis and –2.02, P=.02, per protocol. The virtual reality version (Group C) did not differ significantly from Group A in either analysis. [→ Srikasem 2025](#srikasem-2025)
 
 ## Evidence
 
-### Lesselroth Blake 2025
+### Srikasem 2025
 
-Lesselroth Blake, Nooripour Roghieh, Srikasem Sirikanyawan MSc, Seephom Sunisa PhD, Viriyopase Atthaphon PhD, Phutrakool Phanupong PhD, Khowinthaseth Sirhavich MD, Narajeenron Khuansiri MD, MSc, CHSE, MHPE, ER-VIPE Study Group. (2025). Comparing the Effectiveness of Multimodal Learning Using Computer-Based and Immersive Virtual Reality Simulation–Based Interprofessional Education With Co-Debriefing, Medical Movies, and Massive Online Open Courses for Mitigating Stress and Long-Term Burnout in Medical Training: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/70726
+Srikasem, S., Seephom, S., Viriyopase, A., Phutrakool, P., Khowinthaseth, S., Narajeenron, K., & ER-VIPE Study Group. (2025). Comparing the Effectiveness of Multimodal Learning Using Computer-Based and Immersive Virtual Reality Simulation–Based Interprofessional Education With Co-Debriefing, Medical Movies, and Massive Online Open Courses for Mitigating Stress and Long-Term Burnout in Medical Training: Quasi-Experimental Study. JMIR Medical Education, 11, e70726. https://doi.org/10.2196/70726
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Copenhagen Burnout Inventory measured at baseline, pre-intervention, postintervention, and 1-month follow-up in the 3-group quasi-experimental study (87 students). "Group B having a significantly lower score than Group A (mean difference=–2.02; P=.02)"; Group C differences were not significant.
+The self-reported Copenhagen Burnout Inventory was completed at three points, ending with a follow-up planned for 4 weeks after the simulation, by 87 students placed in three groups of 29 by stratified convenience sampling. "Group B having a significantly lower score than Group A (mean difference=–2.02; P=.02)"; That figure is from the per-protocol analysis, where Group C differed from neither group; in the intention-to-treat analysis Group B was also lower than Group C (difference 1.59, P=.04). Group B differed from Group A in the film, the online course and the debriefing together, so the result cannot be credited to the debriefing alone.
 
 > "Burnout scores also improved across groups, with Group B having a significantly lower score than Group A (mean difference=–2.02; P=.02). No significant burnout differences were found between Group C and Groups A or B."
 

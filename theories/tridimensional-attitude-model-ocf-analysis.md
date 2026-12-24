@@ -43,7 +43,7 @@ The study applies Schiffman and Kanuk's (2004) attitude model, in Jain's (2014) 
 - [Teachers' attitudes towards oral corrective feedback are guided mainly by considerations of students' feelings, which override cognitive and other components](../claims/student-feelings-guide-ocf-attitudes.md) [+W]
 - [The teacher was the principal provider of oral corrective feedback, with peer and self-correction rarely proactively promoted](../claims/teacher-is-principal-ocf-provider.md) [+W]
 - [Teachers adjusted their OCF provision in response to learner reactions, providing feedback when accepted and stopping when it was challenged or ignored](../claims/teachers-adjust-ocf-to-learner-reactions.md) [+W]
-- [Instructors favored delayed over immediate oral corrective feedback, believing immediate correction intimidates students](../claims/teachers-favor-delayed-ocf-over-immediate.md) [+W]
+- [In a case study of six university EFL teachers, five said they delay oral corrective feedback rather than interrupt students, believing interruption could intimidate them](../claims/teachers-favor-delayed-ocf-over-immediate.md) [+W]
 - [EFL instructors were unaware of most OCF strategy types and did not consider students' cognition when deciding on corrective feedback](../claims/teachers-unaware-ocf-strategies-cognition-absent.md) [+W]
 
 ## Related Theories

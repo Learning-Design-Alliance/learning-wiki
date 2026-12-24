@@ -46,7 +46,7 @@ One-month follow-up posttest in the same randomized trial (one resident missed t
 
 ## Related Claims
 - [Clinical reasoning skills of ophthalmology residents significantly improve after a 30-minute virtual-patient exercise (pretest 12.7 ± 3.84 to posttest 16.30 ± 3.19)](vp-exercise-improves-clinical-reasoning-significantly.md) — related
-- [Virtual patients and standardized patients are equally effective for acquiring clinical reasoning skills in ophthalmology residents, with both producing significant pretest-to-posttest gains](vp-sp-equally-effective-clinical-reasoning-ophthalmology.md) — related
+- [Ophthalmology residents randomised to virtual or standardized patients made similar pretest-to-posttest gains in clinical reasoning, with no significant difference between the groups](vp-sp-equally-effective-clinical-reasoning-ophthalmology.md) — related
 - [Normalized learning gain is comparable immediately after the exercise (51.46% SP vs 49.1% VP) and at one month (38.01% SP vs 40.12% VP)](vp-sp-learning-gain-percentages.md) — possibly the same claim (merge candidate)
 - [Small post-test to follow-up declines in knowledge, skills, and overall competence are not statistically significant in either group](post-to-retention-declines-not-significant.md) — related
 - [DTT implementation fidelity declines slightly after training ends, though the decline may reflect outliers](fidelity-declines-in-maintenance.md) — related

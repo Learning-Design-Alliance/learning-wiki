@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A computer-based simulation game helped students apply theoretical team-role knowledge to identify team roles in practice and evaluate their own performance in a role
-description: A computer-based simulation game helped students apply theoretical team-role knowledge to identify team roles in practice and evaluate their own performance in a role
+title: "After a computer-based teamwork game, students used team-role theory in their written reflections to identify roles in their team and evaluate their own performance in a role"
+description: "After a computer-based teamwork game, students used team-role theory in their written reflections to identify roles in their team and evaluate their own performance in a role"
 id: simulation-game-team-role-self-reflection
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s11423-021-10009-4"
     title: "Elina Riivari, Marke Kivijärvi, Anna-Maija Lämsä. (2021). Learning teamwork through a computer game: for the sake of performance or collaborative learning? Education Tech Research Dev. https://doi.org/10.1007/s11423-021-10009-4"
     author: Elina Riivari, Marke Kivijärvi, Anna-Maija Lämsä
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# A computer-based simulation game helped students apply theoretical team-role knowledge to identify team roles in practice and evaluate their own performance in a role
+# After a computer-based teamwork game, students used team-role theory in their written reflections to identify roles in their team and evaluate their own performance in a role
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students used theoretical knowledge to identify team roles in practice and evaluated their own performance in a particular team role, including reflecting on personal traits affecting collaboration. [→ Elina Riivari 2021](#elina-riivari-2021)
+`q1 i?` In feedback forms and team reports, students used theoretical knowledge to identify team roles in practice and evaluated their own performance in a particular team role, including reflecting on personal traits affecting collaboration. [→ Elina Riivari 2021](#elina-riivari-2021)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Elina Riivari, Marke Kivijärvi, Anna-Maija Lämsä. (2021). Learning teamwork through a computer game: for the sake of performance or collaborative learning? Education Tech Research Dev. https://doi.org/10.1007/s11423-021-10009-4
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Qualitative content analysis of 309 individual feedback forms and 83 team reports from four course cohorts (2013–2016), coded against Belbin's team-role framework; Table 1 summarizes that the game allowed students to "identify the different team roles in practice" and evaluate their own role performance.
 

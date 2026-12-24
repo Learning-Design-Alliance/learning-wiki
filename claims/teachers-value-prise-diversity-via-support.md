@@ -48,5 +48,5 @@ Thematic analysis of open-question teacher questionnaires and informal comments 
 - [All PRiSE support elements are rated positively and appear almost equally important](prise-support-elements-equally-important.md) — related
 - [No systematic biases by school background in schools' ability to successfully complete a PRiSE year or return across multiple years](no-background-bias-prise-completion-retention.md) — related
 - [PRiSE has served schools with significantly more disadvantaged students than comparable UK research-in-schools programmes IRIS and HiSPARC in free school meals and deprivation measures](prise-more-disadvantaged-schools-than-iris-hisparc.md) — related
-- [Students rate teacher support highly, above outreach benchmarks, but teachers alone could not have sustained the projects](prise-teacher-support-and-external-mentoring.md) — related
+- [Students in a university-supported physics research programme rated teacher support above a published outreach benchmark, but comments suggest teachers alone would likely not have been able to support the projects](prise-teacher-support-and-external-mentoring.md) — related
 - [PRiSE is perceived considerably more positively than typical schools STEM engagement programmes](prise-more-positive-than-outreach-benchmark.md) — related

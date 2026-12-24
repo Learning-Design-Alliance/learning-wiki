@@ -49,4 +49,4 @@ DOPS mannequin assessment of 100 first-year MBBS students before and after BLS t
 - [BLS training significantly improves first-year MBBS students' BLS knowledge scores (p < 0.001)](bls-training-improves-mbbs-knowledge-scores.md) — related
 - [One year after training, psychomotor CPR component skills (hand placement, rate/depth, chest recoil, activating emergency response) show significant decreases in students performing them sufficiently, while some skills do not](dops-component-skills-differential-decay-one-year.md) — related
 - [Total BLS skill retention scores remain stable across two weeks, two months and one year after training](total-bls-scores-stable-across-retention-intervals.md) — related
-- [Both video-based and simulation-based training significantly improve paediatric BLS knowledge immediately after training](video-and-simulation-improve-bls-knowledge-immediately.md) — related
+- [Paediatric basic life support knowledge scores rose from before to just after both video-based and simulation-based training, with no significant difference between the two](video-and-simulation-improve-bls-knowledge-immediately.md) — related

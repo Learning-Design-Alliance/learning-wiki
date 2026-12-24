@@ -104,5 +104,5 @@ Classification test in Experiment 4 (23 participants) comparing studied versus n
 ## Related Claims
 - [Spaced study improves classification of novel bird exemplars relative to massed study in young adults](spacing-improves-novel-bird-classification.md) — related
 - [Spacing improves classification of studied bird exemplars, with the advantage again larger in the pairs group in Experiment 1](spacing-improves-studied-exemplar-classification.md) — related
-- [Interleaved practice yields better category learning than blocked practice, and students who choose interleaved practice outperform those who choose blocked practice on novel materials](interleaving-effect-category-learning-paintings.md) — related
+- [Interleaved practice yields better category learning than blocked practice, and students who chose to interleave new material also scored higher than those who chose to block it](interleaving-effect-category-learning-paintings.md) — related
 - [In an experimenter-controlled task, interleaved practice yields better classification performance than blocked practice (d = 1.05)](experimenter-controlled-interleaving-beats-blocked.md) — related

@@ -49,7 +49,7 @@ Frequency counts within the same deductive coding of 878 low-rating reviews. Com
 - [Qualitative feedback raised concerns about perceived lack of experience for certain tasks, such as complex endodontic treatment and communication skills](qualitative-concerns-experience-epas.md) — related
 - [Communication simulation training raises senior medical students' informed consent OSCE scores under the UCD rubric versus standard clinical learning (mean grade C to B+, effect size 0.79)](cst-improves-consent-osce-ucd-rubric.md) — related
 - [Medical students' confidence in obtaining patient consent rose significantly from pre-test to post-test within the CST group](cst-raises-consent-confidence.md) — related
-- [Students report teacher feedback on writing is insufficient, and they value scores over feedback](insufficient-writing-feedback-scores-over-feedback.md) — related
+- [In interviews at one Chinese university, a senior English major said teachers lack time to give clear writing feedback and students care more about scores](insufficient-writing-feedback-scores-over-feedback.md) — related
 - [Patient comments frequently cite time-management and practice-management problems reflecting the Leader role (45.3%)](leader-role-time-management-comments.md) — related
 - [Narrative comments associated with low patient-generated physician ratings align well with the CanMEDS 2015 physician competency framework](patient-reviews-align-canmeds-roles.md) — a broader claim this one bears on
 - [Patient-generated ratings on physician-rating websites lack key properties of effective feedback: unverified, anonymous, unstructured, and uncensored](patient-ratings-lack-effective-feedback-principles.md) — related

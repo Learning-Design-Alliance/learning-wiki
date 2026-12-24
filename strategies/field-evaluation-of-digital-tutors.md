@@ -39,7 +39,7 @@ The authors argue that evaluating a chatbot-based digital tutor in the field pro
 ## Claims
 
 - [In a four-month field study, students used the digital tutor extensively, initiating over 37,000 sessions and solving more than 80,000 formative questions](../claims/digital-tutor-field-study-high-usage.md) [+W]
-- [Qualitative interviews with 23 students support the survey results, indicating the digital tutor supported students' learning processes](../claims/qualitative-interviews-support-learning-support.md) [+W]
+- [In 23 interviews, students generally said the digital tutor supported their learning](../claims/qualitative-interviews-support-learning-support.md) [+W]
 
 ## Related Strategies
 

@@ -45,7 +45,7 @@ Independent-samples t-test on final exam scores (scale 1–10) of the mental hea
 Problems in the article itself, found on checking this page against it: The gender MANOVA is reported as Pillai F = 1.421, p = .000 and read as no difference by sex; the p value contradicts both the F value and the conclusion.
 
 ## Related Claims
-- [Students learning software modeling through an educational escape room outperform students taught by traditional lecture in knowledge acquisition (ANCOVA-adjusted post-test, r = 0.25)](escape-room-outperforms-lecture-software-modeling.md) — related
+- [Students reviewing software modeling through an educational escape room outperform students given a traditional review lecture on a knowledge test (ANCOVA-adjusted post-test, r = 0.25)](escape-room-outperforms-lecture-software-modeling.md) — related
 - [The escape room intervention produced no significant difference in science academic achievement between groups, though both groups improved significantly](escape-room-no-achievement-difference.md) — reports the opposite
 - [Statistically significant pre-to-post knowledge score gains were observed in both the escape room and traditional lecture groups](both-interventions-significant-learning-gains.md) — related
 - [In one study cited by a review, nursing students in an escape room scored higher on declarative mental health knowledge and reported more anxiety than a case-based learning group, and their motivation and satisfaction were negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — related

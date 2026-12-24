@@ -41,7 +41,7 @@ Three adaptive tutorials (Newton's second law, conservation of energy/work-energ
 
 - [One On One Tutorial Implementation Above 80 Paired Problems](../claims/one-on-one-tutorial-implementation-above-80-paired-problems.md) [+M]
 - [Only 36% of introductory physics students correctly identified conserved total mechanical energy on a cyclist-uphill item even after instruction](../claims/confusion-forms-of-energy-36-percent.md) [+W]
-- [For material students have prior knowledge of (work-energy theorem), tutorial effectiveness depends significantly on teaching quality, with the ideal Socratic implementation best](../claims/instructor-quality-matters-with-prior-knowledge.md) [~W]
+- [On a topic students had already met (work-energy theorem), groups led by a highly skilled Socratic teaching assistant scored higher than most other tutorial versions; on a new topic (momentum) the versions did not differ](../claims/instructor-quality-matters-with-prior-knowledge.md) [~W]
 - [Newton's laws, conservation of energy, and geometrical optics are the three physics concepts that are simultaneously pivotal, present in all four examined state standards, and particularly difficult to learn](../claims/three-pivotal-physics-concepts-standards.md) [+W]
 - [For novel material (impulse-momentum theorem), no statistical difference emerges among group-based styles with verbal TA interaction; the tutorial material itself dominates](../claims/novel-material-instructor-support-less-important.md) [~W]
 - [After working through the tutorial, all eight interviewed students drew correct free body diagrams and Newton's second law equations for a near-transfer three-box problem](../claims/post-tutorial-near-far-transfer-success.md) [+W]

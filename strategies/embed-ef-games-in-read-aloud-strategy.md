@@ -41,7 +41,7 @@ The article proposes expanding teachers' toolbox with "the more innovative appro
 ## Claims
 
 - [Repeated read-aloud combined with vocabulary teaching and embedded Q&A or EF activities improved preschoolers' oral comprehension more than repeated read-aloud alone](../claims/embedded-read-aloud-improves-oral-comprehension.md) [+M]
-- [Repeated read-aloud with embedded Q&A teaching or EF activities improves preschoolers' receptive vocabulary more than repeated read-aloud alone](../claims/embedded-read-aloud-improves-receptive-vocabulary.md) [+M]
+- [Repeated read-aloud combined with vocabulary teaching and embedded Q&A or EF activities improved preschoolers' receptive vocabulary more than repeated read-aloud alone](../claims/embedded-read-aloud-improves-receptive-vocabulary.md) [+M]
 - [Neither embedded Q&A teaching nor embedded EF activities significantly improves preschoolers' inferential comprehension relative to read-aloud alone](../claims/embedded-read-aloud-no-inferential-comprehension-gain.md) [-W]
 - [The two embedded interventions did not differ significantly from each other on any oral language outcome](../claims/qa-and-ef-embeddings-equally-effective.md) [~W]
 

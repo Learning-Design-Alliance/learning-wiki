@@ -17,7 +17,7 @@ sources:
 # The chunking method of teaching and studying
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The chunking method requires students to use their cognitive processing capacity (CPC) to determine how much information to process at one time and to progressively chunk discrete units into a meaningful whole. A chunking study outline (CSO) provided by the teacher structures this process: each line is treated as a discrete unit early in learning, and in review students shift focus from parts to whole, with higher-order words serving as nexuses tying together lower-order words. The article evaluates refinements of the method, including CSO length and retention outcomes.

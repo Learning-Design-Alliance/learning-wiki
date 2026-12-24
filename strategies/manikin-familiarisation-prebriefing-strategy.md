@@ -39,7 +39,7 @@ Before the simulation scenarios began, the researchers ran a prebriefing in whic
 ## Claims
 
 - [Prebrief disclosure that the manikin may die was not reported by participants as essential for psychological safety](../claims/prebrief-death-disclosure-not-essential.md) [~W]
-- [Participants perceive manikin death as reflecting inadequate resuscitation, but facilitator reassurance and debriefing resolve this](../claims/death-perceived-as-failure-mitigated-by-debrief.md) [~W]
+- [Participants tend to see a paediatric manikin's death as a sign of inadequate resuscitation, and report that facilitator reassurance and debriefing help them work through the discomfort](../claims/death-perceived-as-failure-mitigated-by-debrief.md) [~W]
 - [Participation in neonatal simulation raises salivary cortisol, but the rise is not dependent on whether the manikin dies](../claims/cortisol-rise-simulation-not-scenario-dependent.md) [~W]
 
 ## Related Patterns

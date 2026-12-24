@@ -41,7 +41,7 @@ Based on the finding that integrated PBL variants showed descriptively higher ef
 - [PBL effect sizes on science achievement do not differ significantly across instructional variations of PBL](../claims/pbl-effect-similar-across-instructional-variations.md) [-W]
 - [PBL has a high positive effect on science academic achievement compared to traditional instruction (random-effects g = 1.009)](../claims/pbl-high-effect-science-achievement-meta-analysis.md) [+M]
 - [Integrating virtual reality and gamification increased students' learning outcomes, motivation, engagement, and self-efficacy](../claims/gamified-vr-increased-learning-outcomes-motivation-engagement-self-efficacy.md) [+W]
-- [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](../claims/vr-ar-advantages-achievement-motivation-with-null-contrast.md) [+M]
+- [A review of 117 K-12 STEM articles found VR/AR benefits reported most often for academic achievement, then motivation, though AR did not always beat conventional technologies such as digital video](../claims/vr-ar-advantages-achievement-motivation-with-null-contrast.md) [+M]
 - [AI applications contributed to STEM students' higher-order thinking, including problem-solving, computational thinking, and self-regulated learning](../claims/ai-stem-higher-order-thinking-effects.md) [+W]
 
 ## Related Patterns

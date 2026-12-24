@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mutual self-disclosure lowers negative affect in novel mentoring interactions, for both mentees and mentors
-description: Mutual self-disclosure lowers negative affect in novel mentoring interactions, for both mentees and mentors
+title: "Mutual self-disclosure lowers negative affect for minority mentees over video and for both mentees and mentors face to face, but not for mentors over video"
+description: "Mutual self-disclosure lowers negative affect for minority mentees over video and for both mentees and mentors face to face, but not for mentors over video"
 id: self-disclosure-reduces-negative-affect-mentoring
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Mutual self-disclosure lowers negative affect in novel mentoring interactions, for both mentees and mentors
+# Mutual self-disclosure lowers negative affect for minority mentees over video and for both mentees and mentors face to face, but not for mentors over video
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
@@ -56,7 +56,7 @@ Leitner JB, Ayduk Ö, Boykin CM, Mendoza-Denton R. (2018). Reducing negative aff
 
 `q3 · i?` · `causal · r2`
 
-Study 3 mixed linear model (REML) on negative affect from 58 naturalistic same-sex interracial dyads, controlling for baseline. Self-disclosure lowered affect across mentees and mentors (b = -.41, t = -3.09, p< .001); role in the dyad did not moderate it.
+Study 3 mixed linear model (REML) on negative affect from 58 naturalistic same-sex interracial dyads, controlling for baseline. Self-disclosure lowered affect across mentees and mentors (b = -.41, t = -3.09, p< .001); role in the dyad did not moderate it. In Study 2, where White mentors met a pre-recorded mentee over video, self-disclosure had no significant effect on mentors' negative affect.
 
 > "A main effect emerged, b = -.41, SE = .13, t = -3.09, p< .001, such that negative affect was lower for participants in the high self-disclosure (M = 2.36; SD = .56) vs. low self-disclosure (M = 2.85; SD = .66) condition."
 

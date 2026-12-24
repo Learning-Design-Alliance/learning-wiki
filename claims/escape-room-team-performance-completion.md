@@ -1,7 +1,7 @@
 ---
 type: claim
-title: About half of teams (89 of 185) completed the escape room within the time limit, with a mean completion time of 93.4 minutes, and the last puzzle was the hardest
-description: About half of teams (89 of 185) completed the escape room within the time limit, with a mean completion time of 93.4 minutes, and the last puzzle was the hardest
+title: "About half of teams (89 of 185) completed the two-hour database escape room, taking 93.4 minutes on average, and the last puzzle, which required writing application code, needed the most hints"
+description: "About half of teams (89 of 185) completed the two-hour database escape room, taking 93.4 minutes on average, and the last puzzle, which required writing application code, needed the most hints"
 id: escape-room-team-performance-completion
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1109/MIC.2023.3333199"
     title: "Enrique Barra, Sonsoles López-Pernas, Aldo Gordillo, Alejandro Pozo, Andres Muñoz-Arcentales, Javier Conde. (2023). Empowering Database Learning through Remote Educational Escape Rooms. IEEE Internet Computing. https://doi.org/10.1109/MIC.2023.3333199"
     author: Enrique Barra, Sonsoles López-Pernas, Aldo Gordillo, Alejandro Pozo, Andres Muñoz-Arcentales, Javier Conde
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1109/MIC.2023.3333199"
     title: "Enrique Barra, Sonsoles López-Pernas, Aldo Gordillo, Alejandro Pozo, Andres Muñoz-Arcentales, Javier Conde. (2023). Empowering Database Learning through Remote Educational Escape Rooms. IEEE Internet Computing. https://doi.org/10.1109/MIC.2023.3333199"
     author: Enrique Barra, Sonsoles López-Pernas, Aldo Gordillo, Alejandro Pozo, Andres Muñoz-Arcentales, Javier Conde
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# About half of teams (89 of 185) completed the escape room within the time limit, with a mean completion time of 93.4 minutes, and the last puzzle was the hardest
+# About half of teams (89 of 185) completed the two-hour database escape room, taking 93.4 minutes on average, and the last puzzle, which required writing application code, needed the most hints
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 89 of 185 teams solved the last puzzle and succeeded, with a mean total completion time of 93.4 minutes (SD = 17.3). [→ Enrique Barra 2023](#enrique-barra-2023)
-`q2 i?` The last puzzle was the most complicated, requiring more hints because it involved developing code for an application, not only doing queries. [→ Enrique Barra 2023 (2)](#enrique-barra-2023-2)
+`q1 i?` 89 of 185 teams solved the last puzzle and succeeded; these teams took 93.4 minutes on average (SD = 17.3). [→ Enrique Barra 2023](#enrique-barra-2023)
+`q1 i?` The last puzzle was the most complicated, requiring more hints because it involved developing code for an application, not only doing queries. [→ Enrique Barra 2023 (2)](#enrique-barra-2023-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Enrique Barra, Sonsoles López-Pernas, Aldo Gordillo, Alejandro Pozo, Andres Muñoz-Arcentales, Javier Conde. (2023). Empowering Database Learning through Remote Educational Escape Rooms. IEEE Internet Computing. https://doi.org/10.1109/MIC.2023.3333199
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Performance data automatically recorded by the Escapp web platform for 185 teams (114 pairs, 71 solo students). The authors consider the difficulty well-balanced because almost half the teams succeeded before time ran out.
 
@@ -54,7 +54,7 @@ Performance data automatically recorded by the Escapp web platform for 185 teams
 
 Enrique Barra, Sonsoles López-Pernas, Aldo Gordillo, Alejandro Pozo, Andres Muñoz-Arcentales, Javier Conde. (2023). Empowering Database Learning through Remote Educational Escape Rooms. IEEE Internet Computing. https://doi.org/10.1109/MIC.2023.3333199
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Hint-usage analysis from Escapp logs (Table 2): puzzle 3 was solved by 89 teams with 3.44 hints obtained on average (SD 3.3), versus 1.92 for puzzle 1 and 1.18 for puzzle 2, supporting the authors' reading that the final puzzle was hardest.
 

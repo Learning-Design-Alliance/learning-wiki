@@ -47,4 +47,4 @@ Subgroup analysis of the meta-analysis comparing instructor background as a cate
 ## Related Claims
 - [Exercise interventions significantly improve global cognition in people with schizophrenia (g = 0.33) with no statistical heterogeneity](exercise-improves-global-cognition-schizophrenia.md) — related
 - [Physical activity interventions delivered by staff with higher professional qualifications show larger academic performance effects than those delivered by less qualified staff](staff-qualification-moderates-pa-effect-on-academic-performance.md) — related
-- [Supervision alone is positively associated with clinical quality only in facilities with quality assurance activities](quality-assurance-moderates-supervision-effect.md) — related
+- [Supervision alone is associated with better clinical quality in facilities with quality assurance activities, but not in facilities without them](quality-assurance-moderates-supervision-effect.md) — related

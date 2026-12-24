@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting pairs worked well together"
-description: "Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting pairs worked well together"
+title: "Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting that pairs worked well together always or most of the time"
+description: "Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting that pairs worked well together always or most of the time"
 id: teacher-reported-high-fidelity-peer-tutoring-implementation
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.18488/journal.61.2018.61.14.27"
     title: "Maria Cockerill, Nicole Craig, Allen Thurston. (2018). TEACHER PERCEPTIONS OF THE IMPACT OF PEER LEARNING IN THEIR CLASSROOMS: USING SOCIAL INTERDEPENDENCE THEORY AS A MODEL FOR DATA ANALYSIS AND PRESENTATION. International Journal of Education and Practice, 6(1): 14-27. https://doi.org/10.18488/journal.61.2018.61.14.27"
     author: Maria Cockerill, Nicole Craig, Allen Thurston
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting pairs worked well together
+# Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting that pairs worked well together always or most of the time
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers perceived effective implementation and fidelity to the peer tutoring programme, including structured support for staff. [→ Cockerill et al. 2018](#cockerill-et-al-2018)
+`q1 i?` Teachers perceived effective implementation and fidelity to the peer tutoring programme, including structured support for staff. [→ Cockerill et al. 2018](#cockerill-et-al-2018)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Maria Cockerill, Nicole Craig, Allen Thurston. (2018). TEACHER PERCEPTIONS OF THE IMPACT OF PEER LEARNING IN THEIR CLASSROOMS: USING SOCIAL INTERDEPENDENCE THEORY AS A MODEL FOR DATA ANALYSIS AND PRESENTATION. International Journal of Education and Practice, 6(1): 14-27. https://doi.org/10.18488/journal.61.2018.61.14.27
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Online survey of 61 of 62 intervention teachers completed after 10 weeks of the 16-week programme across 10 schools. The article reports "88% reported being well supported most or all of the time during delivery" and 90% used the manual and resources most or all of the time.
 

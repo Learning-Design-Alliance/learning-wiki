@@ -50,6 +50,5 @@ In the findings' language-and-bilingual-policy-in-practice section, the meta-ana
 - [Indonesian university bilingual programs pursue three aims: teaching overseas, international-standard schools, and global competence](bilingual-education-three-aims-internationalization.md) — related
 - [Immersion and submersion programs differ socioculturally, communicating success versus failure to children](immersion-submersion-sociocultural-contrast.md) — a broader claim this one bears on
 - [BICS and CALP intersect developmentally but are not identical or reducible one to the other](bics-calp-intersect-not-identical.md) — a broader claim this one bears on
-- [Teacher repetition and translation as unplanned scaffolding can hinder rather than facilitate learning](repetition-translation-scaffolding-hinders-learning.md) — related
-- [In bilingual education, scaffolding denotes support that allows learners to engage with content in a language they only partially know](scaffolding-support-partially-known-language-bilingual-education.md) — related
+- [One researcher observed that teachers' unplanned use of repetition and translation as scaffolding in Cypriot after-school language classes hindered rather than facilitated learning](repetition-translation-scaffolding-hinders-learning.md) — related
 - [Teachers in South African multilingual classrooms use code-switching, offering English content but switching to the mother tongue for elaboration and discussion](teachers-code-switch-english-to-mother-tongue.md) — related

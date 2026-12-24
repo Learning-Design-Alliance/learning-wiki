@@ -17,7 +17,7 @@ sources:
 # Use a concentrated medicine procedure service with expert faculty to standardize assessment and feedback
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 6 studies (3 design, 2 associational, 1 review), `q2`–`q3` · 0 of 6 report an effect size · 6 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 4 studies (2 associational, 1 review, 1 design), `q1`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The article states that "by using a concentrated group of expert faculty, the MPS model facilitates more consistent training, standardized evaluation with less interrater variability, and the delivery of robust feedback." The MPS is a 7-day/week consultation service staffed by hospitalist attendings and residents. It provides early simulation-based familiarization with assessment tools before clinical exposure.
@@ -40,9 +40,7 @@ The article states that "by using a concentrated group of expert faculty, the MP
 
 - [Faculty calibration with instructional rubrics yields high inter-rater reliability, rising after repeated calibration](../claims/faculty-calibration-icc-rises-with-repeated-calibration.md) [+M]
 - [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](../claims/expert-triad-high-inter-rater-reliability-bash-grading.md) [+W]
-- [Experts rated KITE's feedback positively on scaffolding, guidance, coherence, and tone in 93.18% of judgments, with high interrater agreement (κ = 0.88)](../claims/kite-feedback-high-expert-rubric-ratings.md) [+W]
-- [The framework shows high scoring consistency, with 79% agreement and 81% inter-rater reliability on physics questions](../claims/framework-scoring-high-consistency-physics.md) [+W]
-- [Human inter-rater agreement for FRISCO essay scoring was reliable, with mean kappa 0.78–0.84 and percentage of agreement above 75% in all six dimensions](../claims/frisco-rater-agreement-reliable.md) [+W]
+- [Experts judged the KITE tutor's feedback to a simulated student well scaffolded, clear and encouraging in 93% of interactions, but its handling of mistakes in 64%, mostly because the other answers were already correct](../claims/kite-feedback-high-expert-rubric-ratings.md) [+W]
 - [In Study 2, inter-rater agreement for rating creative problem solving ideas was good to excellent across indicators](../claims/cps-idea-ratings-good-excellent-interrater-agreement.md) [+W]
 
 ## Related Patterns

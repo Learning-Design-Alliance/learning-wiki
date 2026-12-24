@@ -43,7 +43,7 @@ Independent-samples t-test on the skills posttest, in which learners wrote Visua
 > "Table 3 shows that there was a statistically significant difference between the control (M=22.0) and experimental groups (M=34.73) in the mean scores of the achievement posttest of programing skills where t value equals 8.836 at the significance level of 0.00."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 statistics do not agree with each other: means 34.73 and 22.00 with SDs 3.302 and 4.250 (n = 33, 31) give t of about 13.3, not 8.836, and eta squared well above the printed 0.416.
 
 ## Related Claims
 - [Both the SMS and control groups improved significantly from pretest to posttest in the programming course](both-groups-pretest-posttest-gains.md) — related

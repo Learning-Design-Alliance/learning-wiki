@@ -66,6 +66,6 @@ Secondary-aim analysis of monthly PIVC inventory on study units before and after
 ## Related Claims
 - [A simulation-based blended learning program yields significantly higher PIVC insertion knowledge, confidence, and skills than wait-list control in a simulated environment](blended-simulation-pivc-training-improves-knowledge-confidence-skills.md) — related
 - [First attempt success improves at follow-up but not immediately after simulation training, suggesting continued practice is needed](delayed-first-attempt-success-improvement.md) — related
-- [Skills laboratory training shortens the time needed for successful IV cannulation on a patient compared with bedside teaching](skills-lab-training-shorter-cannulation-time.md) — related
+- [Skills laboratory training led to more successful IV cannulation attempts, and somewhat faster ones, on student volunteers acting as patients than bedside teaching](skills-lab-training-shorter-cannulation-time.md) — related
 - [Skills lab training shows transfer of procedural skills to clinical practice, though transfer evidence is limited](skills-lab-transfer-to-clinical-practice.md) — related
 - [Specific IC training shortened standardized procedural time on the trained intravenous cannulation task, with a large group effect](trained-procedure-spt-group-effect.md) — reports the opposite

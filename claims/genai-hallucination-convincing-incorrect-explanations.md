@@ -16,7 +16,7 @@ sources:
     resource: "https://doi.org/10.1007/s10805-026-09729-0"
     title: "Ivory, M., Finnerty, S., Dunn, K., Philpot, R., & Warmelink, L. (2026). The Integrity of Psychology Assessments in the AI Age: A Critical Examination. Journal of Academic Ethics. https://doi.org/10.1007/s10805-026-09729-0"
     author: "Ivory, M., Finnerty, S., Dunn, K., Philpot, R., & Warmelink, L."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -24,7 +24,7 @@ sources:
     resource: "https://doi.org/10.1007/s10805-026-09729-0"
     title: "Ivory, M., Finnerty, S., Dunn, K., Philpot, R., & Warmelink, L. (2026). The Integrity of Psychology Assessments in the AI Age: A Critical Examination. Journal of Academic Ethics. https://doi.org/10.1007/s10805-026-09729-0"
     author: "Ivory, M., Finnerty, S., Dunn, K., Philpot, R., & Warmelink, L."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -33,12 +33,12 @@ sources:
 # Gen-AI hallucinates sources and values and produces convincing but incorrect explanations, risking student misinformation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Without source files, ChatGPT generated false information such as reviewing a nonexistent paper; even with the paper supplied it fabricated details like sample size. [→ Ivory 2026](#ivory-2026)
-`q2 i?` Incorrect AI answers came with explanations convincing enough to mislead students using Gen-AI as a learning or revision aid. [→ Ivory 2026 (2)](#ivory-2026-2)
+`q1 i?` Without source files, ChatGPT generated false information such as reviewing a nonexistent paper; even with the paper supplied it fabricated details like sample size. [→ Ivory 2026](#ivory-2026)
+`q1 i?` Incorrect AI answers came with explanations convincing enough to mislead students using Gen-AI as a learning or revision aid. [→ Ivory 2026 (2)](#ivory-2026-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ sources:
 
 Ivory, M., Finnerty, S., Dunn, K., Philpot, R., & Warmelink, L. (2026). The Integrity of Psychology Assessments in the AI Age: A Critical Examination. Journal of Academic Ethics. https://doi.org/10.1007/s10805-026-09729-0
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 In the paper review assessment (PSYC305), basic prompting reviewed a nonexistent paper with an unresolvable DOI; with the paper uploaded, ChatGPT fabricated the sample size, stating 378 participants whereas the paper reported 329.
 
@@ -56,7 +56,7 @@ In the paper review assessment (PSYC305), basic prompting reviewed a nonexistent
 
 Ivory, M., Finnerty, S., Dunn, K., Philpot, R., & Warmelink, L. (2026). The Integrity of Psychology Assessments in the AI Age: A Critical Examination. Journal of Academic Ethics. https://doi.org/10.1007/s10805-026-09729-0
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Observation from the WBA transcripts (e.g. a developmental psychology question in PSYC205 WBA 6 where the correct answer was (a) but ChatGPT answered 'd. All of the above' with a plausible justification); the authors warn students without prior knowledge may become misinformed.
 

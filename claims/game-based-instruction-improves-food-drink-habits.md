@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Game-based instruction significantly improved students' food and drink habits relative to PowerPoint instruction"
-description: "Game-based instruction significantly improved students' food and drink habits relative to PowerPoint instruction"
+title: "Third graders taught nutrition with computer games rated their food and drink habits slightly higher than a class taught with PowerPoint"
+description: "Third graders taught nutrition with computer games rated their food and drink habits slightly higher than a class taught with PowerPoint"
 id: game-based-instruction-improves-food-drink-habits
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Game-based instruction significantly improved students' food and drink habits relative to PowerPoint instruction
+# Third graders taught nutrition with computer games rated their food and drink habits slightly higher than a class taught with PowerPoint
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After covariate adjustment, the experimental group's food-and-drink habit ratings were significantly better than the control group's, though only at the p = .05 threshold. [→ Jui-Mei Yien 2011](#jui-mei-yien-2011)
+`q2 i?` After covariate adjustment, the experimental group's self-rated food and drink habits were significantly better than the control group's, though only at the p = .05 threshold. [→ Jui-Mei Yien 2011](#jui-mei-yien-2011)
 
 ## Evidence
 
@@ -42,14 +42,14 @@ ANCOVA on the 20-item food-and-drink habits questionnaire (Cronbach's α = 0.85)
 > "the learning achievements between the two groups were significantly different (F =4.17, p=.05, p<0.05). The adjusted mean of the experimental group was 89.28 whereas that of the control group was 86.05."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Participants section gives 18 boys and 15 girls per class; Table 5 gives 17 and 16.
 
 ## Learner Variables
 - [Physical Well-Being](../learner-variables/physical-wellbeing.md) — outcome: instruction changes it
 
 ## Related Claims
 - [The game-based learning approach showed no significant gender differences in nutrition knowledge, attitudes, or food and drink habits](no-gender-differences-game-based-nutrition.md) — related
-- [Computer game-based instruction produced significantly better nutrition knowledge than multimedia PowerPoint instruction in third graders](game-based-nutrition-knowledge-better-than-powerpoint.md) — related
+- [Third graders taught nutrition with computer games scored higher on a knowledge test than a class taught with PowerPoint](game-based-nutrition-knowledge-better-than-powerpoint.md) — related
 - [High intake of lemonade, sugar-sweetened soft drinks and salty snacks is associated with decreased odds of high academic achievement, mainly in girls](unhealthy-beverage-snack-intake-associated-lower-achievement.md) — related
 - [Published studies of homemade PowerPoint games show no significant performance difference between game-creating and control groups](ppt-games-no-performance-difference-studies.md) — related
 - [Model education outperformed video education on fluoride use and brushing frequency, while video was more effective in reducing unhealthy snacking](model-vs-video-differential-habit-effects.md) — related

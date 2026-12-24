@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s40593-015-0079-3"
     title: "Julien Broisin, Rémi Venant & Philippe Vidal. (2017). Lab4CE: a Remote Laboratory for Computer Education. International Journal of Artificial Intelligence in Education 27:154–180. https://doi.org/10.1007/s40593-015-0079-3"
     author: "Julien Broisin, Rémi Venant & Philippe Vidal"
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # Collaborative features of Lab4CE saw very little use in the exploratory study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Only 75 messages were posted in the public chat room (most without pedagogical interest), and only two students worked collaboratively, exchanging 7 posts in a private room. [→ Julien Broisin 2017](#julien-broisin-2017)
+`q1 i?` Only 75 messages were posted in the public chat room (most without pedagogical interest), and only two students worked collaboratively, exchanging 7 posts in a private room. [→ Julien Broisin 2017](#julien-broisin-2017)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Julien Broisin, Rémi Venant & Philippe Vidal. (2017). Lab4CE: a Remote Laboratory for Computer Education. International Journal of Artificial Intelligence in Education 27:154–180. https://doi.org/10.1007/s40593-015-0079-3
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Usage analysis of the exploratory study's collaboration data across the four sessions. The authors attribute the low collaboration to individual report requirements, students' unfamiliarity with remote collaboration, and activities not advanced enough to require peer help.
+Usage analysis of the exploratory study's collaboration data across the four sessions, in a course of 139 students of whom 71 chose to create a virtual machine in Lab4CE. The authors attribute the low collaboration to individual report requirements, students' unfamiliarity with remote collaboration, and activities not advanced enough to require peer help.
 
 > "Only 75 messages were posted on the public chat room of the experiment, most of them being without pedagogical interest. Only two students worked collaboratively on the same virtual machine and exchanged 7 posts within the matching private chat room."
 

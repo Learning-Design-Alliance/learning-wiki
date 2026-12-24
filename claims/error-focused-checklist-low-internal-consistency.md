@@ -46,9 +46,9 @@ Internal structure validity evidence from ratings of the 18 videos. Cronbach's a
 
 
 ## Related Claims
-- [A conventional checklist is more accurate than an error-focused checklist at identifying procedural competence](conventional-checklist-identifies-competence-lp.md) — related
-- [An error-focused checklist is substantially more accurate than a conventional checklist at identifying procedural incompetence in lumbar puncture performances](error-focused-checklist-identifies-incompetence-lp.md) — related
-- [The 5-item DPCC-MS matches a longer validated scale on internal consistency and convergent validity but shows better inter-rater reliability](dpcc-ms-compares-favorably-to-longer-scale.md) — related
+- [In 18 simulated lumbar punctures, a conventional checklist identified competent performances with high accuracy (AUC 0.89), but only scores of 93% or more ruled out incompetence](conventional-checklist-identifies-competence-lp.md) — related
+- [In 18 simulated lumbar punctures, an error-focused checklist identified incompetent performances with high accuracy (AUC 0.85), and two or more serious errors marked incompetence with no false positives](error-focused-checklist-identifies-incompetence-lp.md) — related
+- [The 5-item DPCC-MS matches a longer validated scale on internal consistency and convergent validity, with higher average inter-rater reliability that varied widely between rater pairs](dpcc-ms-compares-favorably-to-longer-scale.md) — related
 - [Simulation-based assessment scoring shows strong inter-rater reliability (ICC 0.77–0.84) and internal consistency (Cronbach's alpha 0.83) across raters and scenarios](hfscoring-reliability-icc-alpha.md) — related
 - [The DOVCS checklist showed high internal consistency and moderate inter-rater reliability for assessing virtual consultation skills](dovcs-checklist-reliability.md) — related
 - [The PERFECT checklist shows high inter-rater reliability (ICC = 0.99), high internal consistency (α = 0.99) and moderate-to-high concurrent validity (r = 0.65–0.93)](perfect-checklist-high-reliability-validity.md) — related

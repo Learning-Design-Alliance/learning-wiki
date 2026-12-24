@@ -47,7 +47,7 @@ Post-intervention open-ended questionnaire with thematic analysis; 94% (n = 59) 
 ## Related Claims
 - [Lay health care workers report high engagement with and satisfaction toward blended digital training in low-resource settings](digital-training-high-engagement-satisfaction.md) — related
 - [Over 98% of students in the video feedback group were satisfied with the smartphone-based video feedback teaching method](high-student-satisfaction-smartphone-video-feedback.md) — related
-- [School administration reported practical difficulties with tablet implementation, including teacher workload, battery life, and off-task device use](tablet-implementation-difficulties-administration.md) — related
+- [The principal and assistant principal of one school reported practical difficulties with tablets in first grade, including teacher workload, battery life and off-task use](tablet-implementation-difficulties-administration.md) — related
 - [Post-training clinical case assessment scores did not differ significantly between tablet-trained and traditionally trained community health workers](clinical-case-scores-no-group-difference.md) — related
 - [Tablet-based video training produced MCQ knowledge gains comparable to traditional in-person training among community health workers in rural Uganda](tablet-training-comparable-mcq-gains-chws.md) — related
 - [Lay health workers in Malawi say they need orientation to tablets and apps before tablet-based training starts](lay-health-workers-need-tablet-orientation-malawi.md) — related

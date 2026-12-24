@@ -47,5 +47,4 @@ Psychometric analysis of ISQ ratings from students nested under 75 professors at
 ## Related Claims
 - [Specific ISQ teaching dimensions significantly predict students' self-perceived learning outcomes](isq-dimensions-predict-learning-outcomes.md) — related
 - [The Brazilian SEPC scale shows high reliability, with Cronbach's alpha 0.92–0.97 and composite reliability 0.91–0.96 across its three factors](sepc-br-high-reliability-three-factors.md) — related
-- [The MAKQ dimensions show acceptable internal consistency across both studies (alphas 0.77-0.93)](makq-reliability-alphas.md) — related
 - [On average 15% of ISQ item-rating variance lies between professors (mean ICC 0.15)](isq-item-icc-mean-15-percent.md) — related

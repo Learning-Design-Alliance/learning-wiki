@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.3389/feduc.2026.1904452"
     title: "Brevik A, Jerpseth H and Lafontan SR (2026). Large language models as grading assistants in public health education: a method-comparison study of essay-style exam assessment. Front. Educ. 11:1904452. https://doi.org/10.3389/feduc.2026.1904452"
     author: Brevik A, Jerpseth H and Lafontan SR
-    q: 3
+    q: 2
     i: "?"
     kind: design
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # LLM-based essay grading is not fully reproducible: repeated ChatGPT sessions on the same submissions show only moderate consistency (Krippendorff's alpha 0.625)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` ChatGPT grading the same submissions on five different days yielded Krippendorff's alpha 0.625, indicating moderate session-to-session variation. [→ Brevik A 2026](#brevik-a-2026)
+`q2 i?` ChatGPT grading the same submissions on five different days yielded Krippendorff's alpha 0.625, indicating moderate session-to-session variation. [→ Brevik A 2026](#brevik-a-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Brevik A, Jerpseth H and Lafontan SR (2026). Large language models as grading assistants in public health education: a method-comparison study of essay-style exam assessment. Front. Educ. 11:1904452. https://doi.org/10.3389/feduc.2026.1904452
 
-`q3 · i?` · `design · r2`
+`q2 · i?` · `design · r2`
 
 Repeated single-file grading by ChatGPT on five different days (Table 3 last row: alpha 0.625, 95% CI 0.445–0.735). The authors state this "is not particularly convincing" and that variation "seems higher for the middle grades than for high and low grades" (Figure 2).
 

@@ -40,7 +40,7 @@ The article designs an integrative educational model for early childhood that co
 
 ### Claims
 - [Stem Pbl Raises Kindergarten Environmental Knowledge](../claims/stem-pbl-raises-kindergarten-environmental-knowledge.md) [+M]
-- [Interviews Internalized Environmental Values](../claims/interviews-internalized-environmental-values.md) [+M]
+- [Interviews Internalized Environmental Values](../claims/interviews-internalized-environmental-values.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

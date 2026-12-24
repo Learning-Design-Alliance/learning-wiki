@@ -46,4 +46,4 @@ Qualitative theme 'agency' from template analysis of resident and teacher interv
 
 ## Related Claims
 - [ChatGPT's intuitive interface and instant feedback can either support learning or enable superficial task completion depending on integration](chatgpt-support-or-superficial-completion.md) — related
-- [High-resolution clinical cases with feedback helped residents link theory to practice and recognize conditions in daily practice](elearning-cases-link-theory-practice.md) — related
+- [GP residents said that clinical cases with feedback in a dermatology e-learning programme helped them link theory to practice and that they recognized the cases in daily practice](elearning-cases-link-theory-practice.md) — related

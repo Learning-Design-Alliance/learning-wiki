@@ -17,7 +17,7 @@ sources:
 # Student training programme and dedicated ItemManagementSystem platform for generating and reviewing progress-test MCQs
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 To enable students to develop the progress test, the project ran an intensive training programme of "five 2-day workshops, which occurred between February and October 2013", covering competency-based assessment, CanMEDS roles, the progress test concept, the blueprint, quality criteria for MCQs, group review, and working with the IMS. Students then drafted, group-reviewed, revised and re-reviewed MCQs in workshop and self-organized small-group phases, using a separate IMS platform dedicated solely to this progress test. Group reviews with trainers served as a quality assurance measure, and participants received work-study contracts to ensure long-term cooperation.
@@ -38,7 +38,7 @@ To enable students to develop the progress test, the project ran an intensive tr
 - writing and reviewing quality multiple-choice questions aligned to a competency-based blueprint
 
 ### Claims
-- [Student Generated Mcq High Quality Post Review](../claims/student-generated-mcq-high-quality-post-review.md) [+M]
+- [Student Generated Mcq High Quality Post Review](../claims/student-generated-mcq-high-quality-post-review.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -67,7 +67,7 @@ Authors' qualitative class observations during the treatment (students' activiti
 - [Workshop observations documented strong collaboration, enthusiasm, and increasing comfort with technical vocabulary](roboblimp-qualitative-engagement-teamwork.md) — related
 - [Students participated enthusiastically in physical science discussions when topics were familiar from TV shows or movies](familiar-media-topics-drive-enthusiastic-discussion.md) — related
 - [Mean effect sizes are positive for every reported outcome variable, favoring the treatment group](ilst-positive-effects-all-outcome-variables.md) — related
-- [Interactive media alone did not increase questioning and opinion expression; verbal interaction still depended on teacher prompting](sahat-verbal-interaction-teacher-prompting.md) — related
+- [In a field test of an interactive multimedia lesson with 20 third graders, asking questions and voicing opinions still depended on teacher prompting](sahat-verbal-interaction-teacher-prompting.md) — related
 - [Students taught with cube-presented materials showed more enthusiasm and engagement than students given the same exploration materials on paper worksheets](cube-presentation-engagement-observation.md) — related
 - [Authors' observations during implementation indicated each PjBFC syntax supported critical thinking development in the MPPG course](cl-pjbfc-syntax-observations-ct.md) — related
 - [Observed student changes across the model's ten sub-indicators show movement from difficulty to active, confident, market-aligned work](student-changes-barrow-syntax-observation.md) — related

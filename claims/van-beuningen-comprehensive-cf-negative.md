@@ -45,5 +45,5 @@ Meta-analysis result for Van Beuningen et al. (2011), a 268-student study in fou
 
 
 ## Related Claims
-- [Focused written corrective feedback showed positive effect sizes in all cases, while comprehensive feedback showed negative effects for direct CF and mixed results for indirect CF](focused-feedback-positive-comprehensive-negative.md) — related
-- [In the Sheen et al. (2009) study, focused direct CF produced a large positive effect while unfocused (comprehensive) direct CF produced a large negative effect](sheen-focused-versus-unfocused-dcf-mixed.md) — related
+- [In a synthesis of ten small studies, focused written corrective feedback had a positive effect size in every case, while results for comprehensive feedback were mixed and partly miscoded](focused-feedback-positive-comprehensive-negative.md) — related
+- [In the Sheen et al. (2009) study, students given focused direct feedback on articles used "a" and "the" more accurately than the control group (d = 0.32), while those given unfocused direct feedback were less accurate (d = -0.45)](sheen-focused-versus-unfocused-dcf-mixed.md) — related

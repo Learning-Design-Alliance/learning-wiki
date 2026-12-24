@@ -1,7 +1,7 @@
 ---
 type: claim
-title: L2 writers tend to overuse more discourse connectives than they underuse, and both L1 and L2 students have a limited range of DCs at their disposal
-description: L2 writers tend to overuse more discourse connectives than they underuse, and both L1 and L2 students have a limited range of DCs at their disposal
+title: "L2 writers overuse more kinds of discourse connectives than they underuse, though Hong Kong and Singaporean students use fewer in total, and all groups draw on a limited range"
+description: "L2 writers overuse more kinds of discourse connectives than they underuse, though Hong Kong and Singaporean students use fewer in total, and all groups draw on a limited range"
 id: l2-overuse-tendency-limited-dc-range
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# L2 writers tend to overuse more discourse connectives than they underuse, and both L1 and L2 students have a limited range of DCs at their disposal
+# L2 writers overuse more kinds of discourse connectives than they underuse, though Hong Kong and Singaporean students use fewer in total, and all groups draw on a limited range
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2020**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Across the detailed item comparisons, L2 writers have a general tendency to overuse more DCs than underuse them, especially Hong Kong students who overuse 17 items but underuse only 7 among the 57 DCs listed. [→ Hu 2015](#hu-2015)
+`q2 i?` Across the detailed item comparisons, L2 writers have a general tendency to overuse more DCs than underuse them, especially Hong Kong students who overuse 17 items but underuse only 7 among the 57 DCs listed. In total, however, Hong Kong and Singaporean students use fewer DCs than L1 writers (1,155 and 1,100 versus 1,350 per 50,000 words), mainly because they use and much less; Thai students (1,422) do not differ significantly. [→ Hu 2015](#hu-2015)
 `q2 i?` 23 of the 80 selected DCs are used by neither L1 nor L2 writers, indicating both groups have a limited range of DCs at their disposal. [→ Hu 2015](#hu-2015)
 
 ## Evidence

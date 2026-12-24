@@ -13,14 +13,14 @@ generated:
 # Exercise Breaks
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 40 claims (20 for, 17 mixed, 3 against) · 26 studies (9 causal, 8 quant-synthesis, 5 review, 2 design, 1 associational, 1 qualitative), `q1`–`q3` · 7 of 26 report an effect size · 37 claims rest on one study
+> **Evidence** · 39 claims (19 for, 17 mixed, 3 against) · 26 studies (9 causal, 8 quant-synthesis, 5 review, 2 design, 1 associational, 1 qualitative), `q1`–`q3` · 8 of 26 report an effect size · 36 claims rest on one study
 
 ## Description
 Exercise breaks are brief (typically 4–20 minute) episodes of moderate-to-vigorous physical activity — movement games, stretching, jumping, or walking — inserted between instructional segments. They function as attention-restoration and consolidation opportunities rather than as fitness interventions, though regular classroom physical activity also contributes to health outcomes.
 
 ## Design Implications
 
-Short aerobic activity reliably improves subsequent attention and on-task behavior, particularly in younger learners [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+S]. Timing matters: acute exercise immediately before encoding can enhance memory for material learned shortly afterward, while very intense exercise immediately *after* learning can temporarily impair consolidation [Acute exercise effects on memory depend on timing and intensity relative to learning.](../claims/acute-exercise-timing-memory.md) [~M]. Breaks should be scheduled at natural segment boundaries — after a demanding instructional block, before the next — and kept short enough that re-engagement costs are low.
+Short aerobic activity reliably improves subsequent attention and on-task behavior, particularly in younger learners [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+S]. Timing matters: acute exercise immediately before encoding can enhance memory for material learned shortly afterward, while very intense exercise immediately *after* learning can temporarily impair consolidation [Acute exercise effects on memory depend on timing and intensity relative to learning.](../claims/acute-exercise-timing-memory.md) [~M]. Breaks should be scheduled at natural segment boundaries — after a demanding instructional block, before the next — and kept short enough that re-engagement costs are low.
 
 ### Context
 #### Requirements
@@ -33,10 +33,10 @@ Short aerobic activity reliably improves subsequent attention and on-task behavi
 - High-intensity exercise immediately before tasks with high working-memory demands can transiently reduce performance [Acute exercise effects on memory depend on timing and intensity relative to learning.](../claims/acute-exercise-timing-memory.md) [-M]
 - Breaks that require long setup, equipment distribution, or cool-down consume more time than they return; poorly managed transitions erode the benefit
 - Overuse as a classroom-management substitute (breaking up every minor wobble) can fragment instruction and reduce time on task [-W]
-- Effects on attention are largest for younger children; benefits for adolescents and adults are smaller and less consistent [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [~M]
+- Effects on attention are largest for younger children; benefits for adolescents and adults are smaller and less consistent [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [~M]
 
 ### Target Learners
-- Elementary-age learners, who show the strongest attention and behavior gains from classroom physical activity [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+S]
+- Elementary-age learners, who show the strongest attention and behavior gains from classroom physical activity [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+S]
 - Learners with attention difficulties (e.g., ADHD), for whom movement breaks can reduce off-task behavior [~M]
 - Learners in long instructional blocks with few natural movement opportunities
 
@@ -60,7 +60,7 @@ Short aerobic activity reliably improves subsequent attention and on-task behavi
 - [In two studies in one review, any attention benefit of classroom-based physical activity depended on other variables, such as cognitive engagement or timing](../claims/cbpa-effects-moderated-cognitive-engagement-timing.md) [~W]
 - [CB-PA interventions show no significant improvement in attention or on-task behavior in two of the twenty reviewed studies](../claims/cbpa-null-results-two-studies.md) [~W]
 - [A single bout of closed-skill exercise improves short-term memory performance only in older primary-school children (9–10 years), not in 7–8-year-olds.](../claims/closed-skill-exercise-improves-stm-older-children-only.md) [~W]
-- [No significant differences in attention or working memory were found between intervention and control groups at either follow-up](../claims/no-attention-working-memory-effects-social-media-training.md) [-W]
+- [A 4-week social media workshop produced no significant differences in older adults' attention or working memory compared with a wait-list group at 4 weeks or 4 months](../claims/no-attention-working-memory-effects-social-media-training.md) [-W]
 - [A single bout of open-skill exercise improves short-term memory performance in primary-school children of both age groups (7–8 and 9–10 years).](../claims/open-skill-exercise-improves-stm-both-ages.md) [+W]
 - [Physical activity, including brief aerobic exercise sessions, improves children's selective attention](../claims/physical-activity-improves-children-selective-attention.md) [+W]
 - [Over a three-year CB-PA intervention, the percent of time spent in MVPA was significantly associated with the percent of time on task (p < 0.01)](../claims/three-year-cbpa-mvpa-time-on-task.md) [+W]
@@ -68,7 +68,6 @@ Short aerobic activity reliably improves subsequent attention and on-task behavi
 - [The effect of a single exercise bout on children's short-term memory depends on an interaction of time, age, and exercise type.](../claims/time-age-exercise-interaction-stm.md) [~W]
 - [Classroom active breaks produce a small but statistically significant positive effect on working memory in schoolchildren aged 6–16](../claims/active-breaks-small-positive-effect-working-memory.md) [+W]
 - [Effects of active breaks on mathematical achievement are small and lose significance under Robust Variance Estimation](../claims/active-breaks-math-achievement-mixed-significance.md) [-W]
-- [Pooled active-break effect estimates are robust to sensitivity analyses varying within-study correlation and excluding individual studies](../claims/active-breaks-pooled-estimates-robust-sensitivity.md) [+W]
 - [Classroom active breaks show no reliable effect on mathematical fluency](../claims/active-breaks-null-effect-mathematical-fluency.md) [-W]
 - [Trial time during acquisition was unaffected by exercise group but slowed over blocks for older participants](../claims/trial-time-no-group-effect-age-slowing.md) [~W]
 - [Across-session focus gains extend to students with ADHD, though within-session gains do not](../claims/focus-coach-gains-extend-adhd-students.md) [~W]

@@ -47,5 +47,5 @@ In the same binary logistic regression of A or B grades, the pairwise contrasts 
 ## Related Claims
 - [At-risk students earned fewer A or B grades and lower cumulative exam scores than students not at risk, but at-risk U-Pace students outperformed at-risk students in all other conditions](at-risk-students-lower-outcomes-u-pace-benefits.md) — related
 - [Neither concept mastery alone nor amplified assistance alone produced greater learning than face-to-face instruction](single-components-no-learning-advantage-over-face-to-face.md) — related
-- [U-Pace instruction produced greater academic success in final course grades of A or B than face-to-face instruction](u-pace-greater-final-grades-ab-than-face-to-face.md) — related
+- [Students randomly assigned to U-Pace instruction were more likely to earn a final grade of A or B than face-to-face students, though grades were calculated differently in the two conditions](u-pace-greater-final-grades-ab-than-face-to-face.md) — related
 - [U-Pace instruction produced greater learning on a proctored cumulative exam than concept mastery, amplified assistance, and face-to-face instruction in an RCT](u-pace-greater-learning-proctored-cumulative-exam.md) — related

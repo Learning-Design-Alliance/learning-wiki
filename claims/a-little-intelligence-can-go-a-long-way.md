@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A minimalist approach to intelligence and adaptivity can still achieve practical success at scale in real classrooms
-description: A minimalist approach to intelligence and adaptivity can still achieve practical success at scale in real classrooms
+title: "Editors of a journal issue argue from the wide classroom use of ASSISTments that a tutoring system with little adaptivity can still succeed in practice"
+description: "Editors of a journal issue argue from the wide classroom use of ASSISTments that a tutoring system with little adaptivity can still succeed in practice"
 id: a-little-intelligence-can-go-a-long-way
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s40593-014-0025-9"
     title: "Sergey Sosnovsky & Bruce M. McLaren & Vincent Aleven. (2014). Preface-Emerging Technologies and Landmark Systems for Learning Mathematics and Science: Dedicated to the Memory of Erica Melis-Part 2. Int J Artif Intell Educ 24. https://doi.org/10.1007/s40593-014-0025-9"
     author: "Sergey Sosnovsky & Bruce M. McLaren & Vincent Aleven"
-    q: 2
+    q: 1
     i: "?"
     kind: review
     rigour: 1
 ---
 
-# A minimalist approach to intelligence and adaptivity can still achieve practical success at scale in real classrooms
+# Editors of a journal issue argue from the wide classroom use of ASSISTments that a tutoring system with little adaptivity can still succeed in practice
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r1` · `q2`
+> **Evidence** · 1 study · review `r1` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` ASSISTments, which follows a minimalist approach to intelligence and adaptivity without a strong student model or sophisticated adaptation, has achieved remarkable classroom adoption, demonstrating that a little intelligence can go a long way. [→ Sergey Sosnovsky & Bruce M. McLaren & Vincent Aleven 2014](#sergey-sosnovsky-bruce-m-mclaren-vincent-aleven-2014)
+`q1 i?` ASSISTments, which follows a minimalist approach to intelligence and adaptivity without a strong student model or sophisticated adaptation, has achieved remarkable classroom adoption, which the editors take as showing that a little intelligence can go a long way. [→ Sergey Sosnovsky & Bruce M. McLaren & Vincent Aleven 2014](#sergey-sosnovsky-bruce-m-mclaren-vincent-aleven-2014)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Sergey Sosnovsky & Bruce M. McLaren & Vincent Aleven. (2014). Preface-Emerging Technologies and Landmark Systems for Learning Mathematics and Science: Dedicated to the Memory of Erica Melis-Part 2. Int J Artif Intell Educ 24. https://doi.org/10.1007/s40593-014-0025-9
 
-`q2 · i?` · `review · r1`
+`q1 · i?` · `review · r1`
 
 The preface's interpretive account of ASSISTments: the system deliberately forgoes a strong student model and sophisticated adaptation, yet its unobtrusive, teacher-centric research model is cited as a primary reason for "the remarkable adoption of ASSISTments in actual classrooms."
 

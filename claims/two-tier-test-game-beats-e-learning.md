@@ -47,4 +47,4 @@ Editorial summary of the second paper: a comparison experiment of a two-tier tes
 ## Related Claims
 - [A peer assessment-based game development approach promotes elementary students' learning achievement, learning motivation and problem-solving skills more than conventional game development](peer-assessment-game-development-improves-achievement-motivation-problem-solving.md) — related
 - [Peer assessment-based game development improves students' perceptions of the use of educational computer games](peer-assessment-game-development-improves-perceptions-of-educational-games.md) — related
-- [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
+- [A review of 117 K-12 STEM articles found VR/AR benefits reported most often for academic achievement, then motivation, though AR did not always beat conventional technologies such as digital video](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on

@@ -55,7 +55,7 @@ The exploratory design (n=31, single urban school, no control condition) limits 
 
 ## Related Claims
 - (none yet linked)
-- [The anticipation of where to stop the unit-rate count remained inconsistent and prompt-dependent across subsequent episodes with harder numbers](mdc-stop-anticipation-remains-prompt-dependent.md) — related
+- [Three episodes after prompted success, a fourth grader with learning difficulties again miscounted where to stop each group when the numbers were harder](mdc-stop-anticipation-remains-prompt-dependent.md) — related
 - [A student with learning difficulties independently anticipated where to start a coordinated count but failed to anticipate where to stop the unit-rate count with harder numbers](sld-anticipates-start-but-not-stop-in-mdc-hard-numbers.md) — related
 - [Understanding multiplication as counting in units is a crucial predictor of Grade 7 achievement](multiplication-counting-units-predicts-grade7-achievement.md) — related
 - [Doubling and halving activities with powers of two raised correct ancestor-counting scores to 85-96% in all three trials](powers-of-two-ancestor-counting-gains.md) — related

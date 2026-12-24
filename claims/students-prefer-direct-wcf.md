@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Most Omani EFL students report receiving and preferring direct written corrective feedback over indirect
-description: Most Omani EFL students report receiving and preferring direct written corrective feedback over indirect
+title: "More Omani EFL students in one class found direct written corrective feedback effective (68%) than indirect (28%)"
+description: "More Omani EFL students in one class found direct written corrective feedback effective (68%) than indirect (28%)"
 id: students-prefer-direct-wcf
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Most Omani EFL students report receiving and preferring direct written corrective feedback over indirect
+# More Omani EFL students in one class found direct written corrective feedback effective (68%) than indirect (28%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
@@ -42,7 +42,7 @@ Open-ended questionnaire administered to all 25 experimental-group students afte
 > "Regarding the students’ views about which type of WCF is effective for them, 68% of the respondents reported that they find direct WCF effective for them."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article itself prints 'only two students (12%)', but 2 of 25 is 8%; the d values (4.28, 4.62) follow from 2t/√df rather than from the printed means and SDs (about 3.6 and 4.5).
 
 ## Related Claims
 - [Students overwhelmingly prefer focused written corrective feedback targeting specific errors at a time](students-prefer-focused-wcf.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Chatbot usage constituted a negative associative pathway to subsequent exam performance, while proof-review usage showed no detectable independent association
-description: Chatbot usage constituted a negative associative pathway to subsequent exam performance, while proof-review usage showed no detectable independent association
+title: "Students who used an AI chatbot more scored lower on the next exam, while use of a structured proof-review tool showed no significant association"
+description: "Students who used an AI chatbot more scored lower on the next exam, while use of a structured proof-review tool showed no significant association"
 id: chatbot-usage-negative-pathway-exam
 status: review
 generated:
@@ -15,21 +15,21 @@ sources:
     resource: "https://doi.org/10.1007/978-3-032-29763-1_41"
     title: "Chen, E., Judicke, S., Beigh, K., Tang, X., Wang, Y., Yuan, M., Xiao, Z., Li, C., Li, S., Luttmer, R., Singh, S., Yampolsky, M., Parikh, N., Zhao, Y., Chen, M., Huang, C., Mohanty, A., Johnson, G., Mackey, J., Lin, J., & Koedinger, K. (2026). Chat-Based Support Alone May Not Be Enough: Comparing Conversational and Embedded LLM Feedback for Mathematical Proof Learning. arXiv. [doi:10.1007/978-3-032-29763-1_41](https://doi.org/10.1007/978-3-032-29763-1_41)"
     author: "Chen, E., Judicke, S., Beigh, K., Tang, X., Wang, Y., Yuan, M., Xiao, Z., Li, C., Li, S., Luttmer, R., Singh, S., Yampolsky, M., Parikh, N., Zhao, Y., Chen, M., Huang, C., Mohanty, A., Johnson, G., Mackey, J., Lin, J., & Koedinger, K."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Chatbot usage constituted a negative associative pathway to subsequent exam performance, while proof-review usage showed no detectable independent association
+# Students who used an AI chatbot more scored lower on the next exam, while use of a structured proof-review tool showed no significant association
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Chen 2026: the comparison group also received the intervention (read from the study by two models, 2026-11-21)
 
 ## Subclaims
-`q3 i?` Chatbot usage was negatively associated with Midterm 3 performance, whereas proof-review usage was not. [→ Chen 2026](#chen-2026)
+`q2 i?` Chatbot usage was negatively associated with Midterm 3 performance after controlling for self-efficacy and Midterm 2, whereas proof-review usage was not significantly associated with it. [→ Chen 2026](#chen-2026)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Chen, E., Judicke, S., Beigh, K., Tang, X., Wang, Y., Yuan, M., Xiao, Z., Li, C., Li, S., Luttmer, R., Singh, S., Yampolsky, M., Parikh, N., Zhao, Y., Chen, M., Huang, C., Mohanty, A., Johnson, G., Mackey, J., Lin, J., & Koedinger, K. (2026). Chat-Based Support Alone May Not Be Enough: Comparing Conversational and Embedded LLM Feedback for Mathematical Proof Learning. arXiv. [doi:10.1007/978-3-032-29763-1_41](https://doi.org/10.1007/978-3-032-29763-1_41)
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Serial mediation analysis with bootstrapped confidence intervals (5,000 resamples) in the Midterm 2→Midterm 3 interval. The article reports chatbot usage "negatively associated with Midterm 3" while proof-review usage was not.
+Serial mediation analysis with bootstrapped confidence intervals (5,000 resamples) in the Midterm 2→Midterm 3 interval. The article reports chatbot usage "negatively associated with Midterm 3" while proof-review usage was not. Students chose how much to use each tool, and the authors caution that struggling students may both seek more chatbot help and score lower.
 
 > "Critically, chatbot usage was negatively associated with Midterm 3 (B = −0.031, p = .011), whereas proof-review usage was not (B = 0.068, p = .312)."
 

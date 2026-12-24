@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1187/cbe.20-07-0156"
     title: "Riedl Ann, Yeung Fan, Burke Tina. (2021). Implementation of a Flipped Active-Learning Approach in a Community College General Biology Course Improves Student Performance in Subsequent Biology Courses and Increases Graduation Rate. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.20-07-0156"
     author: Riedl Ann, Yeung Fan, Burke Tina
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.1187/cbe.20-07-0156"
     title: "Riedl Ann, Yeung Fan, Burke Tina. (2021). Implementation of a Flipped Active-Learning Approach in a Community College General Biology Course Improves Student Performance in Subsequent Biology Courses and Increases Graduation Rate. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.20-07-0156"
     author: Riedl Ann, Yeung Fan, Burke Tina
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -31,13 +31,13 @@ sources:
 # Students in flipped active-learning sections score significantly higher on common exam questions in general biology, with the gap widening across the semester
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Riedl Ann 2021: groups were assigned but students were analysed as independent · Riedl Ann 2021 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-08)
 
 ## Subclaims
-`q3 i?` Students from flipped sections scored significantly higher on common exam questions for units 2 through 5 and on the 50 common comprehensive final exam questions. [→ Riedl Ann 2021](#riedl-ann-2021)
-`q3 i?` Significant main effects for teaching method and unit, and a significant section-by-unit interaction, were observed on common unit exam questions. [→ Riedl Ann 2021 (2)](#riedl-ann-2021-2)
+`q2 i?` Students from flipped sections scored significantly higher on common exam questions for units 2 through 5 and on the 50 common comprehensive final exam questions. [→ Riedl Ann 2021](#riedl-ann-2021)
+`q2 i?` Significant main effects for teaching method and unit, and a significant section-by-unit interaction, were observed on common unit exam questions. [→ Riedl Ann 2021 (2)](#riedl-ann-2021-2)
 
 ## Evidence
 
@@ -45,9 +45,9 @@ sources:
 
 Riedl Ann, Yeung Fan, Burke Tina. (2021). Implementation of a Flipped Active-Learning Approach in a Community College General Biology Course Improves Student Performance in Subsequent Biology Courses and Increases Graduation Rate. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.20-07-0156
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Quasi-experimental comparison of 16 flipped vs. 17 non-flipped sections of General Biology I (n = 378 vs. 410) over two semesters, assessed by percent correct on common multiple-choice questions. The article reports "students from flipped sections scored significantly higher" on common unit and final exam questions.
+Quasi-experimental comparison of 16 flipped vs. 17 non-flipped sections of General Biology I (n = 378 vs. 410) over two semesters, assessed by percent correct on common multiple-choice questions. One instructor in each time slot was asked to flip, and students enrolled without knowing the format; assignment was not random. The article reports "students from flipped sections scored significantly higher" on common unit and final exam questions.
 
 > "students from flipped sections scored significantly higher on the five common exam questions per chapter for units 2 through 5 and on the 50 common comprehensive final exam questions"
 
@@ -55,7 +55,7 @@ Quasi-experimental comparison of 16 flipped vs. 17 non-flipped sections of Gener
 
 Riedl Ann, Yeung Fan, Burke Tina. (2021). Implementation of a Flipped Active-Learning Approach in a Community College General Biology Course Improves Student Performance in Subsequent Biology Courses and Increases Graduation Rate. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.20-07-0156
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
 Factorial analysis of variance of common unit exam questions across 33 sections, with factors of type of instruction, exam, and semester. The article reports a significant section-by-unit interaction, F(4, 468) = 5.53, p = 0.00023, alongside significant main effects for teaching method and unit.
 

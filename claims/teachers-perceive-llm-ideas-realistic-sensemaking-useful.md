@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s10956-026-10333-5"
     title: "Nguyen, H., & Cao, J. (2026). Exploring the Capacity of Large Language Models to Simulate Students' Scientific Thinking: Insights for Responsive Teaching. Journal of Science Education and Technology. https://doi.org/10.1007/s10956-026-10333-5"
     author: "Nguyen, H., & Cao, J."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.1007/s10956-026-10333-5"
     title: "Nguyen, H., & Cao, J. (2026). Exploring the Capacity of Large Language Models to Simulate Students' Scientific Thinking: Insights for Responsive Teaching. Journal of Science Education and Technology. https://doi.org/10.1007/s10956-026-10333-5"
     author: "Nguyen, H., & Cao, J."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -32,12 +32,12 @@ sources:
 # Teachers judged LLM-simulated student ideas realistic and most useful when the ideas sparked sensemaking about student thinking and suggested scaffolds
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r2` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` All six interviewed teachers found the simulated responses overall realistic and aligned with their lessons' objectives. [→ Nguyen 2026](#nguyen-2026)
-`q2 i?` Teachers valued the LLM-generated facilitation prompts for scaffolding student ideas and surfacing unexpected insights, and three noted they could save time preparing new lessons. [→ Nguyen 2026 (2)](#nguyen-2026-2)
+`q1 i?` All six interviewed teachers found the simulated responses overall realistic and aligned with their lessons' objectives. [→ Nguyen 2026](#nguyen-2026)
+`q1 i?` Teachers valued the LLM-generated facilitation prompts for scaffolding student ideas and surfacing unexpected insights, and three noted they could save time preparing new lessons. [→ Nguyen 2026 (2)](#nguyen-2026-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Nguyen, H., & Cao, J. (2026). Exploring the Capacity of Large Language Models to Simulate Students' Scientific Thinking: Insights for Responsive Teaching. Journal of Science Education and Technology. https://doi.org/10.1007/s10956-026-10333-5
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Thematic analysis of 45-minute semi-structured interviews with six teachers who evaluated GPT-4o-generated ideas against their own lesson plans. Example: Rylie reasoned about an incorrect roller-coaster energy idea, "This is incorrect and is important for me to think about."
 
@@ -55,7 +55,7 @@ Thematic analysis of 45-minute semi-structured interviews with six teachers who 
 
 Nguyen, H., & Cao, J. (2026). Exploring the Capacity of Large Language Models to Simulate Students' Scientific Thinking: Insights for Responsive Teaching. Journal of Science Education and Technology. https://doi.org/10.1007/s10956-026-10333-5
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Teachers appreciated suggestions like asking for evidence, reframing questions, and providing counterexamples; John noted unexpected penguin examples in a bird-movement modeling lesson. Three teachers said the suggestions could save time and help anticipate student responses.
 

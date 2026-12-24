@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Playful and creative engagement with robots supported students' learning of robotics and AI, including recognizing that robot behavior is driven by sensor data rather than human-like perception"
-description: "Playful and creative engagement with robots supported students' learning of robotics and AI, including recognizing that robot behavior is driven by sensor data rather than human-like perception"
+title: "In a qualitative study of 15 high school students, playful changes to robot code were occasions for learning about robotics and AI, as when one student realised the robot acted on sensor data rather than sight"
+description: "In a qualitative study of 15 high school students, playful changes to robot code were occasions for learning about robotics and AI, as when one student realised the robot acted on sensor data rather than sight"
 id: playful-exploration-supports-robotics-ai-learning
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11423-026-10651-w"
     title: "G. McLaughlin, E. Novak, S. Ahmadi, J. Li, Y. Guo, R. Liu, & L. Borgerding. (2026). Pathways to learning: exploring high school students' learning of AI-powered educational robotics. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10651-w"
     author: "G. McLaughlin, E. Novak, S. Ahmadi, J. Li, Y. Guo, R. Liu, & L. Borgerding"
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Playful and creative engagement with robots supported students' learning of robotics and AI, including recognizing that robot behavior is driven by sensor data rather than human-like perception
+# In a qualitative study of 15 high school students, playful changes to robot code were occasions for learning about robotics and AI, as when one student realised the robot acted on sensor data rather than sight
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` By personalizing code, experimenting with sensors playfully, and extending tasks beyond given instructions, students explored how robotic and AI systems could behave under different conditions. [→ G. McLaughlin 2026](#g-mclaughlin-2026)
+`q1 i?` By personalizing code, experimenting with sensors playfully, and extending tasks beyond given instructions, students explored how robotic and AI systems could behave under different conditions. [→ G. McLaughlin 2026](#g-mclaughlin-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 G. McLaughlin, E. Novak, S. Ahmadi, J. Li, Y. Guo, R. Liu, & L. Borgerding. (2026). Pathways to learning: exploring high school students' learning of AI-powered educational robotics. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10651-w
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Qualitative theme 3. Kim tweaked sample code so the robot turned left when the ultrasonic sensor detected her foot, then reflected "we finally understand the robot didn't have eyes." Other students personalized displays, recorded songs, and coded image recognition to recognize Jacob.
 

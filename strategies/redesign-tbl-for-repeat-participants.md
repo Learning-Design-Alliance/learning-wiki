@@ -41,7 +41,7 @@ Because the management–participation link was weaker for students with two or 
 - [Perceived systematic TBL management predicts active participation more strongly for first-time participants than for repeat participants](../claims/stronger-management-participation-link-first-time-tbl.md) [~M]
 - [Both perceived systematic TBL management and TBL participation frequency positively predict active class participation](../claims/tbl-management-and-frequency-main-effects.md) [+M]
 - [TBL participation frequency moderates the relationship between perceived systematic TBL management and active class participation](../claims/tbl-participation-frequency-moderates-management-participation-link.md) [~M]
-- [Medical students' perception of systematic TBL class management is positively correlated with active class participation](../claims/tbl-systematic-management-correlates-active-participation.md) [~M]
+- [Medical students who see team-based learning sessions as systematically managed also rate their own participation as more active](../claims/tbl-systematic-management-correlates-active-participation.md) [~M]
 
 ## Related Strategies
 

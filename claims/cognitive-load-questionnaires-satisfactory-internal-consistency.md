@@ -37,15 +37,15 @@ Felix Krieglstein, Maik Beege, Günter Daniel Rey, Paul Ginns, Moritz Krell, Sas
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Meta-analysis of 53 articles including 67 experiments (N = 7413 participants) from peer-reviewed experimental multimedia learning studies using the Eysink, Leppink (2013, 2014), and Klepsch questionnaires. The meta-analysis reports that "the internal consist ency of the subjective cognitive load questionnaires can be considered satisfactory across all four questionnaires."
+Meta-analysis of 53 articles including 67 experiments (N = 7413 participants) from peer-reviewed experimental multimedia learning studies using the Eysink, Leppink (2013, 2014), and Klepsch questionnaires. Pooled Cronbach's alpha was .823 for intrinsic, .773 for extraneous and .860 for germane load; for the Eysink questionnaire only extraneous load (.740) could be tested, because it measures the other two with single items. The meta-analysis reports that "the internal consist ency of the subjective cognitive load questionnaires can be considered satisfactory across all four questionnaires."
 
 > "Results revealed that the internal consist ency of the subjective cognitive load questionnaires can be considered satisfactory across all four questionnaires."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself: the abstract says reliability did not differ by domain, presentation mode or number of scale points, but the results, Table 4 and the recommendations report that it did.
 
 ## Related Claims
 - [Germane load measurement is problematic: GCL-outcome correlations and item understanding show weaknesses across instruments](germane-load-measurement-problems.md) — related
-- [Reliability estimates of cognitive load questionnaires did not differ between educational settings, instructional domains, presentation modes, or number of scale points](cognitive-load-reliability-invariant-across-moderators.md) — related
+- [The reliability of cognitive load questionnaires did not differ between school and adult education, but it did vary with the number of scale points](cognitive-load-reliability-invariant-across-moderators.md) — related
 - [The revised questionnaire shows satisfactory internal consistencies for each cognitive load type across Studies 1 and 2](cognitive-load-questionnaire-satisfactory-internal-consistencies.md) — a narrower finding that bears on this claim
 - [Currently available multidimensional cognitive load questionnaires show psychometric limitations, including missing manipulation-check experiments and too few items per factor](psychometric-limitations-existing-clt-questionnaires.md) — reports the opposite

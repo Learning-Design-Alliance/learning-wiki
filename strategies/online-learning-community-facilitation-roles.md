@@ -39,8 +39,8 @@ The review's fifth guideline states that "effective online learning can be susta
 ## Claims
 
 - [Interaction among peers and instructors is found to be crucial for meaningful learning experiences and effectiveness in online learning](../claims/interaction-crucial-online-learning-effectiveness.md) [+W]
-- [The student-tutor relationship alone is judged insufficient: peer mixing and virtual communities are needed to counter isolation in online research supervision](../claims/virtual-communities-counter-supervision-isolation.md) [+W]
-- [Asynchronous video communication and feedback enhance social presence and helped sustain engagement and connections between socially isolated faculty and students during the COVID-19 shift online](../claims/asynchronous-video-enhances-social-presence-covid.md) [+W]
+- [Relying on the student-tutor relationship alone is judged sufficient but not advisable in online research supervision: students need contact with peers, which virtual communities make easier, to counter loneliness](../claims/virtual-communities-counter-supervision-isolation.md) [+W]
+- [Asynchronous video is reported to enhance social presence and to have helped keep isolated faculty and students connected during the COVID-19 shift online](../claims/asynchronous-video-enhances-social-presence-covid.md) [+W]
 - [Effective online teaching requires viewing learners as active, capable, and independent individuals rather than passive recipients](../claims/independent-learners-online-teaching-perspective.md) [+W]
 
 ## Related Strategies

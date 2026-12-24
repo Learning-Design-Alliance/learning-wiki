@@ -46,7 +46,7 @@ One-way ANOVA on paper percentage grades by prior education in the same cohort; 
 
 
 ## Related Claims
-- [No differences between ESL and non-ESL students, or between more and less experienced writers, in grades, WSE, anxiety, or grammar/APA knowledge](no-esl-or-writing-experience-differences.md) — reports the opposite
+- [In one cohort of nursing students, ESL and non-ESL students, and more and less experienced writers, did not differ significantly in grades, writing self-efficacy, anxiety, or grammar/APA knowledge](no-esl-or-writing-experience-differences.md) — reports the opposite
 - [Writing self-efficacy correlates with paper and final grades only when measured proximal to performance (T3), not at earlier time points](wse-grades-correlate-only-proximal-t3.md) — related
 - [Self-efficacy positively and test anxiety negatively predicted classroom grades, while test anxiety positively predicted cognitive strategy use but negatively predicted regulatory strategy use](self-efficacy-and-test-anxiety-predict-performance.md) — related
 - [Online and classroom delivery of discipline-specific writing instruction show no differences on most outcomes, with mixed final-grade results across online sections](online-classroom-writing-instruction-comparable.md) — related

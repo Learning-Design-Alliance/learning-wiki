@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The tutorials helped students who performed poorly (0-33%) on the pre-test after traditional instruction"
-description: "The tutorials helped students who performed poorly (0-33%) on the pre-test after traditional instruction"
+title: "Students who scored 0-33% before research-based electrostatics tutorials scored far higher on the post-test (no untreated comparison)"
+description: "Students who scored 0-33% before research-based electrostatics tutorials scored far higher on the post-test (no untreated comparison)"
 id: tutorials-help-low-pretest-scorers
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1602.06369"
     title: "Zeynep Isvan and Chandralekha Singh. (2016). Improving Student Understanding of Coulomb's Law and Gauss's Law. arXiv preprint. [doi:10.48550/arXiv.1602.06369](https://doi.org/10.48550/arXiv.1602.06369)"
     author: Zeynep Isvan and Chandralekha Singh
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# The tutorials helped students who performed poorly (0-33%) on the pre-test after traditional instruction
+# Students who scored 0-33% before research-based electrostatics tutorials scored far higher on the post-test (no untreated comparison)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students in the lowest pre-test range (0-33%) showed large post-test gains, e.g., Tutorial I class 1: 19% to 77%. [→ Zeynep Isvan and Chandralekha Singh 2016](#zeynep-isvan-and-chandralekha-singh-2016)
+`q1 i?` Students in the lowest pre-test range (0-33%) showed large post-test gains, e.g., Tutorial I class 1: 19% to 77%. [→ Zeynep Isvan and Chandralekha Singh 2016](#zeynep-isvan-and-chandralekha-singh-2016)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Zeynep Isvan and Chandralekha Singh. (2016). Improving Student Understanding of Coulomb's Law and Gauss's Law. arXiv preprint. [doi:10.48550/arXiv.1602.06369](https://doi.org/10.48550/arXiv.1602.06369)
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
-Matched pre-/post-test scores partitioned into three pre-test performance ranges across the five tutorials. Low-range students improved markedly, e.g., Tutorial I class 1 (n=24) from 19% pre to 77% post; Tutorial IV class 2 (n=31) from 17% to 85%.
+Matched pre-/post-test scores partitioned into three pre-test performance ranges across the five tutorials. Low-range students scored much higher afterwards, e.g., Tutorial I class 1 (n=24) from 19% pre to 77% post; Tutorial IV class 2 (n=31) from 17% to 85%. No comparison group took these tests, and students chosen for low first scores tend to score somewhat higher on any second test.
 
 > "As can be seen from Table 2, tutorials generally helped all students including those who performed poorly on the pre- test."
 

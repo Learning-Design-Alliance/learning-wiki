@@ -1,7 +1,7 @@
 ---
 type: claim
-title: After reading the first text, embedded-source trustworthiness evaluations did not vary between sequences
-description: After reading the first text, embedded-source trustworthiness evaluations did not vary between sequences
+title: "After one document, readers' trust in a source quoted in it did not differ by how trustworthy the document was; differences appeared only after a second document"
+description: "After one document, readers' trust in a source quoted in it did not differ by how trustworthy the document was; differences appeared only after a second document"
 id: es-evaluation-no-sequence-difference-position-one
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# After reading the first text, embedded-source trustworthiness evaluations did not vary between sequences
+# After one document, readers' trust in a source quoted in it did not differ by how trustworthy the document was; differences appeared only after a second document
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` ES evaluations after the first document did not differ across the four presentation sequences. [→ Franco Londra 2025](#franco-londra-2025)
+`q3 i?` Trust ratings of the embedded source (the source quoted inside the document) did not differ across the four presentation sequences after the first document; after the second, they were higher when that document was high-trust than when it was low-trust (all p < .006). [→ Franco Londra 2025](#franco-londra-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Franco Londra, Magalí Martínez, Gaston Saux. (2025). Sources within sources: T
 
 `q3 · i?` · `causal · r2`
 
-Linear mixed-model analysis of first-position ES ratings among 72 participants. The article reports "the trustworthiness evaluations of the ES did not vary between sequences, all p >.294", with estimated mean 4.36 (SE = 0.36); no effect size is printed.
+Linear mixed-model analysis of first-position ES ratings among 72 participants. The article reports "the trustworthiness evaluations of the ES did not vary between sequences, all p >.294", with estimated mean 4.36 (SE = 0.36); no effect size is printed. After the second text, estimated means were 5.34 and 6 in the sequences ending with a high-trust document and 2.22 and 2.53 in those ending with a low-trust one. The authors suggest readers may need at least two documents to compare before a document's trustworthiness affects their rating.
 
 > "After reading the first text, the trustworthiness evaluations of the ES did not vary between sequences, all p >.294, with an estimated mean of 4.36, SE = 0.36"
 

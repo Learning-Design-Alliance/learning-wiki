@@ -17,7 +17,7 @@ sources:
 # Use peer-led, sectioned class discussion of test items as a structured remediation procedure
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article describes a nine-step remediation procedure in which test items are divided into sections, students with the highest score in each section lead class discussion to identify correct answers, students ask questions on difficult areas, and the teacher provides a guide and/or assists where the need arises. This structured, peer-led discussion follows feedback and precedes the next unit of instruction.
@@ -38,8 +38,8 @@ The article describes a nine-step remediation procedure in which test items are 
 
 ## Claims
 
-- [Formative testing with feedback and remediation yields higher junior secondary mathematics achievement than feedback alone or test-only control](../claims/feedback-remediation-outperforms-feedback-only-math-jss.md) [+W]
-- [Formative testing with feedback alone yields higher mathematics achievement than testing without feedback](../claims/feedback-only-outperforms-test-only-control-math-jss.md) [+W]
+- [Junior secondary students given formative tests with feedback and remediation scored higher in mathematics than students at schools given feedback alone or tests only](../claims/feedback-remediation-outperforms-feedback-only-math-jss.md) [+W]
+- [Junior secondary students given feedback on formative tests scored higher in mathematics than students at a school given the tests without feedback](../claims/feedback-only-outperforms-test-only-control-math-jss.md) [+W]
 
 ## Related Patterns
 - [Just-in-Time Teaching Feedback Loop](../patterns/just-in-time-teaching-feedback-loop.md): carries out Tailored active class

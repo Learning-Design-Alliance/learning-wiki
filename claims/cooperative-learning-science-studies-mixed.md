@@ -96,7 +96,6 @@ Sherman (1989) compared Group Investigation with individual work in two approxim
 - [The Hero Elementary playlist intervention showed no statistically significant effect on K-2 students' science knowledge (effect size 0.10, p ~ 0.38)](hero-elementary-playlists-no-significant-science-knowledge-effect.md) — related
 - [Critical thinking scores became less spread out in a class taught with cooperative learning, where lower performers gained most, while the spread grew in a traditionally taught class](cooperative-learning-reduces-score-disparities.md) — related
 - [EFL students using a mobile multimedia learning system outperformed conventionally taught students at posttest, and students did better on cooperative than on individual tasks](mmls-outperformed-conventional-efl.md) — related
-- [Gender did not significantly interact with concept mapping to affect achievement, but a significant interaction of group and method emerged for cooperative learning](gender-method-interaction-effects-trigonometry.md) — related
 - [Evidence on cooperative learning in Asian contexts is mixed relative to Western findings](cooperative-learning-asian-context-mixed-evidence.md) — related
 - [Regression predicts Cooperators score 6.7 points lower on the in-class exam, a negative but unemphasized relationship](cooperation-predicts-lower-exam-score.md) — related
 - [Relationship conflict predicts lower achievement while task and process conflict predict higher achievement in team-based science courses](conflict-type-differential-achievement.md) — related

@@ -49,4 +49,4 @@ Cross-sectional performance assessment of 30 consenting PGY4 residents at a nati
 - [Inter-rater reliability of the modified OCAT for bHIT competence judgments was only fair to moderate](bhit-ocat-inter-rater-reliability-fair.md) — related
 - [Residents were weakest at unpredictability of thrusts, positioning, and amplitude when performing the bHIT](bhit-weakest-components-unpredictability-positioning-amplitude.md) — related
 - [Post-CBD residents performed worse on the bHIT and MCQ than the pre-CBD cohort, with no improvement in video interpretation](bhit-performance-worse-after-cbd.md) — related
-- [MCQ scores correlated moderately with observed bHIT ability while video interpretation did not, so neither can substitute for direct observation](indirect-assessment-does-not-substitute-bhit-observation.md) — related
+- [Among 30 senior otolaryngology residents, MCQ scores correlated moderately with observed bedside head impulse test (bHIT) skill and video-interpretation scores did not, and the authors advise assessing the skill by direct observation](indirect-assessment-does-not-substitute-bhit-observation.md) — related

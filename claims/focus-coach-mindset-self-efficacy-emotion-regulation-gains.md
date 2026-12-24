@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The intervention improves focus-related mindsets, self-efficacy, and (in Study 1) emotion regulation
-description: The intervention improves focus-related mindsets, self-efficacy, and (in Study 1) emotion regulation
+title: "After an attention course and focus tool, students reported higher growth mindset about focus, self-efficacy, and (in Study 1) emotion regulation than before, with no comparison group"
+description: "After an attention course and focus tool, students reported higher growth mindset about focus, self-efficacy, and (in Study 1) emotion regulation than before, with no comparison group"
 id: focus-coach-mindset-self-efficacy-emotion-regulation-gains
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11423-026-10730-y"
     title: "Michael D. Mrazek, Dustyn S. Ransom, Amy R. Texter, Calvin V. Tower, Bryce A. Rutila, Thomas F. Kennedy, Elijah J. Woodson, Jonathan W. Schooler, Alissa J. Mrazek. (2026). Theory-driven design and validation of a tool to enhance academic focus. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10730-y"
     author: Michael D. Mrazek, Dustyn S. Ransom, Amy R. Texter, Calvin V. Tower, Bryce A. Rutila, Thomas F. Kennedy, Elijah J. Woodson, Jonathan W. Schooler, Alissa J. Mrazek
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.1007/s11423-026-10730-y"
     title: "Michael D. Mrazek, Dustyn S. Ransom, Amy R. Texter, Calvin V. Tower, Bryce A. Rutila, Thomas F. Kennedy, Elijah J. Woodson, Jonathan W. Schooler, Alissa J. Mrazek. (2026). Theory-driven design and validation of a tool to enhance academic focus. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10730-y"
     author: Michael D. Mrazek, Dustyn S. Ransom, Amy R. Texter, Calvin V. Tower, Bryce A. Rutila, Thomas F. Kennedy, Elijah J. Woodson, Jonathan W. Schooler, Alissa J. Mrazek
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# The intervention improves focus-related mindsets, self-efficacy, and (in Study 1) emotion regulation
+# After an attention course and focus tool, students reported higher growth mindset about focus, self-efficacy, and (in Study 1) emotion regulation than before, with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r3` · `q2`
+> **Evidence** · 1 study (2 entries) · design `r3` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In both studies, students reported higher growth mindset about focus and greater self-efficacy in knowing how to improve it from pre-test to post-test. [→ Michael D. Mrazek 2026](#michael-d-mrazek-2026)
-`q2 i?` In Study 1, students reported higher emotion regulation via cognitive reappraisal from pre-test to post-test. [→ Michael D. Mrazek 2026 (2)](#michael-d-mrazek-2026-2)
+`q1 i?` In both studies, students reported higher growth mindset about focus and greater self-efficacy in knowing how to improve it from pre-test to post-test. [→ Michael D. Mrazek 2026](#michael-d-mrazek-2026)
+`q1 i?` In Study 1, students reported higher emotion regulation via cognitive reappraisal from pre-test to post-test. [→ Michael D. Mrazek 2026 (2)](#michael-d-mrazek-2026-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Michael D. Mrazek, Dustyn S. Ransom, Amy R. Texter, Calvin V. Tower, Bryce A. Rutila, Thomas F. Kennedy, Elijah J. Woodson, Jonathan W. Schooler, Alissa J. Mrazek. (2026). Theory-driven design and validation of a tool to enhance academic focus. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10730-y
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
-Study 1 pre-post survey analysis found growth mindset and self-efficacy gains (Table 1: SMD = 0.30 and 0.58, p < .001), replicated in Study 2 (Table 2: SMD = 0.34 and 0.60). These outcomes replicated hypotheses from prior course-only research.
+Both studies used a single-group pre-post design, which the authors say does not permit strong causal claims. Study 1 survey analysis found higher self-reported growth mindset and self-efficacy at post-test (Table 1: SMD = 0.30 and 0.58, p < .001), replicated in Study 2 (Table 2: SMD = 0.34 and 0.60). These outcomes replicated hypotheses from prior course-only research.
 
 > "From pre-test to post-test, students reported a higher growth mindset regarding their ability to focus and felt greater self-efficacy in knowing how to improve this ability (Table 1)."
 
@@ -54,9 +54,9 @@ Study 1 pre-post survey analysis found growth mindset and self-efficacy gains (T
 
 Michael D. Mrazek, Dustyn S. Ransom, Amy R. Texter, Calvin V. Tower, Bryce A. Rutila, Thomas F. Kennedy, Elijah J. Woodson, Jonathan W. Schooler, Alissa J. Mrazek. (2026). Theory-driven design and validation of a tool to enhance academic focus. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10730-y
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
-Study 1 measured emotion regulation with the ERQ-CA cognitive reappraisal subscale; Table 1 reports b = 0.20, p < .001, SMD = 0.24. The ERQ was removed in Study 2 to shorten the survey, so this outcome was not replicated.
+Study 1, a single-group pre-post study, measured self-reported emotion regulation with the ERQ-CA cognitive reappraisal subscale; Table 1 reports b = 0.20, p < .001, SMD = 0.24. The ERQ was removed in Study 2 to shorten the survey, so this outcome was not replicated.
 
 > "From pre-test to post-test, students reported higher levels of emotional regulation via reappraisal (Table 1)."
 

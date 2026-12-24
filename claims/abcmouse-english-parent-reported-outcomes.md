@@ -66,5 +66,4 @@ Inductive qualitative analysis of Japanese-language focus groups (14 parents in 
 ## Related Claims
 - [Over 16 weeks, Japanese seven- and eight-year-olds who used the ABCmouse English app improved significantly more than control children on an app-aligned listening and speaking test (d = 1.11).](abcmouse-english-app-test-gains-d-1-11.md) — related
 - [Trainees report increased confidence as aesthetic practitioners and increased motivation to learn injection techniques after 3D simulation training](3d-simulation-app-confidence-motivation-perceptions.md) — related
-- [Experimental-group students report predominantly positive attitudes toward assessment for learning, including immediate feedback and reduced exam anxiety](afl-positive-student-attitudes-esp.md) — related
 - [Students overwhelmingly endorsed the format of weekly app-based grading followed by qualitative feedback in the final week](peera-weekly-grading-format-endorsement.md) — related

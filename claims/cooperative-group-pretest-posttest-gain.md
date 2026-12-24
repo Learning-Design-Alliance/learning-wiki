@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The cooperative learning group improved significantly from pretest to posttest
-description: The cooperative learning group improved significantly from pretest to posttest
+title: "General science scores rose more from pretest to posttest in a cooperative learning group than in a traditionally taught group"
+description: "General science scores rose more from pretest to posttest in a cooperative learning group than in a traditionally taught group"
 id: cooperative-group-pretest-posttest-gain
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# The cooperative learning group improved significantly from pretest to posttest
+# General science scores rose more from pretest to posttest in a cooperative learning group than in a traditionally taught group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The experimental group's mean score rose from 11.8 (pretest) to 27.3 (posttest), a difference the article reports as significant (t = 51.7). [→ Parveen and Batool 2012](#parveen-and-batool-2012)
+`q2 i?` The experimental group's mean score rose from 11.8 (pretest) to 27.3 (posttest), while the control group's rose from 11.8 to 21.1; the article reports both gains and the posttest difference between groups (t = 8.07) as significant. [→ Parveen and Batool 2012](#parveen-and-batool-2012)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Qaisara Parveen, Sadia Batool. (2012). Effect of Cooperative Learning on Achieve
 
 `q2 · i?` · `causal · r1`
 
-Within-group pretest-posttest comparison for the 18-student experimental group taught through cooperative learning; the article reports the t value as "significant at .05 level" and rejects the null hypothesis.
+Pretest-posttest comparison of 36 ninth-grade girls in two groups of 18 matched on earlier science marks, one taught through cooperative learning by the researcher and one taught traditionally by the class teacher, so teacher and method are confounded. For the gain within the cooperative group, the article reports the t value as "significant at .05 level" and rejects the null hypothesis.
 
 > "Table No.6 reveals that the t value is 51.7. The value is significant at .05 level. The null hypothesis No. I is therefore rejected."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The t value for the control group's gain is 4.8 in the text and 41.8 in Table 7.
 
 ## Related Claims
 - [Experimental-group learners' vocabulary knowledge rose significantly from pretest to posttest after storytelling instruction, measured within the experimental group](storytelling-experimental-group-prepost-vocabulary-gain.md) — a broader claim this one bears on

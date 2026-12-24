@@ -17,7 +17,7 @@ sources:
 # Use propensity score matching with ATT estimation to reduce selection bias when comparing childcare arrangements in longitudinal administrative data
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article compares formal vs informal childcare by matching treated (formal) with untreated (informal) children on child, maternal/family and demographic covariates using kernel matching, then estimating the average treatment effect for the treated (ATT) on odds of higher education enrollment. The authors chose ATT because it "relaxes the conditional independence assumption" and "relaxes the overlap assumption" relative to ATE. Balancing tests confirmed post-matching covariate balance.
@@ -39,7 +39,6 @@ The article compares formal vs informal childcare by matching treated (formal) w
 
 ## Claims
 
-- [Propensity score matching produced baseline-equivalent treatment and comparison groups on all measured variables](../claims/psm-baseline-equivalence-mtss-study.md) [+W]
 
 ## Related Strategies
 

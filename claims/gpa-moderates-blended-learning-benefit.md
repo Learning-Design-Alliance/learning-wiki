@@ -45,7 +45,7 @@ Sensitivity analysis dividing the 440-student sample into high (≥8) and low (<
 
 
 ## Related Claims
-- [Blended learning students achieved higher final statistics scores than on-site students, with a medium effect size (d = 0.43)](blended-higher-final-statistics-score.md) — related
+- [Medical students who chose a blended statistics course had higher final scores than on-site students (d = 0.43), but not after adjusting for prior grades and knowledge test score](blended-higher-final-statistics-score.md) — related
 - [Students with lower baseline performance (below the 50th percentile) showed significantly greater math achievement gains with ASSISTments than matched virtual peers](assistments-low-performers-significant-gains.md) — related
 - [On the final exam, low-performing students in the PF section scored almost seven points higher than AL peers, a difference that fell short of significance (p = .060), with no significant differences for medium or high achievers](pf-final-exam-ability-split.md) — related
 - [VIQ moderated SCI-A response: lower-VIQ students benefited on communication, while higher-VIQ students showed worse outcomes on social cognition, communication, and motivation](viq-moderates-sci-a-response.md) — related

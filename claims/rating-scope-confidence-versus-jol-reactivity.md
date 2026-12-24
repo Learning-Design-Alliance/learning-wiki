@@ -52,5 +52,5 @@ Authors' interpretation in the Discussion of the contrast between the two rating
 - [Confidence ratings are unlikely to be an effective educational tool when knowledge transfer is the goal](confidence-ratings-unsuitable-for-transfer-goals.md) — related
 - [Eliciting confidence ratings impairs rule-based category learning compared to both no-rating and judgment-of-learning conditions on ambiguous transfer items](confidence-ratings-impair-rule-learning.md) — related
 - [Making JOLs is not a neutral act: metacognitive ratings reactively affect subsequent learning, so experiments need judgment-free conditions](jol-reactivity-requires-judgment-free-control-condition.md) — related
-- [Confidence ratings do not impede category learning per se: no condition differences in training accuracy or on unambiguous and trained transfer items](no-confidence-rating-effect-training-or-unambiguous-items.md) — related
+- [Confidence ratings did not lower training accuracy or scores on unambiguous and trained items in category learning, but they did lower scores on ambiguous items that show rule learning](no-confidence-rating-effect-training-or-unambiguous-items.md) — related
 - [Response-time effects are limited to slower responding in the JOL condition during the first two training blocks](jol-slower-early-training-response-times.md) — related

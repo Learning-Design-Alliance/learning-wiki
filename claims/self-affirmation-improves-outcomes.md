@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect"
+title: "A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there"
 status: review
 generated:
   by: claude/unspecified
@@ -29,7 +29,7 @@ sources:
     rigour: 3
 ---
 
-# A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect
+# A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2`–`r3` · `q3` · `i0` negligible
@@ -61,7 +61,7 @@ Hanselman, P., Rozek, C. S., Grigg, J., & Borman, G. D. (2017). New evidence on 
 
 `q3 · large-scale double-blind randomized field experiment, close replication of Cohen et al. (2006) procedures` · `i0 · negligible effect, d=-0.07 (95% CI -0.19 to 0.05); the interval excludes the size of the earlier benefit` · `n=449 Black/Hispanic students (cohort 2), compared with n=331 from a prior year (cohort 1) in the same district` · `causal · r3`
 
-Following an earlier successful large-scale replication in the same Midwestern school district (all 11 middle schools, Borman et al. 2016), the same research team fielded the same self-affirmation writing procedures with a new 7th-grade cohort the following year, as a close replication with two design changes: a shift in the comparison-group activity for one of the four exercises, and an added pre-intervention survey. Verbatim: "we found no effects of the intervention on the performance of Asian and White students... [and] estimates for all outcomes were negative, but none were statistically different from zero" for Black/Hispanic students; the grade 8 GPA effect was d = -0.072 (95% CI -0.192, 0.047), significantly different from the prior year's positive effect of d = 0.152 (p = 0.013). The authors tested the currently theorized moderators (fidelity of delivery, teacher effects, control-group design, timing, student engagement with the writing task, race/gender subgroups, prior achievement, school racial composition and achievement gaps, and individual schools driving the result) and found that none could explain the difference between the cohorts, while noting that some relevant features may have gone unobserved or been measured imperfectly; they concluded self-affirmation's benefits at scale are likely small and difficult to predict, with a companion power analysis showing that if the "true" effect is as small as the ~0.07 SD average across large-scale trials, most published significant findings in this literature are likely to substantially overstate the true effect (expected exaggeration ~2.2x).
+Following an earlier successful large-scale replication in the same Midwestern school district (all 11 middle schools, Borman et al. 2016), the same research team fielded the same self-affirmation writing procedures with a new 7th-grade cohort the following year, as a close replication with two design changes: a shift in the comparison-group activity for one of the four exercises, and an added pre-intervention survey. There were "no effects of the intervention on the performance of Asian and White students", and for Black and Hispanic students "estimates for all outcomes were negative, but none were statistically different from zero"; the grade 8 GPA effect was d = -0.072 (95% CI -0.192, 0.047), significantly different from the prior year's positive effect of d = 0.152 (p = 0.013). The authors tested the currently theorized moderators (fidelity of delivery, teacher effects, control-group design, timing, student engagement with the writing task, race/gender subgroups, prior achievement, school racial composition and achievement gaps, and individual schools driving the result) and found that none could explain the difference between the cohorts, while noting that some relevant features may have gone unobserved or been measured imperfectly; they concluded self-affirmation's benefits at scale are likely small and difficult to predict, with a companion power analysis showing that if the "true" effect is as small as the ~0.07 SD average across large-scale trials, most published significant findings in this literature are likely to substantially overstate the true effect (expected exaggeration ~2.2x).
 
 ## Studies bearing on this claim
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The author concludes that implicit genre-based teaching beat self-study for writing classified ads, from descriptive differences only"
-description: Implicit genre-based teaching method was better than the self-study instruction method for move structure employment.
+title: "Students given implicit genre instruction made fewer abbreviation and discourse errors in classified ads than self-study students, but the difference was not tested directly"
+description: "Students given implicit genre instruction made fewer abbreviation and discourse errors in classified ads than self-study students, but the difference was not tested directly"
 id: implicit-better-than-self-study-move-structure
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# The author concludes that implicit genre-based teaching beat self-study for writing classified ads, from descriptive differences only
+# Students given implicit genre instruction made fewer abbreviation and discourse errors in classified ads than self-study students, but the difference was not tested directly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
@@ -38,7 +38,7 @@ Khodabandeh, F. (2016). Comparing the Effects of Four Instructional Treatments o
 
 `q1 · i?` · `causal · r2`
 
-Discussion-section interpretation of the implicit group (N=18) results, attributed by the author to alignment with Yeganeh et al. (2013). The average abbreviation errors per post-test paper was 3 for implicit versus 7 for self-study, a descriptive difference in a lexical feature rather than in move structure. The only between-group significance test covers all four groups together.
+Discussion-section interpretation of the implicit group (N=18) results, attributed by the author to alignment with Yeganeh et al. (2013). Mean errors per post-test ad were 3 for implicit versus 7.2 for self-study on abbreviations and 0.8 versus 6.9 on discourse features, while vocabulary errors were the same (2 each). These are descriptive differences, and move structure was not scored. The only between-group significance test covers all four groups together.
 
 > "Although the control group was not exposed to the explicit instruction, results show that lexical and discourse features were also found in the control group post- classified ads and it proves that the implicit genre-based teaching method was better than the self -study instruction method and it is in line with Yeganeh et al’s study (2013) who showed that implicit genre instruction did enhance students’ employment of move structure."
 
@@ -46,5 +46,5 @@ Discussion-section interpretation of the implicit group (N=18) results, attribut
 
 
 ## Related Claims
-- [Explicit and task-based genre instruction lead EFL students to outperform implicit and self-study instruction on lexical and discourse features of classified ads.](explicit-task-based-outperform-implicit-self-study-classified-ads.md) — related
+- [EFL students given explicit or task-based genre instruction made fewer lexical and discourse errors in classified ads than students given implicit or self-study instruction](explicit-task-based-outperform-implicit-self-study-classified-ads.md) — related
 - [No-instruction (self-study) is insufficient for L2 students learning classified ad features without instruction.](self-study-no-instruction-insufficient-classified-ads.md) — related

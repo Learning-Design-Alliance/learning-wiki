@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SRL interventions are effective in improving both SRL activity and achievement in higher education
-description: SRL interventions are effective in improving both SRL activity and achievement in higher education
+title: "Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education"
+description: "Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education"
 id: srl-interventions-improve-activity-achievement
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Jansen, R. S., van Leeuwen, A., Janssen, J., Jak, S., & Kester, L. (2019). Self-regulated learning partially mediates the effect of self-regulated learning interventions on achievement in higher education: A meta-analysis. Educational Research Review, 28, 100292. https://doi.org/10.1016/j.edurev.2019.100292"
     author: "Jansen, R. S., van Leeuwen, A., Janssen, J., Jak, S., & Kester, L."
     q: 4
-    i: "?"
+    i: 2
     kind: quant-synthesis
     rigour: "?"
 ---
 
-# SRL interventions are effective in improving both SRL activity and achievement in higher education
+# Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4`
+> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i2` medium
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q4 i?` Across the meta-analyzed studies, SRL interventions improved students' engagement in SRL activities and improved achievement. [→ Jansen 2019](#jansen-2019)
+`q4 i2` Across the meta-analyzed studies, SRL interventions improved achievement (d = 0.488, 61 studies) and students' engagement in SRL activities (d = 0.499, 41 studies). [→ Jansen 2019](#jansen-2019)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Jansen, R. S., van Leeuwen, A., Janssen, J., Jak, S., & Kester, L. (2019). Self-regulated learning partially mediates the effect of self-regulated learning interventions on achievement in higher education: A meta-analysis. Educational Research Review, 28, 100292. https://doi.org/10.1016/j.edurev.2019.100292
 
-`q4 · i?` · `quant-synthesis · r?`
+`q4 · i2` · `quant-synthesis · r?`
 
-Meta-analysis of intervention studies in higher education (Cohen's d effect sizes for intervention–achievement and intervention–SRL relations); the article reports that "SRL interventions were eﬀ ective in improving SRL activity and achievement". No pooled effect size is printed in the available text.
+Meta-analysis of intervention studies in higher education (Cohen's d effect sizes for intervention–achievement and intervention–SRL relations); the article reports that "SRL interventions were eﬀ ective in improving SRL activity and achievement". The pooled effects are d = 0.488 on achievement (61 studies, 112 effect sizes) and d = 0.499 on SRL activity (41 studies, 110 effect sizes), both with high heterogeneity. SRL activity explained only a small part of the effect on achievement (indirect effect β = 0.05, direct effect β = 0.18).
 
 > "Although SRL interventions were eﬀ ective in improving SRL activity and achievement, most of the study, measurement, and intervention mod- erators did not explain signi ﬁcant variance of the investigated eﬀ ect sizes."
 

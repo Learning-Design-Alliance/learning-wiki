@@ -50,5 +50,5 @@ Comparison of pre- and post-questionnaires on anxiety and self-efficacy among th
 ## Related Claims
 - [Telecollaboration in a 3D virtual environment increased foreign language discussion skills of secondary school learners](tila-opensim-discussion-skills-gains-all-groups.md) — related
 - [Dutch pupils continuously took the floor to discuss task issues while Finnish pupils adopted a more receptive role, in contrast to more symmetrical discussions in the Dutch control group](tila-unequal-floor-patterns-dutch-finnish.md) — related
-- [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](flca-linked-with-oral-performance-japanese-efl.md) — a broader claim this one bears on
+- [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](flca-linked-with-oral-performance-japanese-efl.md) — a broader claim this one bears on
 - [Telecollaboration with peers across borders had an additional motivational effect on pupils beyond appreciation of the virtual-world tasks themselves](tila-telecollaboration-additional-motivational-effect.md) — related

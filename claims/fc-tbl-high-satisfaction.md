@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "FC-TBL students expressed high satisfaction, with about 78% reporting sparked interest and over 74% willing to choose the model again"
-description: "FC-TBL students expressed high satisfaction, with about 78% reporting sparked interest and over 74% willing to choose the model again"
+title: "More flipped team-based learning (FC-TBL) students than lecture students said the teaching stimulated independent learning (76% vs 28%) and developed independent thinking (78% vs 32%)"
+description: "More flipped team-based learning (FC-TBL) students than lecture students said the teaching stimulated independent learning (76% vs 28%) and developed independent thinking (78% vs 32%)"
 id: fc-tbl-high-satisfaction
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# FC-TBL students expressed high satisfaction, with about 78% reporting sparked interest and over 74% willing to choose the model again
+# More flipped team-based learning (FC-TBL) students than lecture students said the teaching stimulated independent learning (76% vs 28%) and developed independent thinking (78% vs 32%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In the FC-TBL group's satisfaction survey, 78.2% agreed the model sparked their interest, over 81% valued feedback from instructors and peers, over 83% were satisfied with their contributions and achievements, and over 74% would choose the model again. [→ Qu Meng 2024](#qu-meng-2024)
+`q3 i?` In a self-report questionnaire, more FC-TBL than lecture students agreed that the teaching stimulated their motivation to learn independently (76.4% vs 27.8%), developed independent thinking (78.2% vs 31.5%) and improved teamwork skills (72.7% vs 37.0%), all P < 0.01; 74.5% of the FC-TBL group would choose the model again. [→ Qu Meng 2024](#qu-meng-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Qu Meng, Hou Qinlong, Li Xushen, Yu Chunyan, Xia Jichen, Dong Zhiheng. (2024). A
 
 `q3 · i?` · `causal · r2`
 
-Descriptive satisfaction survey of the 55 FC-TBL students (100% response rate, Cronbach's alpha 0.758) on an eight-item 5-point Likert questionnaire; Table 2 reports item percentages such as "78.2%" for sparked interest and 74.5% willing to choose the model again.
+All 109 students, randomly assigned to FC-TBL (n = 55) or lectures (n = 54), rated seven competencies on a questionnaire (Table 1); these are self-reports, not tested skills. A separate satisfaction survey went to the 55 FC-TBL students (100% response rate, Cronbach's alpha 0.758) on an eight-item 5-point Likert questionnaire; Table 2 reports item percentages such as "78.2%" for sparked interest and 74.5% willing to choose the model again.
 
 > "Results from the questionnaire (refer to Table 2) indicated that 78.2% of students felt that the FC-TBL teaching model sparked their interest in molecular biology experiments."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Language proficiency, beliefs, feedback literacy and learning objectives moderate students' engagement with and uptake of WCF"
-description: "Language proficiency, beliefs, feedback literacy and learning objectives moderate students' engagement with and uptake of WCF"
+title: "Language proficiency, beliefs, feedback literacy and learning objectives are reported to explain differences in how students engage with written corrective feedback"
+description: "Language proficiency, beliefs, feedback literacy and learning objectives are reported to explain differences in how students engage with written corrective feedback"
 id: student-factors-moderate-wcf-engagement
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Language proficiency, beliefs, feedback literacy and learning objectives moderate students' engagement with and uptake of WCF
+# Language proficiency, beliefs, feedback literacy and learning objectives are reported to explain differences in how students engage with written corrective feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students with low target linguistic knowledge and limited feedback literacy are incapable of understanding linguistic problems and correcting errors, and are less cognitively engaged with WCF uptake. [→ Liu 2025](#liu-2025)
+`q2 i?` The review reports, from a case study of lower-proficiency students, that those with low target linguistic knowledge and limited feedback literacy struggle to understand linguistic problems and correct errors, and engage less with written corrective feedback (WCF). [→ Liu 2025](#liu-2025)
 
 ## Evidence
 

@@ -50,4 +50,3 @@ Implementation observation of the five teachers implementing MAST, who were inte
 - [MAST significantly improves fundamental movement skills in four-to-five-year-old children (d = 0.65)](mast-improves-fundamental-movement-skills.md) — related
 - [MAST significantly improves language in four-to-five-year-old children (d = 0.2)](mast-improves-language-first-year-school.md) — related
 - [MAST shows no effect on self-regulation in four-to-five-year-old children](mast-no-effect-self-regulation.md) — related
-- [A truncated three-month pilot of the Cities Mentor Project with 17 intervention and 18 control youth indicates the intervention is feasible, usable, and appreciated by participants.](cities-mentor-pilot-feasible-usable.md) — a narrower finding that bears on this claim

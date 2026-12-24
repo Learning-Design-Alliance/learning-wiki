@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Lower inhibitory control scores predicted significantly higher post-test scores specifically for the self-explanation game, with a Johnson-Neyman threshold of 46.72ms
-description: Lower inhibitory control scores predicted significantly higher post-test scores specifically for the self-explanation game, with a Johnson-Neyman threshold of 46.72ms
+title: "Students with better inhibitory control (attention-test executive scores below 46.72 ms) were predicted to score higher on the post-test after the self-explanation game than after the explanatory feedback game"
+description: "Students with better inhibitory control (attention-test executive scores below 46.72 ms) were predicted to score higher on the post-test after the self-explanation game than after the explanatory feedback game"
 id: inhibitory-control-threshold-self-explanation-benefit
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Lower inhibitory control scores predicted significantly higher post-test scores specifically for the self-explanation game, with a Johnson-Neyman threshold of 46.72ms
+# Students with better inhibitory control (attention-test executive scores below 46.72 ms) were predicted to score higher on the post-test after the self-explanation game than after the explanatory feedback game
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` A significant interaction between condition and ANT executive score showed that lower executive scores predicted significantly higher post-test scores for the self-explanation game (b = -.218, p = .013), but did not predict differences for the explanatory feedback game (b = .094, p = .276). [→ Killingsworth 2015](#killingsworth-2015)
+`q3 i?` A significant interaction between condition and ANT executive score showed that lower executive scores, which mean better inhibitory control, predicted significantly higher post-test scores for the self-explanation game (b = -.218, p = .013), but did not predict differences for the explanatory feedback game (b = .094, p = .276). [→ Killingsworth 2015](#killingsworth-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Killingsworth, S. S., Clark, D. B., & Adams, D. M. (2015). Self-Explanation and 
 
 `q3 · i?` · `causal · r?`
 
-Exploratory regression analysis with physics post-test scores as dependent variable and ANT network scores, ANT neutral RT, physics pre-test score, actions per trial, and game condition as predictors. The Johnson-Neyman technique showed students with ANT executive scores below 46.72ms were predicted to have higher post-test scores in the self-explanation game.
+Exploratory regression analysis with physics post-test scores as dependent variable and ANT network scores, ANT neutral RT, physics pre-test score, actions per trial, and game condition as predictors. The Johnson-Neyman technique showed students with ANT executive scores below 46.72ms (40% of the sample; lower scores mean better inhibitory control) were predicted to have higher post-test scores in the self-explanation game. The authors read this as a threshold level of inhibitory control needed to benefit from self-explanation.
 
 > "Moderation analyses showed a significant interaction between condition and ANT executive score, b = -.312, SEb = .123, p = .013, 95% CI ( -.557, -.068). Analyses treating condition as a moderator showed that executive scores did not predict differences in post-test scores for the explanatory feedback game, b = .094, SEb = .086, p = .276, 95% CI (-.077, .266), but that lower executive scores predicted significantly higher post -test scores for the self-explanation game, b = -.218, SEb = .085, p = .013, 95% C I (-.388, -.048)."
 

@@ -66,5 +66,5 @@ Effect size for the Active–Gamified contrast in the same study: Cohen's d = 1.
 ## Related Claims
 - [Short-term knowledge gains differed significantly across Passive, Active, and Gamified instructional conditions in a first-year podiatric medical microbiology course](anova-significant-gain-differences-three-methods.md) — a broader claim this one bears on
 - [Mean short-term knowledge gains were highest for Active learning in the complete-case descriptive analysis](mean-gain-highest-active-descriptives.md) — related
-- [Active learning produced greater short-term knowledge gains than Passive instruction (Cohen's d = 0.61)](active-gains-exceed-passive-short-term.md) — related
+- [Active learning sessions were associated with greater short-term quiz gains than passive lecture sessions in one podiatric medical cohort (Cohen's d = 0.61)](active-gains-exceed-passive-short-term.md) — related
 - [Short-term knowledge gains did not differ significantly between Passive and Gamified instruction](passive-gamified-no-significant-difference.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Tutors showed significant pre-to-post gains in both conceptual knowledge and procedural skill after teaching with adaptive follow-up questioning
-description: Tutors showed significant pre-to-post gains in both conceptual knowledge and procedural skill after teaching with adaptive follow-up questioning
+title: "Middle school students scored higher on conceptual and procedural tests after tutoring a teachable agent that asked adaptive follow-up questions, in a study with no comparison group"
+description: "Middle school students scored higher on conceptual and procedural tests after tutoring a teachable agent that asked adaptive follow-up questions, in a study with no comparison group"
 id: significant-prepost-gains-ckt-pst
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s41237-026-00294-9"
     title: "Fathima Ameen, Tasmia Shahriar, Aditi Mallavarapu, Shiyan Jiang, Noboru Matsuda. (2026). Beyond prior knowledge: the predictive role of knowledge-building in tutor learning. Behaviormetrika. https://doi.org/10.1007/s41237-026-00294-9"
     author: Fathima Ameen, Tasmia Shahriar, Aditi Mallavarapu, Shiyan Jiang, Noboru Matsuda
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Tutors showed significant pre-to-post gains in both conceptual knowledge and procedural skill after teaching with adaptive follow-up questioning
+# Middle school students scored higher on conceptual and procedural tests after tutoring a teachable agent that asked adaptive follow-up questions, in a study with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Paired t-tests showed significant improvement from pre- to post-test in conceptual knowledge (t(22) = −4.47, p < 0.001) and procedural knowledge (t(22) = −2.68, p < 0.05). [→ Fathima Ameen 2026](#fathima-ameen-2026)
+`q1 i?` Paired t-tests showed significant improvement from pre- to post-test in conceptual knowledge (t(22) = −4.47, p < 0.001) and procedural knowledge (t(22) = −2.68, p < 0.05). [→ Fathima Ameen 2026](#fathima-ameen-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Fathima Ameen, Tasmia Shahriar, Aditi Mallavarapu, Shiyan Jiang, Noboru Matsuda. (2026). Beyond prior knowledge: the predictive role of knowledge-building in tutor learning. Behaviormetrika. https://doi.org/10.1007/s41237-026-00294-9
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
-Paired t-tests in the pretest-intervention-posttest study with 23 middle school students; Table 2 reports CKT means rising from 0.78 to 0.90 (t(22) = −4.47, p < 0.001) and PST from 0.70 to 0.81 (t(22) = −2.68, p < 0.05).
+Paired t-tests in the pretest-intervention-posttest study with 23 middle school students and no comparison group; Table 2 reports CKT means rising from 0.78 to 0.90 (t(22) = −4.47, p < 0.001) and PST from 0.70 to 0.81 (t(22) = −2.68, p < 0.05). Procedural flexibility did not change significantly.
 
 > "The results of paired t-tests comparing pre- and post-test performance for each category indicate that there is a significant improvement in conceptual and procedural knowledge fol- lowing the intervention."
 

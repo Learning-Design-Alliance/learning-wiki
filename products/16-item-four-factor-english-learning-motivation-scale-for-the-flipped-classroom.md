@@ -25,7 +25,7 @@ A 16-item, five-point Likert questionnaire developed by Wang Zhonger et al. to m
 
 - [A four-month flipped classroom significantly improved Chinese college students' total English learning motivation versus traditional teaching](../claims/flipped-classroom-raises-total-english-motivation.md) [+M]
 - [The flipped classroom significantly increased instrumental, integrative and intrinsic motivation factors](../claims/flipped-classroom-raises-other-motivation-factors.md) [+M]
-- [The flipped classroom significantly increased autonomous learning motivation, the largest motivation-factor gain](../claims/flipped-classroom-raises-autonomous-learning-motivation.md) [+M]
+- [College students in a flipped English class reported higher autonomous learning motivation after four months than a traditionally taught class, the largest gap of four motivation factors](../claims/flipped-classroom-raises-autonomous-learning-motivation.md) [+M]
 - [Autonomous learning motivation and intrinsic motivation significantly predict English scores](../claims/autonomous-intrinsic-motivation-predict-english-scores.md) [+M]
 - [The four motivation factors correlated significantly and positively with English scores](../claims/motivation-factors-correlate-english-scores.md) [+M]
 

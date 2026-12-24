@@ -39,7 +39,7 @@ A graphic organizer used as the study's independent variable. The concept model 
 
 ## Claims
 
-- [The concept model of vocabulary instruction produced larger gains in content-area vocabulary test performance than the definition/sentence-writing model for all six middle school students with learning disabilities](../claims/concept-model-beats-definition-model-vocabulary-ld.md) [+W]
+- [All six seventh-grade students with learning disabilities scored higher on weekly mathematics vocabulary tests under the concept model than under the definition/sentence-writing model](../claims/concept-model-beats-definition-model-vocabulary-ld.md) [+W]
 
 ## Related Elements
 - 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Diary keeping has no significant effect on cognitive strategies such as rehearsal, elaboration, organization, and critical thinking
-description: Diary keeping has no significant effect on cognitive strategies such as rehearsal, elaboration, organization, and critical thinking
+title: "Pre-service science teachers who kept self-regulation diaries for a semester did not report significantly more use of rehearsal, elaboration, organization or critical thinking strategies than a control group"
+description: "Pre-service science teachers who kept self-regulation diaries for a semester did not report significantly more use of rehearsal, elaboration, organization or critical thinking strategies than a control group"
 id: diaries-no-effect-cognitive-strategies
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Diary keeping has no significant effect on cognitive strategies such as rehearsal, elaboration, organization, and critical thinking
+# Pre-service science teachers who kept self-regulation diaries for a semester did not report significantly more use of rehearsal, elaboration, organization or critical thinking strategies than a control group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` There was no significant difference between the experimental and control groups in cognitive strategies at post-test. [→ Arsal 2010](#arsal-2010)
+`q3 i?` After 14 weeks the diary and control groups did not differ significantly in self-reported rehearsal (p = .306), elaboration (p = .060), organization (p = .168) or critical thinking (p = .198). [→ Arsal 2010](#arsal-2010)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Arsal, Z. (2010). The effects of diaries on self-regulation strategies of preser
 
 `q3 · i?` · `causal · r2`
 
-The pre-/post-questionnaire control group study found no significant differences in cognitive strategies between groups, indicating that "the diaries about cognitive strategies did not affect the cognitive strategies of the pre-service science teachers".
+Sixty pre-service science teachers in Turkey, in two randomly selected groups of 30, completed the Motivated Strategies for Learning Questionnaire, a self-report measure, before and after one semester. The diary group filled in weekly diary forms and received feedback on them, but no specific training in cognitive strategies. The groups did not differ significantly on any cognitive strategy scale, though they did on metacognition and time management. The author concludes that "the diaries about cognitive strategies did not affect the cognitive strategies of the pre-service science teachers".
 
 > "Both the pre and post-questionnaire results in Table 1 illustrated that there was no significant difference between the experimental group and control group in terms of cognitive strategies such as rehearsal, elaboration, organization, critical thinking"
 

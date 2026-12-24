@@ -47,4 +47,4 @@ One-way ANOVA on the experimental group's task performances across nine oral com
 ## Related Claims
 - [61% of the experimental class (23 of 38 students) showed substantial improvement in spoken proficiency](oct-61-percent-improved.md) — related
 - [Experimental group taught with oral communicative tasks significantly outperformed the control group on all post-task speaking components](oct-post-task-outperformed-control.md) — related
-- [Immediate task repetition benefits oral performance, including fluency, self-correction and reduced anxiety](immediate-repetition-benefits-oral-performance.md) — related
+- [Studies of task repetition in second-language speaking report better fluency, and repeating a task may prompt self-correction and ease anxiety](immediate-repetition-benefits-oral-performance.md) — related

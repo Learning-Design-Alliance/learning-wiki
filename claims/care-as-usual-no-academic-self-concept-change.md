@@ -49,7 +49,7 @@ Within-subjects paired t test analysis of the care-as-usual control group (n=30)
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Academic self-concept gains from the video-guided intervention were sustained at three-month follow-up](video-guided-intervention-gains-sustained-follow-up.md) — related
+- [Students with hearing impairment who had a captioned-video program still rated their academic self-concept higher than a care-as-usual group at a follow-up held after four further sessions](video-guided-intervention-gains-sustained-follow-up.md) — related
 - [A video-guided educational technology intervention improved academic self-concept of adolescents with hearing impairment more than care-as-usual at posttreatment](video-guided-intervention-improves-academic-self-concept-hearing-impairment.md) — related
 - [Treatment group academic self-concept rose markedly from baseline to posttreatment while control scores stayed nearly flat](treatment-descriptive-gain-baseline-posttreatment.md) — related
-- [Video-guided educational intervention significantly improves school engagement of hearing-impaired adolescent students compared with care-as-usual at post-test](video-guided-intervention-improves-school-engagement-hearing-impaired.md) — related
+- [Video-guided educational intervention raises self-reported school engagement of hearing-impaired adolescent students compared with care-as-usual at post-test](video-guided-intervention-improves-school-engagement-hearing-impaired.md) — related

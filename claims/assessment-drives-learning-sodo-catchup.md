@@ -45,7 +45,7 @@ Authors' interpretation in the discussion; they argue the curricular summative s
 
 
 ## Related Claims
-- [The See One, Do One group improved significantly between T1 and T2 while the Mental Training group maintained an already high level](sodo-improved-t1-t2-mental-training-maintained.md) — a narrower finding that bears on this claim
+- [See One, Do One students scored higher 5–10 weeks after training than directly after it (significant for one of two raters), while the Mental Training group kept its already high level](sodo-improved-t1-t2-mental-training-maintained.md) — a narrower finding that bears on this claim
 - [Prior testing is reported to enhance knowledge retention, and assessment is described as driving learning](repetitive-testing-enhances-knowledge-retention.md) — a broader claim this one bears on
 - [At the 5–13-week retention OSCE no significant difference remains between the video-based 4-step and See One, Do One groups for either skill](no-retention-advantage-video-4-step-t2.md) — related
 - [All groups showed good long-term retention of the interdental ligature, with no significant differences between post-test and six-week OSCE and significant pre-to-OSCE gains](long-term-retention-interdental-ligature-all-groups.md) — related

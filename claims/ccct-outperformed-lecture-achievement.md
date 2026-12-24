@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Prospective teachers taught with CCCT outperformed a lecture-based control group on academic achievement (g = 0.839)
-description: Prospective teachers taught with CCCT outperformed a lecture-based control group on academic achievement (g = 0.839)
+title: "Prospective teachers in a department taught with CCCT scored higher on a curriculum-development test than those in another department taught by lecture (g = 0.839)"
+description: "Prospective teachers in a department taught with CCCT scored higher on a curriculum-development test than those in another department taught by lecture (g = 0.839)"
 id: ccct-outperformed-lecture-achievement
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Prospective teachers taught with CCCT outperformed a lecture-based control group on academic achievement (g = 0.839)
+# Prospective teachers in a department taught with CCCT scored higher on a curriculum-development test than those in another department taught by lecture (g = 0.839)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
@@ -38,7 +38,7 @@ sources:
 
 `q2 · i3` · `causal · r1`
 
-Independent samples t-test comparing post-test achievement of the experimental CCCT group (n = 31) and lecture-based control group (n = 36) in a quasi-experimental pre-test/post-test design. The CCCT group "outperformed the control group", p = 0.001, g = 0.839. The authors call this a moderate effect; it is coded `i3` because this wiki's scale puts d ≥ 0.8 in the large band.
+Independent samples t-test comparing post-test achievement of the experimental CCCT group (n = 31) and lecture-based control group (n = 36) in a quasi-experimental pre-test/post-test design. The groups were two intact departments (guidance and counseling with CCCT, primary mathematics teaching with lectures), so department and method cannot be separated; pre-test scores did not differ significantly. The CCCT group "outperformed the control group", p = 0.001, g = 0.839. The authors call this a moderate effect; it is coded `i3` because this wiki's scale puts d ≥ 0.8 in the large band.
 
 > "the experimental group ( X = 51.45, SD = 6.08) outperformed the control group ( X = 43.89, SD = 10.76). This difference was not only evident in the higher mean scores of the experimental group but was also found to be statistically significant (p = 0.001). Moreover, the analysis indicated a moderate effect size (g = 0.839)"
 
@@ -48,7 +48,7 @@ Independent samples t-test comparing post-test achievement of the experimental C
 
 - [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [CCCT participation improved prospective teachers' co-regulation situations (g = 0.512)](ccct-improved-co-regulation.md) — related
-- [CCCT participation improved prospective teachers' attitudes towards cooperativeness (g = 0.751)](ccct-improved-cooperativeness-attitudes.md) — related
+- [Prospective teachers' self-reported attitudes towards cooperativeness were more positive after two weeks of CCCT than before (one group, g = 0.751)](ccct-improved-cooperativeness-attitudes.md) — related
 - [Within-group achievement gains were significant for the CCCT group but not for the control group](ccct-within-group-achievement-gain.md) — a narrower finding that bears on this claim
 - [Prospective teachers' qualitative feedback credited CCCT with communication, teamwork and engagement gains but noted unequal participation and time constraints](ccct-qualitative-strengths-challenges.md) — related
 - [Ninth graders taught pre-vocational education with practical presentations had higher raw post-test means than peers taught by lecturing, but the pre-test-adjusted difference was reported at p = 0.053](practical-presentations-higher-achievement-than-lecturing.md) — related

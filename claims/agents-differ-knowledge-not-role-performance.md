@@ -71,5 +71,5 @@ Rubric-based scoring of all 167 dialogues by Claude Opus 4.8 (mean of 4 runs). C
 - [LLM-based rubric scores agreed with expert ratings at the total-score level and on cognitive-process dimensions, but agreement was low for more subjective dimensions](ai-expert-agreement-cognitive-versus-subjective-dimensions.md) — related
 - [Boundary compliance (S3) drives nearly all inter-model safety divergence, with a 53-point gap between the safest and least safe models](boundary-compliance-drives-safety-divergence-academiclaw.md) — related
 - [Current AI instructional-video systems score higher on content dimensions (Accuracy, Logic) than on delivery dimensions (Engagement, Adaptability), with Adaptability lowest](ai-video-systems-content-stronger-than-delivery.md) — related
-- [Strengthening empathy in the family-member agent did not translate into broader knowledge delivery](a8-empathy-revision-lowest-knowledge-coverage.md) — related
+- [A family-member AI teaching agent prompted to be more empathic scored high on role-play quality but lowest of eight agents on knowledge coverage](a8-empathy-revision-lowest-knowledge-coverage.md) — related
 - [Students rated the AI-generated examination significantly lower on difficulty adaptability, knowledge coverage, and learning inspiration](students-rate-ai-exam-lower-feedback.md) — related

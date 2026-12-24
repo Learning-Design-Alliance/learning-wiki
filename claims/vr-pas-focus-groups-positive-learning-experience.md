@@ -48,7 +48,7 @@ Thematic analysis of structured focus group discussions held with 12 of the 46 e
 - [Participants positively accept both VR-based and computer-based pedagogical agents across UTAUT dimensions, with no significant group differences](positive-utaut-acceptance-both-pa-modalities-no-difference.md) — related
 - [Focus-group participants report generally positive acceptance of VR-based pedagogical agents across all four investigated UTAUT dimensions](vr-pas-focus-groups-positive-acceptance.md) — related
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Pedagogical agents do not significantly affect learners' engagement (g = -0.02, non-significant)](pa-no-effect-engagement.md) — reports the opposite
 - [Learners using both VR-based and computer-based pedagogical agents achieve statistically significant learning gains](pa-vr-significant-learning-gains-both-modalities.md) — related
 - [Pedagogical agents significantly improve learners' interest (g = 0.30), with the effect depending on the type of control condition](pa-improve-interest.md) — related

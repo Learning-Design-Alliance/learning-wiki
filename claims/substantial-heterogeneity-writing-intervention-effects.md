@@ -48,5 +48,5 @@ Heterogeneity testing (Q and I² statistics) in the RVE random-effects analysis 
 - [Writing Interventions Large Effect Writing Outcomes Turkish Theses](writing-interventions-large-effect-writing-outcomes-turkish-theses.md)
 - [Writing interventions show a large effect on writing quality in Turkish postgraduate-thesis studies (g = 1.43 after outlier removal)](writing-interventions-large-effect-writing-quality-turkish-theses.md) — related
 - [Effect sizes across studies show substantial heterogeneity, with wide prediction intervals spanning large negative to large positive true effects](heterogeneity-math-interventions-co-occurring.md) — related
-- [The positive GenAI writing effect is robust across dependence-aware, sensitivity, and risk-of-bias specifications, but the wide prediction interval spans near-zero to large effects](genai-writing-effect-robustness-checks.md) — related
+- [The average effect of GenAI support on writing stays positive across alternative analyses (g = 0.55 to 0.80), but the 95% prediction interval runs from -0.59 to 2.19, so some settings may see no benefit or harm](genai-writing-effect-robustness-checks.md) — related
 - [Writing interventions show a moderate effect on attitudes toward writing in Turkish postgraduate-thesis studies (g = .59)](writing-interventions-moderate-effect-writing-attitude-turkish-theses.md) — related

@@ -66,4 +66,4 @@ Mann-Whitney-U subgroup analysis of the 10 inexperienced participants reported e
 ## Related Claims
 - [Prior angiography experience, not instructional format, showed the most consistent association with objective performance](experience-most-consistent-performance-predictor.md) — related
 - [Presentation-based instruction produced significantly lower median fluoroscopy time than video-based instruction for the Vertebralis catheter task](presentation-group-less-fluoroscopy-time-vertebralis.md) — related
-- [No significant differences between video and presentation formats were found for the Simmons 2 and Headhunter catheters overall, or among experienced participants](no-format-difference-simmons-headhunter-experienced.md) — related
+- [Video and slide instruction did not differ significantly for the Simmons 2 and Headhunter catheters overall or among experienced participants, but novices had a slight advantage with video on the Headhunter](no-format-difference-simmons-headhunter-experienced.md) — related

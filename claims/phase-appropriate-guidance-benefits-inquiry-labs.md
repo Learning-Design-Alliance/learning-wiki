@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs
-description: Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs
+title: "A commentary on a review of virtual and remote science labs holds that guidance benefits student inquiry when its type is matched to the phase of inquiry"
+description: "A commentary on a review of virtual and remote science labs holds that guidance benefits student inquiry when its type is matched to the phase of inquiry"
 id: phase-appropriate-guidance-benefits-inquiry-labs
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs
+# A commentary on a review of virtual and remote science labs holds that guidance benefits student inquiry when its type is matched to the phase of inquiry
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r?` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Applying the appropriate types of guidance during the relevant phases of inquiry produces benefits for inquiry learning with virtual and remote labs. [→ Gamor 2021](#gamor-2021)
+`q1 i?` The commentator reads the review as showing benefits from using the appropriate types of guidance during the relevant phases of inquiry in virtual and remote labs. [→ Gamor 2021](#gamor-2021)
 
 ## Evidence
 
@@ -53,7 +53,7 @@ A response piece assessing the Zacharia et al. (2015) literature review from a v
 - [In feedback on a guided-inquiry simulation lesson, one student comment called the worksheet insufficiently thought-provoking and another called the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
 - [Virtual and remote labs reduce the costs associated with conventional hands-on labs](virtual-remote-labs-reduce-hands-on-lab-costs.md) — related
 - [Virtual laboratories match physical laboratories on conceptual mastery, with domain-specific advantages and disadvantages](virtual-matches-physical-conceptual-mastery.md) — related
-- [Students reported that pairing hands-on real tools with virtual tools helped them verify and understand both instruments](students-report-real-and-virtual-tools-mutually-supporting.md) — related
+- [Some students said that pairing real measuring instruments with virtual models helped them check and remember how to use both](students-report-real-and-virtual-tools-mutually-supporting.md) — related
 - [Inquiry-based Real-Time Physics labs promoted peer discussion of physics concepts, but students struggled with troubleshooting and independent investigation](rtp-labs-promoted-peer-concept-discussion.md) — related
 - [Home-based Arduino experiments with video-call support were found easier for supporting open inquiry than structured inquiry would have been, though some support types were less efficient remotely](video-call-support-open-inquiry-easier-than-cookbook.md) — a narrower finding that bears on this claim
 - [Smartphone experiments may improve students' understanding of acceleration more than traditional cookbook and real-time experiments, especially for critical deductive thinking](smartphone-experiments-improve-acceleration-understanding.md) — related

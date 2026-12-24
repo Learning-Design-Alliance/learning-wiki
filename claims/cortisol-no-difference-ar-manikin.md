@@ -46,6 +46,6 @@ Within-subjects crossover study; cortisol sampled at baseline, reactivity, and r
 
 ## Related Claims
 - [Salivary cortisol fold increase was significantly higher after high-fidelity simulation (1.46) than after procedural simulation (1.22)](cortisol-fold-increase-higher-hf-than-ps.md) — related
-- [Stress responses during simulation (salivary cortisol, STAI, cognitive appraisal) do not differ between in situ and off-site settings, though simulation itself raised cortisol and STAI in both](iss-oss-stress-no-difference.md) — related
+- [Stress responses during simulation (salivary cortisol, STAI, cognitive appraisal) do not differ between in situ and off-site settings, though cortisol and STAI rose from baseline to peak in both](iss-oss-stress-no-difference.md) — related
 - [Preexisting PTSD, perceived stress, and depression did not moderate physiological stress responses to AR simulation](preexisting-traits-no-moderation-ar.md) — related
 - [Galvanic skin response during simulation was higher in the manikin condition than in the AR condition](gsr-higher-manikin-than-ar.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Exploratory analyses: daily teacher and classmate support raise self-reported motivation, average parent and teacher support raise it, but average classmate support lowers it"
-description: "Exploratory analyses: daily teacher and classmate support raise self-reported motivation, average parent and teacher support raise it, but average classmate support lowers it"
+title: "Exploratory analyses: adolescents report more academic motivation on days with more teacher or classmate support; those with more parent and teacher support overall report more motivation, and those with more classmate support overall report less"
+description: "Exploratory analyses: adolescents report more academic motivation on days with more teacher or classmate support; those with more parent and teacher support overall report more motivation, and those with more classmate support overall report less"
 id: support-source-specific-effects-exploratory
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Exploratory analyses: daily teacher and classmate support raise self-reported motivation, average parent and teacher support raise it, but average classmate support lowers it
+# Exploratory analyses: adolescents report more academic motivation on days with more teacher or classmate support; those with more parent and teacher support overall report more motivation, and those with more classmate support overall report less
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
@@ -69,4 +69,4 @@ Between-person effects were positive for parent (β= 0.28) and teacher (β= 0.57
 ## Related Claims
 - [Cog-ED indifference points were unaffected by most social support, stress and homework measures, responding only to daily competence, average parental support and time](coged-selective-sensitivity-motivation-predictors.md) — related
 - [Adolescents' self-reported academic motivation is higher on days with more social support and homework hours and lower on days with more stress](daily-support-homework-raise-stress-lowers-selfreport-motivation.md) — related
-- [On days when adolescents feel more competent, both their motivation to invest effort in learning (Cog-ED) and self-reported academic motivation are higher](daily-competence-predicts-motivation-within-person.md) — related
+- [On days when adolescents feel more competent, they are more willing to invest effort in learning on a choice task (Cog-ED), with a weaker trend toward higher self-reported academic motivation](daily-competence-predicts-motivation-within-person.md) — related

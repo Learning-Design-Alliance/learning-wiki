@@ -45,5 +45,5 @@ The editors' summary (type e) of the Khachatryan et al. paper: Genie 2 bridges e
 
 
 ## Related Claims
-- [Previously published work associates Genie 2 with high acceptance, test-score increases over business-as-usual, high time on task, and a positive affective profile](genie2-previously-published-outcomes.md) — a broader claim this one bears on
+- [Genie 2 classrooms showed high time on task, with gains over usual teaching on a researcher-made test but little or none on the state test](genie2-previously-published-outcomes.md) — a broader claim this one bears on
 - [Genie 2 achieved large-scale adoption, with around 67,000 United States students participating in the 2012–2013 school year](genie2-67000-us-students-2012-2013.md) — a narrower finding that bears on this claim

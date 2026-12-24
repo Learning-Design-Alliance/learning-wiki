@@ -48,6 +48,6 @@ Narrative synthesis of reliability studies of direct writing assessments (Table 
 ## Related Claims
 - [Adding tasks raises score reliability markedly and regularly, while adding raters yields irregular gains depending on the rater-to-score reliability ratio](claim-adding-tasks-raises-score-reliability-more-than-raters.md) — related
 - [Total-score reliability and rater consistency were higher than trait-score values, favoring the compensatory strategy over conjunctive trait decisions](compensatory-total-score-reliability-advantage.md) — related
-- [Rubrics enhance grading consistency and inter-rater reliability in dental education assessment](rubrics-enhance-grading-consistency-dental-education.md) — related
+- [Rubric-based grading in dental education mostly showed high inter-rater reliability, especially among faculty](rubrics-enhance-grading-consistency-dental-education.md) — related
 - [Independent raters score the sCPEP-3 Performance Test consistently, with mean and median polychoric correlation coefficients from 0.64 to 0.93 across subtests](scpep3-interrater-reliability.md) — related
 - [Human inter-rater agreement on the writing rubric is imperfect: no rubric item reaches full agreement and the most discrepant rater generally falls below 80%](human-inter-rater-agreement-imperfect-upper-bound.md) — related

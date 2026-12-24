@@ -46,5 +46,5 @@ In the conclusions on comprehension tests, the article reports the Brown compreh
 
 
 ## Related Claims
-- [Rate tests that mechanically control comprehension yield more reliable results than uncontrolled rate tests](comprehension-controlled-rate-tests-more-reliable.md) — related
+- [Gates judged reading-rate tests that mechanically control comprehension to be best, although all the rate tests agreed about equally well with his rate criterion](comprehension-controlled-rate-tests-more-reliable.md) — related
 - [Validity coefficients with external criteria provide a lower bound for a test's reliability](validity-lower-bound-reliability.md) — related

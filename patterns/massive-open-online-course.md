@@ -13,7 +13,7 @@ generated:
 # Massive Open Online Course (MOOC)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 47 claims (11 for, 29 mixed, 7 against) · 43 studies (10 review, 9 associational, 8 causal, 6 theoretical, 5 quant-synthesis, 4 design, 1 qualitative), `q1`–`q4` · 7 of 43 report an effect size · 43 claims rest on one study
+> **Evidence** · 46 claims (11 for, 28 mixed, 7 against) · 42 studies (10 review, 9 associational, 8 causal, 6 theoretical, 5 quant-synthesis, 3 design, 1 qualitative), `q1`–`q4` · 7 of 42 report an effect size · 42 claims rest on one study
 
 ## Description and scope
 
@@ -138,11 +138,10 @@ Claims the earlier page cited, and neighbouring claims, that are not core eviden
 - [MOOC adoption remains limited to a small segment of higher education institutions, with most institutions deciding against or remaining undecided about MOOCs](../claims/mooc-adoption-small-segment-institutions.md) [~W] — a US institutional survey (11.3% with a MOOC in 2015; 58.7% with no plans); bears on institutional strategy, not on course design or learning.
 - [In surveyed recent literature, no evaluative study found evidence against connectivism; outcomes were positive or at worst neutral](../claims/connectivism-evaluations-no-negative-evidence.md) [~W] — the theory's author's interpretive survey; a counterweight to the limiting claim above, not a test of a MOOC.
 - [Connectivist MOOC aggregation-remix-repurpose-feed-forward model neglects personal self-transformation](../claims/connectivist-mooc-neglects-self-transformation.md) [~W] — a theoretical critique (`q1`); bears on what a connectivist MOOC aims at, not on its effects.
-- [MOOC participants self-assess predominantly at the advanced competency level, with very similar level distributions across all four OER competency modules](../claims/mooc-oer-competencies-mostly-advanced-similar-across-modules.md) [~W] — self-assessment of 134 teachers after a four-week OER MOOC; a caution that self-assessed competence in a MOOC clusters high, relevant to the linked strategy example.
 - [Viewing of the personalized AI videos declined sharply across the quarter, with views of the first week-9 video set suggesting fewer than 10% of the course population was watching voluntarily by the end of the course](../claims/video-views-declined-across-quarter.md) [~W] — voluntary video viewing in a campus course, not a MOOC; a parallel to the fall-off in optional MOOC content.
 - [Video-watching sequences involving pausing and rewinding are negatively correlated with math task performance in a flipped precalculus lesson](../claims/video-pause-rewind-sequences-negative-performance.md) [~W] — correlations in one flipped lesson; a possible signal in viewing logs, not tested in MOOCs.
 - [Potential early adopters of micro-credentials are driven by intrinsic motivations and heavy informal professional learning](../claims/early-vs-late-adopter-motivation-profiles.md) [~W] — a teacher survey in which early adopters were four times as likely to try a MOOC; bears on who enrols in a teachers' PD MOOC.
-- [Student-developed specialized modules attract substantial online use and are slated for cMOOC reuse with data-based evaluation](../claims/student-modules-online-use-cmooc-reuse.md) [~W] — an authors' plan (`q1`), not a result; does not bear on the model.
+- [A course website of student-written content drew over 10,000 views a year, and some student-built modules were being chosen for reuse on edX](../claims/student-modules-online-use-cmooc-reuse.md) [~W] — a count of page views and the authors' plan (`q1`), not a learning result; does not bear on the model.
 
 ## Illustrative design instance and observation record
 
@@ -160,23 +159,23 @@ This pattern is scoped to open courses at a scale where teacher time per learner
 
 - [Personalized SRL email interventions produced higher self-reported self-regulation after a MOOC than control, while the general intervention did not](../claims/personalized-srl-interventions-raised-srl-scores-mooc.md) [~W]
 - [Drop rates did not vary with course structure except for an increase in the final high-enrollment quarter](../claims/drop-rate-stable-except-autumn-2009.md) [~W]
-- [MOOCs failed to deliver on their proponents' promises of transforming higher education](../claims/moocs-failed-to-deliver-on-promises.md) [-W]
+- [MOOCs failed to deliver on their proponents' promises of transforming higher education, a 2017 commentary argues](../claims/moocs-failed-to-deliver-on-promises.md) [-W]
 - [In a large online class, peer grades correlated highly with staff-assigned grades; in the second iteration 42.9% of students' grades were within 5% and 65.5% within 10% of the staff grade](../claims/peer-grades-correlate-highly-with-staff-grades-mooc.md) [+W]
 - [Median student engagement with MOOC videos falls sharply as video length increases beyond 6 minutes](../claims/video-length-mooc-engagement-declines.md) [+W]
 - [Political ideology shows essentially no relationship with total forum activity in politically-themed MOOCs](../claims/ideology-no-relationship-forum-activity.md) [~W]
 - [Course-created forum threads in these MOOCs showed balanced ideological contribution, with only small conservative-leaning exceptions](../claims/threads-ideologically-balanced.md) [~W]
 - [Structural topic models show partisan differences in topic use amount to less than 2% of all MOOC forum posts](../claims/topic-use-converges-across-partisans.md) [~W]
 - [Peer graders in these MOOCs score more leniently and with greater dispersion than the instructor](../claims/peer-grading-lenient-high-dispersion-moocs.md) [~W]
-- [Learning tactics shaped by instructional cues are embedded in different units of study in the MOOC](../claims/instructional-cues-embed-tactics-units.md) [~W]
+- [MOOC learners' dominant learning tactics differed between course units in line with each unit's learning design](../claims/instructional-cues-embed-tactics-units.md) [~W]
 - [The special issue reports that an AI-based assessment system combining NLP and code analysis reduced teacher effort in assessing data science MOOCs](../claims/ai-nlp-code-assessment-reduces-teacher-effort.md) [~W]
 - [Loizzo and Ertmer propose combining c-MOOC and xMOOC designs to foster a flexible, learner-centered culture](../claims/combining-cmooc-xmooc-flexible-culture.md) [~W]
 - [The 2007 open course design allowed anyone to participate and prefigured the first MOOC](../claims/open-course-design-prefigured-moocs.md) [+W]
 - [MOOC learners provide personal opinions and vote on peer posts, not only feedback on course content](../claims/mooc-learners-vote-on-peer-posts.md) [~W]
 - [MOOCs are evolving from self-contained educational platforms into socialized and politicized informational tools](../claims/moocs-becoming-socialized-informational-tools.md) [~W]
 - [In a case study of N = 3550 learners, network graph analysis of navigational sequences showed only 608 sequences were evidenced despite open-ended choice](../claims/network-analysis-3550-learners-608-sequences.md) [-W]
-- [Large-scale psychiatry MOOC achieved steady test-score gains despite low completion rate](../claims/psychiatry-mooc-cbt-score-gains-low-completion.md) [~W]
-- [Embedded questions focused on recognizing feelings and appearing at the end of videos were ranked significantly less helpful](../claims/non-focalised-feelings-questions-ranked-lower.md) [-W]
-- [Technical learning support and learners' familiarity with MOOC platforms are linkage variables requiring careful consideration](../claims/technical-support-linkage-variables-bmooc.md) [~W]
+- [In a large psychiatry MOOC on CBT, average weekly test scores rose slightly from the first to the final week, and 26% of enrolled participants completed the course](../claims/psychiatry-mooc-cbt-score-gains-low-completion.md) [~W]
+- [Test-takers rated an embedded question about feelings, shown at the end of the video, less helpful than two questions synchronized with the relevant scene](../claims/non-focalised-feelings-questions-ranked-lower.md) [-W]
+- [In a 15-member panel's model of blended MOOCs for English, technical learning support and learners' familiarity with MOOC platforms both influence and depend on many other factors](../claims/technical-support-linkage-variables-bmooc.md) [~W]
 
 ## Related Patterns
 - [Online Course Design (Community of Inquiry)](online-course-design.md) — shares concern for interaction design, but MOOC scale makes deep learner-instructor interaction impractical in a way a smaller online course does not face

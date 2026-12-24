@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Presenting prototypes to community partners created a sense of accountability among students that extended beyond grading
-description: Presenting prototypes to community partners created a sense of accountability among students that extended beyond grading
+title: "Two undergraduates who presented a prototype to community partners reported pressure to make it work for the community, not just for the grade"
+description: "Two undergraduates who presented a prototype to community partners reported pressure to make it work for the community, not just for the grade"
 id: community-presentation-created-accountability-pressure
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Presenting prototypes to community partners created a sense of accountability among students that extended beyond grading
+# Two undergraduates who presented a prototype to community partners reported pressure to make it work for the community, not just for the grade
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r1` · `q1`
@@ -37,7 +37,7 @@ Jiaojiao Zhao, Weisheng Zhang, Jiawen Cai, Haibin Gao, and Luyao Zhang. (2026). 
 
 `q1 · i?` · `qualitative · r1`
 
-RQ2 results in a two-student case study; the finding rests on the students' own reflective accounts, quoted directly: the presentations created "pressure to ensure the project actually worked for the community, not just for the grade."
+RQ2 results in a two-student case study; the two students are the paper's first two authors, and the finding rests on their own reflections, quoted directly: the presentations created "pressure to ensure the project actually worked for the community, not just for the grade."
 
 > "Student reflections noted presenting to community partners created "pressure to ensure the project actually worked for the community, not just for the grade""
 

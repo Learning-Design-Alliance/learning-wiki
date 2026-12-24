@@ -17,7 +17,7 @@ sources:
 # Deliver RAP strategy instruction through peer tutoring with trained high-achieving classmates as one-on-one tutors
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 3 studies (2 quant-synthesis, 1 causal), `q2`–`q4` · 1 of 3 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 3 studies (2 quant-synthesis, 1 causal), `q3`–`q4` · 1 of 3 report an effect size · 1 claim rests on one study
 
 ## Description
 Pair low-achieving tutees with high-achieving tutors from the same classroom, provide tutors with a detailed script and two two-hour training sessions, and have teams meet three times per week for 20-30 minutes. The article states that peer-tutoring "provides more opportunities to respond for every student because of the one-on-one-setting of tutor and tutee" and is "more resource-friendly than instructor-directed one-on-one or small-group settings." Sessions follow an explicit instruction pattern of modeling, scaffolding, and independent practice with progressively longer and more difficult texts.
@@ -43,7 +43,7 @@ Pair low-achieving tutees with high-achieving tutors from the same classroom, pr
 
 ## Claims
 
-- [RAP strategy instruction without a motivational system produced no noteworthy reading comprehension enhancement in either group during the first three weeks](../claims/rap-alone-no-significant-gain.md) [~W]
+- [Three weeks of peer-tutored RAP strategy instruction with only a simple token economy brought no significant reading comprehension gain in low-achieving fourth graders](../claims/rap-alone-no-significant-gain.md) [~W]
 - [Peer Tutoring Improves Achievement](../claims/peer-tutoring-improves-achievement.md) [+W]
 
 ## Related Strategies

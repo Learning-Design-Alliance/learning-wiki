@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Log data from Next-TELL OLM use in three schools showed differences in visualisation usage among learners and teachers
-description: Log data from Next-TELL OLM use in three schools showed differences in visualisation usage among learners and teachers
+title: "In three schools, learners and teachers used the different visualisations of an open learner model to differing extents, which supports offering a choice of views"
+description: "In three schools, learners and teachers used the different visualisations of an open learner model to differing extents, which supports offering a choice of views"
 id: next-tell-log-data-visualisation-usage-differences
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Log data from Next-TELL OLM use in three schools showed differences in visualisation usage among learners and teachers
+# In three schools, learners and teachers used the different visualisations of an open learner model to differing extents, which supports offering a choice of views
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
@@ -37,7 +37,7 @@ Susan Bull & Judy Kay. (2016). SMILI☺: a Framework for Interfaces to Learning 
 
 `q2 · i?` · `associational · r1`
 
-Observational log analysis of OLM use in three schools. The authors note that "the log data does not itself explain why particular visualisations were selected by individual users".
+This framework paper summarises an earlier log analysis (Bull et al. 2015) of how the Next-TELL open learner model was used in three schools; it prints no usage figures. The authors note that "the log data does not itself explain why particular visualisations were selected by individual users".
 
 > "Log data from use of this OLM in three schools has demonstrated that there are indeed differences in the relative usage levels of the various visualisations amongst learners and teachers"
 

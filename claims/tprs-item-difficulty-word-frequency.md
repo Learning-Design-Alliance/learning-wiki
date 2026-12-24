@@ -64,5 +64,5 @@ Item-level analysis of Week 3 data: seven students failed to produce beach on th
 
 
 ## Related Claims
-- [Both groups declined in vocabulary scores on the delayed posttest, possibly because rare off-list words were encountered too few times](delayed-posttest-vocabulary-decline-off-list-words.md) — related
+- [With or without clickers, students recalled fewer new vocabulary words one month later than right after instruction, possibly because the rare words were met too few times](delayed-posttest-vocabulary-decline-off-list-words.md) — related
 - [Incidental vocabulary exposure produces reliable learning, but learners pick up only a small share of the unknown words they meet](incidental-vocabulary-exposure-limited.md) — a broader claim this one bears on

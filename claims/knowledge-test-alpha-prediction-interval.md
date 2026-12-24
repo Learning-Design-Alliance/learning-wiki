@@ -43,10 +43,10 @@ Between-studies heterogeneity was very large: τ² = 0.73, I² = 98.68%. The aut
 > "The 90% PI for the overall Alpha was [0.35, 0.96]. There was an estimated between-studies variance of τ2 = 0.73, which made up for an estimated proportion of I2 = 98.68% of the total variability."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article disagrees with itself: the text calls the mathematics-science difference in alpha significant, but Table 2 gives p = .235.
 
 ## Related Claims
-- [Alpha of knowledge tests is higher for language and mathematics than for science and social sciences/humanities](knowledge-test-alpha-domain-differences.md) — related
+- [Alpha of knowledge tests is higher for language than for science, and higher for language and mathematics than for social sciences and humanities](knowledge-test-alpha-domain-differences.md) — related
 - [Meta-analytic average Cronbach's Alpha of domain-specific knowledge tests is 0.85 with expected item intercorrelation of 0.22](meta-analytic-alpha-knowledge-tests-085.md) — related
 - [Open response format is associated with higher Alpha than multiple choice in knowledge tests](knowledge-test-alpha-response-format.md) — related
 - [Alpha of knowledge tests increases after interventions from pretest to posttest](knowledge-test-alpha-increases-after-intervention.md) — related

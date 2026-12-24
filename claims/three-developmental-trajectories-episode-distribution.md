@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Observed AI-mediated interpretive episodes distribute across three developmental trajectories — AI-dependent (35.71%), AI-enhanced (38.10%), and AI-critical (26.19%) — with fully critical engagement least frequent"
-description: "Observed AI-mediated interpretive episodes distribute across three developmental trajectories — AI-dependent (35.71%), AI-enhanced (38.10%), and AI-critical (26.19%) — with fully critical engagement least frequent"
+title: "In one lower secondary class, 42 observed episodes of AI use in interpretive tasks were AI-dependent (36%), AI-enhanced (38%) or AI-critical (26%), with critical engagement least frequent"
+description: "In one lower secondary class, 42 observed episodes of AI use in interpretive tasks were AI-dependent (36%), AI-enhanced (38%) or AI-critical (26%), with critical engagement least frequent"
 id: three-developmental-trajectories-episode-distribution
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.61071/jdp.2665"
     title: "Voicu, C.-G. (2026). AI-Mediated Learning and the Restructuring of Interpretive Cognition: A Developmental-Critical Model for Social Sciences and Humanities Education. Journal of Digital Pedagogy, 5(1), 37–51. https://doi.org/10.61071/jdp.2665"
     author: Voicu, C.-G.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Observed AI-mediated interpretive episodes distribute across three developmental trajectories — AI-dependent (35.71%), AI-enhanced (38.10%), and AI-critical (26.19%) — with fully critical engagement least frequent
+# In one lower secondary class, 42 observed episodes of AI use in interpretive tasks were AI-dependent (36%), AI-enhanced (38%) or AI-critical (26%), with critical engagement least frequent
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Of 42 observed episodes, 15 were classified as AI-dependent, 16 as AI-enhanced, and 11 as AI-critical, corresponding to 35.71%, 38.10%, and 26.19% respectively. [→ Voicu 2026](#voicu-2026)
+`q1 i?` Of 42 observed episodes, 15 were classified as AI-dependent, 16 as AI-enhanced, and 11 as AI-critical, corresponding to 35.71%, 38.10%, and 26.19% respectively. [→ Voicu 2026](#voicu-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Voicu, C.-G. (2026). AI-Mediated Learning and the Restructuring of Interpretive Cognition: A Developmental-Critical Model for Social Sciences and Humanities Education. Journal of Digital Pedagogy, 5(1), 37–51. https://doi.org/10.61071/jdp.2665
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Abductive coding of the 42-episode observational corpus (Table 2, Figure 3) classified episodes by degree of learner elaboration, verification, reformulation, and critical engagement. The article reports that "fully critical engagement remains less frequent" while hybrid and partially scaffolded AI use is most common.
+The author observed one class of 27 students aged 13–15 over six sessions and classified 42 episodes of AI use (Table 2, Figure 3) by degree of learner elaboration, verification, reformulation, and critical engagement. The article reports that "fully critical engagement remains less frequent" while hybrid and partially scaffolded AI use is most common.
 
 > "Of the 42 observed episodes, 15 were classified as AI-dependent, 16 as AI-enhanced, and 11 as AI-critical. In percentage terms, this corresponds to 35.71%, 38.10%, and 26.19%, respectively (Table 2)."
 

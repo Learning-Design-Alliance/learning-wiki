@@ -47,5 +47,5 @@ Overall conclusion of the cross-sectional questionnaire study (n = 124), in whic
 ## Related Claims
 - [White coats did not alter medical students' ratings of physicians in simulated clinical-error scenarios](white-coat-no-effect-student-ratings.md) — related
 - [Male sex and case/Caucasian race were negatively correlated with students' perception that a medical error was committed](gender-race-perceived-medical-error.md) — related
-- [Case/Caucasian race was associated with students' ratings, negatively for appropriateness of actions and professionalism but positively for competence](case-race-associated-with-physician-ratings.md) — related
+- [Medical students' ratings of pictured physicians differed between the white physician's case and the others, but race could not be separated from the clinical case](case-race-associated-with-physician-ratings.md) — related
 - [Male sex of the depicted physician was positively associated with medical students' ratings of trustworthiness, competence, professionalism and appropriateness of actions](male-sex-positively-correlated-physician-ratings.md) — a narrower finding that bears on this claim

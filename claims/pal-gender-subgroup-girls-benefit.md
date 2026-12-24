@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Exploratory sub-group analyses suggested PAL worked better for girls than boys in literacy and numeracy, with small effects
-description: Exploratory sub-group analyses suggested PAL worked better for girls than boys in literacy and numeracy, with small effects
+title: "Physically Active Lessons had no overall effect on attainment; an exploratory analysis suggested girls gained more than boys in literacy, but not significantly in numeracy"
+description: "Physically Active Lessons had no overall effect on attainment; an exploratory analysis suggested girls gained more than boys in literacy, but not significantly in numeracy"
 id: pal-gender-subgroup-girls-benefit
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Exploratory sub-group analyses suggested PAL worked better for girls than boys in literacy and numeracy, with small effects
+# Physically Active Lessons had no overall effect on attainment; an exploratory analysis suggested girls gained more than boys in literacy, but not significantly in numeracy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` In literacy, girls in the intervention group performed best overall (Beta interaction = -0.18, p = 0.02). [→ Miller 2015](#miller-2015)
-`q2 i?` In numeracy, girls in the control group performed worst compared to girls in the intervention group and boys overall (Beta interaction = -0.13, p=0.06). [→ Miller 2015 (2)](#miller-2015-2)
+`q2 i?` In numeracy, girls in the control group performed worst compared to girls in the intervention group and boys overall, but the interaction was not statistically significant (Beta interaction = -0.13, p=0.06). [→ Miller 2015 (2)](#miller-2015-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Miller, S., Gildea, A., Sloan, S., & Thurston, A. (2015). Physically Active Less
 
 `q2 · i?` · `causal · r2`
 
-Exploratory sub-group analysis adding a Group-by-Gender interaction term to the literacy regression model in the pilot trial. The interaction "Beta (interaction term) = -0.18, p = 0.02" indicated better literacy outcomes for intervention girls (Figure 2).
+Exploratory sub-group analysis adding a Group-by-Gender interaction term to the literacy regression model in the pilot trial. The interaction "Beta (interaction term) = -0.18, p = 0.02" indicated better literacy outcomes for intervention girls (Figure 2). Year groups in five schools had been randomly allocated, there was no pre-test, and the main analysis found no difference between groups in literacy or numeracy.
 
 > "In relation to literacy, girls in the intervention group performed the best overall compared to girls in the control group and compared to boys overall (Beta (interaction term) = -0.18, p = 0.02) (Figure 2)."
 
@@ -61,7 +61,7 @@ Exploratory sub-group analysis of the numeracy outcome using the same Group-by-G
 > "With respect to numeracy, girls in the control group performed worst compared to girls in the intervention group and boys overall (Figure 3) (Beta (interaction term) = - 0.13, p=0.06)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Appendix Table 9 prints the numeracy interaction as +0.132, the text as -0.13; the text and Figure 3 are taken as right. One school withdrew after randomisation and another before its control data were collected.
 
 ## Related Claims
 - [The WWC Adolescent Literacy review rates PALS as having potentially positive effects on reading comprehension from one trial of students averaging 9.8 years old, with an effect size of 0.48 that is not statistically significant when adjusted for clustering](pals-potentially-positive-comprehension-effect-adolescent.md) — related

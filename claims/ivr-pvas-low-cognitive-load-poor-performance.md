@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Cognitive load during the IVR-based PVAS task was generally low despite unsatisfactory perception and interpretation performance
-description: Cognitive load during the IVR-based PVAS task was generally low despite unsatisfactory perception and interpretation performance
+title: "Student teachers rated their mental effort in a VR classroom-perception assessment as low although their perception and interpretation of events was unsatisfactory"
+description: "Student teachers rated their mental effort in a VR classroom-perception assessment as low although their perception and interpretation of events was unsatisfactory"
 id: ivr-pvas-low-cognitive-load-poor-performance
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11423-025-10463-4"
     title: "Liu, T.-C., & Lin, Y.-C. (2025). Development and implementation of an IVR-based assessment system for student teachers' professional vision. Education Tech Research Dev. https://doi.org/10.1007/s11423-025-10463-4"
     author: "Liu, T.-C., & Lin, Y.-C."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# Cognitive load during the IVR-based PVAS task was generally low despite unsatisfactory perception and interpretation performance
+# Student teachers rated their mental effort in a VR classroom-perception assessment as low although their perception and interpretation of events was unsatisfactory
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The mental effort rating scale showed generally low cognitive load across the seven events (median 2–3 per event), yet participants did not achieve satisfactory perception and interpretation performance. [→ Liu 2025](#liu-2025)
+`q1 i?` The mental effort rating scale showed generally low cognitive load across the seven events (median 2–3 per event), yet participants did not achieve satisfactory perception and interpretation performance. [→ Liu 2025](#liu-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Liu, T.-C., & Lin, Y.-C. (2025). Development and implementation of an IVR-based assessment system for student teachers' professional vision. Education Tech Research Dev. https://doi.org/10.1007/s11423-025-10463-4
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
 Mental effort ratings (Paas-based 7-point scale) collected after each event in the 24-participant case study; Table 1 shows medians of 2 or 3. The article reports cognitive load was 'generally low' while participants 'did not achieve satisfactory performance in terms of perception and interpretation.'
 

@@ -16,7 +16,7 @@ sources:
     resource: "https://doi.org/10.1186/s41239-026-00620-x"
     title: "Svetec, B., Divjak, B., & Kadoić, N. (2026). From learning analytics to educational interventions: enhancing decision-making and learning design. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-026-00620-x"
     author: "Svetec, B., Divjak, B., & Kadoić, N."
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
@@ -24,7 +24,7 @@ sources:
     resource: "https://doi.org/10.1186/s41239-026-00620-x"
     title: "Svetec, B., Divjak, B., & Kadoić, N. (2026). From learning analytics to educational interventions: enhancing decision-making and learning design. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-026-00620-x"
     author: "Svetec, B., Divjak, B., & Kadoić, N."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -33,12 +33,12 @@ sources:
 # Educators report needing training, resources, and institutional support to introduce educational change
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · associational `r1` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
-`q2 i?` In a survey of 34 e-course participants, support needs were mainly training in learning design, AI use, data use, and pedagogy, plus additional resources. [→ Svetec 2026](#svetec-2026)
-`q2 i?` About one third of respondents emphasized institutional support and commitment, and about one third pointed to resources such as time, funding, tools, people, and data. [→ Svetec 2026 (2)](#svetec-2026-2)
+`q1 i?` In a survey of 34 e-course participants, support needs were mainly training in learning design, AI use, data use, and pedagogy, plus additional resources. [→ Svetec 2026](#svetec-2026)
+`q1 i?` About one third of respondents emphasized institutional support and commitment, and about one third pointed to resources such as time, funding, tools, people, and data. [→ Svetec 2026 (2)](#svetec-2026-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ sources:
 
 Svetec, B., Divjak, B., & Kadoić, N. (2026). From learning analytics to educational interventions: enhancing decision-making and learning design. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-026-00620-x
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
 Descriptive analysis of a questionnaire completed by 34 of 67 active participants in an iLed e-course (response rate 51%, mostly HE teachers) found support needs were "mainly seen as training" in LD (56%), AI use (50%), data use (44%) and pedagogy (38%), with 41% needing additional resources.
 
@@ -56,7 +56,7 @@ Descriptive analysis of a questionnaire completed by 34 of 67 active participant
 
 Svetec, B., Divjak, B., & Kadoić, N. (2026). From learning analytics to educational interventions: enhancing decision-making and learning design. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-026-00620-x
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Coding of open-ended responses (one researcher, reviewed by another) found 29% emphasized institutional support and commitment, 29% resources, 24% knowledge and skills/professional development, and 18% peer and expert support.
 

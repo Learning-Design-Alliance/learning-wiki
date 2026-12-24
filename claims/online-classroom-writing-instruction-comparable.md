@@ -47,7 +47,7 @@ Independent t tests and ANOVA comparing course sections in the same quasi-experi
 
 
 ## Related Claims
-- [No differences between ESL and non-ESL students, or between more and less experienced writers, in grades, WSE, anxiety, or grammar/APA knowledge](no-esl-or-writing-experience-differences.md) — related
+- [In one cohort of nursing students, ESL and non-ESL students, and more and less experienced writers, did not differ significantly in grades, writing self-efficacy, anxiety, or grammar/APA knowledge](no-esl-or-writing-experience-differences.md) — related
 - [APA and grammar knowledge improved significantly across all three time periods in full participants, and also improved during the time-control period](apa-grammar-knowledge-improved-all-periods.md) — related
 - [Students entering nursing with only high school credits earn the lowest writing grades while reporting similar WSE and anxiety, suggesting inexperienced students over-inflate self-assessed writing self-efficacy](high-school-entry-lowest-grades-similar-wse.md) — related
 - [Assimilator students score significantly higher on the open-ended design project in synchronous online delivery than Assimilator face-to-face students](assimilator-higher-open-ended-synchronous-online.md) — related

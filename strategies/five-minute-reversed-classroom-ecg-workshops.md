@@ -39,7 +39,7 @@ The strategy consists of 5-minute workshops held 4 times a week for 5 weeks, usi
 
 ## Claims
 
-- [Repeated 5-minute reversed-classroom workshops produced significantly greater ECG interpretation score gains than a single 2-hour lecture course over 5 weeks](../claims/reversed-classroom-workshops-beat-lecture-ecg.md) [+M]
+- [Students at a hospital using repeated 5-minute reversed-classroom ECG workshops gained more in ECG interpretation scores over 5 weeks than students at two hospitals giving a single 2-hour lecture course](../claims/reversed-classroom-workshops-beat-lecture-ecg.md) [+M]
 - [Confidence in ECG interpretation improved in both groups, with a significantly greater gain in emergency-situation confidence in the workshop group](../claims/emergency-confidence-gain-workshop-group.md) [+M]
 - [Workshop-group students attempted significantly more ECG tracings during the final test than control students](../claims/workshop-group-more-tracings-attempted.md) [+M]
 - [The FRAICH method dominates students' ECG interpretation approaches, and a switch to sequential ECG analysis in the workshop group accompanied skill gains](../claims/fraich-dominant-sequential-analysis-switch.md) [+M]

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "VP patient representation lacks personalization: many patients unnamed, unimaged, and lacking social context"
-description: "VP patient representation lacks personalization: many patients unnamed, unimaged, and lacking social context"
+title: "In one collection of 66 virtual patients, about four in ten had no image or video, more than a third had no social context, and one in ten had no name"
+description: "In one collection of 66 virtual patients, about four in ten had no image or video, more than a third had no social context, and one in ten had no name"
 id: vp-patient-representation-depersonalization
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# VP patient representation lacks personalization: many patients unnamed, unimaged, and lacking social context
+# In one collection of 66 virtual patients, about four in ten had no image or video, more than a third had no social context, and one in ten had no name
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` More than 10% of VP patients were not addressed with a name and more than 40% were not represented with an image or video. [→ Urresti-Gundlach M. 2017](#urresti-gundlach-m-2017)
+`q2 i?` Of 66 virtual patients (VPs), 10.6% had no name, 40.9% had no image or video, and 62.1% were given a family or everyday-life context. [→ Urresti-Gundlach M. 2017](#urresti-gundlach-m-2017)
 
 ## Evidence
 

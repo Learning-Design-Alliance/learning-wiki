@@ -48,6 +48,6 @@ Treatment analysis of answers to 27 on-screen questions across two scenarios (10
 ## Related Claims
 - [University students without qualitative-reasoning experience improved their Cerrado ecology domain knowledge after interacting with VISIGARP](visigarp-domain-knowledge-gains.md) — related
 - [Participants rated the complex three-population scenario as more difficult than the simple one-population scenario](visigarp-scenario2-difficulty.md) — related
-- [Diagram-comprehension scores were already high before the treatment and showed no significant pre-to-post increase](visigarp-diagram-prepost-null.md) — related
+- [Students' diagram-comprehension scores were already fairly high before they used VisiGarp and did not rise significantly afterwards](visigarp-diagram-prepost-null.md) — related
 - [Students were reasonably accurate overall across the nine scored interview questions (M = 6.17, SD = 2.12), with accuracy varying by question type](overall-interview-accuracy-reasonable.md) — related
 - [Undergraduate students classify common GenAI ethical scenarios with high accuracy, with a pronounced ceiling effect](undergraduates-high-accuracy-genai-ethical-scenarios.md) — related

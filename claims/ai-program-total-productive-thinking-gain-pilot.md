@@ -48,4 +48,4 @@ Single-group pre–post pilot study of nine female students, who rated themselve
 - [Average critical-thinking scores rose from a pretest mean of 48,44 to a posttest mean of 69,23 after the Jigsaw-PBL collaboration](pretest-posttest-mean-gain-48-69.md) — related
 - [Nine students' self-rated originality rose from 5.89 to 11.22 after an AI-based program, with no comparison group](originality-dimension-gain-pilot.md) — a narrower finding that bears on this claim
 - [Nine students rated themselves higher on all seven productive-thinking dimensions after an AI-based program, with no comparison group](wilcoxon-significant-all-seven-dimensions.md) — a narrower finding that bears on this claim
-- [Twenty-three 5th graders' creativity scores rise after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (effect size .71)](creact-improves-creative-thinking-drawing-arts.md) — related
+- [Twenty-three 5th graders' creativity scores rose after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (eta squared .71)](creact-improves-creative-thinking-drawing-arts.md) — related

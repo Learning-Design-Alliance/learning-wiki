@@ -47,7 +47,6 @@ Analysis of plus/delta debriefing results from both universities' simulation gro
 ## Related Claims
 - [In situ mirror simulation significantly increases confidence in the non-technical skill of performing a debrief, but not in fixed skills such as ACLS protocol knowledge or team-leader role assignment](mirror-sim-debrief-gain-fixed-skills-null.md) — related
 - [Self-guided and facilitator-guided debriefing showed no significant difference in paediatric emergency performance outcomes](no-performance-difference-between-debriefing-methods.md) — related
-- [Most PGY-3 residents (83% of 2023–2024 participants) endorsed practice changes, and free-text feedback highlighted debriefing, patient mirroring, and the in situ location as most valuable](mirror-sim-practice-change-qualitative.md) — related
 - [Interprofessional CPR training with MAES is perceived by nursing and medical students to enhance teamwork and nontechnical skill development](maes-ipe-enhances-teamwork-perceptions.md) — related
 - [NTS training programs in ICUs are associated with improved teamwork, situational awareness, leadership and communication behaviors, with varying evidence certainty](nts-training-icu-improves-teamwork-behaviors.md) — a broader claim this one bears on
 - [The PDSA ramp simulations identified knowledge gaps, performance deficiencies, and latent safety threats that were addressed in real time and through later cycles.](pdsa-simulations-identified-gaps-and-lsts.md) — related

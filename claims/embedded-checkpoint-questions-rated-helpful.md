@@ -47,4 +47,3 @@ Postcurriculum survey item among the 14 residents assessing the usefulness of th
 ## Related Claims
 - [Participants unanimously judged the module's breadth and depth appropriate for their training level](slm-breadth-depth-appropriate.md) — related
 - [Students strongly endorse online anatomical image repositories and quizzes as learning aids](student-satisfaction-anatomical-image-repository.md) — related
-- [Residents reported high satisfaction with simulation-based learning, with 100% finding it useful and 70% perceiving psychomotor improvement](resident-satisfaction-vascular-simulation.md) — related

@@ -89,8 +89,8 @@ This rests on 19 studies and is consistent with expertise-reversal accounts, whe
 - [Carrying on class work and seat work as rapidly as is consistent with getting the meaning may quadruple learning ability over a few months](rapid-classwork-pace-quadruples-learning.md) — related
 - [Optimal CFLS b and f settings vary by learner aptitude: higher aptitude benefits from larger values](cfls-optimal-bf-vary-by-aptitude.md) — reports the opposite
 - [The effect of practice schedules on learning outcomes depends on students' prior knowledge.](schedule-effect-depends-prior-knowledge.md) — related
-- [Prior mathematical ability moderates tablet-DGBL gains, with mixed direction across studies](prior-math-ability-mixed-moderator.md) — related
-- [Students still want teachers' help and do not want all control handed over to them](students-still-want-teacher-support-under-autonomy.md) — related
+- [Evidence on whether children's prior mathematical ability changes how much they gain from tablet maths games is mixed](prior-math-ability-mixed-moderator.md) — related
+- [EFL students who wanted more control over listening practice still doubted they could learn well or plan their study without a teacher](students-still-want-teacher-support-under-autonomy.md) — related
 - [An early aptitude-by-treatment interaction favoring lower-scoring treatment students was no longer statistically significant after updated analyses](aptitude-treatment-interaction-nonsignificant-after-cleaning.md) — related
 - [Initial reading fluency was not a consistent predictor of response to the comprehension intervention](initial-fluency-not-consistent-response-predictor.md) — a narrower finding that bears on this claim
 - [The intervention was more beneficial for students with low reading comprehension than for students with high reading comprehension](srl-intervention-moderated-by-reading-comprehension.md) — a narrower finding that bears on this claim

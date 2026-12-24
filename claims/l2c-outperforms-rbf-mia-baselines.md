@@ -45,7 +45,7 @@ Welch two-sample t-tests with Holm correction across the three randomly assigned
 
 
 ## Related Claims
-- [Baseline coaches produced weaker or absent learning gains: RBF improved only failure count, MIA neither outcome](baselines-weak-or-absent-skill-gains.md) — related
-- [Learners rated the L2C coach higher than both baselines on safety, performance, agency, and satisfaction](l2c-higher-subjective-ratings.md) — related
-- [Learners' lap times and failure counts fell from pre-coaching to post-coaching in FPV drone racing in a single-group pre-post study of L2C coaching](l2c-within-subject-lap-time-failure-gains.md) — related
+- [In a drone-racing study with 11 learners per AI coach, learners coached by rule-based fading improved only in failure count, and those given minimally invasive assistance improved reliably in neither lap time nor failure count](baselines-weak-or-absent-skill-gains.md) — related
+- [Learners rated the adaptive L2C coach higher than two other AI coaches on perceived safety, perceived improvement, agency and satisfaction, though no significance test was reported](l2c-higher-subjective-ratings.md) — related
+- [Learners' lap times and failure counts in drone racing fell after coaching by L2C, an adaptive AI coach, but its advantage over two other AI coaches was not statistically significant](l2c-within-subject-lap-time-failure-gains.md) — related
 - [The L2C coach adaptively modulates assistance by estimated learner skill and physical context, concentrating intervention around gates](l2c-adaptive-assistance-by-skill-and-context.md) — related

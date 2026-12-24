@@ -38,7 +38,7 @@ Yangqiuting Li, Kyle Whitcomb, and Chandralekha Singh. (2020). How learning envi
 
 `q2 · i?` · `associational · r3`
 
-Multi-group SEM first showed strong measurement invariance and no difference in any regression coefficients by gender, permitting the gender mediation analysis. Female students had significantly lower scores on all environment constructs (peer interaction, recognition, belonging) with medium effect sizes (d = 0.49, 0.46, 0.56).
+Multi-group SEM first showed strong measurement invariance and no difference in any regression coefficients by gender, permitting the gender mediation analysis. Female students had significantly lower scores on all environment constructs (peer interaction, recognition, belonging) with medium effect sizes (d = 0.44, 0.49 and 0.46).
 
 > "Fig. 2 reveals that the gender differences in students' post-self-efficacy, post- interest, and post-identity shown in Table I were mediated by the different components of the learning environment"
 
@@ -52,7 +52,7 @@ Multi-group SEM first showed strong measurement invariance and no difference in 
 ## Related Claims
 - [In the SEM model, gender has no direct effects on end-of-physics-2 self-efficacy, interest or identity; gender directly predicts only physics 1 self-efficacy (b = 0.28) and interest (b = 0.36)](sem-no-direct-gender-effects-physics2-outcomes.md) — related
 - [Gender differences in physics 2 grade and self-efficacy are mediated by perceived recognition rather than predicted directly by gender](recognition-mediates-gender-differences-physics2.md) — possibly the same claim (merge candidate)
-- [End-of-physics-2 self-efficacy is directly predicted by prior self-efficacy (b = 0.41), belonging (b = 0.35), peer interaction (b = 0.21) and perceived recognition (b = 0.16)](self-efficacy-predicted-belonging-peer-interaction-recognition.md) — related
+- [Students' self-efficacy at the end of physics 2 was associated with their earlier self-efficacy (b = 0.41), sense of belonging (b = 0.35), peer interaction (b = 0.21) and perceived recognition (b = 0.16)](self-efficacy-predicted-belonging-peer-interaction-recognition.md) — related
 - [Perceived recognition is the largest predictor of physics identity among self-efficacy, interest, and the environmental factors](perceived-recognition-largest-predictor-physics-identity.md) — related
 - [Physics identity at the end of physics 2 is directly influenced by perceived recognition (largest effect, b = 0.71) and self-efficacy, with a small direct effect from interest](physics-identity-predicted-recognition-largest.md) — related
 - [Perceived recognition, peer interaction, and belonging each predict end-of-course physics self-efficacy and interest after controlling for pre-course self-efficacy and interest](learning-environment-predicts-post-motivational-beliefs.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Emergency medicine residents assessed during real clinical practice achieved satisfactory image acquisition, satisfactory image interpretation, and good clinical integration after a mandatory POCUS course
-description: Emergency medicine residents assessed during real clinical practice achieved satisfactory image acquisition, satisfactory image interpretation, and good clinical integration after a mandatory POCUS course
+title: "After a mandatory POCUS course, emergency medicine residents' scans on shift were rated satisfactory overall for image quality and interpretation, but poor for obstetric and gynecologic scans"
+description: "After a mandatory POCUS course, emergency medicine residents' scans on shift were rated satisfactory overall for image quality and interpretation, but poor for obstetric and gynecologic scans"
 id: pocus-real-practice-competence-satisfactory-overall
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.3390/tomography8020085"
     title: "Ienghong Kamonwon, Cheung Lap Woon, Tiamkao Somsak, Bhudhisawasdi Vajarabhongsa, Apiratwarakul Korakot. (2022). Integrating Point of Care Ultrasound Education into Clinical Practice at the Emergency Department. Tomography. https://doi.org/10.3390/tomography8020085"
     author: Ienghong Kamonwon, Cheung Lap Woon, Tiamkao Somsak, Bhudhisawasdi Vajarabhongsa, Apiratwarakul Korakot
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Emergency medicine residents assessed during real clinical practice achieved satisfactory image acquisition, satisfactory image interpretation, and good clinical integration after a mandatory POCUS course
+# After a mandatory POCUS course, emergency medicine residents' scans on shift were rated satisfactory overall for image quality and interpretation, but poor for obstetric and gynecologic scans
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After a mandatory POCUS training course, emergency medicine residents on shift demonstrated overall satisfactory competence of image acquisition and image interpretation and good clinical integration skills in real clinical practice. [→ Ienghong Kamonwon 2022](#ienghong-kamonwon-2022)
+`q1 i?` After a mandatory POCUS training course, emergency medicine residents' scans on shift scored about 3.3 out of 5 for image quality, reviewers agreed with about 61% of the interpretations they could assess, and the provisional diagnosis fitted the final one in 80.57% of patients; obstetric and gynecologic scans were rated poor. [→ Ienghong Kamonwon 2022](#ienghong-kamonwon-2022)
 
 ## Evidence
 
@@ -36,14 +36,14 @@ sources:
 
 Ienghong Kamonwon, Cheung Lap Woon, Tiamkao Somsak, Bhudhisawasdi Vajarabhongsa, Apiratwarakul Korakot. (2022). Integrating Point of Care Ultrasound Education into Clinical Practice at the Emergency Department. Tomography. https://doi.org/10.3390/tomography8020085
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
-Retrospective descriptive study at Srinagarind Hospital, Thailand (January–December 2021), reviewing electronic medical records, ultrasound images and video clips; 1024 patients with 3014 clips/images were assessed. The authors conclude the study "showed the measurable benefits of a POCUS course being integrated into real clinical practice."
+Retrospective descriptive study at Srinagarind Hospital, Thailand (January–December 2021), reviewing electronic medical records, ultrasound images and video clips; 1024 patients with 3014 clips/images were assessed. About a third of the clips and images were too poor to judge for interpretation; reviewers agreed with 20% of obstetric and gynecologic interpretations and 85% of trauma (FAST/EFAST) ones. There was no assessment before the course and no comparison group, although the authors conclude the study "showed the measurable benefits of a POCUS course being integrated into real clinical practice."
 
 > "This study clearly showed the measurable benefits of a POCUS course being integrated into real clinical practice."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article's counts disagree: 999 of 3014 images not evaluated leaves 2015, not the 2109 (69.97%) it states; median image quality is 3.32 in the results and 3.35 in the discussion.
 
 ## Related Claims
 - [Residents' POCUS-based clinical integration was good, with 80.57% of patients showing concordance between provisional ultrasound-based diagnosis and final diagnosis](pocus-clinical-integration-diagnosis-concordance.md) — a narrower finding that bears on this claim

@@ -67,5 +67,5 @@ Interview theme: PLCs afforded teachers with different experience and content kn
 - [Teachers perceived the AIED-U system as a mixed experience: valued exercise lists and reports, but recognition imprecision and workflow demands added work](teachers-mixed-perception-aied-u-system.md) — related
 - [Most surveyed teachers make small customizations to OpenSciEd materials often or daily, commonly to shorten lessons, increase engagement, support prior knowledge and increase relevance](teacher-customizations-storyline-curriculum.md) — related
 - [Positive Greetings At The Door Improve Engagement](positive-greetings-at-the-door-improve-engagement.md) — related
-- [Consistent participation in a cross-grade, cross-school professional learning community supported PKTP implementation and teacher learning](pktp-plc-supported-implementation.md) — related
+- [Teachers in one community's pre-K-to-kindergarten transition project reported that monthly cross-grade, cross-school meetings built a support network and gave them classroom strategies](pktp-plc-supported-implementation.md) — related
 - [Teacher-led class-management time fell from 89.5% during traditional lessons to 8.8% during ESL lessons in one classroom observed before and after ESL lessons](esl-reduces-teacher-led-class-management.md) — related

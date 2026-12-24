@@ -65,5 +65,5 @@ Thematic analysis of 12 post-workshop focus groups with 69 school students aged 
 
 ## Related Claims
 - [School students identified mental health as the most personal and most difficult issue to discuss with a doctor prior to the workshops](adolescents-rate-mental-health-most-personal-issue.md) — related
-- [EFL learners rated explicit strategy instruction favorably and reported increased confidence and efficiency in learning.](learners-perceive-strategy-instruction-as-useful.md) — related
+- [Adult EFL learners rated six weeks of explicit strategy instruction as useful, but their English self-efficacy did not differ from a control group’s afterward](learners-perceive-strategy-instruction-as-useful.md) — related
 - [Caregivers valued e-learning for flexibility, accessibility, personalization, user-friendliness, and cost-effectiveness](e-learning-caregiver-benefits-flexibility-accessibility.md) — related

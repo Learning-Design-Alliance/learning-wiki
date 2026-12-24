@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In thyroid surgery training, simulation and virtual-reality training improved technical performance and task completion time, and simulators were rated as realistic
-description: In thyroid surgery training, simulation and virtual-reality training improved technical performance and task completion time, and simulators were rated as realistic
+title: "In thyroid surgery training, virtual-reality simulation gave faster task completion and higher technical-skill scores than textbook learning in one small randomised trial, and simulators were rated as realistic"
+description: "In thyroid surgery training, virtual-reality simulation gave faster task completion and higher technical-skill scores than textbook learning in one small randomised trial, and simulators were rated as realistic"
 id: simulation-vr-improves-thyroid-surgery-technical-performance
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# In thyroid surgery training, simulation and virtual-reality training improved technical performance and task completion time, and simulators were rated as realistic
+# In thyroid surgery training, virtual-reality simulation gave faster task completion and higher technical-skill scores than textbook learning in one small randomised trial, and simulators were rated as realistic
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In the review's simulation and VR group of studies, the one randomised trial (16 residents) found VR training shortened task completion time and raised OSATS scores compared with textbook learning, a simulation study with 96 junior residents found improved non-technical skills, and realism was rated high by expert evaluators validating a low-cost simulator and by residents rating a high-fidelity scenario. [→ Zhang Daqi 2026](#zhang-daqi-2026)
+`q3 i?` In the review's simulation and VR group of studies, the one randomised trial (16 residents) found VR training shortened task completion time and raised OSATS scores compared with textbook learning, a simulation study with 96 junior residents found better non-technical skills than at their own pre-training baseline, and realism was rated high by expert evaluators validating a low-cost simulator and by residents rating a high-fidelity scenario. [→ Zhang Daqi 2026](#zhang-daqi-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Zhang Daqi, Brucchi Francesco, Barbieri Diego, Kim Hoon Yub, Colombo Carla, Dona
 
 `q3 · i?` · `review · r2`
 
-Systematic review of educational interventions in thyroid surgery (2011–2025), with narrative synthesis. The abstract says ten primary studies were included, but the Results section and Table 1 list nine. The abstract summarises that "Simulation and virtual-reality training improved technical performance, task completion time, and perceived realism". The evidence behind it is small: one RCT of 16 residents (VR group faster, 27.3 vs 35.3 min, and higher OSATS scores than textbook learning), a validation study in which 10 expert evaluators rated a low-cost simulator's realism 4.6/5, a technical feasibility study of an augmented-reality prototype, and a high-fidelity scenario in which 96 junior residents rated realism 4.3/5 and improved on non-technical skills (NOTSS, p < 0.01). Realism was thus a rating of the simulators, not a learning outcome.
+Systematic review of educational interventions in thyroid surgery (2011–2025), with narrative synthesis. The abstract says ten primary studies were included, but the Results section and Table 1 list nine. The abstract summarises that "Simulation and virtual-reality training improved technical performance, task completion time, and perceived realism". The evidence behind it is small: one RCT of 16 residents (VR group faster, 27.3 vs 35.3 min, and higher OSATS scores than textbook learning), a validation study in which 10 expert evaluators rated a low-cost simulator's realism 4.6/5, a technical feasibility study of an augmented-reality prototype, and a high-fidelity scenario in which 96 junior residents rated realism 4.3/5 and scored higher on non-technical skills than at their pre-training baseline (NOTSS, p < 0.01), with no control group. Realism was thus a rating of the simulators, not a learning outcome.
 
 > "Simulation and virtual-reality training improved technical performance, task completion time, and perceived realism."
 
@@ -46,7 +46,7 @@ Systematic review of educational interventions in thyroid surgery (2011–2025),
 
 
 ## Related Claims
-- [Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom](distance-simulation-superior-outcomes-three-studies.md) — related
+- [Distance simulation matched on-site training in 29 of 32 studies of technical skills, and three studies using augmented reality telementoring, remote robotic teaching, or a virtual classroom reported superior outcomes](distance-simulation-superior-outcomes-three-studies.md) — related
 - [Pre-training educational video review improved simulator scores and shortened the learning curve but temporarily increased completion time](video-review-improves-scores-plateau-earlier.md) — related
 - [VR-trained trainees show shorter screw penetration distances and fewer displaced screws per resident](vr-training-shorter-penetration-fewer-displaced-screws.md) — related
 - [VR simulator training yields a higher rate of optimal (Grade I) pedicle screw placement than traditional training among residents and early-career surgeons](vr-training-higher-grade-i-pedicle-screw-placement.md) — related
@@ -56,7 +56,7 @@ Systematic review of educational interventions in thyroid surgery (2011–2025),
 - [VR simulator training improves overall pedicle screw placement success relative to traditional training](vr-training-higher-overall-screw-placement-success.md) — related
 - [Qualitative synthesis indicates AR shortens learning curves, reduces errors, and differentiates proficiency levels in laparoscopic training](ar-qualitative-synthesis-learning-curves-errors.md) — related
 - [Simulation-based training significantly improves technical performance and accelerates skill acquisition in robotic surgery](simulation-training-improves-technical-performance.md) — related
-- [Repeated VR exposure shortens time to correct working diagnosis and time to first IM epinephrine administration in the assessment scenario](repeated-vr-exposure-faster-diagnosis-and-epinephrine.md) — a narrower finding that bears on this claim
+- [Repeated exposure to an identical VR anaphylaxis scenario shortens time to correct working diagnosis and to first IM epinephrine when the same scenario is repeated](repeated-vr-exposure-faster-diagnosis-and-epinephrine.md) — a narrower finding that bears on this claim
 - [Immersive VR training yields higher overall OSATS scores than textbook-and-video training in thyroidectomy steps, driven by knowledge of instruments and flow of operation](ivr-training-higher-osats-thyroidectomy.md) — possibly the same claim (merge candidate)
 - [IMR-SS shows no advantage over a digital textbook for theoretical knowledge of pedicle screw placement](imr-ss-no-theoretical-knowledge-advantage.md) — related
 - [Adding immersive VR training to an online module yields higher mannequin-based technical skill scores (OSATS) than the online module alone in novice medical students](vr-plus-online-higher-osats-chest-tube.md) — related

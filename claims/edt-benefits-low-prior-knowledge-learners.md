@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2018 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Among low prior knowledge learners, learning gains were significantly higher in the EDT condition than in the CS condition (r = .16). [→ Siswa van Riesen 2018](#siswa-van-riesen-2018)
+`q3 i1` Among low prior knowledge learners, learning gains were significantly higher in the EDT condition than in the CS condition (r = .16), but not significantly higher than with only the five main research questions; across all 86 learners the conditions did not differ. [→ Siswa van Riesen 2018](#siswa-van-riesen-2018)
 
 ## Evidence
 

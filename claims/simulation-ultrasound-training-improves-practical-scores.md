@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.11604/pamj.2018.30.122.14820"
     title: "Eroglu Oguz & Coskun Figen. (2018). Medical students’ knowledge of ultrasonography: effects of a simulation-based ultrasound training program. The Pan African Medical Journal. https://doi.org/10.11604/pamj.2018.30.122.14820"
     author: "Eroglu Oguz & Coskun Figen"
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -23,11 +23,11 @@ sources:
 # Final-year medical students' practical application exam scores rose from 1.1 ± 0.9 to 10.9 ± 0.2 from pre-test to post-test after simulation-based ultrasound training, in one single-group study with no comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After training, the mean practical application exam score increased from 1.1 ± 0.9 to 10.9 ± 0.2 (p < .0001). [→ Eroglu Oguz & Coskun Figen 2018](#eroglu-oguz-coskun-figen-2018)
+`q1 i?` After training, the mean practical application exam score increased from 1.1 ± 0.9 to 10.9 ± 0.2 (p < .0001). [→ Eroglu Oguz & Coskun Figen 2018](#eroglu-oguz-coskun-figen-2018)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Eroglu Oguz & Coskun Figen. (2018). Medical students’ knowledge of ultrasonography: effects of a simulation-based ultrasound training program. The Pan African Medical Journal. https://doi.org/10.11604/pamj.2018.30.122.14820
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Same prospective pre-post study of 96 students; practical exam administered via the simulation-based ultrasound device with 12 scored applications. The article reports the mean rose from "1.1 ± 0.9" to "10.9 ± 0.2" (p < .0001).
 

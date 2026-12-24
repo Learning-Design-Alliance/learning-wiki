@@ -36,8 +36,8 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Only 10% of parents said their school offered home visits last year, and among those with access, only about 80% thought the visits were done well — the lowest rating of any engagement resource or activity. [→ Morgan 2024](#morgan-2024)
-`q2 i?` Black, Latino, and multilingual parents with access to home visits were less likely than other parents to say visits were done well, and more likely to say visits would have been helpful. [→ Morgan 2024 (2)](#morgan-2024-2)
+`q2 i?` Only 10% of parents said their school offered home visits last year, and among parents and teachers whose school offered them, only about 80% thought the visits were done well — the lowest rating of any engagement resource or activity. [→ Morgan 2024](#morgan-2024)
+`q2 i?` Black, Latino, and multilingual parents with access to home visits were less likely than other parents to say visits were done well; those at schools without home visits were more likely than other parents to say visits would have been helpful. [→ Morgan 2024 (2)](#morgan-2024-2)
 
 ## Evidence
 

@@ -56,5 +56,5 @@ Satisfaction questionnaire analysis (75 valid returns): "Cohen's d = 0.48" for p
 - [WBLP students achieve higher total OSCE clinical competence scores than standard-clerkship controls](wblp-higher-total-osce-scores.md) — related
 - [Fourth-year medical students in a workplace-based learning program with mini-CEX and DOPS achieve higher MCQ knowledge scores than standard-clerkship peers](wblp-mini-cex-dops-higher-mcq-scores.md) — related
 - [A larger share of the combined-method group reported improved doctor–patient communication skills (82.69% vs 56.86%)](cbl-clinical-pathway-communication-skills-improved.md) — related
-- [Improved PBL advantages for rubber dam isolation concentrate in interpersonal domains, with no significant operational-capability difference](improved-pbl-rdi-interpersonal-advantages.md) — related
+- [In rubber dam isolation, improved PBL beat conventional PBL on overall performance and interpersonal skills, but not on operational capability](improved-pbl-rdi-interpersonal-advantages.md) — related
 - [Improved PBL residents obtain patient consent better than conventional PBL residents for both root canal treatment and rubber dam isolation](improved-pbl-patient-consent-advantage.md) — related

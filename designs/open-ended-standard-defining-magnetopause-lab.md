@@ -17,7 +17,7 @@ sources:
 # Open-ended data-interpretation task in which students define their own standards for locating a boundary in simulation results
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 In this lab pattern, students must determine the magnetopause location in simulation plots without a prescribed method. The lab materials explain the relevant physical processes, but "no prescription for finding the magnetopause is given". The authors state this requirement stimulates students to examine their graphs more closely and that the openness fairly reflects real lab work, where interpreting simulation results requires discretion. Students may ask their instructor for assistance while still owning the decision.
@@ -38,7 +38,7 @@ In this lab pattern, students must determine the magnetopause location in simula
 - graph analysis of simulation and spacecraft data
 
 ### Claims
-- [Magnetopause Lab Student Fits Agree Internally But Differ From Simulation Values](../claims/magnetopause-lab-student-fits-agree-internally-but-differ-from-simulation-values.md) [~M]
+- [Magnetopause Lab Student Fits Agree Internally But Differ From Simulation Values](../claims/magnetopause-lab-student-fits-agree-internally-but-differ-from-simulation-values.md) [~W]
 
 ## Related Patterns
 - 

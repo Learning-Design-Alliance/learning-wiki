@@ -46,5 +46,5 @@ Theme 'dealing with local variety' from the qualitative analysis, illustrated by
 
 
 ## Related Claims
-- [Higher-level clinical reasoning, handling of lines and wires, and dealing with out-of-textbook situations could not be achieved with the e-learning module alone](elearning-alone-limits-reasoning-lines.md) — related
+- [Physiotherapy students and clinical experts reported that an e-learning module alone did not prepare students for higher-level clinical reasoning, handling lines and wires, or out-of-textbook situations in intensive care](elearning-alone-limits-reasoning-lines.md) — related
 - [Final-year nursing students' reflective journals about emergency and ICU placements yield four themes and an overall positive learning experience with high emotional burden](rlj-four-themes-critical-care-placements.md) — related

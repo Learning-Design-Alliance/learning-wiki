@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Experienced simulation facilitators do not explicitly define what constitutes a mistake, alternating between 'severe' and 'minor' mistakes"
-description: "Experienced simulation facilitators do not explicitly define what constitutes a mistake, alternating between 'severe' and 'minor' mistakes"
+title: "Nine experienced simulation facilitators did not explicitly define what constitutes a mistake, alternating between 'severe' and 'minor' mistakes"
+description: "Nine experienced simulation facilitators did not explicitly define what constitutes a mistake, alternating between 'severe' and 'minor' mistakes"
 id: facilitators-undefined-mistake-conceptions
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Experienced simulation facilitators do not explicitly define what constitutes a mistake, alternating between 'severe' and 'minor' mistakes
+# Nine experienced simulation facilitators did not explicitly define what constitutes a mistake, alternating between 'severe' and 'minor' mistakes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Facilitators discussed mistakes without specifying or defining them, using expressions like severe and minor mistakes interchangeably, with incorrect medication handling as a typical example of severe mistakes. [→ Lervik W 2025](#lervik-w-2025)
+`q2 i?` Facilitators discussed mistakes without specifying or defining them, alternating between expressions like severe and minor mistakes, with incorrect medication handling as a typical example of severe mistakes. [→ Lervik W 2025](#lervik-w-2025)
 
 ## Evidence
 

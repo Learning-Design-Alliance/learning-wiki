@@ -65,5 +65,5 @@ Postsurvey subgroup analysis comparing self-reported self-efficacy by simulation
 
 ## Related Claims
 - [A second-year doctor-patient communication course is associated with significant self-assessed learning gains on all seven key learning objectives, largest for history taking (mean difference +1.7 'to know how', +1.8 'to show how')](communication-course-self-assessed-gains-all-objectives.md) — related
-- [A brown bag medication reconciliation simulation significantly increased second-year medical students' self-efficacy across all four assessed domains](brown-bag-simulation-increased-self-efficacy.md) — related
+- [After a brown bag medication reconciliation simulation, a larger share of responding second-year medical students rated themselves confident in all four medication-management domains than before it](brown-bag-simulation-increased-self-efficacy.md) — related
 - [SP-first students scored higher overall than AI-first students in an exploratory self-selected sequencing comparison](sp-first-higher-scores-exploratory-sequencing.md) — related

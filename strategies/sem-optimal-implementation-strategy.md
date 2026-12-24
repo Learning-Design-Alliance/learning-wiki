@@ -43,7 +43,7 @@ The article distills its moderator findings into a practical implementation reci
 
 - [SEM effectiveness is greatest in small class sizes and non-significant in large classes](../claims/sem-class-size-moderator.md) [+W]
 - [SEM shows a small positive effect on cognitive outcomes and a moderate positive effect on non-cognitive outcomes](../claims/sem-cognitive-noncognitive-dimension-effects.md) [+W]
-- [SEM intervention frequency of two lessons per week is optimal; no significant effect above two lessons per week](../claims/sem-frequency-moderator.md) [+W]
+- [In a meta-analysis, the Sport Education Model had its largest pooled effect at two lessons per week and no significant effect above two lessons per week](../claims/sem-frequency-moderator.md) [+W]
 - [SEM effectiveness is largest for secondary students, non-significant for elementary students](../claims/sem-learning-stage-moderator.md) [+W]
 - [SEM produces a moderate positive overall effect on students' physical education learning outcomes](../claims/sem-moderate-overall-effect-pe-learning.md) [+W]
 - [SEM is effective for students without prior SEM experience](../claims/sem-novice-experience-moderator.md) [+W]

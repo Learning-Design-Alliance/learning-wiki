@@ -44,8 +44,8 @@ Based on its findings, the article recommends process writing for written expres
 
 ## Claims
 
-- [The process writing approach significantly decreased writing anxiety relative to traditional instruction](../claims/process-writing-decreases-writing-anxiety.md) [+W]
-- [The process writing approach significantly improved academic writing success among first-year preschool teaching students relative to traditional instruction](../claims/process-writing-improves-academic-writing-success.md) [+W]
+- [Students taught with the process writing approach reported lower writing anxiety afterwards than students taught with the traditional method](../claims/process-writing-decreases-writing-anxiety.md) [+W]
+- [First-year preschool teaching students taught with the process writing approach wrote better academic essays than those taught with the traditional method](../claims/process-writing-improves-academic-writing-success.md) [+W]
 
 ## Related Strategies
 - 

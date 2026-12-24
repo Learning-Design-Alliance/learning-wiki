@@ -49,7 +49,7 @@ Validity and reliability analysis comparing the modified NoTSUS scale against th
 ## Related Claims
 - [Participants' ureteroscopy experience, overall clinical experience, and prior NTS training did not significantly affect NoTSUS scores](experience-did-not-affect-notsus-scores.md) — related
 - [NoTSS-trained expert raters scored participants significantly differently from non-trained raters, which the authors cite as highlighting the value of training the trainers](trained-vs-non-trained-rater-score-difference.md) — related
-- [Task-specific metrics show excellent inter-rater reliability for simulated laparoscopic crural repair assessment](tsm-excellent-inter-rater-reliability-crural-repair.md) — related
+- [Three trained graders agreed well when scoring simulated laparoscopic crural repair with task-specific metrics (ICC = 0.85)](tsm-excellent-inter-rater-reliability-crural-repair.md) — related
 - [Essay scoring showed acceptable inter-rater reliability at both pretest and posttest](writing-scale-inter-rater-reliability.md) — related
 - [Inter-assessor agreement on OSCE scores is substantial, with a pooled intraclass correlation coefficient of 0.77](pt-osce-icc-assessors-substantial.md) — related
 - [Novices taught ureteroscopy and NTS in a full immersion/distributed simulation ('igloo') environment gained significantly higher NoTSS scores than novices taught by didactic methods](fids-igloo-outperformed-didactic-notss-novices.md) — related

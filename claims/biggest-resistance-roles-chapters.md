@@ -45,4 +45,4 @@ Qualitative analysis of justified-effort discussions; the article reports the bi
 
 
 ## Related Claims
-- [Student pre-mapping (blueprint) condensed the NKLM so lecturers headed directly for relevant content, and portioning the catalogue reduced effort](blueprint-premapping-and-portioning.md) — related
+- [Four medical faculties report that student pre-mapping (a blueprint) let lecturers go directly to relevant NKLM content, and that portioning the catalogue temporarily reduced effort](blueprint-premapping-and-portioning.md) — related

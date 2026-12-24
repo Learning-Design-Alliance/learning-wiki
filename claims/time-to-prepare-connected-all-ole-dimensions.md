@@ -45,9 +45,9 @@ Discussion synthesis of a convergent mixed-method study of 19 students in one on
 
 
 ## Related Claims
-- [Behaviorally, the asynchronous and quasi-synchronous debates were more alike each other than either was to the synchronous debate](async-quasi-sync-behaviorally-alike.md) — related
+- [In one course's three online debates, the interaction networks of the asynchronous and quasi-synchronous debates were more alike than either was to the synchronous debate](async-quasi-sync-behaviorally-alike.md) — related
 - [Logistical flexibility of the asynchronous and quasi-synchronous modalities supported behavioral engagement, while the synchronous modality's scheduling demands disrupted participation](logistical-flexibility-behavioral-engagement.md) — a narrower finding that bears on this claim
-- [The quasi-synchronous debate had a unique dialectical structure, with declarative statements skewed toward the beginning unlike the more even distribution in the other modalities](quasi-sync-unique-dialectical-structure.md) — related
+- [In one course's three online debates, statements answering the prompt clustered at the start of the quasi-synchronous (Discord) debate but were spread more evenly in the forum and Zoom debates](quasi-sync-unique-dialectical-structure.md) — related
 - [Affectively, the quasi-synchronous Discord modality showed the most positive and least negative sentiment profile of the three modalities](quasi-synchronous-discord-most-positive-affect.md) — related
 - [Several students voluntarily used Zoom's recording and transcription features asynchronously after the live debate to support cognitive engagement](zoom-recording-transcription-cognitive-engagement.md) — related
 - [Synchronous online discussions produce higher behavioral, emotional, and cognitive engagement than asynchronous online discussions in online math courses](synchronous-discussion-increases-engagement.md) — related

@@ -23,7 +23,7 @@ sources:
     title: "Wassef, R., Harty, H., Meehan, D., & Malek, R. (2027). Is Agentic Artificial Intelligence the Future for Standard Settings in Assessment? The Clinical Teacher. https://doi.org/10.1111/tct.70584"
     author: "Wassef, R., Harty, H., Meehan, D., & Malek, R."
     q: 2
-    i: 3
+    i: 2
     kind: design
     rigour: 2
 ---
@@ -31,12 +31,12 @@ sources:
 # At item level, AI and human SME Angoff estimates show minimal systematic bias (mean difference 0.24) but wide limits of agreement (−17.70 to 18.18)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · design `r2` · `q2` · `i3` large
+> **Evidence** · 1 study (2 entries) · design `r2` · `q2` · `i2` medium
 > **Currency** · no dated study recorded · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Bland–Altman analysis showed minimal systematic bias between AI-generated and SME-derived ratings with a mean difference of 0.24 (95% CI −2.36 to 2.84), while the 95% limits of agreement ranged from −17.70 to 18.18. [→ Wassef 2027](#wassef-2027)
-`q2 i3` Correlation between agent and SME mean scores was moderate and statistically significant (r = 0.41, p = 0.003), suggesting the agent could approximate human judgement in ranking item difficulty. [→ Wassef 2027 (2)](#wassef-2027-2)
+`q2 i2` Correlation between agent and SME mean scores was moderate and statistically significant (r = 0.41, p = 0.003), suggesting the agent could approximate human judgement in ranking item difficulty. [→ Wassef 2027 (2)](#wassef-2027-2)
 
 ## Evidence
 
@@ -54,7 +54,7 @@ Item-level agreement analysis of 50 SBA items comparing six AI runs with six hum
 
 Wassef, R., Harty, H., Meehan, D., & Malek, R. (2027). Is Agentic Artificial Intelligence the Future for Standard Settings in Assessment? The Clinical Teacher. https://doi.org/10.1111/tct.70584
 
-`q2 · i3` · `design · r2`
+`q2 · i2` · `design · r2`
 
 Supplementary correlational analysis of the same 50-item comparison; r = 0.41 indicates the agent identified relative differences in item difficulty, though not with perfect alignment.
 

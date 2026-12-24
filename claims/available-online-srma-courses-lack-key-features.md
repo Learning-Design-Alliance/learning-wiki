@@ -45,6 +45,6 @@ The scoping review of literature and online courses identified that available on
 
 
 ## Related Claims
-- [Proposed course is the only compared course with individualized expert feedback on assignments](proposed-course-only-individualized-expert-feedback.md) — a narrower finding that bears on this claim
+- [None of three existing online systematic-review courses compared by one author team gave individualized expert feedback on assignments](proposed-course-only-individualized-expert-feedback.md) — a narrower finding that bears on this claim
 - [Design features such as straightforward access, mobile-ready platforms, self-paced modular formats, and scenario-based content are reported facilitators of e-learning implementation](e-learning-design-features-facilitators-accessibility-self-paced-scenario.md) — a broader claim this one bears on
 - [Curricula predominantly featured interactive and experiential teaching methods such as simulation and project-based learning](mlm-curricula-interactive-experiential-methods.md) — related

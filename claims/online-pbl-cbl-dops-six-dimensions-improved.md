@@ -68,7 +68,7 @@ Results section reporting non-significant DOPS findings. The Discussion attribut
 - [Integrated online-PBL-CBL teaching improves overall Mini-CEX clinical competence but not its individual sub-dimensions](online-pbl-cbl-minicex-overall-competence-gain.md) — related
 - [PBL-CBL outperforms LBL on subjective comprehensive competencies including self-learning, interest, efficiency, clinical thinking, teamwork, and communication](pbl-cbl-subjective-competencies-orthopedics.md) — related
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related
-- [Non-linear PBL grades comparable to essays and oral presentations but lower than online quizzes](non-linear-pbl-grades-comparable-to-essays-and-oral-presentations.md) — related
+- [Grades on non-linear PBL assessments did not differ significantly from grades on essays or oral presentations, and were lower than grades on online quizzes](non-linear-pbl-grades-comparable-to-essays-and-oral-presentations.md) — related
 - [Integrated model improves six of seven DOPS domains but not humanistic literacy](microskills-cptm-dops-mixed.md) — related
 - [At one-month follow-up the experimental group outperformed controls on six specific checklist tasks](modified-peyton-six-checklist-tasks-retention.md) — related
 - [Blended PBL-CBL-seminar chairside teaching improves DOPS procedural skill scores versus LBL, except technique and seeking assistance](blended-pbl-cbl-seminar-improves-dops-scores.md) — related
@@ -76,6 +76,6 @@ Results section reporting non-significant DOPS findings. The Discussion attribut
 - [SOM-PBL improves monitoring technology application and adverse-event management subdomains but not clinical decision-making or aseptic technique](som-pbl-subdomain-mixed-results.md) — related
 - [BOPPPS-CBL raises DOPS procedural skill scores in five of seven dimensions but not informed consent or pre-procedure preparation](boppps-cbl-dops-five-dimensions-higher.md) — related
 - [DOPS-assessed nurses score higher on the PI theoretical examination than traditionally assessed nurses](dops-higher-pi-theoretical-scores.md) — related
-- [DOPS-based assessment yields no statistically significant difference in PI skill operation scores compared with traditional assessment](dops-no-difference-pi-skill-operation-scores.md) — related
+- [After the same pressure injury training, nurses assessed with DOPS and nurses assessed traditionally had skill scores that did not differ significantly, each group scored with its own form](dops-no-difference-pi-skill-operation-scores.md) — related
 - [Both PBL groups show significant within-group DOPS improvement across all assessed dimensions for both procedures](within-group-dops-gains-both-groups.md) — related
 - [At end of rotation the experimental group's lowest DOPS dimension was communication and informed consent, which was nonetheless significantly higher than in the control group](dops-dimension-profile-communication-lowest-but-exceeds-control.md) — related

@@ -45,7 +45,6 @@ Pearson correlation analysis of process-oriented and summative assessment scores
 
 
 ## Related Claims
-- [Student performance in the integrated PBL bridge course was consistently high across seven cohorts, with all cohort mean total scores above 90 and 81.06% of students achieving an excellent grade.](pbl-bridge-course-consistently-high-performance.md) — related
 - [Each OSCE station score correlates strongly with the total OSCE score, with a pooled Pearson correlation of 0.71](pt-osce-station-total-correlation-strong.md) — related
 - [Correlations between different OSCE station scores are weak, with a pooled Pearson correlation of 0.27](pt-osce-station-station-correlation-weak.md) — related
 - [OSCEs used with physical therapy students show moderate internal consistency, with a pooled Cronbach's alpha of 0.55, slightly below the acceptable range](pt-osce-pooled-cronbach-alpha-weak.md) — related

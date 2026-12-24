@@ -46,5 +46,5 @@ Authors' interpretation in the discussion of a quasi-experiment whose reported o
 
 
 ## Related Claims
-- [Learning with a textbook thematic based character education produces higher thematic-learning outcomes than a conventional textbook for fourth-grade primary students](character-education-textbook-higher-thematic-learning-outcomes.md) — related
+- [Fourth-grade students using a thematic textbook based on character education scored higher on a thematic-learning test than students at another school using a conventional textbook](character-education-textbook-higher-thematic-learning-outcomes.md) — related
 - [The character-education thematic textbook also raises experimental-class posttest means well above pretest means](character-textbook-pretest-posttest-gain.md) — related

@@ -46,7 +46,7 @@ One-way ANOVA with Tukey HSD comparisons on course-level shift data grouped by c
 
 ## Related Claims
 - [No significant interactions between teaching method, class size, and student population on belief shifts, though the dataset is deeply unbalanced](no-interactions-belief-shift-factors.md) — related
-- [Ordinary physics courses produce negative or zero shifts in students' expert-like beliefs, while model-building and explicit belief-development courses produce positive shifts](physics-instruction-belief-shifts-meta-analysis.md) — related
+- [Students' expert-like beliefs about physics fell on average in ordinary physics courses and rose in courses focused on model-building or on developing beliefs](physics-instruction-belief-shifts-meta-analysis.md) — related
 - [Effect sizes are highest in medium-sized classes (50–99 students), with class-size differences only marginally significant](ai-effect-medium-class-size-highest.md) — reports the opposite
 - [Teaching method is the strongest predictor of CLASS/MPEX belief shifts, with modeling and explicit-focus methods significantly outperforming ordinary methods](teaching-method-strongest-predictor-belief-shifts.md) — related
 - [Courses with an explicit focus on modeling or developing expertlike beliefs show significantly greater positive shifts in attitudes and beliefs scores on the CLASS and MPEX than courses with some focus or ordinary courses](explicit-expertlike-belief-focus-greater-positive-shifts.md) — related

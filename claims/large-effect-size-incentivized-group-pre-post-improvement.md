@@ -45,6 +45,6 @@ In the quasi-experimental study, the within-group improvement for the incentiviz
 
 
 ## Related Claims
-- [Students given explicit grade incentives to correct midterm exam mistakes significantly outperform comparison students on identical problems repeated on the final exam](grade-incentives-to-correct-mistakes-improve-final-exam-performance.md) — related
+- [Quantum mechanics classes given grade incentives to correct midterm exam mistakes scored higher than classes without the incentive on the same problems repeated on the final exam](grade-incentives-to-correct-mistakes-improve-final-exam-performance.md) — related
 - [The incentive to correct mistakes had the greatest impact on students who performed poorly on the midterm exam, shrinking the low-high performance gap](mistake-correction-incentive-greatest-benefit-low-performers.md) — related
 - [In a quasiexperiment, the interactive simulation produced a large pretest-to-posttest improvement (Cohen's d = 1.06) while the paper-based exercise produced a small-to-moderate one (d = 0.40)](simulation-large-improvement-effect-wilsim-gc.md) — related

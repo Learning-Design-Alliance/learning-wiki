@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Step-by-step teaching yields a significantly higher total clinical competence score than traditional teaching in postgraduate reproductive ultrasound training
-description: Step-by-step teaching yields a significantly higher total clinical competence score than traditional teaching in postgraduate reproductive ultrasound training
+title: "Step-by-step teaching yields a higher teacher-rated work-ability score (attitude, expression, communication, team spirit, problem analysis) than traditional teaching in postgraduate reproductive ultrasound training"
+description: "Step-by-step teaching yields a higher teacher-rated work-ability score (attitude, expression, communication, team spirit, problem analysis) than traditional teaching in postgraduate reproductive ultrasound training"
 id: sbs-improves-total-clinical-competence-score
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Step-by-step teaching yields a significantly higher total clinical competence score than traditional teaching in postgraduate reproductive ultrasound training
+# Step-by-step teaching yields a higher teacher-rated work-ability score (attitude, expression, communication, team spirit, problem analysis) than traditional teaching in postgraduate reproductive ultrasound training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The total work-ability score of the SBS group (78.52 ± 7.93) was significantly higher than that of the traditional-teaching control group (65.84 ± 8.27). [→ Li Xin 2024](#li-xin-2024)
+`q3 i?` The total teacher-rated work-ability score of the SBS group (78.52 ± 7.93) was significantly higher than that of the traditional-teaching control group (65.84 ± 8.27). Work attitude, team spirit and analytical ability were rated higher; expression and communication skills did not differ significantly. [→ Li Xin 2024](#li-xin-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Li Xin, Li Hao, Zhang HuiXia, Li Gang. (2024). A novel step-by-step teaching met
 
 `q3 · i?` · `causal · r2`
 
-In the same randomized comparison, clinical competence was scored by the same assessment teachers across five areas of 20 points each; the SBS group's total was "significantly higher than that of the control group (78.52 ± 7.93 vs. 65.84 ± 8.27; Table 1)".
+In the same randomized comparison, clinical competence was rated by the same assessment teachers across five areas of 20 points each (work attitude, expression, communication, team spirit and problem analysis); the SBS group's total was "significantly higher than that of the control group (78.52 ± 7.93 vs. 65.84 ± 8.27; Table 1)".
 
 > "However, the total score for work ability for the experimental group was found to be significantly higher than that of the control group (78.52 ± 7.93 vs. 65.84 ± 8.27; Table 1)."
 

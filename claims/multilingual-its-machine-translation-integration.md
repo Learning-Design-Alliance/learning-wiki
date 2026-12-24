@@ -45,7 +45,7 @@ Design assertion from the paper's conclusion, not an empirical test: the authors
 
 
 ## Related Claims
-- [Each language entails a conceptually different world, so exact translation of conceptual structure between languages is impossible](language-entails-conceptually-different-world.md) — reports the opposite
+- [Von Glasersfeld argues that each language entails a conceptually different world, so a translation cannot keep an identical conceptual structure](language-entails-conceptually-different-world.md) — reports the opposite
 - [Machine translation of training and test data does not degrade monolingual content scoring performance and can normalize learner errors](mt-normalizes-learner-errors-scoring.md) — related
 - [Crosslingual content scoring transfer works better between closely related languages, with Chinese the hardest target in this setup](crosslingual-transfer-language-proximity.md) — related
 - [M-BERT with machine translation is the best crosslingual method, outperforming logistic regression with MT and M-BERT zero-shot](mbert-with-mt-best-crosslingual-method.md) — related

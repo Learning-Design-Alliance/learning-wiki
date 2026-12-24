@@ -50,4 +50,4 @@ Nonparametric analyses of DORA-II records from 196 documented problems across fo
 - [TIPS-trained school teams define problems with greater precision (who, what, where, when, why) than untrained teams](tips-trained-teams-greater-problem-precision.md) — possibly the same claim (merge candidate)
 - [Trained teams are more likely than untrained teams to discuss summative evaluation decisions about solutions](trained-teams-summative-evaluation-decisions.md) — related
 - [Trained teams more often include timelines and implementation-integrity details (what, when, who) in solution action plans than untrained teams](trained-teams-timeline-integrity-plan-features.md) — related
-- [Trained teams specify intended goal changes and timelines far more often than untrained teams (95.8% and 96.8% vs 4.2% and 3.2%)](trained-teams-goals-timelines-specification.md) — related
+- [When school problem-solving teams set a goal or a timeline for a problem, it was nearly always a trained team that did so (95.8% and 96.8% of cases)](trained-teams-goals-timelines-specification.md) — related

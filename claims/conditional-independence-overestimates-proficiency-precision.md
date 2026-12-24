@@ -48,5 +48,5 @@ The article's stated consequence of the local dependence premise: models assumin
 ## Related Claims
 - [Items within testlets sharing a single common stimulus are unlikely to be conditionally independent given examinee proficiency](testlet-common-stimuli-local-dependence.md) — a broader claim this one bears on
 - [Ignoring testlet effects by fitting a unidimensional 2PL model produced mild shrinkage of item intercept and loading estimates toward zero relative to the bifactor model](ignoring-testlet-effects-shrinks-parameter-estimates.md) — related
-- [The assessment violates IRT assumptions of unidimensionality and local independence, which the authors identify as a likely cause of the method discrepancy](irt-assumption-violations-cause-dif-method-discrepancy.md) — related
+- [The assessment violates IRT assumptions of unidimensionality and local independence, which the authors identify as one possible cause of the discrepancy between DIF methods](irt-assumption-violations-cause-dif-method-discrepancy.md) — related
 - [Overstated precision may lead to inaccurate inferences such as prematurely ending an adaptive examination whose stopping rule uses the estimated standard error of proficiency](precision-overstatement-premature-adaptive-stopping.md) — related

@@ -46,7 +46,7 @@ Random-effects pooling of five studies on confidence and positive attitudes; the
 
 ## Related Claims
 - [Learning in a conducive clinical setting is associated with higher clinical practice competency among Ethiopian midwifery and nursing students (AOR = 2.92)](conducive-clinical-setting-associated-competency-ethiopia.md) — related
-- [Instructor supervision during procedures is associated with higher clinical practice competency (AOR = 2.97)](instructor-following-procedure-associated-competency-ethiopia.md) — related
+- [Among nursing and midwifery students in Ethiopia, being followed by an instructor during procedures is associated with higher clinical practice competency (AOR = 2.97)](instructor-following-procedure-associated-competency-ethiopia.md) — related
 - [Encouragement from clinical staff is associated with higher clinical practice competency (AOR = 3.95)](clinical-staff-encouragement-associated-competency-ethiopia.md) — related
 - [Clinical preceptor support shows the strongest association with clinical practice competency (AOR = 4.44)](preceptor-support-associated-competency-ethiopia.md) — related
 - [The effect of high-fidelity simulation on practising nurses' self-confidence is inconclusive, varying by study design](hfs-self-confidence-inconclusive-design-dependent.md) — related

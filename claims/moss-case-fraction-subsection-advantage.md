@@ -47,5 +47,5 @@ Supplementary posttest analysis of the fraction subsection of the Rational Numbe
 
 ## Related Claims
 - [Experimental group showed significantly greater improvement than the control group on compare-and-order items](moss-case-compare-order-advantage.md) — related
-- [Students receiving Enhanced Anchored Instruction outscored business-as-usual counterparts on the curriculum-based Fractions Computation test](eai-fractions-computation-posttest-advantage.md) — related
+- [Middle school students with maths disabilities in schools assigned to Enhanced Anchored Instruction outscored business-as-usual students on a researcher-made fractions computation test](eai-fractions-computation-posttest-advantage.md) — related
 - [The word-problem intervention outperformed the explaining condition on fraction word problems (ES = 1.48), closing at-risk learners' gap to not-at-risk peers](wp-outscored-exp-word-problems-es-148.md) — related

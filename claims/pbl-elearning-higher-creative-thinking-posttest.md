@@ -70,4 +70,4 @@ Normalized gain analysis of the same quasi-experiment: both classes were categor
 - [Pbl Elearning Originality Gain Higher](pbl-elearning-originality-gain-higher.md)
 - [Pbl Elearning Elaboration Gain Higher](pbl-elearning-elaboration-gain-higher.md)
 - [The experimental group's N-gain average (0.5904) was higher than the control group's (0.3065), with both in the moderate category](n-gain-experimental-higher-control.md) — related
-- [Problem-based learning produces significantly higher lateral thinking skill gains than conventional instruction in high school biology](pbl-higher-lateral-thinking-gains-biology.md) — related
+- [High school biology students in a class taught with problem-based learning gained more on a lateral thinking test than students in a conventionally taught class](pbl-higher-lateral-thinking-gains-biology.md) — related

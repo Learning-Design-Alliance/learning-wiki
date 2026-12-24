@@ -65,8 +65,8 @@ Stepwise regression on the same data confirmed that the percentage of explorator
 
 ## Related Claims
 
-- [Concrete-task participants conducted a significantly lower percentage of exploratory experiments than intermediate-task participants, whose exploratory percentage matched the abstract condition](concrete-task-lower-exploratory-experiments.md)
+- [Students given a simulation with familiar, inferable relations ran a significantly lower percentage of exploratory experiments than students given familiar variables without inferable relations, who did not differ significantly from students given unfamiliar variables](concrete-task-lower-exploratory-experiments.md)
 - [Concrete-task participants achieved higher performance success than intermediate-task participants in simulation-based inquiry, while intermediate and abstract conditions did not differ significantly](concrete-task-higher-performance-success-than-intermediate.md)
 - [CVS skill is the strongest predictor of performing valid (unconfounded) experiments in simulation-based inquiry](cvs-predicts-proportion-valid-experiments.md)
 - [Cognitive factors explain about 49% of variance in simulation-based inquiry performance among young adults](cognitive-factors-explain-half-inquiry-variance.md)
-- [Learners have a strong natural tendency to induce a rationale from discovered relations, which can evoke erroneous hypotheses about undiscovered relations and reduce inquiry success](natural-tendency-to-induce-rationale-evokes-error-prone-hypotheses.md) — related
+- [Experimenters' informal observations suggest that learners tend to infer a rationale from relations they have discovered, which can lead to wrong hypotheses about relations not yet discovered](natural-tendency-to-induce-rationale-evokes-error-prone-hypotheses.md) — related

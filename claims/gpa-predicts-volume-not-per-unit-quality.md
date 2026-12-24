@@ -47,6 +47,6 @@ Covariate inspection within the ANCOVA of the randomized experiment found "GPA s
 ## Related Claims
 - [Concept-map scaffolding produced longer sustained question chains in student–GenAI course-selection conversations while basic engagement metrics remained comparable](concept-map-longer-question-chains-genai.md) — related
 - [Treatment dyads exchanged more words per message and spent more time on chat than control dyads](clair-dyads-higher-chat-activity.md) — related
-- [In-class chat engagement significantly predicts higher test scores in MAIC courses](chat-engagement-predicts-test-scores.md) — related
+- [Students who sent more and longer in-class chat messages scored higher on module tests in a MAIC course](chat-engagement-predicts-test-scores.md) — related
 - [Prior GPA correlates significantly with study volume (r = 0.132±0.013) while math test score does not, so a GPAO baseline washes out over half of the measurable study benefit (0.28±0.07 vs 0.77 grade points)](gpao-correlates-with-study-washes-out-gains.md) — related
 - [Concept-map users spent more time per chat session with the GenAI advisor in the main analysis, but the difference was not significant when sessions were re-split at 30- or 60-minute gaps](concept-map-longer-chat-sessions.md) — related

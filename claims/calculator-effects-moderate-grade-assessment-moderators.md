@@ -47,5 +47,5 @@ The review's synthesis of calculator meta-analyses (Ellington 2006, ES .30; Niko
 ## Related Claims
 - [CBI/CAI effects on mathematics achievement vary from small to medium, with duration and instructional modality as statistically significant moderators](cai-cbi-small-medium-duration-modality-moderators.md) — related
 - [Five TPACK-related moderators are most salient across meta-analyses: grade level, assessment, duration, instructional modality, and mathematics subject matter](five-tpack-moderators-salient.md) — related
-- [Interventions in higher Grades tend to have somewhat lower effect sizes; other study characteristics show few significant moderator effects](grade-level-moderates-effect-size.md) — related
+- [Interventions in higher Grades tend to have slightly lower effect sizes (about 0.03 less per Grade); other study characteristics show no significant moderation](grade-level-moderates-effect-size.md) — related
 - [Relational-understanding technologies show the most divergent effects (.09 to 1.02), moderated by grade level, duration, and mathematics subject matter](relational-technology-divergent-effects-subject-matter.md) — a narrower finding that bears on this claim

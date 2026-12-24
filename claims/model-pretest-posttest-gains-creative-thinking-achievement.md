@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Experimental-group students' learning achievement and creative thinking posttest scores were significantly higher than their pretest scores after learning with the model"
-description: "Experimental-group students' learning achievement and creative thinking posttest scores were significantly higher than their pretest scores after learning with the model"
+title: "Ninth-graders' mathematics achievement and creative thinking scores were higher after 30 hours with a creative-thinking teaching model than before, in one group without a comparison for the gain"
+description: "Ninth-graders' mathematics achievement and creative thinking scores were higher after 30 hours with a creative-thinking teaching model than before, in one group without a comparison for the gain"
 id: model-pretest-posttest-gains-creative-thinking-achievement
 status: review
 generated:
@@ -15,21 +15,21 @@ sources:
     resource: "https://doi.org/10.5539/ies.v8n11p77"
     title: "Sriwongchai, A., Jantharajit, N., & Chookhampaeng, S. (2015). Developing the Mathematics Learning Management Model for Improving Creative Thinking in Thailand. International Education Studies, 8(11). https://doi.org/10.5539/ies.v8n11p77"
     author: "Sriwongchai, A., Jantharajit, N., & Chookhampaeng, S."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Experimental-group students' learning achievement and creative thinking posttest scores were significantly higher than their pretest scores after learning with the model
+# Ninth-graders' mathematics achievement and creative thinking scores were higher after 30 hours with a creative-thinking teaching model than before, in one group without a comparison for the gain
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Posttest learning achievement of the experimental group was significantly higher than pretest at the .01 level (dependent-samples t-test). [→ Sriwongchai 2015](#sriwongchai-2015)
-`q2 i?` Posttest creative thinking of the experimental group was significantly higher than pretest at the .01 level (dependent-samples t-test). [→ Sriwongchai 2015](#sriwongchai-2015)
+`q1 i?` Posttest learning achievement of the experimental group was significantly higher than pretest at the .01 level (dependent-samples t-test). [→ Sriwongchai 2015](#sriwongchai-2015)
+`q1 i?` Posttest creative thinking of the experimental group was significantly higher than pretest at the .01 level (dependent-samples t-test). [→ Sriwongchai 2015](#sriwongchai-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Sriwongchai, A., Jantharajit, N., & Chookhampaeng, S. (2015). Developing the Mathematics Learning Management Model for Improving Creative Thinking in Thailand. International Education Studies, 8(11). https://doi.org/10.5539/ies.v8n11p77
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Dependent-samples t-test comparison of pretest and posttest for the 9th-grade experimental group (n = 30 per Table 1) after 30 hours of model-based instruction. Table 1 reports achievement means of 10.43 (pre) and 30.50 (post), t = 33.73, and creativity means of 9.17 (pre) and 24.66 (post), t = 26.59, both significant at the .01 level. The article reports "higher than those of pretest scores at the .01 level of the statistical significance"; no effect size is printed.
 
@@ -53,5 +53,5 @@ Dependent-samples t-test comparison of pretest and posttest for the 9th-grade ex
 - [The model's efficiency index was 76.25% based on achievement scores and 61.67% based on creative thinking scores](model-efficiency-index-achievement-creative-thinking.md) — related
 - [Experimental group's total creativity rose significantly from pre-test to post-test after CREACT practice](creact-experimental-prepost-total-gain.md) — related
 - [A 10-week Enriched Creative Activities Program supported with the Aytürk Technique produced a significant pretest-to-posttest increase in creativity scores of fourth-grade experimental-group students](ayturk-program-pretest-posttest-creativity-gain.md) — related
-- [Twenty-three 5th graders' creativity scores rise after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (effect size .71)](creact-improves-creative-thinking-drawing-arts.md) — related
+- [Twenty-three 5th graders' creativity scores rose after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (eta squared .71)](creact-improves-creative-thinking-drawing-arts.md) — related
 - [Creative thinking showed the greatest improvement of the three skills, with students reaching the maximum score rising from 39.5% to 70.3%](creative-thinking-greatest-sel-gain.md) — a narrower finding that bears on this claim

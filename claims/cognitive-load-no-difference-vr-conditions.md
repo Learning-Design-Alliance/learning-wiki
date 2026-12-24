@@ -45,8 +45,8 @@ Repeated-measures ANCOVA found "no significant effect of time" and "no significa
 
 
 ## Related Claims
-- [Free-movement VR improves procedural knowledge without increasing cognitive load or cybersickness](free-movement-vr-improves-procedural-knowledge.md) — possibly the same claim (merge candidate)
+- [Nursing students who used free-movement VR scored higher on a procedural knowledge test than students in seated VR, with no significant difference in cognitive load or cybersickness](free-movement-vr-improves-procedural-knowledge.md) — possibly the same claim (merge candidate)
 - [Cybersickness increases over time in VR simulation regardless of movement condition](cybersickness-increases-over-time-vr.md) — related
-- [Free-movement VR increases task-relevant bodily movement compared with seated VR](free-movement-vr-increases-task-relevant-bodily-movement.md) — related
+- [Nursing students in free-movement VR moved their hands more than students in seated VR, and their torsos more during the procedural task, while head movement did not differ significantly](free-movement-vr-increases-task-relevant-bodily-movement.md) — related
 - [No difference in intrinsic cognitive load between visual-only and audio-visual text conditions in VR](vr-modality-no-intrinsic-load-difference.md) — related
 - [No difference in extraneous cognitive load between modality conditions in VR, contrary to the modality principle](vr-modality-no-extraneous-load-difference.md) — related

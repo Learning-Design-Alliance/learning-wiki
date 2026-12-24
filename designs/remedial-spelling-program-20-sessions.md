@@ -39,8 +39,8 @@ A researcher-developed remedial program of "20 instructional sessions delivered 
 - English spelling accuracy across phonological, orthographic, and morphological domains
 
 ### Claims
-- [Remedial Spelling Program Beats Regular Instruction Ld](../claims/remedial-spelling-program-beats-regular-instruction-ld.md) [+S]
-- [Spelling Error Reductions All Four Types](../claims/spelling-error-reductions-all-four-types.md) [+S]
+- [Remedial Spelling Program Beats Regular Instruction Ld](../claims/remedial-spelling-program-beats-regular-instruction-ld.md) [+M]
+- [Spelling Error Reductions All Four Types](../claims/spelling-error-reductions-all-four-types.md) [+M]
 
 ## Patterns Used
 - [Structured High-Dosage Tutoring Cycle](../patterns/structured-high-dosage-tutoring-cycle.md): structuring each twice-weekly remedial session as a fixed cycle of review, explicit teaching of a target spelling rule, guided practice with immediate corrective feedback, independent application, and individual goal setting that carries into the next session

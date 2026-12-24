@@ -40,7 +40,7 @@ The article recommends reserving extended, task-specific rating scales for forma
 
 - [More OSCE stations are needed to reach a target reliability with the extended scale than with the generic scale](../claims/decision-study-stations-to-target-reliability.md) [+W]
 - [A generic rating scale shows higher internal consistency than an extended task-specific scale for basic abdominal ultrasound OSCE assessment](../claims/generic-scale-higher-cronbach-alpha-ultrasound-osce.md) [-W]
-- [The generic scale shows higher generalisability than the extended scale, indicating greater performance-related variance](../claims/generic-scale-higher-phi-ultrasound-osce.md) [-W]
+- [In a basic abdominal ultrasound OSCE, a generic rating scale had a higher generalisability coefficient than an extended task-specific scale, with no significance test reported for the difference](../claims/generic-scale-higher-phi-ultrasound-osce.md) [-W]
 - [The generic rating scale attributes significantly lower performance scores than the extended scale in abdominal ultrasound OSCEs](../claims/generic-scale-lower-scores-ultrasound-osce.md) [~W]
 - [Rating-scale format differences in ultrasound OSCE scores are concentrated in anatomically complex stations (retroperitoneum, hepatic veins), with series interaction non-significant](../claims/scale-difference-station-specific-ultrasound-osce.md) [~W]
 

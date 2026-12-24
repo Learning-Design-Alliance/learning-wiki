@@ -39,7 +39,7 @@ In its implications for teaching, the article recommends that lectures avoid rel
 
 ## Claims
 
-- [Active learning eliminates the performance gap between URM and non-URM students in course grades and knowledge-assessment gains](../claims/active-learning-closes-urm-performance-gap.md) [+M]
+- [The gap between URM and non-URM students in course grades and knowledge gains, present in a lecture semester, was absent the next year when the course was taught with active learning](../claims/active-learning-closes-urm-performance-gap.md) [+M]
 - [The experiment 3 design closed the achievement gap affecting underrepresented minority students, whose failure chance fell from 73% to 34%](../claims/exp3-urm-achievement-gap-closed.md) [+M]
 - [Active learning narrows achievement gaps for disadvantaged and underrepresented students](../claims/active-learning-narrows-achievement-gaps.md) [+M]
 

@@ -303,7 +303,7 @@ actions:
       quote: Keep the play, and add a short step connecting the game to the real application.
     evidence:
     - claim: qubit-touchdown-self-confidence-gains
-      marker: +M
+      marker: +W
       anchor: Fitting the design to a situation
       contrast: causal
       scope:

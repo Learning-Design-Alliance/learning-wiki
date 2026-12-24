@@ -31,8 +31,8 @@ A validated survey developed by Swan et al. to measure teaching, social, and cog
 - **CoI Survey instrument (34 items measuring teaching, social, and cognitive presence)**: The CoI Survey, initially developed by Arbaugh et al. (2008) and validated by Swan et al. (2008), is the survey instrument used to measure the three CoI presences. It is "currently in its 14th version" and "has 34 items, of which 13 items focus on teaching presence, 9 items on social presence, and 12 items on cognitive presence". In the initial validation with 287 students, Cronbach's alpha was reported as .94, .91, and .95 for teaching, social, and cognitive presence respectively, and the instrument has been validated in multiple languages and adapted by researchers into versions ranging from 9 to 60 items. (Martin et al. (2022))
 
 ### Claims
-- [CoI-based online instruction produced significantly higher teaching presence perceptions than direct instruction](../claims/coi-instruction-higher-teaching-presence.md) [+M]
-- [CoI-based online instruction did not significantly change social presence perceptions compared with direct instruction](../claims/coi-instruction-no-social-presence-difference.md) [~M]
+- [Students taught online with community-of-inquiry activities reported higher teaching presence than students in another department taught by direct instruction](../claims/coi-instruction-higher-teaching-presence.md) [+M]
+- [Social presence ratings did not differ significantly between students taught online with community-of-inquiry activities and students taught by direct instruction](../claims/coi-instruction-no-social-presence-difference.md) [~M]
 - [CoI-based online instruction produced significantly higher overall community of inquiry perceptions than direct instruction](../claims/coi-instruction-higher-overall-coi-perception.md) [+M]
 
 ## Related Products and Programmes

@@ -47,5 +47,5 @@ Thematic synthesis finding from five of the 15 included studies. The review stat
 ## Related Claims
 - [Clinical simulation training increases student nurses' self-confidence to work in teams](simulation-confidence-teamwork.md) — related
 - [Participant experiences of integrated simulation with TBL cluster into four themes: reflection and feedback, highly simulated scenarios, improved clinical thinking, and teamwork and communication](four-theme-clusters-simulation-tbl-experience.md) — related
-- [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
+- [Eleven medical students in a virtual-reality patient simulation pilot valued immersion, practice in clinical communication and a safe place to make decisions](vr-pilot-qualitative-benefit-themes.md) — related
 - [Clinical simulation allows student nurses to gain self-confidence to perform community work](simulation-confidence-community-work.md) — a narrower finding that bears on this claim

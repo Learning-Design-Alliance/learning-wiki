@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Findings suggest VR-mediated mentoring with 360VR supports newly qualified teachers' noticing, classroom management competencies and self-efficacy"
-description: "Findings suggest VR-mediated mentoring with 360VR supports newly qualified teachers' noticing, classroom management competencies and self-efficacy"
+title: "The authors of a VR mentoring case report that reviewing 360-degree video of their own teaching supports newly qualified teachers' noticing, classroom management and self-efficacy"
+description: "The authors of a VR mentoring case report that reviewing 360-degree video of their own teaching supports newly qualified teachers' noticing, classroom management and self-efficacy"
 id: abc-vr-mentoring-supports-teacher-noticing-self-efficacy
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11412-025-09446-7"
     title: "Lucas Paulsen, Jacob Davidsen. (2025). Activity-based collaborative virtual reality: Conceptualising immersive virtual reality for collaborative learning. Intern. J. Comput.-Support. Collab. Learn. https://doi.org/10.1007/s11412-025-09446-7"
     author: Lucas Paulsen, Jacob Davidsen
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 3
 ---
 
-# Findings suggest VR-mediated mentoring with 360VR supports newly qualified teachers' noticing, classroom management competencies and self-efficacy
+# The authors of a VR mentoring case report that reviewing 360-degree video of their own teaching supports newly qualified teachers' noticing, classroom management and self-efficacy
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q2`
+> **Evidence** · 1 study · theoretical `r3` · `q1`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the mentoring case, working with 360VR episodes of their own teaching across multiple cycles of VR mentoring and classroom teaching supported teachers' noticing, classroom management competencies and self-efficacy. [→ Lucas Paulsen 2025](#lucas-paulsen-2025)
+`q1 i?` In the mentoring case, the authors suggest that working with 360VR episodes of their own teaching across multiple cycles of VR mentoring and classroom teaching supports teachers' noticing, classroom management competencies and self-efficacy. [→ Lucas Paulsen 2025](#lucas-paulsen-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Lucas Paulsen, Jacob Davidsen. (2025). Activity-based collaborative virtual reality: Conceptualising immersive virtual reality for collaborative learning. Intern. J. Comput.-Support. Collab. Learn. https://doi.org/10.1007/s11412-025-09446-7
 
-`q2 · i?` · `theoretical · r3`
+`q1 · i?` · `theoretical · r3`
 
-The article reports on the second empirical case, VR-mediated mentoring of newly qualified primary and lower-secondary teachers using CAVA360VR across multiple cycles of reflection and teaching. The finding is hedged by the authors as "Findings suggest", with no effect sizes or test statistics printed.
+The article reports on the second empirical case, VR-mediated mentoring of newly qualified primary and lower-secondary teachers using CAVA360VR across multiple cycles of reflection and teaching. The finding is hedged by the authors as "Findings suggest", and the article gives no number of teachers, no measure of these outcomes and no comparison group.
 
 > "Findings suggest that this way of working with 360VR supports the professional development of teachers' noticing, classroom management competencies and self-efficacy."
 

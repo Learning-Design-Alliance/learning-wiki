@@ -17,7 +17,7 @@ sources:
 # Center the sequence on naked-eye observation and registration of the Moon and Sun, using ephemeris tables and free sky simulators when direct observation is not possible
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The chapter prescribes observation and registration as the central procedures of a topocentric sequence: naked-eye tracking of the Moon's illuminated face, its apparent movement across the sky vault, and comparison of the apparent arcs of Moon and Sun. Ephemeris tables and free astronomical simulators support the analysis; the authors name Stellarium as free, easy to use and accessible even to small children. These resources become fundamental when city construction restricts direct observation to high angular heights near the zenith.
@@ -40,7 +40,7 @@ The chapter prescribes observation and registration as the central procedures of
 ## Claims
 
 - [Many students cannot link an observation such as the new Moon to an explanation of the lunar phases, offering descriptive instead of explanatory answers](../claims/students-descriptive-not-explanatory-new-moon.md) [+W]
-- [Working with concrete materials such as styrofoam spheres and light sources pushed students away from lived-experience answers toward spatially relating the three bodies](../claims/concrete-materials-shift-student-responses.md) [+W]
+- [When prospective teachers explained the lunar phases with styrofoam spheres and a light source, their answers moved from everyday experience toward relating the Sun, Earth and Moon in space, though often still incorrectly](../claims/concrete-materials-shift-student-responses.md) [+W]
 
 ## Related Strategies
 

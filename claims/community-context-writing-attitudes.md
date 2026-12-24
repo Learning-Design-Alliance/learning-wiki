@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Creating a community context with mediational tools toward a genuine purpose for writing is more effective than fixing individual writing attitudes
-description: Creating a community context with mediational tools toward a genuine purpose for writing is more effective than fixing individual writing attitudes
+title: "One teacher concluded from action research that writing attitudes are best changed by building a community with a genuine purpose for writing, not by fixing individuals"
+description: "One teacher concluded from action research that writing attitudes are best changed by building a community with a genuine purpose for writing, not by fixing individuals"
 id: community-context-writing-attitudes
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ960617"
     title: "Razfar, A. (2011). Action Research in Urban Schools: Empowerment, Transformation, and Challenges. Teacher Education Quarterly, 38(4), 25-44. https://eric.ed.gov/?id=EJ960617"
     author: Razfar, A.
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Creating a community context with mediational tools toward a genuine purpose for writing is more effective than fixing individual writing attitudes
+# One teacher concluded from action research that writing attitudes are best changed by building a community with a genuine purpose for writing, not by fixing individuals
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The best way to affect writing attitudes is not to locate them within individuals to be fixed, but rather to create a community context equipped with mediational tools directed toward a genuine and engaging purpose for writing. [→ Razfar 2011](#razfar-2011)
+`q1 i?` One first-grade teacher concluded that the best way to affect writing attitudes is not to locate them within individuals to be fixed, but rather to create a community context equipped with mediational tools directed toward a genuine and engaging purpose for writing. [→ Razfar 2011](#razfar-2011)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Razfar, A. (2011). Action Research in Urban Schools: Empowerment, Transformation, and Challenges. Teacher Education Quarterly, 38(4), 25-44. https://eric.ed.gov/?id=EJ960617
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Interpretive conclusion from Patricia's case study. Sharing created a peer-centered community of writers whereby each member assumed rights and responsibilities towards each other.
+Interpretive conclusion from Patricia's case study of her own class; the two approaches were not compared. Sharing created a peer-centered community of writers whereby each member assumed rights and responsibilities towards each other.
 
 > "the best way to affect "writing attitudes" is not to locate them within individuals to be "fixed"; but rather create a community context equipped with mediational tools directed toward a genuine and engaging purpose for writing"
 

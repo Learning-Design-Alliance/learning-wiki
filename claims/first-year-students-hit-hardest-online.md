@@ -45,5 +45,5 @@ Semi-structured hour-long interviews with 37 students, coded for emergent topics
 
 
 ## Related Claims
-- [Social isolation was a recurring experience for hybrid students attending live-streamed lectures, including unawareness of remote students by some lecturers](hybrid-student-social-isolation.md) — related
+- [Some hybrid students felt isolated in live-streamed lectures when lecturers seemed unaware that they were attending online](hybrid-student-social-isolation.md) — related
 - [Student module access remained remarkably stable (85–100%) across the entire Spring 2020 semester, while Fall 2019 access slopes were significantly more negative despite no campus closure](module-access-stable-2020-steeper-decline-2019.md) — related

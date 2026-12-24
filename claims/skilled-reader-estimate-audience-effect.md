@@ -50,7 +50,7 @@ Theoretical argument in the paper: decision-making criteria for writing must be 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | de Beaugrande 1977 | q1 · theoretical · r2 | i? | this claim; [The prior knowledge of the intended audience determines a text's information density, rate](audience-prior-knowledge-determines-information-density.md) (supports) |
-| Yu-Ling You; Shih-Guey Joe 2001 | q2 · qualitative · r2 | i? | [Skilled EFL writers possess audience awareness, keeping readers in mind to judge whether t](skilled-writers-audience-awareness.md) (supports) |
+| Yu-Ling You; Shih-Guey Joe 2001 | q2 · qualitative · r2 | i? | [Skilled EFL writers say they keep readers in mind, asking whether their writing can be understood and is coherent](skilled-writers-audience-awareness.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -58,6 +58,6 @@ Theoretical argument in the paper: decision-making criteria for writing must be 
 
 ## Related Claims
 - [Some students expanded and generalized class tools and rhetorical concepts into their own activities beyond the course](expansion-generalization-beyond-classroom.md) — related
-- [Skilled EFL writers possess audience awareness, keeping readers in mind to judge whether their writing is understandable and coherent.](skilled-writers-audience-awareness.md) — a narrower finding that bears on this claim
+- [Skilled EFL writers say they keep readers in mind, asking whether their writing can be understood and is coherent](skilled-writers-audience-awareness.md) — a narrower finding that bears on this claim
 - [The prior knowledge of the intended audience determines a text's information density, rate of new information, and accompanying background](audience-prior-knowledge-determines-information-density.md) — related
 - [Duplicating readers' experiences helps young writers revise descriptive writing to meet readers' informational needs](duplicating-reader-experiences-meets-informational-needs.md) — related

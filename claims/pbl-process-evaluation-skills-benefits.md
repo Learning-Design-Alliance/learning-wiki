@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The process evaluation found PBL developed pupils' oracy, communication, teamwork and research skills"
-description: "The process evaluation found PBL developed pupils' oracy, communication, teamwork and research skills"
+title: "Teachers, school leaders and pupils reported that project-based learning developed oracy, communication, teamwork and research skills, though the trial found no impact on literacy or engagement"
+description: "Teachers, school leaders and pupils reported that project-based learning developed oracy, communication, teamwork and research skills, though the trial found no impact on literacy or engagement"
 id: pbl-process-evaluation-skills-benefits
 status: review
 generated:
@@ -12,33 +12,33 @@ newest_evidence: 2016
 source_checked: 2026-11-05
 sources:
   - id: menzies-2016
-    resource: "https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf"
-    title: "Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf"
+    resource: "https://eric.ed.gov/?id=ED581257"
+    title: "Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://eric.ed.gov/?id=ED581257"
     author: Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A.
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# The process evaluation found PBL developed pupils' oracy, communication, teamwork and research skills
+# Teachers, school leaders and pupils reported that project-based learning developed oracy, communication, teamwork and research skills, though the trial found no impact on literacy or engagement
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Observations and feedback from school leaders, teachers, pupils and the delivery team indicated positive benefits, particularly for oracy, communication, team working and research skills. [→ Menzies 2016](#menzies-2016)
+`q1 i?` Observations and feedback from school leaders, teachers, pupils and the delivery team indicated positive benefits, particularly for oracy, communication, team working and research skills. [→ Menzies 2016](#menzies-2016)
 
 ## Evidence
 
 ### Menzies 2016
 
-Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf
+Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://eric.ed.gov/?id=ED581257
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
-Qualitative process evaluation based on classroom observations, interviews and focus groups with headteachers, project leads, teachers, pupils and the Innovation Unit delivery team. No effect sizes are reported; the findings are descriptive feedback rather than tested outcomes.
+Qualitative process evaluation based on classroom observations, interviews and focus groups with headteachers, project leads, teachers, pupils and the Innovation Unit delivery team. These skills were not tested and were not compared with the control schools; the findings are perceptions. The cluster randomised trial in the same report found no clear impact on literacy (effect size -0.13, 95% CI -0.31 to 0.05) or on engagement, and lost 47% of intervention pupils from the analysis.
 
 > "did provide evidence of positive benefits from doing PBL, in particular in terms of developing oracy, communication, team working, and research skills."
 
@@ -51,9 +51,8 @@ Qualitative process evaluation based on classroom observations, interviews and f
 ## Related Claims
 - [Case-based learning benefits were reported particularly when GenAI was embedded in faculty-guided teaching, while complex cases and team workflows showed null or unfavorable effects](genai-cbl-faculty-guided-conditional-benefits.md) — related
 - [Questionnaire surveys in most included studies indicate positive PBL effects on learning interest, scope of knowledge, team spirit, and oral expression](pbl-questionnaire-positive-outcomes-radiology.md) — related
-- [Questionnaire results show PBL superior to conventional teaching for learning interest, independent analysis skills, scope of knowledge, self-study, team spirit, and oral expression](pbl-questionnaire-superiority-six-outcomes.md) — related
+- [In Chinese pharmacy trials, students' questionnaire answers favored PBL over conventional teaching for learning interest, independent analysis, scope of knowledge, self-study, team spirit, and oral expression](pbl-questionnaire-superiority-six-outcomes.md) — related
 - [Team spirit motivated slower teams to persist, and the co-located classroom setting revealed the physical, face-to-face nature of teamwork](team-spirit-and-face-to-face-benefits.md) — related
 - [Step-by-step teaching improves work attitude, team spirit and analytical ability, but not expression or communication skills, in postgraduate reproductive ultrasound trainees](sbs-mixed-effects-clinical-competence-subdomains.md) — related
 - [PBL group work on the module exhibited development of leadership, communication, and independent learning skills](pbl-groupwork-develops-leadership-communication-independent-learning.md) — related
-- [Project/problem-based learning in an introductory electromagnetism course has students take an active role in constructing their own knowledge while developing soft and social skills](pbl-active-role-electromagnetism-course.md) — related
 - [PBL improves technical competencies and engineer-essential skills such as teamwork and communication in engineering students (review-reported)](review-pbl-improves-engineering-competencies.md) — a broader claim this one bears on

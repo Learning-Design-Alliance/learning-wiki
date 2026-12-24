@@ -49,4 +49,4 @@ The review's analysis of deliberative educational policy reports Gutmann's two p
 - [Youth advisors report students are inadequately involved in school decision-making and want more transparent communication](youth-advisors-report-inadequate-involvement-in-decisions.md) — related
 - [Families appreciated school engagement efforts, but some family and community members expressed dissatisfaction with their inclusion in school governance](family-engagement-appreciation-governance-dissatisfaction.md) — related
 - [Dialogic leadership is democratic: every participating individual has agency and power in decision-making](dialogic-leadership-democratic-decision-making.md) — related
-- [Deliberative discussion, detectable through dialogue acts, is characterized by social cooperation and openness to persuasion and should lead to better learning outcomes](deliberative-discussion-dialogue-acts.md) — related
+- [Deliberative discussion, marked by social cooperation and openness to persuasion, is expected to lead to better learning outcomes, and dialogue acts are proposed as indicators of it](deliberative-discussion-dialogue-acts.md) — related

@@ -48,5 +48,5 @@ A 2 (Test Moment) x 2 (Context) x 2 (Training) mixed ANOVA on the FAE out-contex
 - [Critical-reflective thinking training reduces the tendency to commit the fundamental attribution error on in-context measurements during murder case two](training-reduces-fae-in-context.md) — related
 - [Training in critical-reflective thinking produced no change on the Cognitive Reflection Test](no-crt-effect-of-training.md) — related
 - [Contrasting examples, correct examples, erroneous examples, and practice problems produced no differences in learning gains or transfer of unbiased-reasoning skills](no-condition-differences-ct-practice-formats.md) — related
-- [Training did not reduce confirmation bias on in-context measurements embedded in the second murder case](no-cb-reduction-in-context.md) — related
-- [Each approach improved only its own targeted knowledge: gains on approach-aligned posttests but not on opposite-approach measures](approach-matched-gains-only.md) — related
+- [Bias training made no significant difference to confirmation bias within the second murder case, although it reduced it on a separate questionnaire](no-cb-reduction-in-context.md) — related
+- [Sixth graders taught short stories with a cognitive-oriented or a reader-response approach gained knowledge only of the procedures their own approach taught](approach-matched-gains-only.md) — related

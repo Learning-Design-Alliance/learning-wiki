@@ -45,5 +45,4 @@ This is the authors' interpretation (type e) from the Discussion, not a tested r
 
 
 ## Related Claims
-- [Scaffolding behaviour (pointing or demonstration) did not reduce dogs' perseveration errors in an A-not-B detour task](dogs-insensitive-scaffolding-a-not-b.md) — related
 - [Teacher-student scaffolding and autonomy support co-evolve into self-reinforcing attractor states over sustained one-on-one instruction](scaffolding-autonomy-dynamics-form-self-reinforcing-attractor-states.md) — related

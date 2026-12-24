@@ -65,5 +65,5 @@ The review's summary of questioning research: broadening asks "what if" scenario
 
 ## Related Claims
 - [Qualitatively, Socratic prompts supported reflective monitoring while directive feedback was associated with overload and resistance](socratic-prompts-reflection-directive-overload-qualitative.md) — related
-- [Students' questions shift from broad to specific during Socratic AI tutoring, from about 10–15% specific in the first turn to all students asking specific questions by the final turn](question-specificity-rises-over-socratic-ai-dialogue.md) — related
+- [During one Socratic AI tutoring session, the share of students asking specific rather than broad questions rose from about 10–15% in the first turn to about 58% by the fourth](question-specificity-rises-over-socratic-ai-dialogue.md) — related
 - [Socratic + No Context produces the highest query volume and Direct + No Context the longest messages](ai-ta-query-volume-and-message-length.md) — related

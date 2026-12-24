@@ -17,7 +17,7 @@ sources:
 # Use project-based learning with immersive night-sky observation to build student autonomy in astronomy
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A student-centred project-based learning approach in which students prepare nightly observation lists, plan observational strategies, and progressively take over telescope operation. The article states this approach "focuses on teaching students through immersive and engaging projects that emphasizes autonomy rather than the more standard teacher-student relation of listen and take notes approach." It was applied in the Cyber-Cosmos camp to build independent operation and public outreach skills.
@@ -43,8 +43,8 @@ A student-centred project-based learning approach in which students prepare nigh
 - STEAM skills
 
 ### Claims
-- [Students Independent Evscope Operation](../claims/students-independent-evscope-operation.md) [+M]
-- [Students Public Outreach Session](../claims/students-public-outreach-session.md) [+M]
+- [Students Independent Evscope Operation](../claims/students-independent-evscope-operation.md) [+W]
+- [Students Public Outreach Session](../claims/students-public-outreach-session.md) [+W]
 
 ## Patterns Used
 - [Mentored Small-Group Research Projects](../patterns/mentored-small-group-research-projects.md): The design runs a small stable group of three students through open-ended observational astronomy work with supervisor support progressively fading until they independently operate the telescope and deliver a public outreach session

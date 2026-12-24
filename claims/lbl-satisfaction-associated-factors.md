@@ -47,4 +47,4 @@ Multiple logistic regression among the 425 LBL students at Mekelle University; t
 ## Related Claims
 - [Absence of classroom distress, quality of teaching, classmate relationships, course content acceptance and technology accessibility are independently associated with PBL students' academic satisfaction](pbl-satisfaction-associated-factors.md) — related
 - [Quality of teaching and course content acceptance are the factors associated with academic satisfaction common to both PBL and LBL students](shared-satisfaction-factors-quality-teaching-course-content.md) — related
-- [PBL students are more likely to be academically satisfied with their type of curriculum than LBL students in Ethiopian health science colleges](pbl-students-more-likely-academically-satisfied-curriculum-ethiopia.md) — related
+- [Health science students in a problem-based curriculum had higher adjusted odds of being academically satisfied than those in a lecture-based one, though the raw rates were nearly equal](pbl-students-more-likely-academically-satisfied-curriculum-ethiopia.md) — related

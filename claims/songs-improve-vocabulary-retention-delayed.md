@@ -48,5 +48,5 @@ Three-way ANOVA on delayed post-test scores (±pre-test, ±treatment, ±post-tes
 - [Subtitled-video viewing outperformed traditional instruction on long-term vocabulary retention at a three-week delay](subtitled-videos-better-long-term-vocabulary-retention.md) — related
 - [Multimedia glosses improve EFL students' vocabulary retention two weeks after treatment relative to no glosses](multimedia-glosses-improve-efl-vocabulary-retention.md) — related
 - [On a delayed delayed-post-test covering all 30 items, the PBL group (mean 23.80) outperformed the control group (mean 17.15)](pbl-delayed-delayed-posttest-outperformance.md) — related
-- [Authentic problem-based vocabulary tasks improve two-week retention of vocabulary compared with conventional input-based tasks](pbl-tasks-improve-vocabulary-retention-efl.md) — related
+- [Intermediate Iranian EFL learners taught with authentic problem-based vocabulary tasks scored higher on a vocabulary test two weeks later than learners taught with conventional input-based tasks](pbl-tasks-improve-vocabulary-retention-efl.md) — related
 - [The posttest advantage of literacy-based instruction persisted two weeks later on the delayed posttest (d = .51)](literacy-methods-delayed-posttest-advantage-persists.md) — related

@@ -48,4 +48,4 @@ Authors' interpretive statement (abstract and introduction) from their analysis 
 ## Related Claims
 - [The chronological approach to introducing the Schrödinger equation differs from most quantum mechanics textbooks but matches Dicke and Wittke, Weinberg, and the original Nuffield A level](schrodinger-introduction-differs-from-textbooks.md) — related
 - [Standard textbook presentation of SHM as a differential equation is alien to most first-course students](shm-differential-equation-alien-to-introductory-students.md) — related
-- [The four-step worked-example approach was implemented across multiple theoretical physics courses with active student participation and most students solving the final problem](four-step-worked-examples-feasible-upper-division-physics.md) — related
+- [Instructors report using a four-step worked-example approach in several theoretical physics courses, with active participation and most students solving the final problem](four-step-worked-examples-feasible-upper-division-physics.md) — related

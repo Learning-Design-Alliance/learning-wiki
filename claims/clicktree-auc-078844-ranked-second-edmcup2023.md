@@ -46,7 +46,7 @@ Evaluation of the CatBoost-based ClickTree predictor on the competition test set
 
 
 ## Related Claims
-- [The proposed Transformer-based framework achieved first place in the EDM Cup 2023 with an AUC of 78.969% on the private evaluation dataset](transformer-kt-first-place-edm-cup-2023.md) — reports the opposite
+- [An ensemble of four Transformer-based knowledge tracing models took first place in the EDM Cup 2023 with an AUC of 78.969% on the private evaluation dataset, and the best single model did as well without ensembling](transformer-kt-first-place-edm-cup-2023.md) — reports the opposite
 - [Rank-averaged ensembling stabilized predictions but did not outperform the single base model](ensemble-stabilizes-but-not-better-than-model1.md) — related
 - [ClickTree with the CatBoost classifier achieved higher validation AUC than Random Forest, Decision Tree and Logistic Regression on the same features.](catboost-outperformed-rf-dt-lr-validation-auc.md) — related
 - [The most important feature for the ClickTree model was sequence folder path level 3, representing the subject of the assignment problem.](sequence-folder-path-level-3-most-important-feature.md) — related

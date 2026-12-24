@@ -40,8 +40,8 @@ An implementable assessment recipe used by the article: five examinations across
 
 ## Claims
 
-- [CBL multimodal imaging teaching produced higher final theoretical examination and case analysis scores than traditional teaching](../claims/cbl-multimodal-higher-final-theory-and-case-analysis.md) [+W]
-- [CBL multimodal imaging teaching produced higher multimodal image analysis scores than traditional teaching in postgraduate ophthalmology residents](../claims/cbl-multimodal-higher-multimodal-image-analysis-scores.md) [+W]
+- [Postgraduate ophthalmology residents taught with case-based multimodal imaging scored higher on the final theory and case analysis examinations than an earlier, traditionally taught cohort](../claims/cbl-multimodal-higher-final-theory-and-case-analysis.md) [+W]
+- [Postgraduate ophthalmology residents taught with case-based multimodal imaging scored higher on multimodal image analysis than an earlier cohort taught one imaging mode at a time](../claims/cbl-multimodal-higher-multimodal-image-analysis-scores.md) [+W]
 - [A larger proportion of CBL multimodal students reached the top score ranges on image analysis, final theory and case analysis examinations](../claims/cbl-multimodal-higher-proportion-top-score-ranges.md) [+W]
 - [Students in the CBL multimodal imaging group reported higher learning interest, study ability, clinical thinking and case analysis ability than traditional-group students](../claims/cbl-multimodal-higher-subjective-evaluations.md) [+W]
 - [CBL multimodal teaching did not weaken single-mode image analysis or basic knowledge performance relative to traditional teaching](../claims/cbl-multimodal-no-difference-basic-and-single-mode.md) [+W]

@@ -48,6 +48,5 @@ Content and substantive validity evidence collected through expert review survey
 ## Related Claims
 
 - [CAR 1.0 achieved good to excellent inter-rater reliability across all five key components (α = 0.836 to 0.973)](car-1-0-cronbach-alpha-reliability.md) — related
-- [West et al. (2020) provide value-added guidance examples for each CoSIL phase, addressing three phases that lacked sufficient guidance examples](west-cosil-phase-guidance-examples.md) — related
 - [The CAR differentiated conclusion-making performance between first-semester and third-semester biology students](car-differentiates-learner-performance-by-experience.md) — related
 - [A literature review found that only 26 of 54 published process-of-science assessment tools examined some aspect of conclusion making](literature-review-conclusion-assessment-tools-scarcity.md)

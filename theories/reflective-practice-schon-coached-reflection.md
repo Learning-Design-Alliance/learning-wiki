@@ -17,7 +17,7 @@ sources:
 # Reflective practice as a process for refining teaching craft through coached reflection on experience
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Reflective practice, introduced by Schon in 1987, is a critical process for refining one's artistry or craft in a discipline. As the digest defines it, "reflective practice involves thoughtfully considering one's own experiences in applying knowledge to practice while being coached by professionals in the discipline." It was recommended as a way for beginners to recognize consonance between their own practices and those of successful practitioners, and many teacher education programs were subsequently designed around it.
@@ -38,8 +38,8 @@ Reflective practice, introduced by Schon in 1987, is a critical process for refi
 
 ### Claims
 
-- [Reflective practice yields deeper understanding of teachers' own teaching style and greater classroom effectiveness](../claims/reflective-practice-deeper-understanding-effectiveness.md) [+W]
-- [Peer reflective groups encourage student teachers to challenge existing theories and model collaborative professional development](../claims/peer-reflective-groups-challenge-student-teacher-views.md) [+W]
+- [An ERIC digest states that reflective practice gives teachers a deeper understanding of their teaching style and makes them more effective, but gives no study results for this](../claims/reflective-practice-deeper-understanding-effectiveness.md) [+W]
+- [In one interview study cited by an ERIC digest, peer reflective groups encouraged student teachers to question theories and their own views of teaching, and modeled collaborative professional development](../claims/peer-reflective-groups-challenge-student-teacher-views.md) [+W]
 
 ## Related Theories
 

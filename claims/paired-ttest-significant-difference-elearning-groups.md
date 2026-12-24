@@ -46,4 +46,4 @@ Statistical analysis of the paired sample (N=17 per group as printed in Table 1)
 
 ## Related Claims
 - [A four-phase teaching process for congruent triangles significantly improves grade 8 students' test scores](four-phase-process-improves-congruent-triangle-scores.md) — related
-- [Concept mapping teaching produced significantly higher biology achievement than lecture method among Nigerian Senior Secondary II students](concept-mapping-beats-lecture-biology-achievement.md) — related
+- [Nigerian Senior Secondary II students taught biology with concept mapping were reported to outperform those taught by lecture, but the printed statistics are inconsistent](concept-mapping-beats-lecture-biology-achievement.md) — related

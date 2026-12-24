@@ -47,5 +47,5 @@ Three-observer practice study comparing material classes. The results section re
 
 ## Related Claims
 - [Practice increases observers' ability to reproduce briefly exposed visual material, with final-over-initial gains ranging from 6% to 44% (average 22%).](practice-improves-visual-reproduction-6-44-percent.md) — related
-- [Practice effects in visual reproduction are specific: they transfer to new conditions only in proportion to identical ability-conditioning factors.](practice-effects-specific-to-conditions.md) — related
+- [Three trained adults who practised drawing briefly seen images improved, but the author judged the gain specific to the practised material and conditions](practice-effects-specific-to-conditions.md) — related
 - [Vocabularies, discourses, and poems of any length cannot be learned by a single repetition, even with maximal concentration by a highly able individual.](lengthy-content-single-repetition-insufficient.md) — related

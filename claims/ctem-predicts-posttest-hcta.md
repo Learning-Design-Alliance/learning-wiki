@@ -66,4 +66,4 @@ Linear regression showed "CTEM performance was a significant predictor, accounti
 ## Related Claims
 - [The systematically designed learning environment did not produce a significantly greater pretest–posttest improvement in domain-general CT than regular instruction](first-principles-no-domain-general-ct-gain.md) — related
 - [Systematically designed E&M instruction based on the First Principles of Instruction model produced significantly higher domain-specific CT scores than regular instruction](systematic-design-first-principles-higher-domain-specific-ct.md) — related
-- [The type of CT measure employed (standardized vs. non-standardized; item format) influences evaluation of intervention effectiveness](ct-measure-type-influences-effectiveness-evaluation.md) — related
+- [Studies of critical thinking instruction reported significant gains more often when they used researcher-made tests than when they used standardized tests](ct-measure-type-influences-effectiveness-evaluation.md) — related

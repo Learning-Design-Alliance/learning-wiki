@@ -41,7 +41,7 @@ The discussion translates observed patterns into action-oriented guidelines for 
 
 ## Claims
 
-- [Team design activity is problem-centered and cyclic, with the linear Problem-Solution-Method pattern the least frequent type](../claims/cyclic-problem-centered-design-patterns.md) [+W]
+- [In two e-learning design teams, design talk was problem-centered and cyclic, and the linear Problem-Solution-Method pattern was the least frequent of the five most common patterns](../claims/cyclic-problem-centered-design-patterns.md) [+W]
 - [Design and communication activities are statistically dependent at both individual and team levels](../claims/design-communication-dependency.md) [+W]
 - [Propose is the dominant communication sequence in e-learning team design, occupying almost half of team activity](../claims/propose-dominant-communication-sequence.md) [+W]
 - [Transformation occupies half of team design activity in e-learning design meetings, with evaluation and presentation each about a quarter](../claims/transformation-half-of-team-design-activity.md) [+W]

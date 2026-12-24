@@ -57,4 +57,4 @@ Between-subjects experiment with 33 German 6th graders (n = 17 prompted, n = 16 
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a broader claim this one bears on
 - [Learners often fail to regulate their own learning in computer-based learning environments](learners-fail-self-regulation-in-cbles.md) — a broader claim this one bears on
 - [Metacognitive prompts increase metacognitive learning events during a computer-based learning task](metacognitive-prompts-increase-metacognitive-learning-events.md) — related
-- [Regulatory activities correspond positively with learning outcomes](regulatory-activities-correspond-positively-learning-outcomes.md) — related
+- [Learners who show more metacognitive activity, especially monitoring, during computer-based learning score higher on transfer](regulatory-activities-correspond-positively-learning-outcomes.md) — related

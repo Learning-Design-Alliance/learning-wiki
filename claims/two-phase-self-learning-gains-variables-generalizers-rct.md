@@ -64,4 +64,4 @@ Same mixed ANOVA on the RCT data: the time × condition interaction was not sign
 
 
 ## Related Claims
-- [The interaction of consolidation engagement with treatment condition significantly improved prediction of posttest conceptual understanding, and students used markedly different proportions of prompts across conditions (55%, 68%, 77%)](engagement-treatment-interaction-predicts-posttest.md) — related
+- [The advantage of interactive videos over written materials grew with students' use of the prompts, and average prompt use was 55% with written materials, 68% with moderately and 77% with highly structured video prompts](engagement-treatment-interaction-predicts-posttest.md) — related

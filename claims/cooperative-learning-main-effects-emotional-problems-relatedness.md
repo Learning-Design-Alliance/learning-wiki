@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Cooperative learning reduced emotional problems and increased peer relatedness for all students, not only marginalized students
-description: Cooperative learning reduced emotional problems and increased peer relatedness for all students, not only marginalized students
+title: "Cooperative learning reduced students' self-reported emotional problems and raised peer relatedness across the whole sample, not mainly among marginalized students"
+description: "Cooperative learning reduced students' self-reported emotional problems and raised peer relatedness across the whole sample, not mainly among marginalized students"
 id: cooperative-learning-main-effects-emotional-problems-relatedness
 status: review
 generated:
@@ -16,19 +16,19 @@ sources:
     title: "Van Ryzin, M. J., & Roseth, C. J. (2018). Cooperative Learning in Middle School: A Means to Improve Peer Relations and Reduce Victimization, Bullying, and Related Outcomes. Journal of Educational Psychology, 110(8), 1192-1201. https://doi.org/10.1037/edu0000265"
     author: "Van Ryzin, M. J., & Roseth, C. J."
     q: 3
-    i: 3
+    i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Cooperative learning reduced emotional problems and increased peer relatedness for all students, not only marginalized students
+# Cooperative learning reduced students' self-reported emotional problems and raised peer relatedness across the whole sample, not mainly among marginalized students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i3` The intervention produced significant main effects: lower emotional problems (effect size .55) and higher relatedness (effect size .43) at follow-up across the whole sample. [→ Van Ryzin 2018](#van-ryzin-2018)
+`q3 i?` The intervention produced significant main effects: lower self-reported emotional problems (B = −.05) and higher self-reported relatedness (B = .10) at follow-up across the whole sample. [→ Van Ryzin 2018](#van-ryzin-2018)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Van Ryzin, M. J., & Roseth, C. J. (2018). Cooperative Learning in Middle School: A Means to Improve Peer Relations and Reduce Victimization, Bullying, and Related Outcomes. Journal of Educational Psychology, 110(8), 1192-1201. https://doi.org/10.1037/edu0000265
 
-`q3 · i3` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Because interaction terms for emotional problems and relatedness were non-significant, main-effects models were fit in the cluster randomized trial; Table 3 prints intervention effect sizes of .55 for emotional problems and .43 for relatedness, both p < .05.
+Because interaction terms for emotional problems and relatedness were non-significant, main-effects models were fit in the cluster randomized trial; Table 3 prints B = −.05 for emotional problems (3-point scale) and B = .10 for relatedness (4-point scale), both p < .05. Its effect sizes of .55 and .43 are the share of variance explained at the school level, not standardized mean differences. Intervention schools were already slightly lower on emotional problems at baseline, which the models controlled for.
 
 > "Thus, we evaluated models for these two outcomes that did not contain the interaction effect, and found that the main effect of the intervention was significant in both cases, indicating that the intervention promoted lower levels of emotional problems and higher levels of relatedness at follow-up across the sample rather than being found mainly among the marginalized students."
 

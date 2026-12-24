@@ -19,9 +19,9 @@ sources:
     resource: "https://doi.org/10.1016/j.lindif.2016.04.001"
     title: "Barbieri, C., & Booth, J. L. (2016). Support for struggling students in algebra: Contributions of incorrect worked examples. *Learning and Individual Differences, 48*, 36-44. [https://doi.org/10.1016/j.lindif.2016.04.001](https://doi.org/10.1016/j.lindif.2016.04.001)"
     author: "Barbieri, C., & Booth, J. L."
-    q: 2
+    q: 3
     i: "?"
-    n: classroom sample
+    n: 125
     kind: causal
     rigour: "?"
 id: worked-examples-improve-math-performance
@@ -32,7 +32,7 @@ newest_evidence: 2016
 # Studying worked examples improves novices' algebra performance on problems with the same structure as the examples
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r?` · `q2`–`q3`
+> **Evidence** · 2 studies · 2 causal `r?` · `q3`
 > **Currency** · newest study 2016 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 <!-- title before 2026-10-15: Worked examples improve mathematics performance, especially for novices. -->
 
@@ -41,7 +41,7 @@ In mathematics learning, worked examples can improve performance by making solut
 ## Subclaims
 `q3 i?` For novices, studying worked examples instead of solving conventional algebra problems led to faster, more accurate solutions on later problems of the same structure, though not on problems of a different structure. [→ Sweller & Cooper 1985](#sweller-cooper-1985)
 
-`q2 i?` Variants of worked examples can improve mathematics understanding when they direct attention to structure and error. [→ Barbieri & Booth 2016](#barbieri-booth-2016)
+`q3 i?` In regular Algebra I classrooms, neither correct nor incorrect worked examples improved post-test scores overall compared with problem solving; incorrect examples helped students with low prior knowledge more than the other two conditions did. [→ Barbieri & Booth 2016](#barbieri-booth-2016)
 
 ## Evidence
 
@@ -59,9 +59,9 @@ In five experiments on algebra manipulation problems, worked examples took consi
 
 Barbieri, C., & Booth, J. L. (2016). Support for struggling students in algebra: Contributions of incorrect worked examples. *Learning and Individual Differences, 48*, 36-44. [https://doi.org/10.1016/j.lindif.2016.04.001](https://doi.org/10.1016/j.lindif.2016.04.001)
 
-`q2 · peer-reviewed experiment` · `i? · no source text available to check; the entry prints no effect size` · `n=classroom sample` · `causal · r?`
+`q3 · peer-reviewed experiment, students randomised within classrooms` · `i? · no standardized mean difference printed for learning` · `n=125` · `causal · r?`
 
-This algebra study found that worked-example variants, including incorrect worked examples, supported struggling students by making mathematical structure and common errors more visible.
+In five Algebra I classrooms, 125 middle school students were randomly assigned to worksheets with incorrect worked examples, correct worked examples or problems only during a unit on systems of equations. All groups improved, and gains did not differ by condition (F(2,122) = 1.18, p = .310). Prior knowledge moderated the effect of incorrect examples (β = −.18, p = .045): students who began with low scores benefited more from them than from the other worksheets. The authors note that the study was slightly underpowered (.70).
 
 ## Discussion
 
@@ -75,7 +75,7 @@ The current page supports a moderate claim about mathematics performance, not a 
 - [Erroneous examples improve conceptual understanding by forcing comparison with correct models.](erroneous-examples-build-conceptual-knowledge.md)
 - [On difficult algebra tasks, lower-prior-knowledge learners scored higher on a posttest after full-worked than completion-worked examples (p = .05), while higher-prior-knowledge learners' non-significant advantage ran the other way](lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples.md) — related
 - [No significant interaction between prior knowledge and task difficulty was observed in a worked-example algebra study](no-prior-knowledge-by-task-difficulty-interaction-in-algebra-worked-examples.md) — related
-- [Studying solved problems improves algebra achievement compared to solving practice problems alone, though the evidence base is rated minimal and one study found negative effects](solved-problems-improve-algebra-achievement.md) — a narrower finding that bears on this claim
+- [Studying solved problems alongside practice problems improves conceptual algebra knowledge compared with practice problems alone, but did worse than reflective questioning in one study](solved-problems-improve-algebra-achievement.md) — a narrower finding that bears on this claim
 - [Variability of practice interacts with problem format: high variability aids learning from worked examples but harms learning from conventional problems](variability-effect-format-interaction.md) — related
 - [Adaptive fading of worked examples based on current skill level produced better learning outcomes than fixed fading or tutored problem solving](adaptive-fading-worked-examples-benefits.md) — related
 - [Split-attention worked examples lose their advantage over conventional practice, while integrated formats restore it](split-attention-effect-in-worked-examples.md) — related

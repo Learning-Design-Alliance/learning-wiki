@@ -45,5 +45,5 @@ In the N = 255 sample, bivariate correlations (Table 3) were compared with the s
 
 
 ## Related Claims
-- [Nonsense Word Fluency adds no unique predictive information about first-grade reading when considered simultaneously with other DIBELS subtests](nwf-no-unique-predictive-contribution.md) — related
+- [Nonsense Word Fluency adds no significant unique prediction of first-grade TerraNova scores once Letter Naming and Phoneme Segmentation Fluency are considered](nwf-no-unique-predictive-contribution.md) — related
 - [Kindergarten DIBELS subtests predict first-grade instructional reading, with Letter Naming Fluency the strongest predictor](dibels-predict-first-grade-reading.md) — related

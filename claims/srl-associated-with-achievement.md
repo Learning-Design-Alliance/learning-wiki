@@ -49,7 +49,7 @@ The article states this association as motivating background in its abstract, of
 
 ## Related Claims
 - [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — a narrower finding that bears on this claim
-- [AI supporting SRL aims at end outcomes beyond SRL itself, most frequently improved academic performance](ai-srl-end-outcomes-academic-performance-most-frequent.md) — related
+- [In 84 reviewed studies of AI support for self-regulated learning, improved academic performance was the most often reported end outcome (40 studies)](ai-srl-end-outcomes-academic-performance-most-frequent.md) — related
 - [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — a narrower finding that bears on this claim
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) — related
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a narrower finding that bears on this claim

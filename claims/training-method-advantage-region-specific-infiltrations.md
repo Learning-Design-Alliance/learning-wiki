@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The advantage of cadaver training over anatomical models is region-specific: models matched or beat cadavers for carpal tunnel and knee infiltrations, while cadaver training produced more correct steps for the lateral epicondyle and knee anterior approach"
-description: "The advantage of cadaver training over anatomical models is region-specific: models matched or beat cadavers for carpal tunnel and knee infiltrations, while cadaver training produced more correct steps for the lateral..."
+title: "The advantage of cadaver over anatomical-model training is region-specific: cadaver trainees performed more steps correctly for the lateral epicondyle and anterior knee, with no such difference reported for the shoulder, carpal tunnel or lateral knee"
+description: "The advantage of cadaver over anatomical-model training is region-specific: cadaver trainees performed more steps correctly for the lateral epicondyle and anterior knee, with no such difference reported for the shoulder, carpal tunnel or lateral knee"
 id: training-method-advantage-region-specific-infiltrations
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# The advantage of cadaver training over anatomical models is region-specific: models matched or beat cadavers for carpal tunnel and knee infiltrations, while cadaver training produced more correct steps for the lateral epicondyle and knee anterior approach
+# The advantage of cadaver over anatomical-model training is region-specific: cadaver trainees performed more steps correctly for the lateral epicondyle and anterior knee, with no such difference reported for the shoulder, carpal tunnel or lateral knee
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -46,7 +46,7 @@ Michels Nele R., Vanhomwegen Els. (2019). An educational study to investigate th
 
 `q3 · i?` · `causal · r2`
 
-Between-group OSCE comparison of correctly performed steps in the randomized three-group study (Table 2), tested with Kruskal-Wallis (p ≤ 0.05). The contrast between named training groups differs by anatomical region, exactly as the quoted passage states. No effect size is printed.
+Between-group OSCE comparison of correctly performed steps in the randomized three-group study (Table 2), tested with Kruskal-Wallis (p ≤ 0.05). The contrast between the training groups differs by anatomical region. On ratings of proficiency, systematics and completeness, cadaver trainees also scored higher than model trainees for both shoulder regions and the lateral epicondyle. No effect size is printed.
 
 > "For infiltrations of the glenohumeral joint, the subacromial region and the carpal tunnel participants who followed the training on anatomical models or cadavers significantly performed more steps in a correct way than participants who followed only the theoretical lecture. For infiltrations of the lateral epicondyle and the knee joint (anterior approach) participants who followed the training on cadavers significantly performed more steps in a correct way than participants who followed the theoretical lecture only or the training on anatomical models."
 

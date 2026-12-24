@@ -48,7 +48,7 @@ sources:
     resource: "https://doi.org/10.1038/s41539-017-0018-1"
     title: "Rebecca A. Markovits and Yana Weinstein. (2018). Can cognitive processes help explain the success of instructional techniques recommended by behavior analysts? npj Science of Learning 3:2. https://doi.org/10.1038/s41539-017-0018-1"
     author: Rebecca A. Markovits and Yana Weinstein
-    q: 3
+    q: 2
     i: "?"
     kind: review
     rigour: 2
@@ -57,7 +57,7 @@ sources:
 # Retrieval practice improves long-term retention
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 5 studies · 2 quant-synthesis `r3`, 2 review `r2`–`r3`, 1 causal `r?` · `q3`–`q4` · `i2`–`i3`
+> **Evidence** · 5 studies · 2 quant-synthesis `r3`, 2 review `r2`–`r3`, 1 causal `r?` · `q2`–`q4` · `i2`–`i3`
 > **Currency** · newest study 2018 · 2 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 Actively recalling information from memory (rather than rereading or reviewing it) strengthens long-term retention of that information. This is one of the most consistently replicated effects in cognitive psychology of learning, often called the "testing effect."
@@ -78,7 +78,7 @@ Actively recalling information from memory (rather than rereading or reviewing i
 
 `q3 i2` The chapter reports that Rowland's (2014) meta-analysis found an overall retrieval practice versus repeated study effect of g = 0.50, with 81% of comparisons favoring retrieval practice. [→ Karpicke 2017](#karpicke-2017)
 
-`q3 i?` Performance on a delayed test is better after retrieval practice than after restudy, a consistent finding across variations in practice type, materials, and feedback, supported by a meta-analysis of 217 retrieval practice studies. [→ Rebecca A. Markovits and Yana Weinstein 2018](#rebecca-a-markovits-and-yana-weinstein-2018)
+`q2 i?` Performance on a delayed test is better after retrieval practice than after restudy, a consistent finding across variations in practice type, materials, and feedback, supported by a meta-analysis of 217 retrieval practice studies. [→ Rebecca A. Markovits and Yana Weinstein 2018](#rebecca-a-markovits-and-yana-weinstein-2018)
 
 ## Evidence
 
@@ -140,7 +140,7 @@ The chapter reports Rowland's (2014) meta-analysis as its quantitative synthesis
 
 Rebecca A. Markovits and Yana Weinstein. (2018). Can cognitive processes help explain the success of instructional techniques recommended by behavior analysts? npj Science of Learning 3:2. https://doi.org/10.1038/s41539-017-0018-1
 
-`q3 · i?` · `review · r2`
+`q2 · i?` · `review · r2`
 
 The article summarizes the retrieval-practice literature: experiments compare study-then-retrieval-practice conditions against restudy controls with a final test, varying practice format, materials, and feedback. A meta-analysis of "217 retrieval practice studies" is cited; no pooled effect size is printed in this article.
 
@@ -166,7 +166,7 @@ The article summarizes the retrieval-practice literature: experiments compare st
 | [Carpenter 2022](https://doi.org/10.1038/s44159-022-00089-1) | q2 · review · r? | i? | [Retrieval practice enhances learning across domains and the lifespan in applied educationa](retrieval-practice-enhances-learning-applied-settings.md) (supports); [Spaced retrieval practice (successive relearning) produced multi-year retention of foreign](spaced-retrieval-multiyear-vocabulary-retention.md) (supports) |
 | [Ariel 2018](https://doi.org/10.1037/xap0000133) | q3 · causal · r2 | i2; i1 | [Items retrieved successfully more often during learning were more likely to be recalled on](repeated-retrieval-success-predicts-final-recall.md) (qualifies) |
 | [Ludwig Sascha 2018](https://doi.org/10.1186/s12916-018-1090-y) | q3 · causal · r2 | i? | [Items retrieved successfully more often during learning were more likely to be recalled on](repeated-retrieval-success-predicts-final-recall.md) (qualifies) |
-| Improving Research and Practice through Partnership: Lessons Learned from Santa Clara Unified Schools and UC San Francisco Researchers 2016 | q1 · qualitative · r1 | i? | [A math teacher whose students had typically prepared for tests by rereading notes implemen](retrieval-practice-implementation-case-newell.md) (supports) |
+| Improving Research and Practice through Partnership: Lessons Learned from Santa Clara Unified Schools and UC San Francisco Researchers 2016 | q1 · qualitative · r1 | i? | A math teacher whose students had typically prepared for tests by rereading notes implemen (supports) |
 | [Pan & Rickard 2018](https://doi.org/10.1037/bul0000151) | q4 · quant-synthesis · r2 | i2 · medium effect, d=0.40 | [Retrieval Practice Improves Transfer](retrieval-practice-improves-transfer.md) (qualifies) |
 | [Butler 2010](https://doi.org/10.1037/a0019902) | q3 · causal · r? | i? | [Retrieval Practice Improves Transfer](retrieval-practice-improves-transfer.md) (qualifies) |
 <!-- synthesis:end -->
@@ -279,9 +279,8 @@ Open questions that evidence entries should address include: how retrieval pract
 - [Spaced retrieval practice produces better final retention than massed retrieval even though spacing lowers initial retrieval success, and more absolute spacing enhances long-term retention](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) — related
 - [Desirable difficulty: harder-to-learn conditions yield enhanced long-term retention](desirable-difficulty-enhances-long-term-retention.md) — related
 - [In a model of retrieval practice, earlier unsuccessful attempts predicted later success less strongly than earlier successful ones, and the gap was wider for short-answer and applied questions](unsuccessful-retrieval-smaller-benefit-than-successful.md) — a narrower finding that bears on this claim
-- [A math teacher whose students had typically prepared for tests by rereading notes implemented three retrieval-practice strategies after learning that rereading is not effective for long-term retention](retrieval-practice-implementation-case-newell.md) — a narrower finding that bears on this claim
 - [In a Terracotta study across classes, retrieval practice review outperformed restudy review on subsequent exams](terracotta-retrieval-practice-outperforms-restudy.md) — a narrower finding that bears on this claim
-- [After training, d.tech teachers adopted low-stakes practice tests and spaced, interleaved practice in their classrooms](dtech-teachers-adopt-retrieval-interleaving.md) — a narrower finding that bears on this claim
+- [After a learning-sciences training, several d.tech teachers began using low-stakes practice tests and one biology teacher set up spaced, interleaved flashcard practice, according to the school's director of learning](dtech-teachers-adopt-retrieval-interleaving.md) — a narrower finding that bears on this claim
 - [Spaced and interleaved homework practice improves learning and retention](spaced-interleaved-homework-practice.md) — related
 - [Cognitive overload degrades learning](../claims/cognitive-overload-degrades-learning.md) — a boundary condition: retrieval that exceeds working-memory capacity may not help
 - [Items retrieved successfully more often during learning were more likely to be recalled on a final test, in two experiments and in a medical-student cross-over study](repeated-retrieval-success-predicts-final-recall.md) — related
@@ -303,7 +302,7 @@ Open questions that evidence entries should address include: how retrieval pract
 - [Retrieval practice produces better retention than restudying, with meta-analytic reviews reporting people 2.5 times as likely to remember tested information and medium-to-large classroom effects](retrieval-practice-beats-restudying.md) — related
 - [Retrieval practice enhances learning across domains and the lifespan in applied educational settings](retrieval-practice-enhances-learning-applied-settings.md) — a broader claim this one bears on
 - [Targeted retrieval via specific short-answer tasks improves retention of directly targeted information more than holistic retrieval via free-recall tasks](targeted-retrieval-improves-targeted-information-retention.md) — a narrower finding that bears on this claim
-- [Students rarely open transfer-practice cards immediately after solving; they want such problems organized into delayed, spaced wrong-book review instead](transfer-practice-timing-mismatch-delayed-review.md) — related
+- [Students rarely open transfer-practice cards immediately after solving; some want such problems organized into delayed, spaced wrong-book review instead](transfer-practice-timing-mismatch-delayed-review.md) — related
 - [The authors attribute the spaced-practice knowledge benefit to deeper learning or transfer, because quiz and final-test items were never repeated](spaced-practice-benefit-reflects-transfer-not-item-memorization.md) — related
 - [The same quizzing or concept-mapping activity produces more learning when done without viewing the material, as retrieval, than while viewing it](closed-book-versions-of-quizzes-and-concept-maps-outperform-open-book-versions.md) — a narrower finding that bears on this claim
 - [In authentic undergraduate courses, taking more voluntary practice tests predicts higher final-exam performance, with and without corrective feedback](practice-test-frequency-predicts-exam-performance.md) — a narrower finding that bears on this claim
@@ -311,7 +310,7 @@ Open questions that evidence entries should address include: how retrieval pract
 - [Spaced recall quizzing improves long-term retention even when immediate feedback is not provided](testing-effect-persists-without-immediate-feedback.md) — related
 - [Recent research identifies time intervals during which spaced study should occur to maximize memory retention](optimal-spacing-intervals-maximize-retention.md) — related
 - [Weekly spaced recall quizzes on fundamental concepts significantly improve 6-month retention of those concepts in a precalculus course](spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts.md) — a narrower finding that bears on this claim
-- [Generation as the sole desirable difficulty produced no detrimental effect on L2 vocabulary recall, in contrast to prior short-term findings](generation-no-detriment-l2-recall.md) — a narrower finding that bears on this claim
+- [Writing original sentences with new L2 words neither harmed nor significantly helped recall compared with ordinary exercises, three and 15 weeks later](generation-no-detriment-l2-recall.md) — a narrower finding that bears on this claim
 - [Testing benefits retention over a conservative restudy control, establishing the testing effect as robust](testing-effect-robust-versus-restudy-control.md) — a broader claim this one bears on
 - [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-outperforms-restudy.md) — related
 - [The retrieval benefit occurs at the level of individual items, not through general practice at retrieval](retrieval-benefit-item-level.md) — a narrower finding that bears on this claim

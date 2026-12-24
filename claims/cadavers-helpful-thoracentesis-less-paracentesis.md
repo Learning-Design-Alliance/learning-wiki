@@ -45,5 +45,5 @@ Authors' stated lesson from their single-program orientation module, consistent 
 
 
 ## Related Claims
-- [High-fidelity simulation methods (simulators, 3D models, cadaver-based practice) are associated with superior Acquisition retention, though some studies report contradictory findings](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — related
+- [In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — related
 - [PA students' self-rated confidence in performing ultrasound-guided cyst drainage was significantly higher after cadaver-based simulation training across all assessed procedure aspects, in a one-group pre-test/post-test study with no comparison group](pa-cadaver-simulation-increases-procedure-confidence.md) — related

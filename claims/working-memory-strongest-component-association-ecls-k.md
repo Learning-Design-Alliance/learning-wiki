@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1016/j.cedpsych.2019.04.002"
     title: "Nguyen, T., Duncan, R.J., & Bailey, D.H. (2019). Theoretical and methodological implications of associations between executive function and mathematics in early childhood. Contemporary Educational Psychology. https://doi.org/10.1016/j.cedpsych.2019.04.002"
     author: "Nguyen, T., Duncan, R.J., & Bailey, D.H."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # Under the components model in ECLS-K, working memory is the most closely associated EF component with math, but only at time point 1 does it show a positive residual correlation beyond latent EF
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In Model 2 for the ECLS-K, working memory βs=0.44–0.46 exceeded inhibitory control and cognitive flexibility, yet its residual correlation with math beyond latent EF was significant only at time point 1. [→ Nguyen 2019](#nguyen-2019)
+`q2 i?` In Model 2 for the ECLS-K, working memory βs=0.44–0.46 exceeded inhibitory control and cognitive flexibility, yet its residual correlation with math beyond latent EF was significant only at time point 1. [→ Nguyen 2019](#nguyen-2019)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Nguyen, T., Duncan, R.J., & Bailey, D.H. (2019). Theoretical and methodological implications of associations between executive function and mathematics in early childhood. Contemporary Educational Psychology. https://doi.org/10.1016/j.cedpsych.2019.04.002
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
 Path estimates from Model 2 estimated on ECLS-K raw data at three waves (Table 6). The article reports working memory "βs=0.44–0.46" and no clear residual-correlation pattern across meta-analytic studies.
 

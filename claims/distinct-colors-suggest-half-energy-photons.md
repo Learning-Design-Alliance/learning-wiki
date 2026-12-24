@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Different colors in the two superposition components led five of nine students to interpret Visualization IV as two half-energy photons
-description: Different colors in the two superposition components led five of nine students to interpret Visualization IV as two half-energy photons
+title: "Five of nine interviewed students read a two-color depiction of a single-photon superposition as two half-energy photons"
+description: "Five of nine interviewed students read a two-color depiction of a single-photon superposition as two half-energy photons"
 id: distinct-colors-suggest-half-energy-photons
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Different colors in the two superposition components led five of nine students to interpret Visualization IV as two half-energy photons
+# Five of nine interviewed students read a two-color depiction of a single-photon superposition as two half-energy photons
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
@@ -37,7 +37,7 @@ Antje Kohnle, Charles Baily and Scott Ruby. (2014). Investigating the Influence 
 
 `q1 · i?` · `qualitative · r2`
 
-From the nine individual interviews of the four revised depictions. The article reports "Five of the nine students" interpreted Visualization IV this way, attributing it to the colors suggesting distinct properties; the colors were not meant to have any physical interpretation, and no effect size is printed.
+From the nine individual interviews of the four revised depictions. The article reports "Five of the nine students" interpreted Visualization IV this way, and says the colors seemed to suggest distinct properties to them; the colors were not meant to have any physical interpretation, and no effect size is printed.
 
 > "Five of the nine students thought that Visualization IV showed two overlapping photons that then separate into two half -energy photons."
 

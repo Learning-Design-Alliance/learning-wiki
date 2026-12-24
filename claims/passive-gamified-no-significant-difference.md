@@ -45,7 +45,7 @@ Pairwise comparison in the same complete-case analysis (N = 43): "The difference
 
 
 ## Related Claims
-- [Active learning produced greater short-term knowledge gains than Passive instruction (Cohen's d = 0.61)](active-gains-exceed-passive-short-term.md) — related
+- [Active learning sessions were associated with greater short-term quiz gains than passive lecture sessions in one podiatric medical cohort (Cohen's d = 0.61)](active-gains-exceed-passive-short-term.md) — related
 - [Short-term knowledge gains differed significantly across Passive, Active, and Gamified instructional conditions in a first-year podiatric medical microbiology course](anova-significant-gain-differences-three-methods.md) — a broader claim this one bears on
 - [Mean short-term knowledge gains were highest for Active learning in the complete-case descriptive analysis](mean-gain-highest-active-descriptives.md) — related
 - [Active learning produced greater short-term knowledge gains than Gamified instruction (Cohen's d = 1.03)](active-gains-exceed-gamified-short-term.md) — related

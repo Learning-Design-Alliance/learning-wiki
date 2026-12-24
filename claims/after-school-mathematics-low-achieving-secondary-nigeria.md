@@ -46,5 +46,5 @@ Pre-test post-test control group design with low-achieving students, adjusting f
 
 ## Related Claims
 - [The gain from after-school mathematics lessons for low-achieving Nigerian secondary students shows no significant difference between boys and girls](after-school-mathematics-benefit-no-gender-difference-nigeria.md) — related
-- [Formative testing with feedback and remediation yields higher junior secondary mathematics achievement than feedback alone or test-only control](feedback-remediation-outperforms-feedback-only-math-jss.md) — related
-- [Formative testing with feedback alone yields higher mathematics achievement than testing without feedback](feedback-only-outperforms-test-only-control-math-jss.md) — related
+- [Junior secondary students given formative tests with feedback and remediation scored higher in mathematics than students at schools given feedback alone or tests only](feedback-remediation-outperforms-feedback-only-math-jss.md) — related
+- [Junior secondary students given feedback on formative tests scored higher in mathematics than students at a school given the tests without feedback](feedback-only-outperforms-test-only-control-math-jss.md) — related

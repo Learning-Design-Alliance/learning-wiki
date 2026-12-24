@@ -47,7 +47,7 @@ A grades 2–6 cooperative reading, comprehension, language arts, and writing cu
 - [WWC finds CIRC has potentially positive effects on general literacy achievement for adolescent learners (average improvement index +2 percentile points)](../claims/circ-potentially-positive-general-literacy-achievement.md) [+W]
 - [WWC finds Cooperative Integrated Reading and Composition® has potentially positive effects on comprehension for adolescent learners (average improvement index +7 percentile points)](../claims/circ-potentially-positive-comprehension-adolescent-learners.md) [+W]
 - [Third-semester English students taught with CIRC achieved significantly higher reading comprehension post-test scores than students taught with the traditional method](../claims/circ-beats-traditional-method-reading-comprehension.md) [+M]
-- [The CIRC technique significantly affected students' reading descriptive text achievement compared with the classical method (t-observed 4.539 > t-table 1.671, df = 58)](../claims/circ-significant-reading-descriptive-text-achievement.md) [+M]
+- [Junior high school students taught with CIRC scored higher on a descriptive-text reading post-test than students taught with the classical method, but they had also started ahead on the pre-test](../claims/circ-significant-reading-descriptive-text-achievement.md) [+M]
 
 ## Related Products and Programmes
 -

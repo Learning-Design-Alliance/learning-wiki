@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1187/cbe.19-06-0112"
     title: "Leupen, S. M., Kephart, K. L., & Hodges, L. C. (2020). Factors Influencing Quality of Team Discussion: Discourse Analysis in an Undergraduate Team-Based Learning Biology Course. CBE—Life Sciences Education, 19(1). https://doi.org/10.1187/cbe.19-06-0112"
     author: "Leupen, S. M., Kephart, K. L., & Hodges, L. C."
-    q: 3
+    q: 2
     i: "?"
     kind: qualitative
     rigour: 3
@@ -24,11 +24,11 @@ sources:
 # In a TBL physiology course, higher-cognitive-level questions were associated with significantly more conceptual explanations in team discussions than lower-level questions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q3`
+> **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` High-cognitive-level questions were associated with significantly more instances of conceptual explanation than lower-level questions. [→ Leupen 2020](#leupen-2020)
+`q2 i?` High-cognitive-level questions were associated with significantly more instances of conceptual explanation than lower-level questions. [→ Leupen 2020](#leupen-2020)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Leupen, S. M., Kephart, K. L., & Hodges, L. C. (2020). Factors Influencing Quality of Team Discussion: Discourse Analysis in an Undergraduate Team-Based Learning Biology Course. CBE—Life Sciences Education, 19(1). https://doi.org/10.1187/cbe.19-06-0112
 
-`q3 · i?` · `qualitative · r3`
+`q2 · i?` · `qualitative · r3`
 
 Quantitative discourse analysis of transcribed conversations from four recorded teams across three class sessions; question prompts were Bloom-coded by the three authors. The reported significance for conceptual explanation is "(p = 0.0037)"; no effect size is printed, so impact is coded i? (no magnitude reported; not a null effect).
 

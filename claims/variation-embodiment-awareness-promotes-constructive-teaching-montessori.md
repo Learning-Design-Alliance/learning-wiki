@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.17161/jomr.v6i1.12051"
     title: "Ahlquist, E.-M. T., & Gynther, P. (2020). Teaching in the Montessori Classroom: Investigating Variation Theory and Embodiment as a Foundation of Teachers' Development. Journal of Montessori Research, 6(1). https://journals.ku.dk/jmr [doi:10.17161/jomr.v6i1.12051](https://doi.org/10.17161/jomr.v6i1.12051)"
     author: "Ahlquist, E.-M. T., & Gynther, P."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -24,11 +24,11 @@ sources:
 # In one qualitative single-case study, a teacher's awareness of why a learning object must be treated in accordance with variation theory and embodiment seemed to help her direct children's learning more constructively
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a qualitative single-case formative intervention, discussing critical content aspects with the teacher increased her awareness and appeared to improve how she directed children's learning. [→ Ahlquist 2020](#ahlquist-2020)
+`q1 i?` In a qualitative single-case formative intervention, discussing critical content aspects with the teacher seemed to increase her awareness and appeared to improve how she directed children's learning. [→ Ahlquist 2020](#ahlquist-2020)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Ahlquist, E.-M. T., & Gynther, P. (2020). Teaching in the Montessori Classroom: Investigating Variation Theory and Embodiment as a Foundation of Teachers' Development. Journal of Montessori Research, 6(1). https://journals.ku.dk/jmr [doi:10.17161/jomr.v6i1.12051](https://doi.org/10.17161/jomr.v6i1.12051)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Qualitative single-case study with a formative intervention in a Swedish Montessori class with 7- and 8-year-olds, analyzed with Epistemological Move Analysis across five observed sessions. The authors report the teacher's theoretical awareness "seemed to help her successfully use epistemological moves in a more encouraging and constructive way."
 

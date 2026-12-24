@@ -46,6 +46,6 @@ Practical-implications discussion drawing on the feasibility and participant-flo
 
 ## Related Claims
 - [Simulator sickness was low (median SSQ 1.9) with no serious adverse events](ncpr-vr-low-simulator-sickness.md) — related
-- [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
+- [Trainee teachers' simulator sickness scores did not change significantly after a first session in a virtual classroom](vr-immersion-no-cybersickness.md) — related
 - [Implementation of AR/VR training in care homes depends on managerial support, physical space, screen size, Internet reliability, and headset fit](ar-vr-care-home-implementation-considerations.md) — related
 - [Immersive VR did not produce higher short-term Tai Chi movement-encoding knowledge than content-matched video instruction in older adults after adjusting for pretest and age](vr-no-advantage-tai-chi-movement-encoding-older-adults.md) — related

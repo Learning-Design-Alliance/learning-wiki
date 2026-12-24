@@ -26,7 +26,7 @@ sources:
 # Mindfulness Activities
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 22 claims (10 for, 11 mixed, 1 against) · 14 studies (5 quant-synthesis, 5 review, 2 causal, 1 design, 1 theoretical), `q1`–`q4` · 3 of 14 report an effect size · 20 claims rest on one study
+> **Evidence** · 22 claims (10 for, 11 mixed, 1 against) · 14 studies (5 quant-synthesis, 5 review, 2 causal, 1 design, 1 theoretical), `q1`–`q4` · 4 of 14 report an effect size · 20 claims rest on one study
 
 ## Conditional relationship
 
@@ -143,7 +143,7 @@ Settling at the start of a task, sustained attention, lower anxiety, learning on
 
 ## Claims
 
-- [Individual differences and program characteristics impact receptivity and effectiveness of school-based mindfulness training](../claims/individual-differences-program-characteristics-shape-mindfulness-effectiveness.md) [~W]
+- [The mental health effects of school mindfulness programs varied with students' age, the kind of activities and who led them](../claims/individual-differences-program-characteristics-shape-mindfulness-effectiveness.md) [~W]
 - [Mindfulness and yoga interventions improved self-regulation in 4 of 8 interventions (50%), mostly applied within the adolescent age group.](../claims/mindfulness-yoga-interventions-improved-sr-4-of-8.md) [~W]
 - [Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR](../claims/mindfulness-preschool-sr-ef-efficacy.md) [+W]
 

@@ -46,7 +46,7 @@ Two-way mixed-design ANOVA with 105 fifth-grade students randomly assigned to SR
 
 ## Related Claims
 - [Extraneous cognitive load in IVR negatively predicted learning outcomes: environmental load reduced SRL gains in both groups, and instructional load reduced knowledge in the NSRL group](extraneous-load-negatively-predicts-ivr-outcomes.md) — related
-- [Students showed significant learning gains on domain knowledge (large effect) and concept maps (medium effect) after a 45-minute SRL-rich learning task](srl-task-learning-gains-domain-concept-maps.md) — related
+- [University students scored higher on a domain knowledge test (large effect) and concept maps (medium effect) after a 45-minute reading and essay-writing task, with no comparison group](srl-task-learning-gains-domain-concept-maps.md) — related
 - [Retail apprentices in classes taught with IVR gained more domain-specific knowledge than those in classes taught with paper-based tasks](ivr-larger-knowledge-gain-retail-vet.md) — related
 - [IVR-based instruction yields higher knowledge acquisition than traditional analog teaching in vocational retail lessons](ivr-higher-knowledge-acquisition-vet.md) — related
 - [The SRL training did not improve essay performance, domain-knowledge gains, or learning transfer relative to the control training](srl-training-no-outcome-benefits-adolescents.md) — reports the opposite

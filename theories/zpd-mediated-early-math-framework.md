@@ -38,7 +38,7 @@ The article adopts Vygotsky's social-constructivist theory, in which "learning i
 - fundamental mathematical concepts: one-to-one correspondence, classification, seriation
 
 ### Claims
-- [Free Play Reveals Behavioral Math Knowledge](../claims/free-play-reveals-behavioral-math-knowledge.md) [+M]
+- [Free Play Reveals Behavioral Math Knowledge](../claims/free-play-reveals-behavioral-math-knowledge.md) [+W]
 - [Guided Matching And Peer Scaffolding Build Correspondence](../claims/guided-matching-and-peer-scaffolding-build-correspondence.md) [+M]
 
 ## Related Theories

@@ -42,8 +42,6 @@ User study with 46 adult participants teaching two virtual agents, one per modal
 > "The results indicate that teaching by paraphrasing in natural language is perceived as being more helpful for learning, but that this perception of improvement is not reﬂected in actual learning gain over a ﬁxed interaction."
 
 ## Discussion
-
-
 ## Related Claims
 - [A higher proportion of taught features is learned when teaching via natural language compared to sentence-selection](nl-higher-proportion-taught-features-learned.md) — reports the opposite
 - [Teaching a teachable agent via paraphrased natural language produces no significantly different learning gains compared to teaching via sentence-selection over a fixed interaction](nl-teaching-no-gain-advantage-over-sentence-selection.md) — possibly the same claim (merge candidate)

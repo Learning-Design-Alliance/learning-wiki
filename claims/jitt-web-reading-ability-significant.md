@@ -45,4 +45,4 @@ Between-groups comparison in the same randomized pretest-posttest experiment. Th
 
 
 ## Related Claims
-- [Vocational students taught with JiTT through web technologies showed significantly higher writing ability than conventionally taught students at the .01 level](jitt-web-writing-ability-significant.md) — related
+- [Vocational students taught with JiTT through web technologies scored higher in writing than a conventionally taught class, but they had also scored higher at the start](jitt-web-writing-ability-significant.md) — related

@@ -85,5 +85,5 @@ Same model's interaction term: "the significant interaction between AI engagemen
 ## Related Claims
 - [AI platform engagement correlated strongly with performance outcomes (r = 0.73 with pitch accuracy), remaining significant after controlling for prior experience (partial r = 0.62)](ai-engagement-performance-correlation-opera.md) — related
 - [Engagement score, quiz completion rate, and assessment format independently predict answer accuracy in multivariate regression](multivariate-predictors-answer-accuracy.md) — related
-- [Self-efficacy and motivation positively predict self-directed learning, with motivation the strongest direct predictor](se-mov-positive-predict-sdl.md) — related
+- [In a cross-sectional survey of undergraduates, self-reported self-efficacy and motivation are positively associated with self-reported self-directed learning, motivation most strongly](se-mov-positive-predict-sdl.md) — related
 - [Multisensory immersion and engagement measures predicted 62% of variance in post-test scores](immersion-engagement-predict-posttest-variance.md) — related

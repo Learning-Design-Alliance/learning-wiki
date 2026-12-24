@@ -46,5 +46,5 @@ Between-group ANOVA at T1–T7 during the three common sessions. The article pri
 
 ## Related Claims
 - [Stress increases during every high-fidelity simulation session and decreases during and after debriefing, regardless of repetition regimen](stress-increases-during-simulation-decreases-debriefing.md) — related
-- [Frequent simulation repetition lowers 24-hour sympathetic activity on simulation days: group × time interaction in LF/HF ratio favoring the 9-session group](repeated-simulation-lowers-24h-sympathetic-activity.md) — related
+- [Emergency staff randomised to nine simulations in a year had a lower 24-hour LF/HF ratio, a heart-rate-variability marker of stress, at the later sessions than staff given three, while heart rate did not differ](repeated-simulation-lowers-24h-sympathetic-activity.md) — related
 - [Virtual reality and a 3D-printed mannequin show no significant difference in heart rate variability during simulated pericardiocentesis among final-year medical students](vr-vs-3d-printed-mannequin-pericardiocentesis-physiological-stress.md) — related

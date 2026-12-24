@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Positive learner attitudes were measured after only one supervised application and may decline with repeated or mandatory use
-description: Positive learner attitudes were measured after only one supervised application and may decline with repeated or mandatory use
+title: "Chinese college freshmen rated a multimedia vocabulary program favourably, but 80% did not agree to integrating it into their curriculum"
+description: "Chinese college freshmen rated a multimedia vocabulary program favourably, but 80% did not agree to integrating it into their curriculum"
 id: attitudes-after-one-supervised-use
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Positive learner attitudes were measured after only one supervised application and may decline with repeated or mandatory use
+# Chinese college freshmen rated a multimedia vocabulary program favourably, but 80% did not agree to integrating it into their curriculum
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The study's positive results measure reactions after only one supervised application; subjects may become less enthusiastic after repeated use. [→ Shao 2012](#shao-2012)
+`q1 i?` Most respondents rated the program useful (91.7%) and fun (72.0%), but 80% did not agree to integrating multimedia-based instruction into their curriculum; the author cautions that the ratings follow only one supervised application. [→ Shao 2012](#shao-2012)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Jing Shao. (2012). A Study of Multimedia Application-based Vocabulary Acquisitio
 
 `q1 · i?` · `causal · r1`
 
-Author's stated limitation and interpretation, not a tested result: the favorable attitudes were collected after one supervised application, and the author speculates attitudes might have been less positive if multimedia had replaced teacher contact time and become a mandatory curriculum part.
+Questionnaire percentages with no comparison. The author gives software limits, unfamiliarity, weak computer skills and low motivation as reasons for the 80%. The favorable attitudes were collected after one supervised application, and the author speculates attitudes might have been less positive if multimedia had replaced teacher contact time and become a mandatory curriculum part.
 
 > "The results of the study are positive, but they measure reactions after only one supervised application. Subjects may become less enthusiastic after repeated use of the multimedia application, thus, further studies may need to value attitudes over a period of time."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Research question 2 (vocabulary learning) has no reported data at all; only attitude percentages are printed. The article also says both that the program was used for about a semester and that attitudes follow one supervised application.
 
 ## Related Claims
 - [Knowledge gains in RCR training were larger in courses with individual learning and applied ethical guidelines, and smaller in mandatory and purely theoretical courses](rcr-knowledge-moderators-individual-guidelines.md) — related

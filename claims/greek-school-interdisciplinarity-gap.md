@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Despite curricular intentions for cross-curricular teaching in Greece, everyday school practice implements very little interdisciplinary connection between mathematics and other sciences
-description: Despite curricular intentions for cross-curricular teaching in Greece, everyday school practice implements very little interdisciplinary connection between mathematics and other sciences
+title: "The author of a Greek teaching experiment observes that, despite curricular intentions, schools rarely connect mathematics with other sciences"
+description: "The author of a Greek teaching experiment observes that, despite curricular intentions, schools rarely connect mathematics with other sciences"
 id: greek-school-interdisciplinarity-gap
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Despite curricular intentions for cross-curricular teaching in Greece, everyday school practice implements very little interdisciplinary connection between mathematics and other sciences
+# The author of a Greek teaching experiment observes that, despite curricular intentions, schools rarely connect mathematics with other sciences
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Despite the intentions of the I.E.P. curricular framework, what applies in everyday school practice, deriving from the results of the research, is that very few things have been done toward interdisciplinary teaching. [→ Ioannis Rizos 2022](#ioannis-rizos-2022)
+`q1 i?` The author states that, despite the intentions of the national curricular framework, very little has been done toward interdisciplinary teaching in everyday school practice. [→ Ioannis Rizos 2022](#ioannis-rizos-2022)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Ioannis Rizos. (2022). Teaching scenarios and their role in the interdisciplinar
 
 `q1 · i?` · `qualitative · r2`
 
-The author's interpretive observation, derived from the research results, about Greek secondary education practice. Interdisciplinary connection is left to teachers' collaborative initiatives; projects often end up stapling downloaded Internet texts, and courses like Astronomy and History of Science are no longer taught.
+The author's own observation about Greek secondary education practice. He attributes it to his research, but the paper prints no data on it. Interdisciplinary connection is left to teachers' collaborative initiatives; projects often end up stapling downloaded Internet texts, and courses like Astronomy and History of Science are no longer taught.
 
 > "However, despite the intentions of the I.E.P., what is apply in everyday school practice and which derives from the results of our research, is that very few things have finally been done in this direction."
 

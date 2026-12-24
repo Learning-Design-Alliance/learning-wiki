@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Explicit instruction of the speech act of thanking produced significantly higher DCT performance than implicit instruction among Iranian intermediate EFL learners
-description: Explicit instruction of the speech act of thanking produced significantly higher DCT performance than implicit instruction among Iranian intermediate EFL learners
+title: "Iranian intermediate EFL learners taught the speech act of thanking explicitly scored higher on a discourse completion test than learners taught it implicitly"
+description: "Iranian intermediate EFL learners taught the speech act of thanking explicitly scored higher on a discourse completion test than learners taught it implicitly"
 id: explicit-instruction-thanking-outperforms-implicit-iranian-efl
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Explicit instruction of the speech act of thanking produced significantly higher DCT performance than implicit instruction among Iranian intermediate EFL learners
+# Iranian intermediate EFL learners taught the speech act of thanking explicitly scored higher on a discourse completion test than learners taught it implicitly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Iranian intermediate EFL learners taught the speech act of thanking explicitly significantly outperformed learners taught it implicitly on a DCT posttest. [→ Ghaedrahmat 2016](#ghaedrahmat-2016)
+`q2 i?` Iranian intermediate EFL learners taught the speech act of thanking explicitly scored significantly higher on a discourse completion test (DCT) afterwards than learners taught it implicitly (means 77.7 and 54.8). [→ Ghaedrahmat 2016](#ghaedrahmat-2016)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Ghaedrahmat, M., Alavi Nia, P. & Biria, R. (2016). The Effect of Explicit Vs. Im
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experiment with 30 intermediate Iranian EFL learners (15 per group) at Pars language institute; experimental group received explicit instruction of thanking, control group implicit instruction, over 3 sessions, posttested with a DCT. An independent samples t-test gave t = 4.840, df = 28, Sig. (2-tailed) = .000, mean difference 22.86667; the article reports "the level of significance is 0.000". No effect size is printed.
+Quasi-experiment with 30 intermediate Iranian EFL learners (15 per group) at Pars language institute; experimental group received explicit instruction of thanking, control group implicit instruction, over 3 sessions, posttested with a DCT. The article does not say how learners were divided into groups; it reports no significant difference between them on the DCT beforehand. An independent samples t-test gave t = 4.840, df = 28, Sig. (2-tailed) = .000, mean difference 22.86667; the article reports "the level of significance is 0.000". No effect size is printed.
 
 > "the level of significance is 0.000 which is lower than 0.05 (0.000 < 0.05). Therefore, it can safely be claimed that the participants in experimental group outperformed those in control group"
 

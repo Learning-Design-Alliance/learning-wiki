@@ -40,7 +40,7 @@ The article recommends extending the activity into inquiry-based projects in whi
 
 ## Claims
 
-- [Wavelength (and analogously voltage) is a difficult concept for learners: most show no improvement and some regress, even under systematic inquiry](../claims/wavelength-voltage-hard-to-learn-simulations.md) [~W]
+- [Wavelength was hard to learn from a light-absorbance simulation: most learners did not improve and some regressed](../claims/wavelength-voltage-hard-to-learn-simulations.md) [~W]
 
 ## Related Strategies
 

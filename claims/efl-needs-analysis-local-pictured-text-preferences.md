@@ -85,5 +85,4 @@ Text-length item: '16 of them prefer to have 400 to 500 words', 5 preferred 300 
 ## Related Claims
 - [First-semester EFL university students reported being unfamiliar with reading sensitizing techniques](efl-students-unfamiliar-sensitizing-techniques.md) — related
 - [Integrating LECTOR topic preferences into at-risk prediction shows a tendency to improve performance, with significant AUC gains only in some cases](topic-preferences-at-risk-prediction-mixed.md) — related
-- [Reading experts, English practitioners, and students rated the local-content sensitizing reading textbook in the 'good' category](local-sensitizing-textbook-good-validation-ratings.md) — related
 - [Learners prefer content combining pictures/figures with text; text-only content makes them bored and lose concentration easily](content-style-preference-figures-plus-text.md) — related

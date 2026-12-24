@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Tutoring is highly effective, and hiring older peers as tutors supports learning gains for both older and younger students
-description: Tutoring is highly effective, and hiring older peers as tutors supports learning gains for both older and younger students
+title: "Tutoring can be highly effective, and hiring older peers as tutors supports learning gains for both older and younger students"
+description: "Tutoring can be highly effective, and hiring older peers as tutors supports learning gains for both older and younger students"
 id: tutoring-and-cross-age-peer-tutors-effective
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Tutoring is highly effective, and hiring older peers as tutors supports learning gains for both older and younger students
+# Tutoring can be highly effective, and hiring older peers as tutors supports learning gains for both older and younger students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -38,7 +38,7 @@ Summer Learning and Beyond: Opportunities for Creating Equity. (2021). Spencer F
 
 `q2 · i?` · `review · r2`
 
-Design Principle 5 section, a narrative synthesis, states that "tutoring can be highly effective" and that cross-age peer tutoring benefits both tutors and tutees. No specific studies, samples, or effect sizes are printed.
+Design Principle 5 section, a narrative synthesis, states that "tutoring can be highly effective" and that cross-age peer tutoring benefits both tutors and tutees. No study is cited beside the statement and no sample or effect size is printed; the reference list for this principle includes a meta-analysis of peer tutoring.
 
 > "Research has demonstrated not only that tutoring can be highly effective but that hiring older peers as tutors, mentors, and coaches supports learning gains for both older and younger students."
 

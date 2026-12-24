@@ -80,10 +80,10 @@ Overall satisfaction on the 1–10 scale favored the pork-based model over the s
 > "the overall satisfaction rating from the residents showed that the pork-based model outperformed the silicone model (9.9 ± 0.3 for pork-based model vs. 4.5 ± 1.3 for silicone model, p < 0.01; paired t test)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives the PGY-1 total score as 68.17 with SD 12.14, the table as 68.2 with SD 16.5; 12.14 is the PGY-3 SD, so the text figure looks like a slip.
 
 ## Related Claims
-- [The pork-based simulation model stratifies surgical competency across PGY levels](pork-model-stratifies-competency-pgy-levels.md) — related
+- [Scores on a pork-based surgical simulation separated first-year residents from second- and third-year residents, but not second-year from third-year residents](pork-model-stratifies-competency-pgy-levels.md) — related
 - [Pork belly simulation training yields higher independent TAP block success rate than traditional training](pork-belly-sim-higher-independent-tap-success.md) — related
 - [Pork belly simulation training reduces TAP block procedure time compared to traditional training](pork-belly-sim-shorter-tap-procedure-time.md) — related
 - [Pork belly simulation training improves ultrasound image quality and needle visualization scores versus traditional training](pork-belly-sim-better-image-quality-needle-visualization.md) — related

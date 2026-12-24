@@ -39,7 +39,7 @@ The authors recommend moving beyond generic language models by developing AI sys
 ## Claims
 
 - [Both instructor and AI-generated feedback were perceived positively, with instructor feedback rated higher descriptively on all four perception dimensions](../claims/both-feedback-types-perceived-positively.md) [~W]
-- [Students receiving instructor feedback showed significantly greater improvements in lab assignment scores than students receiving AI-generated feedback, after controlling for initial knowledge](../claims/instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) [~W]
+- [Students revising a programming lab exam with instructor feedback raised their scores more than students revising with ChatGPT feedback, after controlling for midterm scores](../claims/instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) [~W]
 - [Students perceived instructor feedback as significantly more useful than AI-generated feedback, with no significant differences on fairness, developmental value or encouragement](../claims/instructor-feedback-perceived-more-useful-than-ai-feedback.md) [~W]
 - [Students' initial knowledge level (midterm scores) did not significantly influence improvement in lab scores, indicating it did not confound the feedback-source difference](../claims/midterm-knowledge-did-not-confound-feedback-use.md) [+W]
 

@@ -46,5 +46,5 @@ Kappa analysis following the Chasteen et al. CUE approach, motivated by concerns
 
 
 ## Related Claims
-- [A mastery-based grading rubric produces consistent scores when used by untrained graders, with Cohen's kappa of 0.95](ccmi-grading-rubric-untrained-grader-reliability.md) — related
+- [A mastery-based grading rubric for one open-ended mechanics question gave consistent scores with untrained graders, with Cohen's kappa of 0.95](ccmi-grading-rubric-untrained-grader-reliability.md) — related
 - [Human Graders of Open-Ended Work Agree With Each Other Less Than Treating One Grade as Ground Truth Implies](human-graders-agree-less-than-single-grade-ground-truth-implies.md) — related

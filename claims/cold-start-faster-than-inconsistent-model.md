@@ -46,7 +46,7 @@ Simulation experiment using strategy 3 with cold-start initialization (LSp set t
 
 
 ## Related Claims
-- [Consistent student models reduce learning problems and raise average performance, supporting reuse of student models across courses](consistent-model-improves-performance.md) — a broader claim this one bears on
+- [In a simulation, starting with a student model that already matched the simulated student's learning styles gave fewer learning problems and higher average performance](consistent-model-improves-performance.md) — a broader claim this one bears on
 - [Reinforcing learning styles absent from the selected combination on poor performance (strategy 3) yields the most consistent probabilistic learning-style model](strategy3-best-lsp-consistency.md) — related
 - [On the Fraction dataset, InitialD outperforms random sampling, uncertainty sampling and a normal adaptive test in cold-start response-pattern reconstruction](initiald-outperforms-strategies-fraction-cold-start.md) — related
 - [On the TIMSS dataset, InitialD reaches the same estimation error with fewer questions than random sampling or a traditional adaptive test](initiald-question-efficiency-timss.md) — related

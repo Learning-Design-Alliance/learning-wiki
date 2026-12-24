@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In year 9, cognitive dissonance instruction outperformed the p-prim approach on the whole test, and only the cognitive dissonance group showed deep-learning gains
-description: In year 9, cognitive dissonance instruction outperformed the p-prim approach on the whole test, and only the cognitive dissonance group showed deep-learning gains
+title: "In year 9, classes taught by cognitive dissonance and by the p-prim approach gained about the same on the whole test (15 vs 14 percentage points), and only the cognitive dissonance class gained on deep-understanding questions, not significantly"
+description: "In year 9, classes taught by cognitive dissonance and by the p-prim approach gained about the same on the whole test (15 vs 14 percentage points), and only the cognitive dissonance class gained on deep-understanding questions, not significantly"
 id: year9-cognitive-dissonance-outperforms-pprim-and-deep-learning
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     title: "Athanasopoulos, P. (2023). Cognitive dissonance or p-prims? Towards identifying the best way to overcome misconceptions in physics. Prestatyn High School, UK. Originally published 2022. [doi:10.48550/arXiv.2308.15601](https://doi.org/10.48550/arXiv.2308.15601)"
     author: Athanasopoulos, P.
     q: 2
-    i: 2
+    i: "?"
     kind: causal
     rigour: 1
   - id: athanasopoulos-2023-2
@@ -28,16 +28,16 @@ sources:
     rigour: 1
 ---
 
-# In year 9, cognitive dissonance instruction outperformed the p-prim approach on the whole test, and only the cognitive dissonance group showed deep-learning gains
+# In year 9, classes taught by cognitive dissonance and by the p-prim approach gained about the same on the whole test (15 vs 14 percentage points), and only the cognitive dissonance class gained on deep-understanding questions, not significantly
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i1`–`i2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i1` small
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Athanasopoulos 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-19)
 
 ## Subclaims
-`q2 i2` Year 9 cognitive dissonance instruction produced a whole-test effect size of 1.00 versus 0.73 for the p-prim approach. [→ Athanasopoulos 2023](#athanasopoulos-2023)
-`q2 i1` Only the year 9 cognitive dissonance group showed a gain on high-discriminator questions (effect size 0.39, 95% CI -0.21, 1.00), while the p-prim group's was 0.00. [→ Athanasopoulos 2023 (2)](#athanasopoulos-2023-2)
+`q2 i?` The year 9 pre-to-post effect size on the whole test was 1.00 in the cognitive dissonance class and 0.73 in the p-prim class, with raw gains of 15 and 14 percentage points; no effect size for the difference between the classes is printed. [→ Athanasopoulos 2023](#athanasopoulos-2023)
+`q2 i1` Only the year 9 cognitive dissonance group showed a pre-to-post gain on high-discriminator questions (effect size 0.39, 95% CI -0.21, 1.00, which includes zero), while the p-prim group's was 0.00. [→ Athanasopoulos 2023 (2)](#athanasopoulos-2023-2)
 
 ## Evidence
 
@@ -45,9 +45,9 @@ sources:
 
 Athanasopoulos, P. (2023). Cognitive dissonance or p-prims? Towards identifying the best way to overcome misconceptions in physics. Prestatyn High School, UK. Originally published 2022. [doi:10.48550/arXiv.2308.15601](https://doi.org/10.48550/arXiv.2308.15601)
 
-`q2 · i2` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Pre-test/post-test comparison of two year 9 top-set classes (9p1 p-prim, 9p2 cognitive dissonance). Table 3 prints whole-test effect sizes of 0.73 (95% CI 0.11-1.34) for p-prim and 1.00 (95% CI 0.36-1.65) for cognitive dissonance; gains were 14% versus 15%, with the smaller standard deviation in 9p2 suggesting a real effect rather than fluctuation.
+Pre-test/post-test comparison of two year 9 top-set classes (9p1 p-prim, 9p2 cognitive dissonance). Table 3 prints whole-test effect sizes of 0.73 (95% CI 0.11-1.34) for p-prim and 1.00 (95% CI 0.36-1.65) for cognitive dissonance; these compare each class with its own pre-test. Gains were 14% versus 15% and normalized gains 0.28 versus 0.26; the author reads the larger effect size, which comes from the smaller standard deviation in 9p2, as favouring cognitive dissonance.
 
 > "Once again, inducing cognitive dissonance appears to be superior and has a medium to high effect in the learning of the students."
 
@@ -65,5 +65,5 @@ High-discriminator analysis for year 9: the cognitive dissonance group gained 10
 
 
 ## Related Claims
-- [In year 8, inducing cognitive dissonance outperformed the p-prim approach on the whole post-test, with a medium-to-high effect size](year8-cognitive-dissonance-outperforms-pprim-whole-test.md) — related
+- [A year 8 class taught by inducing cognitive dissonance scored higher on the whole post-test than a class taught with the p-prim approach (effect size 0.92)](year8-cognitive-dissonance-outperforms-pprim-whole-test.md) — related
 - [In year 8, neither instruction method produced progress on deep-understanding (high-discriminator) questions](year8-high-discriminators-negligible-both-methods.md) — related

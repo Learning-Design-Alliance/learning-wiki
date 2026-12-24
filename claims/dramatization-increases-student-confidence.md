@@ -64,7 +64,7 @@ Cross-group confidence comparison: the article reports that "Group A students we
 
 
 ## Related Claims
-- [Dramatization alone produced immediate posttest scores equal to lecture followed by dramatization in first-year medical students](dramatization-alone-equals-lecture-plus-dramatization-posttest.md) — related
+- [First-year medical students taught by dramatization alone did not differ significantly on the immediate posttest from students taught by lecture followed by dramatization (88% vs 89%)](dramatization-alone-equals-lecture-plus-dramatization-posttest.md) — related
 - [Knowledge scores increased significantly from pretest to immediate posttest in both instruction-order groups](dramatization-pretest-posttest-gain-both-groups.md) — related
 - [Anatomy Glove Learning System improved hand-anatomy knowledge in both groups, with 3D-group self-confidence increasing over time while 2D-group confidence declined](agls-knowledge-gains-sustained-confidence-3d-group.md) — related
-- [Both groups retained cardiac cycle knowledge equally well at the six-month follow-up assessment](dramatization-six-month-retention-equal-groups.md) — related
+- [Six months after receiving both a lecture and a dramatization on the cardiac cycle, in opposite orders, two groups of medical students showed no significant loss from their immediate posttest scores](dramatization-six-month-retention-equal-groups.md) — related

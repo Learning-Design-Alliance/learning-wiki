@@ -67,7 +67,7 @@ Problems in the article itself, found on checking this page against it: Table 6 
 ## Related Claims
 - Secondary students report above-average critical reading self-efficacy but only moderate (\"sometimes\") reading culture; difficulty and research subdimensions are lowest — related
 - [No statistically significant differences in anxiety reduction across 7th, 8th, and 9th grade students](peer-tutoring-anxiety-no-grade-differences.md) — related
-- [The intervention significantly benefited 6th-grade students but showed no significant effects for 7th or 8th graders](assistments-grade-6-differential-impact.md) — related
+- [With ASSISTments, 6th graders scored slightly higher than matched comparison students (effect size 0.07), while 7th and 8th graders showed no significant difference](assistments-grade-6-differential-impact.md) — related
 - [Reading culture subdimensions explain 39% of variance in critical reading self-efficacy; individual development/reading and basic reading skills are significant predictors, visual reading and book selection are not](reading-culture-predicts-crse-subdimensions.md) — related
 - [No significant gender differences in either critical reading self-efficacy or reading culture among secondary students](no-gender-differences-crse-reading-culture.md) — related
 - [The homework management–homework behavior link is stronger for grades 7–8 than for grades 5–6](homework-management-behavior-link-stronger-older-grades.md) — related

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1371/journal.pone.0089900"
     title: "Galuschka Katharina, Ise Elena, Krick Kathrin, Schulte-Körne Gerd. (2014). Effectiveness of Treatment Approaches for Children and Adolescents with Reading Disabilities: A Meta-Analysis of Randomized Controlled Trials. PLoS ONE. https://doi.org/10.1371/journal.pone.0089900"
     author: Galuschka Katharina, Ise Elena, Krick Kathrin, Schulte-Körne Gerd
-    q: 3
+    q: 4
     i: 1
     kind: quant-synthesis
     rigour: 3
@@ -23,11 +23,11 @@ sources:
 # Phonics instruction shows a small but statistically significant effect on spelling performance in children and adolescents with reading disabilities
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i1` small
+> **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i1` small
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Ten studies evaluating phonics instruction on spelling performance revealed a small but statistically significant mean effect size (Hedges g = 0.336). [→ Galuschka Katharina 2014](#galuschka-katharina-2014)
+`q4 i1` Ten studies evaluating phonics instruction on spelling performance revealed a small but statistically significant mean effect size (Hedges g = 0.336). [→ Galuschka Katharina 2014](#galuschka-katharina-2014)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Galuschka Katharina, Ise Elena, Krick Kathrin, Schulte-Körne Gerd. (2014). Effectiveness of Treatment Approaches for Children and Adolescents with Reading Disabilities: A Meta-Analysis of Randomized Controlled Trials. PLoS ONE. https://doi.org/10.1371/journal.pone.0089900
 
-`q3 · i1` · `quant-synthesis · r3`
+`q4 · i1` · `quant-synthesis · r3`
 
 Random-effects meta-analysis of ten phonics instruction comparisons that conducted spelling tests before and after treatment. The pooled Hedges g effect size was g = 0.336 with a 95% CI of [0.062, 0.610] and I2 = 22%, described as "a small but statistically significant mean effect size".
 

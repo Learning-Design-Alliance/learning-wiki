@@ -46,5 +46,5 @@ SEM analysis of stratified random sample of 278 teachers from ten Ethiopian coll
 
 ## Related Claims
 - [The direct effect of general pedagogical knowledge on student engagement is not significant](gpk-direct-effect-on-engagement-nonsignificant.md) — related
-- [Instructional communication strongly predicts perceived student engagement (β = 0.82)](ic-strongly-predicts-student-engagement.md) — related
+- [Teachers who rate their own instructional communication more highly also rate their students as more engaged (β = 0.82)](ic-strongly-predicts-student-engagement.md) — related
 - [Instructional communication fully mediates the relationship between general pedagogical knowledge and student engagement](ic-fully-mediates-gpk-engagement.md) — related

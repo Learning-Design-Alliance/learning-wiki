@@ -65,5 +65,5 @@ Sobel-tested mediation in the same models: cognitive load carried an indirect qu
 
 ## Related Claims
 - [The linear effect of task difficulty on cognitive strategy use is competitively mediated by learner resources: difficulty decreases resources, which lowers strategy use, while a positive direct effect remains](resources-competitive-mediation-cognitive-strategies.md) — related
-- [Perceived task difficulty relates to cognitive strategy use with both a linear and a negative quadratic (inverted U) component, and the quadratic relationship is fully mediated by cognitive load](task-difficulty-inverted-u-cognitive-strategies.md) — related
+- [Students' self-reported use of cognitive strategies has both a linear and a negative quadratic (inverted U) relation to perceived task difficulty, and the quadratic relation is statistically mediated by reported cognitive load](task-difficulty-inverted-u-cognitive-strategies.md) — related
 - [Perceived task difficulty relates to metacognitive strategy use only linearly, with no significant quadratic component](task-difficulty-linear-metacognitive-strategies.md) — related

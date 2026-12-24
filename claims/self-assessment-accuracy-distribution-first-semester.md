@@ -15,7 +15,7 @@ sources:
     resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11515314/"
     title: "Knof Harald, Berndt Markus, Shiozawa Thomas. (2024). Prevalence of Dunning-Kruger effect in first semester medical students: a correlational study of self-assessment and actual academic performance. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11515314/"
     author: Knof Harald, Berndt Markus, Shiozawa Thomas
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
@@ -24,11 +24,11 @@ sources:
 # Most first-semester medical students misjudge their oral anatomy exam performance: 35.5% overestimate, 46.0% underestimate, and only 18.5% assess themselves accurately
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q3`
+> **Evidence** · 1 study · associational `r1` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2029: baselines and conditions change
 
 ## Subclaims
-`q3 i?` Among N = 426 participants, 18.5% assessed themselves accurately, 35.5% overestimated, and 46.0% underestimated their performance. [→ Knof Harald 2024](#knof-harald-2024)
+`q1 i?` Among N = 426 participants, 18.5% assessed themselves accurately, 35.5% overestimated, and 46.0% underestimated their performance. [→ Knof Harald 2024](#knof-harald-2024)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Knof Harald, Berndt Markus, Shiozawa Thomas. (2024). Prevalence of Dunning-Kruger effect in first semester medical students: a correlational study of self-assessment and actual academic performance. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11515314/
 
-`q3 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
-Descriptive analysis of the self-assessment accuracy distribution in the same N = 426 sample of first-semester medical students surveyed before exam results were announced. The study reports "18.5% assessed themselves accurately, 35.5% overestimated, and 46.0% underestimated their performance". Mean deviation was -0.26 points (SD 2.59), indicating slight underestimation on average. No effect size is printed, so impact is coded i? (no magnitude reported; not a null effect).
+Descriptive analysis of the self-assessment accuracy distribution in the same N = 426 sample of first-semester medical students surveyed before exam results were announced; accurate meant naming the exact grade received on a 0–15 point scale. The study reports "18.5% assessed themselves accurately, 35.5% overestimated, and 46.0% underestimated their performance". Mean deviation was -0.26 points (SD 2.59), indicating slight underestimation on average. No effect size is printed, so impact is coded i? (no magnitude reported; not a null effect).
 
 > "Among participants (N = 426), 18.5% assessed themselves accurately, 35.5% overestimated, and 46.0% underestimated their performance."
 

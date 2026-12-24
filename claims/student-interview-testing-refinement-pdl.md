@@ -47,4 +47,4 @@ Qualitative design-based testing via think-aloud student interviews of the simul
 ## Related Claims
 - [The framework reliably captures and differentiates students' model-based reasoning in think-aloud lab interviews](framework-captures-and-differentiates-student-reasoning.md) — a broader claim this one bears on
 - [Students in an upper-division physics lab engage in meaningful modeling of measurement tools, not just knob-turning](students-meaningfully-model-measurement-tools.md) — related
-- [Think-aloud interviews validate the framework's focus on measurement system models](think-aloud-validation-measurement-system-models.md) — related
+- [In think-aloud interviews, eight physics students built, revised and questioned models of their measurement equipment, which the authors take as support for treating measurement systems as a focus of modeling](think-aloud-validation-measurement-system-models.md) — related

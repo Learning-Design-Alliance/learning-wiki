@@ -13,7 +13,7 @@ generated:
 # Practice Testing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 85 claims (41 for, 39 mixed, 5 against) · 58 studies (33 causal, 9 review, 6 quant-synthesis, 5 associational, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 21 of 58 report an effect size · 80 claims rest on one study
+> **Evidence** · 84 claims (40 for, 39 mixed, 5 against) · 57 studies (33 causal, 9 review, 6 quant-synthesis, 5 associational, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 22 of 57 report an effect size · 79 claims rest on one study
 
 ## Description
 Practice testing (retrieval practice) asks learners to recall or apply information from memory — via low- or no-stakes quizzes, flashcards, free recall, or problem-solving — before or instead of restudying. The act of successful retrieval itself strengthens memory and reveals gaps, making testing a learning event rather than merely an assessment event.
@@ -63,7 +63,6 @@ Retrieval practice produces substantially larger and more durable learning gains
 - [A review reports that in three cued-recall studies pretesting helps paired-associate learning only when correct-answer feedback is immediate, but helps trivia-fact learning even when feedback is delayed up to 24 hours](../claims/feedback-timing-moderates-pretesting.md) [~W]
 - [Retrieval practice produces reliable positive effects at short delays, although some forgetting must set in so that the final test is not at ceiling](../claims/retrieval-practice-effects-occur-at-short-delays-when-final-tests-avoid-ceiling.md) [+W]
 - [Retrieval practice enhances learning across domains and the lifespan in applied educational settings](../claims/retrieval-practice-enhances-learning-applied-settings.md) [+W]
-- [A math teacher whose students had typically prepared for tests by rereading notes implemented three retrieval-practice strategies after learning that rereading is not effective for long-term retention](../claims/retrieval-practice-implementation-case-newell.md) [+W]
 - [Items retrieved successfully more often during learning were more likely to be recalled on a final test, in two experiments and in a medical-student cross-over study](../claims/repeated-retrieval-success-predicts-final-recall.md) [+W]
 - [Pre-instruction testing enhances memory for directly tested text content relative to non-testing controls, at both immediate and one-week delayed posttests](../claims/pretesting-enhances-learning.md) [+W]
 - [Retrieval practice enhances performance on final inference and transfer questions relative to restudying, although a single-word fill-in-the-blank task did not](../claims/retrieval-practice-improves-final-inference-and-transfer-questions.md) [~W]
@@ -72,7 +71,7 @@ Retrieval practice produces substantially larger and more durable learning gains
 - [Students given retrieval practice instructions spontaneously used a repeated retrieval strategy on new materials one week later without further instructions](../claims/spontaneous-strategy-transfer-one-week-delay.md) [+W]
 - [Testing benefits retention over a conservative restudy control, establishing the testing effect as robust](../claims/testing-effect-robust-versus-restudy-control.md) [+W]
 - [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course](../claims/classroom-pretesting-exam-gains.md) [~W]
-- [Post-baseline practice condition has a significant multivariate effect on combined posttest performance and observed practice effort after adaptive AI-assisted pretesting](../claims/condition-multivariate-effect-posttest-effort.md) [+W]
+- [After adaptive AI-assisted pretesting, adaptive and fixed spaced retrieval both drew more observed practice effort than learner-directed AI study, but only adaptive retrieval gave significantly higher posttest scores](../claims/condition-multivariate-effect-posttest-effort.md) [+W]
 - [Transfer of test-enhanced learning is greatest across test formats, to application and inference questions, to medical diagnosis problems, and to mediator and related word cues](../claims/transfer-greatest-test-formats-application-inference-medical-mediator-cues.md) [+W]
 - [Practice testing yields transferrable learning relative to a nontesting reexposure control condition (d = 0.40)](../claims/testing-yields-transfer-versus-reexposure-control-d-040.md) [+W]
 - [Effects of pre-instruction testing on untested but studied materials are highly inconsistent across experiments and materials](../claims/pretesting-untested-materials-inconsistent.md) [~W]
@@ -105,7 +104,7 @@ Retrieval practice produces substantially larger and more durable learning gains
 - [Taking an immediate plus delayed final test yields higher delayed test performance with less invested effort than taking only a delayed test (Experiment 2)](../claims/immediate-plus-delayed-test-advantage-exp2.md) [+W]
 - [Testing after studying four worked examples does not enhance delayed test performance compared with restudy among vocational education students in probability calculation (Experiment 4)](../claims/exp4-no-testing-effect-vocational-probability.md) [-W]
 - [Overt retrieval also outperforms covert retrieval for key terms, but with a smaller advantage than for definitions](../claims/overt-beats-covert-retrieval-key-terms-smaller.md) [~W]
-- [Transfer across response formats is incomplete: practicing terms benefited definition recall, but practicing definitions showed no overt-over-covert advantage on a term test](../claims/transfer-across-term-definition-formats-mixed.md) [~M]
+- [Retrieval practice transfers weakly across formats: practicing definitions gave no overt-over-covert advantage on a term test, and practicing terms did not raise definition recall above restudy](../claims/transfer-across-term-definition-formats-mixed.md) [~M]
 - [On day 15 only students whose individual feedback showed a retrieval practice benefit still chose it more often than at baseline; students given general instruction did not, though the two groups did not differ directly](../claims/individual-feedback-superior-to-general-instruction-long-term.md) [~W]
 - [Retrieval practice yields better delayed test performance than restudy (the testing effect) in both experiments](../claims/testing-effect-confirmed-anatomical-image-name-pairs.md) [+W]
 - [Students who benefited from retrieval practice rated it as more effective after receiving individual feedback, while other groups showed no statistically significant change (Experiment 1)](../claims/individual-feedback-changes-retrieval-practice-beliefs-only-for-beneficiaries.md) [~W]

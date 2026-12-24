@@ -17,7 +17,7 @@ sources:
 # Scientific induction as a learning-environment framework that maps onto the four principles of productive disciplinary engagement
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article frames scientific induction as a classroom process in which students observe physical phenomena, collect evidence, postulate and test claims about mechanisms, and communicate evidence-based claims to peers for evaluation. The authors see "almost a one-to-one correspondence" between this process and Engle and Conant's four measures of productive disciplinary engagement, in which "students to be authors and producers of knowledge (…) rather than mere consumers". They use this framework to explain why inductive physics environments can include ELLs.
@@ -38,7 +38,7 @@ The article frames scientific induction as a classroom process in which students
 - co-development of science concepts and English language skills
 
 ### Claims
-- [Shared Tangible Phenomena Foster Ell Discourse Contributions](../claims/shared-tangible-phenomena-foster-ell-discourse-contributions.md) [+M]
+- [Shared Tangible Phenomena Foster Ell Discourse Contributions](../claims/shared-tangible-phenomena-foster-ell-discourse-contributions.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

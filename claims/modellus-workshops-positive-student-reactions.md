@@ -46,7 +46,7 @@ Authors' evaluation in the conclusions. They add that models can be presented as
 
 ## Related Claims
 - [Computational modelling activities with Modellus identified and resolved student difficulties with key physical and mathematical concepts during class](modellus-activities-identify-resolve-student-difficulties.md) — related
-- [Students reacted positively to the Modellus activities, found Modellus easy to learn and user-friendly, and preferred working in teams, though they felt content load was too heavy and time insufficient](positive-student-receptivity-modellus-activities.md) — related
+- [Physics students liked the Modellus modelling activities and teamwork but found the content too heavy and time too short, and concept gains matched traditional teaching](positive-student-receptivity-modellus-activities.md) — related
 - [Instructors judged that the real-time link between Modellus animations and model mathematics helped students resolve difficulties in key concepts](modellus-real-time-correspondence-resolved-difficulties.md) — related
 - [Students reported that modelling with Modellus helped them distinguish and interpret multiple representations such as trajectories and coordinate graphs](modellus-multiple-representations-interpretation.md) — a narrower finding that bears on this claim
 - [Modellus activities surfaced specific student difficulties, such as defining direction angles in the navigation convention and choosing appropriate time steps](modellus-activity-identified-student-difficulties.md) — a narrower finding that bears on this claim

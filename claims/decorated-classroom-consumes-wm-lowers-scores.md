@@ -49,4 +49,4 @@ Narrative review reporting the Fisher, Godwin, and Seltman (2014) study, in whic
 - [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) — a broader claim this one bears on
 - [Cluttered classroom walls distract children and reduce learning, while intermediate-stimulation orderly classrooms support it](orderly-classroom-environments-support-learning.md) — related
 - [Redundant and decorative elements, including emotional design embellishments, can enhance learning despite constituting potential extraneous load](emotional-design-redundancy-enhance-learning.md) — reports the opposite
-- [Reading a text with related decorative pictures yields more correct answers to knowledge items than reading the text without pictures (Experiment 1, university students)](related-decorative-pictures-improve-knowledge-exp1.md) — reports the opposite
+- [University students answered more knowledge items correctly after reading a text with related decorative pictures than without; eighth-graders in a second experiment did not](related-decorative-pictures-improve-knowledge-exp1.md) — reports the opposite

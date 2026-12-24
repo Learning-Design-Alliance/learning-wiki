@@ -45,5 +45,5 @@ Paired t-test on the 28 experimental-group prospective teachers' pre-test (mean 
 
 
 ## Related Claims
-- [ANCOVA on final test scores showed a significant difference favoring the simulation-based group, with a printed effect size of 0.90](ancova-final-test-simulation-advantage.md) — related
+- [Prospective mathematics teachers taught probability with computer simulations scored higher on a final probability test than a group taught with paper and pen](ancova-final-test-simulation-advantage.md) — related
 - [After simulation-based instruction, prospective teachers gave more flexible answers accounting for variability and revised incorrect probability ideas](simulation-post-variability-answers.md) — related

@@ -63,7 +63,7 @@ Exposure section of the survey results: block (years 2-4) students reported sign
 
 
 ## Related Claims
-- [Spiral-curriculum students identified long-term consequences of repetitive concussive injury (dementia, second impact syndrome, Parkinsonism, CTE) significantly more frequently than block students](spiral-curriculum-better-long-term-sequelae-knowledge.md) — related
+- [First-year spiral-curriculum students, who had more hours of concussion teaching, identified long-term consequences of repetitive concussive injury (dementia, second impact syndrome, Parkinsonism, CTE) more often than block-curriculum students in years 2–4](spiral-curriculum-better-long-term-sequelae-knowledge.md) — related
 - [Spiral-curriculum students received substantially more formal concussion-related teaching hours than block students (10.8 h vs 3.95 h)](spiral-curriculum-more-formal-concussion-hours.md) — related
 - [Students in both curricula showed a distinct lack of understanding of concussion diagnostic criteria, with no significant differences on most common symptoms](concussion-diagnostic-criteria-gaps-both-curricula.md) — related
 - [Spiral-curriculum students more often correctly identified that concussion can be caused by a whiplash effect from an impact to any part of the body (90% vs 70%)](spiral-curriculum-better-concussion-mechanism-knowledge.md) — related

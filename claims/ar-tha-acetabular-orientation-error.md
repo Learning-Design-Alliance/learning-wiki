@@ -46,6 +46,6 @@ One included randomized study, as reported in the review's skills results: "the 
 
 ## Related Claims
 - [Cognitive training enhances surgeons' knowledge of a procedure, operational flow, preparedness, and technical performance, including when used before performing a procedure](cognitive-training-enhances-surgical-performance.md) — possibly the same claim (merge candidate)
-- [The interactive visualization's advantage was significant for femoral stem insertion (task 3) but minimal for acetabular cup insertion (task 2)](task3-significant-iv-advantage-task2-minimal.md) — related
+- [In a laptop simulation of hip replacement, interactive 3D visualization gave a significantly larger score gain than flyover video for femoral stem insertion but not for acetabular cup insertion](task3-significant-iv-advantage-task2-minimal.md) — related
 - [VR simulation training improves orthopaedic trainees' technical proficiency and shortens operative times](vr-simulation-improves-ortho-technical-proficiency.md) — a broader claim this one bears on
 - [HMD VR training for postgraduate year 1 orthopaedic residents showed mixed benefits for THA, with only technical performance improving significantly (review reports, citing Hooper et al.)](vr-tha-resident-mixed-benefits-hooper-rct.md) — related

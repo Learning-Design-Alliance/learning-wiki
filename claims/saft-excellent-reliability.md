@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The SAFT shows excellent test-retest and inter-rater reliability for total scores
-description: The SAFT shows excellent test-retest and inter-rater reliability for total scores
+title: "The Shortened Adapted Fresno Test (SAFT) of evidence-based practice knowledge shows excellent test-retest and inter-rater reliability for total scores among occupational therapists"
+description: "The Shortened Adapted Fresno Test (SAFT) of evidence-based practice knowledge shows excellent test-retest and inter-rater reliability for total scores among occupational therapists"
 id: saft-excellent-reliability
 status: review
 generated:
@@ -16,20 +16,20 @@ sources:
     resource: "https://doi.org/10.1186/s12909-015-0475-2"
     title: "Buchanan H, Jelsma J, Siegfried N. (2015). Measuring evidence-based practice knowledge and skills in occupational therapy—a brief instrument. BMC Medical Education. https://doi.org/10.1186/s12909-015-0475-2"
     author: Buchanan H, Jelsma J, Siegfried N.
-    q: 3
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# The SAFT shows excellent test-retest and inter-rater reliability for total scores
+# The Shortened Adapted Fresno Test (SAFT) of evidence-based practice knowledge shows excellent test-retest and inter-rater reliability for total scores among occupational therapists
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q3`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2015 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` In a reliability study with 21 occupational therapists completing the SAFT twice one week apart, test-retest reliability for total scores was excellent (ICC = 0.95) and inter-rater reliability was excellent at both time points (ICC = 0.995 and 0.99). [→ Buchanan H 2015](#buchanan-h-2015)
+`q1 i?` In a reliability study with 21 occupational therapists completing the SAFT twice one week apart, test-retest reliability for total scores was excellent (ICC = 0.95) and inter-rater reliability was excellent at both time points (ICC = 0.995 and 0.99). [→ Buchanan H 2015](#buchanan-h-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ sources:
 
 Buchanan H, Jelsma J, Siegfried N. (2015). Measuring evidence-based practice knowledge and skills in occupational therapy—a brief instrument. BMC Medical Education. https://doi.org/10.1186/s12909-015-0475-2
 
-`q3 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Reliability study (Study 1) in which 21 of 26 recruited occupational therapists completed the SAFT twice, a median of 7.0 days apart, with two independent raters scoring all questionnaires. The article reports "excellent for total scores" for both test-retest and inter-rater reliability, and satisfactory internal consistency (α = 0.70).
 

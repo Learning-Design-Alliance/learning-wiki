@@ -109,7 +109,7 @@ Reviews roughly twenty years of research (since the mid-1980s) on refutation tex
 - [Advance organizers improve learning.](advance-organizers-improve-learning.md) — organizers can pre-empt misassimilation by framing new content against learners' existing schemas
 - [The learning cycle is reported as an effective means for learning science concepts and processes](learning-cycle-effective-science-learning.md) — related
 - [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
-- [A network of three mutually overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) stabilizes students' initial thinking](network-of-intuitive-ideas-stabilizes-thinking.md) — related
+- [In one group of four physics students, three overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) helped sustain a mistaken first interpretation of motion](network-of-intuitive-ideas-stabilizes-thinking.md) — related
 - [A 1970 teacher self-analysis programme argues, without data, that seeing a gap between their teaching and their goals on videotape motivates teachers to change](performance-goal-discrepancy-motivates-teacher-change.md) — related
 - [AI was found lacking in diagnosing student misconceptions because models do not understand lack of logic or sense making](ai-lacking-diagnosing-misconceptions.md) — related
 - [Training-data contamination motivates newly designed cases: models can reproduce popular tabular records that frequently appear in public notebooks](llm-tabular-data-contamination-motivation.md) — related

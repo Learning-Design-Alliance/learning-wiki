@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A higher proportion of dysfunctional behaviors during micro-failures is significantly negatively correlated with posttest scores, while the proportion of functional behaviors shows a non-significant positive correlation
-description: A higher proportion of dysfunctional behaviors during micro-failures is significantly negatively correlated with posttest scores, while the proportion of functional behaviors shows a non-significant positive correlation
+title: "Across 20 dyads, a higher share of dysfunctional behaviors during micro-failures went with lower posttest scores (one-tailed), but no single behavior correlated significantly with scores"
+description: "Across 20 dyads, a higher share of dysfunctional behaviors during micro-failures went with lower posttest scores (one-tailed), but no single behavior correlated significantly with scores"
 id: dysfunctional-behaviors-negative-posttest-correlation
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# A higher proportion of dysfunctional behaviors during micro-failures is significantly negatively correlated with posttest scores, while the proportion of functional behaviors shows a non-significant positive correlation
+# Across 20 dyads, a higher share of dysfunctional behaviors during micro-failures went with lower posttest scores (one-tailed), but no single behavior correlated significantly with scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The proportion of Dysfunctional behaviors correlated significantly negatively with dyadic posttest scores (Kendall's τ = −0.31, P < 0.05). [→ Rachel Lam 2019](#rachel-lam-2019)
+`q2 i?` The proportion of Dysfunctional behaviors correlated significantly negatively with dyadic posttest scores (Kendall's τ = −0.31, one-tailed P < 0.05), though none of the nine separate behaviors did. [→ Rachel Lam 2019](#rachel-lam-2019)
 `q2 i?` The proportion of Functional behaviors showed a non-significant positive correlation with posttest scores (Kendall's τ = 0.24, P = 0.09); equivalence was not tested. [→ Rachel Lam 2019 (2)](#rachel-lam-2019-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Rachel Lam. (2019). What students do when encountering failure in collaborative 
 
 `q2 · i?` · `associational · r1`
 
-One-tailed Kendall's tau correlations computed at the dyad level (20 dyads), collapsing across conditions, on proportions of Functional and Dysfunctional behaviors within micro-failure episodes. The negative "Kendall's τ = −0.31, P < 0.05" for Dysfunctional behaviors reached significance.
+One-tailed Kendall's tau correlations computed at the dyad level (20 dyads), collapsing across conditions, on proportions of Functional and Dysfunctional behaviors within micro-failure episodes. The negative "Kendall's τ = −0.31, P < 0.05" for Dysfunctional behaviors reached significance. The two categories were built by grouping behaviors according to whether they correlated positively or negatively with these same posttest scores, which favors finding such a result; no single behavior correlated significantly.
 
 > "There was a non-significant positive correlation between Functional behaviors and posttest scores, Kendall's τ = 0.24, P = 0.09, and a significant negative correlation between Dysfunctional behaviors and posttest scores, Kendall's τ = −0.31, P < 0.05."
 

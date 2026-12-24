@@ -38,7 +38,7 @@ The article recommends using multimedia materials alongside case review sessions
 
 ## Claims
 
-- [Case review-based learning improves orthodontic examination scores compared with lecture-based learning](../claims/cbl-improves-orthodontic-exam-scores.md) [+W]
+- [Orthodontic students randomly assigned to case review-based learning scored higher on the course examination than those assigned to lecture-based learning](../claims/cbl-improves-orthodontic-exam-scores.md) [+W]
 - [Students in the CBL group report higher satisfaction across all evaluated domains than the LBL group](../claims/cbl-higher-student-satisfaction.md) [+W]
 - [CBL is associated with improved learning interest and self-directed learning ability](../claims/cbl-improves-interest-self-directed-learning.md) [+W]
 

@@ -72,5 +72,5 @@ ANCOVA on post-intervention isomorphic declarative CK quiz scores, controlling f
 - [Neither instructional sequence produced significant far-transfer effects in either experiment](no-significant-far-transfer-effect-either-sequence.md) — related
 - [Order of worked examples and problem solving had no significant effect on application and transfer scores in experimental design or graphing](we-ps-sequence-no-effect-inquiry-competencies.md) — related
 - [Worked examples were superior for near transfer, while both worked and completion training beat conventional training for far transfer in statistics](near-far-transfer-condition-effects-statistics.md) — related
-- [PS-I outperforms I-PS on the interpersonal-relationship strategy in the near-transfer scenario (Client B)](ps-i-better-interpersonal-strategy-near-transfer.md) — reports the opposite
+- [Problem-solving before instruction, with examples from students' own attempt, led to higher interpersonal-relationship strategy scores than instruction first in the near-transfer scenario (Client B), the only significant group difference found](ps-i-better-interpersonal-strategy-near-transfer.md) — reports the opposite
 - [No significant differences were observed between the direct contact and multicomponent intervention groups at post-test](no-difference-direct-vs-multicomponent.md) — related

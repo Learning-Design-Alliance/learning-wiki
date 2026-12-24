@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Computer-assisted Roundhouse Diagrams produced higher posttest scores than the Context-Based Learning curriculum alone on a 9th-grade Force and Motion multiple-choice achievement test
-description: Computer-assisted Roundhouse Diagrams produced higher posttest scores than the Context-Based Learning curriculum alone on a 9th-grade Force and Motion multiple-choice achievement test
+title: "A 9th-grade class that also made computer-assisted Roundhouse Diagrams scored higher on a Force and Motion multiple-choice test than a class taught with Context-Based Learning alone"
+description: "A 9th-grade class that also made computer-assisted Roundhouse Diagrams scored higher on a Force and Motion multiple-choice test than a class taught with Context-Based Learning alone"
 id: roundhouse-diagrams-higher-achievement-test-posttest
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Computer-assisted Roundhouse Diagrams produced higher posttest scores than the Context-Based Learning curriculum alone on a 9th-grade Force and Motion multiple-choice achievement test
+# A 9th-grade class that also made computer-assisted Roundhouse Diagrams scored higher on a Force and Motion multiple-choice test than a class taught with Context-Based Learning alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
@@ -37,12 +37,12 @@ F. Kocakaya, S. Gönen. (2014). Influence of Computer-Assisted Roundhouse Diagra
 
 `q2 · i2` · `causal · r2`
 
-Quasi-experimental pretest-posttest control-group study in a Diyarbakır high school: experimental group n=30, control group n=17. Independent sample t-test of posttest means (6.4 vs 4.41) gave t=2.531, p=0.015; the authors report "medium effect size ( η2=0.12 d=0,38)".
+Quasi-experimental pretest-posttest control-group study in a Diyarbakır high school: experimental group n=30, control group n=17. Independent sample t-test of posttest means (6.4 vs 4.41) gave t=2.531, p=0.015; the authors report "medium effect size ( η2=0.12 d=0,38)", two figures that do not agree with each other. Pretest scores did not differ significantly.
 
 > "At the end of the study, the results of the Force and Motion Subject Achievement Test applied to the experimental and control groups revealed that the experimental group was more successful than the control group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Prints an effect size of eta squared 0.12 together with d = 0.38; the reported t (2.531, n = 30 and 17) fits eta squared 0.12 but not d = 0.38. i2 was kept on the eta squared and the authors' label "medium".
 
 ## Related Claims
 - [Both groups showed statistically significant pretest-posttest gains on the short-answer questions test](both-groups-gain-short-answer-test.md) — related

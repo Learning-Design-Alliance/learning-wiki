@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)"
-description: "Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)"
+title: "Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)"
+description: "Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)"
 id: immersion-principle-no-vr-benefit
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)
+# Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q3` · `i0` negligible
 > **Currency** · newest study 2024 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i0` Across 9 experimental tests, adding 3D immersive virtual reality did not improve learning over corresponding 2D desktop presentations, with a mean effect size of -0.10. [→ Richard E. Mayer 2024](#richard-e-mayer-2024)
+`q3 i0` Across 9 experimental tests, adding 3D immersive virtual reality did not improve learning over corresponding 2D desktop presentations, with a listed effect size of -0.10. [→ Richard E. Mayer 2024](#richard-e-mayer-2024)
 
 ## Evidence
 
@@ -79,7 +79,7 @@ Table 6 summary of the author's lab's experimental tests reports the immersion p
 - [A mixed-methods study of orthodontic residents found no significant difference in overall performance across 2D, 3D, and VR surgical simulations, with residents ready to adopt VR](residents-performance-2d-3d-vr-no-difference.md) — a narrower finding that bears on this claim
 - [VR's score advantage over traditional methods (SMD = 0.81) does not hold against other 2D digital methods (SMD = 0.35, non-significant)](vr-anatomy-advantage-depends-on-comparator.md) — related
 - [VR design review simulation improves construction students' error detection compared with 2D drawings](vr-design-review-improves-error-detection.md) — reports the opposite
-- [Non-immersive classroom visualization shows no significant contemporaneous-gain advantage over no visualizations, and its Post-Pre advantage reverses relative to the control group](classroom-visualization-no-advantage.md) — a narrower finding that bears on this claim
+- [Visualizations on a flat classroom screen showed no significant advantage over no visualizations right after instruction, and weeks later the control classes had the larger gain](classroom-visualization-no-advantage.md) — a narrower finding that bears on this claim
 - [Metaverse-based interactive VR instruction is associated with higher overall anatomy test performance than a conventional 2D online lecture](metaverse-vr-higher-overall-anatomy-test-performance.md) — reports the opposite
 - [Screen-based 360° contextual simulation videos yield higher posttest Educational Practices Questionnaire scores than dose-matched 2D videos](360-video-higher-epq-nursing.md) — a narrower finding that bears on this claim
 - [Screen-based 360° contextual simulation videos yield higher posttest Student Satisfaction and Self-Confidence in Learning scores than dose-matched 2D videos](360-video-higher-scls-nursing.md) — a narrower finding that bears on this claim
@@ -94,7 +94,7 @@ Table 6 summary of the author's lab's experimental tests reports the immersion p
 - [No statistically significant difference between VR and control groups in offline image interpretation or patient inquiry scores](no-difference-offline-image-reading-patient-inquiry.md) — a narrower finding that bears on this claim
 - [Post-intervention, a majority of students preferred the virtual learning module over traditional teaching and VR headset over desktop delivery](post-intervention-preference-vl-and-vr.md) — related
 - [Baseline clinical communication self-efficacy (SE12) did not differ significantly between students allocated to the VR headset versus desktop application](se12-no-difference-between-modalities.md) — related
-- [3D vision increases difficulty focusing only in the first training session, with no other visual or physical side effects](3d-difficulty-focusing-first-session-only.md) — related
+- [Novices training with 3D vision reported more difficulty focusing than a 2D group after the first session, while other discomfort ratings did not differ significantly](3d-difficulty-focusing-first-session-only.md) — related
 - [Students perceived 3D printed bone models as better than 2D images or a single skeleton and reported deeper learning and increased confidence](3d-printed-models-perceived-deeper-learning.md) — related
 - [Both 3D and 2D groups improve on efficiency parameters with repeated attempts, with no differential learning-curve benefit from 3D](both-groups-improve-over-attempts-no-interaction.md) — a narrower finding that bears on this claim
 - [Viewing 360° scenarios through a head-mounted display generated high presence that elicited emotional awareness and engagement perceived as supporting learning](vr-hmd-presence-elicits-emotional-awareness-learning.md) — reports the opposite
@@ -130,7 +130,7 @@ Table 6 summary of the author's lab's experimental tests reports the immersion p
 - [Several studies found no significant difference between I-VR and desktop VR, video, textbook or lecture comparisons](ivr-null-comparisons-no-difference.md) — a narrower finding that bears on this claim
 - [Whole-body embodied learning in an interactive digital environment yields higher performance, engagement and attitudes than desktop learning](whole-body-embodied-learning-outperforms-desktop.md) — reports the opposite
 - [HMDs increase motivation and enjoyment but do not improve anatomy knowledge test performance versus textbooks](hmd-anatomy-motivation-no-knowledge-gain.md) — a narrower finding that bears on this claim
-- [Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
+- [Trials of nonimmersive 2D virtual simulation showed larger skills effects than trials of immersive 3D environments, but the nonimmersive trials were also the ones with longer sessions](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
 - [HMD-based VR training can foster empathy and increase surgical self-confidence](hmd-attitude-empathy-self-confidence.md) — related
 - [No relative advantage or disadvantage of IVR can be determined compared to other electronic media](ivr-no-advantage-electronic-media.md) — related
 - [IVR shows a clear advantage over teacher-based instruction and analog media, particularly for acquiring declarative knowledge](ivr-outperforms-analog-media-declarative-knowledge.md) — reports the opposite

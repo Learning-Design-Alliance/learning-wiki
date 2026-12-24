@@ -45,4 +45,4 @@ Descriptive analysis of the histogram of mean scores for the nine oral communica
 
 
 ## Related Claims
-- [Prior research found CREACT significantly improved creative performance on poem and story tasks but had a low effect on a paradox task](creact-previous-language-arts-evidence.md) — related
+- [High school students' creative performance rose significantly on poem and story tasks after six CREACT lessons, with a low effect on a paradox task, in an earlier one-group study reported second-hand](creact-previous-language-arts-evidence.md) — related

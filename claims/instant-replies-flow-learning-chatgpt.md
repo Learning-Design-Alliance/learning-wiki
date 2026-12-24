@@ -65,7 +65,6 @@ Reflective note written after the first 3-h Friday session and quoted in the Res
 
 ## Related Claims
 - [ChatGPT 3.5 provided enough content for a novice to form a general idea of a technical topic and acted as a motivating more knowledgeable other](chatgpt-35-mko-scaffolded-general-understanding.md) — related
-- [Providing all students with instant personalised guidance at the same time is a challenge for flipped learning that ChatGPT-FLGA was designed to address](flipped-learning-personalised-guidance-gap.md) — related
 - [Learner-level challenges of ChatGPT in STEAM IBL include over-reliance, inaccurate or irrelevant feedback, conceptual confusion, and diminished creativity](chatgpt-steam-ibl-learner-challenges.md) — related
 - [Struggling lab groups asked ChatGPT only simple questions with little follow-up, while successful groups probed deeply and double-checked answers](lab-group-chatgpt-interaction-depth-varies-by-success.md) — related
 - [Learning with ChatGPT produced a feeling of knowing that overestimated actual knowledge, which external expert assessment later revealed](overestimated-knowledge-feeling-of-knowing-chatgpt.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual patient simulators show construct validity for assessing psychopharmacology proficiency
-description: Virtual patient simulators show construct validity for assessing psychopharmacology proficiency
+title: "Scores on one virtual patient simulator correlated, at class level, with residents' exam scores in somatic therapies, which suggests construct validity for assessing psychopharmacology proficiency"
+description: "Scores on one virtual patient simulator correlated, at class level, with residents' exam scores in somatic therapies, which suggests construct validity for assessing psychopharmacology proficiency"
 id: virtual-patient-simulator-construct-validity-psychopharmacology
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Virtual patient simulators show construct validity for assessing psychopharmacology proficiency
+# Scores on one virtual patient simulator correlated, at class level, with residents' exam scores in somatic therapies, which suggests construct validity for assessing psychopharmacology proficiency
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` A virtual patient-based assessment simulator's mean total score correlated significantly with residents' PRITE somatic therapies subscale scores, suggesting construct validity. [→ Mohd Amiruddin Mohd Kassim 2025](#mohd-amiruddin-mohd-kassim-2025)
+`q2 i?` For one virtual patient-based assessment simulator, the mean total score of each residency class correlated significantly with the class mean on the PRITE somatic therapies subscale, suggesting construct validity. [→ Mohd Amiruddin Mohd Kassim 2025](#mohd-amiruddin-mohd-kassim-2025)
 
 ## Evidence
 

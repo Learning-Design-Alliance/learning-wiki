@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teacher repetition and translation as unplanned scaffolding can hinder rather than facilitate learning
-description: Teacher repetition and translation as unplanned scaffolding can hinder rather than facilitate learning
+title: "One researcher observed that teachers' unplanned use of repetition and translation as scaffolding in Cypriot after-school language classes hindered rather than facilitated learning"
+description: "One researcher observed that teachers' unplanned use of repetition and translation as scaffolding in Cypriot after-school language classes hindered rather than facilitated learning"
 id: repetition-translation-scaffolding-hinders-learning
 status: review
 generated:
@@ -14,21 +14,21 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1176847"
     title: "Dean, A. C. (2014). The Interactional Dimension of LOA: Within and Beyond the Classroom. Teachers College, Columbia University Working Papers in TESOL & Applied Linguistics. https://eric.ed.gov/?id=EJ1176847"
     author: Dean, A. C.
-    q: 2
+    q: 1
     i: "?"
     kind: review
     rigour: 2
 ---
 
-# Teacher repetition and translation as unplanned scaffolding can hinder rather than facilitate learning
+# One researcher observed that teachers' unplanned use of repetition and translation as scaffolding in Cypriot after-school language classes hindered rather than facilitated learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 1 study · review `r2` · `q1`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` In Cypriot after-school language programs, teachers' tendency to employ repetition and translation as scaffolding hindered learning. [→ Dean 2014](#dean-2014)
+`q1 i?` Tsagari (2014) observed that teachers' tendency to use repetition and translation as scaffolding in Cypriot after-school language programs hindered learning. [→ Dean 2014](#dean-2014)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Dean, A. C. (2014). The Interactional Dimension of LOA: Within and Beyond the Classroom. Teachers College, Columbia University Working Papers in TESOL & Applied Linguistics. https://eric.ed.gov/?id=EJ1176847
 
-`q2 · i?` · `review · r2`
+`q1 · i?` · `review · r2`
 
-The forum reports Tsagari's (2014) empirical study of teacher-student exchanges in Cypriot Frontistiria after-school language programs, illustrating instances of failed interaction and concern for teachers' approach to "unplanned interventions."
+The forum paper summarises Tsagari's (2014) conference talk on an empirical study of teacher-student exchanges in Cypriot Frontistiria after-school language programs, illustrating instances of failed interaction and concern for teachers' approach to "unplanned interventions." It gives no measure of learning.
 
 > "Tsagari observed that teachers' tendency to employ repetition and translation as scaffolding hinders learning rather than facilitates it."
 

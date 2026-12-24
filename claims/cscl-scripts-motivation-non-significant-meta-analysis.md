@@ -23,8 +23,8 @@ sources:
     resource: "https://doi.org/10.1007/s11412-020-09316-4"
     title: "Radkowitsch, A., Vogel, F., & Fischer, F. (2020). Good for learning, bad for motivation? A meta-analysis on the effects of computer-supported collaboration scripts. International Journal of Computer-Supported Collaborative Learning, 15, 5–47. https://doi.org/10.1007/s11412-020-09316-4"
     author: "Radkowitsch, A., Vogel, F., & Fischer, F."
-    q: 3
-    i: "?"
+    q: 4
+    i: 0
     kind: quant-synthesis
     rigour: "?"
 ---
@@ -32,14 +32,14 @@ sources:
 # The editorial reports that a meta-analysis of 53 primary studies found CSCL collaboration scripts had a non-significant positive effect on motivation, countering criticism that scripts harm motivation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r1` · `q2`–`q3`
+> **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r1` · `q2`–`q4` · `i0` negligible
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
 `q2 i?` A meta-analysis synthesizing 53 primary studies compared CSCL-script-supported collaboration with unguided collaborative learning and found a non-significant positive effect on motivation, offering counter-evidence against claims of negative motivational effects. [→ Carolyn Rosé & Sanna Järvelä & Sten Ludvigsen 2020](#carolyn-rose-sanna-jarvela-sten-ludvigsen-2020)
 
-`q3 i?` Learning with CSCL scripts leads to a non-significant positive effect on motivation (Hedges' g = 0.13) relative to unguided collaborative learning. [→ Radkowitsch 2020](#radkowitsch-2020)
+`q4 i0` Learning with CSCL scripts leads to a non-significant positive effect on motivation (Hedges' g = 0.13, 95% CI −0.01 to 0.27) relative to unguided collaborative learning. [→ Radkowitsch 2020](#radkowitsch-2020)
 
 ## Evidence
 
@@ -57,9 +57,9 @@ Editorial report of the meta-analysis by Radkowitsch, Vogel and Fischer, which t
 
 Radkowitsch, A., Vogel, F., & Fischer, F. (2020). Good for learning, bad for motivation? A meta-analysis on the effects of computer-supported collaboration scripts. International Journal of Computer-Supported Collaborative Learning, 15, 5–47. https://doi.org/10.1007/s11412-020-09316-4
 
-`q3 · i?` · `quant-synthesis · r?`
+`q4 · i0` · `quant-synthesis · r?`
 
-Random-effects meta-analysis of 33 motivation effect sizes (9 independent) from 53 experimental studies comparing CSCL-scripted to unguided collaborative learning, yielding "a non-significant positive effect with a Hedges' g of 0.13". No effect size beyond g is printed for this finding.
+Random-effects synthesis of 33 motivation effect sizes (9 independent) from a meta-analysis of 53 experimental and quasi-experimental studies comparing CSCL-scripted to unguided collaborative learning, yielding "a non-significant positive effect with a Hedges' g of 0.13". The 95% confidence interval runs from −0.01 to 0.27 (Table 1).
 
 > "In total, the included studies reported 33 effects of CSCL scripts on motivation, of which 9 effects were independent. The analyses yielded a non-significant positive effect with a Hedges' g of 0.13 (see Table 1)."
 

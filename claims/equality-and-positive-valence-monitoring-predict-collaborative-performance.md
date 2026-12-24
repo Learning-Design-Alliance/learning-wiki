@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1007/s11409-021-09279-3"
     title: "Haataja, E., Malmberg, J., Dindar, M., & Järvelä, S. (2021). The pivotal role of monitoring for collaborative problem solving seen in interaction, performance, and interpersonal physiology. Metacognition and Learning, 17, 241–268. https://doi.org/10.1007/s11409-021-09279-3"
     author: "Haataja, E., Malmberg, J., Dindar, M., & Järvelä, S."
-    q: 3
+    q: 1
     i: "?"
     kind: associational
     rigour: 2
@@ -23,12 +23,12 @@ sources:
 # Higher equality of participation in monitoring interactions and more monitoring with positive valence predict better collaborative task performance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
+> **Evidence** · 1 study · associational `r2` · `q1`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Higher equality of participation in monitoring interactions positively predicts collaborative task performance. [→ Haataja 2021](#haataja-2021)
-`q3 i?` More monitoring with positive valence positively predicts collaborative task performance. [→ Haataja 2021](#haataja-2021)
+`q1 i?` Higher equality of participation in monitoring interactions was associated with better group performance in the next simulated month (β = 0.17). [→ Haataja 2021](#haataja-2021)
+`q1 i?` More monitoring with positive valence (remarks that the work is on track) was associated with better group performance in the next simulated month (β = 0.17). [→ Haataja 2021](#haataja-2021)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Haataja, E., Malmberg, J., Dindar, M., & Järvelä, S. (2021). The pivotal role of monitoring for collaborative problem solving seen in interaction, performance, and interpersonal physiology. Metacognition and Learning, 17, 241–268. https://doi.org/10.1007/s11409-021-09279-3
 
-`q3 · i?` · `associational · r2`
+`q1 · i?` · `associational · r2`
 
-GEE analysis of video-coded monitoring interactions from 19 groups of three (N = 57) during a business simulation's exploration phase. The best-fitting model showed "higher equality of participation in monitoring interactions and more monitoring with positive valence predicted better task performance following the transition episodes." Both were significant positive predictors.
+GEE analysis of video-coded monitoring interactions from 19 groups of three (N = 57) during a business simulation's exploration phase. The best-fitting model showed "higher equality of participation in monitoring interactions and more monitoring with positive valence predicted better task performance following the transition episodes." Both were significant positive predictors (β = 0.17 each). Performance was the change in the simulated company's value in the following month, not a test of learning, and nothing was manipulated, so the result is an association.
 
 > "This result means that higher equality of participation in monitoring interactions and more monitoring with positive valence predicted better task performance following the transition episodes."
 

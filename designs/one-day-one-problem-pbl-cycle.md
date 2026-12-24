@@ -10,7 +10,7 @@ generated:
 sources:
   - id: rotgans-jerome-i-2011
     resource: "https://doi.org/10.1007/s10459-011-9299-y"
-    title: "Rotgans Jerome I., O'Grady Glen, Alwis W. A. M. (2011). One-day, one-problem. Advances in Health Sciences Education. https://doi.org/10.1007/s10459-011-9299-y"
+    title: "Rotgans Jerome I., O'Grady Glen, Alwis W. A. M. (2011). Introduction: studies on the learning process in the one-day, one-problem approach to problem-based learning. Advances in Health Sciences Education. https://doi.org/10.1007/s10459-011-9299-y"
     author: "Rotgans Jerome I., O'Grady Glen, Alwis W. A. M"
 ---
 
@@ -50,4 +50,4 @@ A compressed PBL variant in which "students work on one problem each day", each 
 -
 
 ## Key Sources
-- Rotgans Jerome I., O'Grady Glen, Alwis W. A. M. (2011). One-day, one-problem. Advances in Health Sciences Education. https://doi.org/10.1007/s10459-011-9299-y
+- Rotgans Jerome I., O'Grady Glen, Alwis W. A. M. (2011). Introduction: studies on the learning process in the one-day, one-problem approach to problem-based learning. Advances in Health Sciences Education. https://doi.org/10.1007/s10459-011-9299-y

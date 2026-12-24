@@ -46,7 +46,6 @@ Pre/post survey study of 24 PGY-3 residents leading mirrored in situ simulations
 
 ## Related Claims
 - [Residents rated the mirror simulation program highly for perceived benefit and interest, averaging 3.87 and 4.08 out of 5](mirror-sim-benefit-interest-ratings.md) — related
-- [Most PGY-3 residents (83% of 2023–2024 participants) endorsed practice changes, and free-text feedback highlighted debriefing, patient mirroring, and the in situ location as most valuable](mirror-sim-practice-change-qualitative.md) — related
 - [In situ mirror simulation significantly increases confidence in the non-technical skill of performing a debrief, but not in fixed skills such as ACLS protocol knowledge or team-leader role assignment](mirror-sim-debrief-gain-fixed-skills-null.md) — a narrower finding that bears on this claim
 - [The simulation session increased intern self-reported confidence in managing post-ROSC patients and communicating handoffs](post-rosc-simulation-increased-confidence.md) — related
 - [Residents' confidence increased significantly after two rounds of simulator practice in both feedback and no-feedback groups, with no significant difference between groups](simulator-confidence-increases-both-groups.md) — related

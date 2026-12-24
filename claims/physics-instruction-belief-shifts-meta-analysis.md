@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Ordinary physics courses produce negative or zero shifts in students' expert-like beliefs, while model-building and explicit belief-development courses produce positive shifts"
-description: "Ordinary physics courses produce negative or zero shifts in students' expert-like beliefs, while model-building and explicit belief-development courses produce positive shifts"
+title: "Students' expert-like beliefs about physics fell on average in ordinary physics courses and rose in courses focused on model-building or on developing beliefs"
+description: "Students' expert-like beliefs about physics fell on average in ordinary physics courses and rose in courses focused on model-building or on developing beliefs"
 id: physics-instruction-belief-shifts-meta-analysis
 status: review
 generated:
@@ -20,15 +20,15 @@ sources:
     rigour: 2
 ---
 
-# Ordinary physics courses produce negative or zero shifts in students' expert-like beliefs, while model-building and explicit belief-development courses produce positive shifts
+# Students' expert-like beliefs about physics fell on average in ordinary physics courses and rose in courses focused on model-building or on developing beliefs
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In typical physics classes, students' beliefs deteriorate or at best stay the same over a semester. [→ Adrian Madsen 2014](#adrian-madsen-2014)
-`q3 i?` Courses with explicit focus on model-building or developing expert-like beliefs lead to significant improvements in beliefs. [→ Adrian Madsen 2014](#adrian-madsen-2014)
+`q3 i?` In courses taught with ordinary methods, traditional or reformed, the share of expert-like responses fell by 3.7 percentage points on average, though individual courses had positive, zero or negative shifts. [→ Adrian Madsen 2014](#adrian-madsen-2014)
+`q3 i?` Courses with an explicit focus on model-building (average shift +9.3 points) or on developing expert-like beliefs (+8.5 points) had significantly larger shifts than ordinary courses, but they were often small classes for future elementary teachers or nonscience majors. [→ Adrian Madsen 2014](#adrian-madsen-2014)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Adrian Madsen, Sarah B. McKagan, and Eleanor C. Sayre. (2014). How physics instr
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Meta-analysis of 24 published CLASS/MPEX studies synthesizing pre-to-post shifts in percent expert-like responses across US and Canadian undergraduate physics courses. The review reports that "in typical physics classes, students' beliefs deteriorate or at best stay the same."
+Meta-analysis of 24 published CLASS/MPEX studies synthesizing pre-to-post shifts in percent expert-like responses across US and Canadian undergraduate physics courses. The review reports that "in typical physics classes, students' beliefs deteriorate or at best stay the same." The authors caution that teaching method, class size and student population are confounded, so it is unclear whether the interventions caused the improvements.
 
 > "We report that in typical physics classes, students' beliefs deteriorate or at best stay the same. There are a few types of interventions, including an explicit focus on model-building and/or developing expert-like beliefs that lead to significant improvements in beliefs."
 

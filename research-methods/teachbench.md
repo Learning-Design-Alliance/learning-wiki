@@ -24,7 +24,7 @@ TeachBench evaluates LLMs as teacher agents by having them conduct multi-turn in
 ### Claims
 - [Multi-turn teaching by LLM teacher agents yields larger student gains than knowledge-point exposure alone](../claims/multi-turn-teaching-beats-knowledge-point-exposure.md) [+M]
 - [Incorporating example problems does not necessarily improve LLM teaching and can degrade it via a shift to example-specific error correction](../claims/example-problems-degrade-llm-teaching.md) [+M]
-- [LLM teaching effectiveness varies substantially across subject domains, strongest where knowledge points apply directly and weakest in physics and chemistry](../claims/llm-teaching-effectiveness-varies-by-domain.md) [+M]
+- [When LLMs taught a simulated student (another LLM), its exam accuracy rose in mathematics, history and politics but fell in physics, chemistry, biology and geography](../claims/llm-teaching-effectiveness-varies-by-domain.md) [+M]
 
 ## Related Research Methods
 -

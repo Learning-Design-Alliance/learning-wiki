@@ -65,7 +65,7 @@ The review reports that in internal medicine courses Poll Everywhere "improved s
 
 ## Related Claims
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — related
-- [Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
+- [Teams scored higher than individual players on in-class Kahoot® quizzes in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
 - [Online blended flipped case-study teaching achieved significantly higher academic performance than live broadcast teaching, while blended roleplay teaching did not differ significantly](online-blended-case-studies-outperform-live-broadcast-performance.md) — related
 - [Online non-lecture physiology teaching during COVID-19 yielded summative scores 4.80±0.92% lower than on-site teaching (Cohen's d = 0.42)](online-non-lecture-physiology-lower-summative-scores.md) — related
 - [Authors report deeper student engagement with immediate, interactive feedback from Poll Everywhere's dashboard in inquiry-based science, but print no engagement measure](poll-everywhere-feedback-deepened-engagement.md) — related

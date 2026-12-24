@@ -1,7 +1,7 @@
 ---
 type: claim
-title: 4C/ID shifts instruction from fragmented teaching toward integrated, holistic learning of complex professional skills
-description: 4C/ID shifts instruction from fragmented teaching toward integrated, holistic learning of complex professional skills
+title: "A review names as the main advantage of 4C/ID the possibility of moving from fragmented teaching toward integrated, holistic learning of complex professional skills"
+description: "A review names as the main advantage of 4C/ID the possibility of moving from fragmented teaching toward integrated, holistic learning of complex professional skills"
 id: 4cid-integrated-holistic-complex-skill-teaching
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# 4C/ID shifts instruction from fragmented teaching toward integrated, holistic learning of complex professional skills
+# A review names as the main advantage of 4C/ID the possibility of moving from fragmented teaching toward integrated, holistic learning of complex professional skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
@@ -69,5 +69,5 @@ The review, citing van Merriënboer and Kirschner (2018), reports reduced cognit
 - [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](whole-task-performance-improves-transfer.md) — related
 - [A companion quasi-experimental study attributed greater performance and lower perceived mental effort to the 4C/ID digital environment, especially on transfer](melo-miranda-2015-efficiency-findings-attributed.md) — a narrower finding that bears on this claim
 - [The 4C/ID group scored higher on consent-taking OSCEs than the lecture group, but the difference was not statistically significant](osce-advantage-4cid-not-significant.md) — related
-- [Progressive scaffold fading moved teachers from guided participation toward independent justification, generalization, and task design](ai-scaffold-fading-independent-justification.md) — related
+- [Teachers described AI-guided modules that gave explicit guidance early and later asked them to justify and generalize without hints as like a coach fading away](ai-scaffold-fading-independent-justification.md) — related
 - [IT undergraduates taught with Challenge-Based Learning and 4C/ID described, in reflective essays and interviews, asking why an algorithm fits, growing more tolerant of ambiguity, and seeing the tasks as professional practice](reflective-essays-interviews-methodological-decision-changes.md) — a narrower finding that bears on this claim

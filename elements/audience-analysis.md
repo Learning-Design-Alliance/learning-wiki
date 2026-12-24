@@ -20,7 +20,7 @@ Audience analysis (often called learner analysis) is the systematic investigatio
 
 ## Design Implications
 
-Audience analysis improves learning primarily by aligning instruction with learners' prior knowledge: what learners already know is the strongest single predictor of how much they benefit from a given treatment [Prior knowledge determines new learning](../claims/prior-knowledge-determines-new-learning.md) [+M]. It also prevents two opposite failure modes — instruction pitched above the audience, which overloads working memory [Cognitive overload degrades learning.](../claims/cognitive-overload-degrades-learning.md) [+S], and instruction pitched below it, which wastes time and disengages. Analysis should cover cognitive characteristics (prior knowledge, misconceptions), affective characteristics (motivation, anxiety, perceived belonging), and contextual constraints (time, technology, language).
+Audience analysis improves learning primarily by aligning instruction with learners' prior knowledge: what learners already know is the strongest single predictor of how much they benefit from a given treatment [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](../claims/prior-knowledge-determines-new-learning.md) [+M]. It also prevents two opposite failure modes — instruction pitched above the audience, which overloads working memory [Cognitive overload degrades learning.](../claims/cognitive-overload-degrades-learning.md) [+S], and instruction pitched below it, which wastes time and disengages. Analysis should cover cognitive characteristics (prior knowledge, misconceptions), affective characteristics (motivation, anxiety, perceived belonging), and contextual constraints (time, technology, language).
 
 ### Context
 #### Requirements
@@ -36,7 +36,7 @@ Audience analysis improves learning primarily by aligning instruction with learn
 - In large-scale or open courses (MOOCs), the audience is heterogeneous and unknowable in advance; a single analysis cannot serve all learners [~S]
 
 ### Target Learners
-- Novices, whose learning depends heavily on how well instruction activates and builds on what they already know [Prior knowledge determines new learning](../claims/prior-knowledge-determines-new-learning.md) [+M]
+- Novices, whose learning depends heavily on how well instruction activates and builds on what they already know [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](../claims/prior-knowledge-determines-new-learning.md) [+M]
 - Learners with limited proficiency in the language of instruction, for whom vocabulary and syntax decisions are decisive
 - Less critical for expert audiences, who adapt flexibly to mismatched instruction — though the [expertise reversal effect](../theories/expertise-reversal-effect.md) means misaligned support can still actively harm experts [~M]
 
@@ -60,7 +60,7 @@ Audience analysis improves learning primarily by aligning instruction with learn
 - [Cluster analysis identifies three stable learner profiles: Engaged and Literate, Uncritical Reliant, and Skeptical Minimal users](../claims/three-genai-learner-profiles.md) [+W]
 - [Subgroup categories such as FRL eligibility and multilingual learner status mask wide within-category variation](../claims/subgroup-categories-mask-within-category-variation.md) [~W]
 - [Users of a student success information system showed only a surface-level understanding of privacy, with FERPA serving as the extent of many interviewees' privacy knowledge](../claims/surface-level-privacy-understanding-users.md) [~W]
-- [Undergraduate students’ genAI knowledge contains specific confident misconceptions, most prevalently that AI chatbots perform web searches](../claims/genai-misconceptions-web-search-item.md) [+W]
+- [Psychology undergraduates held few confident misconceptions about genAI, the most common being that AI chatbots perform web searches, an item the authors consider outdated](../claims/genai-misconceptions-web-search-item.md) [+W]
 - [AI-generated diagnostic information is inherently incomplete, focusing on performance data and omitting contextual and motivational information](../claims/ai-diagnostic-information-incomplete-contextual-knowledge-needed.md) [+W]
 - [A review of four major CALL journals found 50% of articles targeting 'advanced' proficiency levels had learner populations of only B1 level](../claims/call-journals-advanced-claim-b1-populations.md) [~W]
 - [Education level shows differential associations with perceived benefits, with master's students perceiving higher psychological support and leisure benefits than doctoral students](../claims/education-level-differential-benefit-associations.md) [~W]
@@ -72,7 +72,7 @@ Audience analysis improves learning primarily by aligning instruction with learn
 - [Teachers often rely on informal impressions rather than systematic, theory-grounded diagnostic procedures when judging students' SRL](../claims/teachers-rely-on-informal-diagnostic-judgments-srl.md) [~W]
 - [Advanced-placement students outperformed vocational-school students on most learner characteristics, with large effect sizes except interest](../claims/school-track-differences-learner-characteristics.md) [~W]
 - [Elementary students with reading difficulties constitute two distinct latent profiles: one with higher basic language and cognitive skills and lower attention, the other with stronger attention and lower basic language and cognitive skills](../claims/two-latent-profiles-rd-language-attention.md) [~W]
-- [Latent profile analysis of RIASEC interests in Dutch Grade 9 students reveals seven distinct vocational interest profiles](../claims/seven-vocational-interest-profiles-grade-9.md) [+W]
+- [In a sample of 358 Dutch Grade 9 students, vocational interests fell into seven profiles, and about four in ten students had no dominant interest area](../claims/seven-vocational-interest-profiles-grade-9.md) [+W]
 - [Latent profile analysis of nine cognitive and motivational-affective characteristics identifies three learner profiles (inattentive unfavorable, attentive unfavorable, favorable)](../claims/three-profiles-cognitive-motivational-lpa.md) [+W]
 - [Lower SES predicts assignment to the inattentive unfavorable and attentive unfavorable learner profiles](../claims/lower-ses-predicts-unfavorable-profiles.md) [~W]
 - [A Spring 2020 pre-course survey of 48 RDS students found mostly masters-level technical majors, about half with little to no prior knowledge of legal studies or social science, and a majority holding that data science and AI should reflect ethical principles](../claims/rds-precourse-survey-background.md) [+W]

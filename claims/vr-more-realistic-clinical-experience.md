@@ -66,7 +66,7 @@ Quantitative text analysis (KH Coder) of free descriptions from all participants
 ## Related Claims
 - [Real-time online clinical practice improves attitudes toward dementia (ADS) in occupational therapy students, with no difference between real-time VR and 2D monitor groups](realtime-online-practice-improves-dementia-attitudes.md) — related
 - [Real-time online clinical practice improves images of the elderly with dementia (IED) in both VR and 2D groups, with no between-group difference](realtime-online-practice-improves-dementia-images.md) — related
-- [Students overwhelmingly support VR as a supplementary anatomy learning tool but a majority do not see it fully replacing physical labs](students-support-vr-supplement-not-replacement.md) — related
+- [In a survey, 93% of medical students supported adding VR anatomy scenarios to the curriculum, while 51% agreed that VR could fully replace physical labs](students-support-vr-supplement-not-replacement.md) — related
 - [Students view e-learning as a useful supplement to, not a replacement for, practical seminars and lectures in local anaesthesia teaching](elearning-supplement-not-replacement-practical-seminars.md) — related
 - [Students favour video-recorded experiments as a supplementary tool for pre-lab preparation rather than as a replacement for the real exercise](video-favoured-for-prelab-preparation-not-replacement.md) — related
 - [The real-time VR headset tended to be more usable than the 2D monitor (SUS), rated 'good' versus 'fair', though the difference was not statistically significant](vr-headset-higher-sus-usability.md) — related

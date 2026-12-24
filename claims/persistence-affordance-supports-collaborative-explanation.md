@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Persistence of inscriptions in the VMT environment supported students explaining postings and establishing collaborative activity
-description: Persistence of inscriptions in the VMT environment supported students explaining postings and establishing collaborative activity
+title: "In a case study of one small group, the persistence of text and drawings in the VMT environment helped students explain postings and establish collaborative activity"
+description: "In a case study of one small group, the persistence of text and drawings in the VMT environment helped students explain postings and establish collaborative activity"
 id: persistence-affordance-supports-collaborative-explanation
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s11412-009-9065-9"
     title: "Gerry Stahl & Friedrich Hesse. (2009). Practice perspectives in CSCL. Computer-Supported Collaborative Learning. https://doi.org/10.1007/s11412-009-9065-9"
     author: "Gerry Stahl & Friedrich Hesse"
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 2
 ---
 
-# Persistence of inscriptions in the VMT environment supported students explaining postings and establishing collaborative activity
+# In a case study of one small group, the persistence of text and drawings in the VMT environment helped students explain postings and establish collaborative activity
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q2`
+> **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2009 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` An editorial summarising a separate case study (Cakir, Zemel & Stahl) reports that the persistence of text- and graphics-based inscriptions in VMT was consequential for students' ability to explain their postings and establish a basis for collaborative activity. [→ Gerry Stahl & Friedrich Hesse 2009](#gerry-stahl-friedrich-hesse-2009)
+`q1 i?` An editorial summarising a separate case study (Cakir, Zemel & Stahl) reports that the persistence of text- and graphics-based inscriptions in VMT was consequential for students' ability to explain their postings and establish a basis for collaborative activity. [→ Gerry Stahl & Friedrich Hesse 2009](#gerry-stahl-friedrich-hesse-2009)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Gerry Stahl & Friedrich Hesse. (2009). Practice perspectives in CSCL. Computer-Supported Collaborative Learning. https://doi.org/10.1007/s11412-009-9065-9
 
-`q2 · i?` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
 An editorial introducing a journal issue on practices in CSCL; it reports no study of its own. It summarises a separate detailed case study in the same issue, by Cakir, Zemel and Stahl, of a small group using the Virtual Math Teams (VMT) environment, which provided the primary evaluation component of the VMT project's design-based research process. The editors describe that analysis as showing persistence to be an affordance that mattered: the chat, whiteboard, and wiki components each had subtly different forms of persistence, "as the analysis pointed out by describing how the group took advantage of these affordances".
 

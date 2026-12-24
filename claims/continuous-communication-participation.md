@@ -64,7 +64,7 @@ Same multicentre qualitative analysis; the article reports that limited committe
 
 
 ## Related Claims
-- [A standing committee structure sustains middle school change despite personnel turnover](committee-structure-sustains-change-despite-turnover.md) — related
+- [Wiles and Bondi argue that a standing committee structure can sustain middle school change despite personnel turnover](committee-structure-sustains-change-despite-turnover.md) — related
 - [Cross-sector committee members report that an organizing intermediary's structure made collaboration generative and productive](intermediary-structure-supports-cross-sector-codesign.md) — related
 - [Regulatory and ethics compliance posed substantial, underestimated challenges that delayed the ITS rollout by a year](compliance-effort-delayed-its-rollout.md) — related
 - [Official top-down support from the dean is associated with faster curriculum-mapping progress, and its absence with very slow progress](dean-top-down-support-mapping-progress.md) — related

@@ -40,7 +40,7 @@ The article recommends that "future simulation programmes should prioritize the 
 
 ## Claims
 
-- [Senior residents report engagement with simulation declines unless activities are highly realistic and tailored to advanced learning needs](../claims/senior-resident-engagement-declines-without-realism-yield.md) [+W]
+- [Neurosurgical experts and junior residents say senior residents disengage from simulation unless it is highly realistic and tailored to advanced learning needs](../claims/senior-resident-engagement-declines-without-realism-yield.md) [+W]
 - [Simulation is limited in replicating crisis adaptation, anatomical variability, and the psychological pressures of real patient care](../claims/simulation-limits-crisis-stress-risk-replication.md) [-W]
 
 ## Related Patterns

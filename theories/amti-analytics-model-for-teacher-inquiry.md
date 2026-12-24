@@ -40,7 +40,7 @@ The AMTI is a process model guiding teachers through analytics-informed teacher 
 
 - [Two teacher-researchers using the AMTI in real classes found the collected data informative and useful, demonstrating the model's feasibility](../claims/amti-case-studies-feasibility-data-informative.md) [+W]
 - [The sense-making and interpretation steps of teacher inquiry models proved confusing for teachers](../claims/sense-making-interpretation-steps-confusing-for-teachers.md) [~W]
-- [Teachers see high workload, habits, low-quality data and skills, and predisposition as the main constraints on data-informed analysis, and none regularly collect teaching data](../claims/teacher-data-use-obstacles-workload-habits-skills.md) [~W]
+- [Ten interviewed teachers named high workload, habits, low-quality data and skills, and predisposition as the main constraints on data-informed analysis, and none regularly collected data about their teaching](../claims/teacher-data-use-obstacles-workload-habits-skills.md) [~W]
 - [Teachers would engage in analytics-informed inquiry if they saw direct benefits for student outcomes and the process were a regular part of their work](../claims/teacher-inquiry-incentives-direct-benefits-routine.md) [~W]
 - [Teachers' motivation to analyze their teaching falls into four broad categories: self-analysis, understanding students, change, and problems](../claims/teacher-motivation-four-categories-self-analysis-students-change-problems.md) [~W]
 - [Teachers pose inquiry questions mostly about their students, not their own teaching, indicating teaching data remains a novel concept](../claims/teachers-inquiry-questions-focus-on-students-not-teaching.md) [~W]

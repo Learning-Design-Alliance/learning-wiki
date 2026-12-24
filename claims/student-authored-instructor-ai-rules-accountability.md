@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A scaffolded participatory exercise in which students deliberated on and endorsed rules, proposed by an AI-generated assignment, governing the instructor's own AI use produced an accountability framework the instructor found more usable than institutional guidance
-description: A scaffolded participatory exercise in which students deliberated on and endorsed rules, proposed by an AI-generated assignment, governing the instructor's own AI use produced an accountability framework the instructor found more usable than institutional guidance
+title: "A scaffolded exercise in which students deliberated on and endorsed AI-proposed rules for the instructor's own AI use produced an accountability framework the instructor found more usable than most institutional guidance"
+description: "A scaffolded exercise in which students deliberated on and endorsed AI-proposed rules for the instructor's own AI use produced an accountability framework the instructor found more usable than most institutional guidance"
 id: student-authored-instructor-ai-rules-accountability
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# A scaffolded participatory exercise in which students deliberated on and endorsed rules, proposed by an AI-generated assignment, governing the instructor's own AI use produced an accountability framework the instructor found more usable than institutional guidance
+# A scaffolded exercise in which students deliberated on and endorsed AI-proposed rules for the instructor's own AI use produced an accountability framework the instructor found more usable than most institutional guidance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`

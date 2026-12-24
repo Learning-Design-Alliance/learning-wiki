@@ -51,6 +51,6 @@ Semi-structured face-to-face interviews with ten of the 37 flipped-group student
 - [Students rated all student-facing design principles positively, with formative assessment and learning content rated highest (above 6 on a 7-point scale)](design-principles-rated-positively-survey.md) — reports the opposite
 - [Students most appreciated bonus points and professional learning groups, and valued the course's profession-oriented links](interview-bonus-points-plgs-valued.md) — reports the opposite
 - [Students reported that long recorded lectures impeded focus, and one student appreciated an instructor's choice to break lectures into shorter videos](long-recorded-lectures-impeded-focus.md) — related
-- [Students sustained video watching across the six weeks but sharply reduced online exercise completion after the second week](mbfl-participation-videos-vs-exercises.md) — related
+- [In a six-week MOOC-based flipped chemistry class, most students kept watching the videos but far fewer completed all the online exercises after the second week](mbfl-participation-videos-vs-exercises.md) — related
 - [Interviewed deaf students confirmed the quantitative findings and reported preferring video-based learning over traditional face-to-face instruction](interviews-confirm-video-preference-deaf.md) — related
 - [Most participants reported, before the experiment, that they focus better attending classes in person than online](participants-prefer-inperson-focus-over-online.md) — related

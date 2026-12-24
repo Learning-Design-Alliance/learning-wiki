@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Secondary school students learn more complex marine ecology content from interactive computer simulations than from hands-on experiments, with a larger advantage for the more complex multidimensional topic
-description: Secondary school students learn more complex marine ecology content from interactive computer simulations than from hands-on experiments, with a larger advantage for the more complex multidimensional topic
+title: "Secondary students scored higher on marine ecology knowledge after computer simulations than after hands-on experiments, slightly in a 90-minute school session and much more in a 180-minute student-laboratory session on a more complex topic"
+description: "Secondary students scored higher on marine ecology knowledge after computer simulations than after hands-on experiments, slightly in a 90-minute school session and much more in a 180-minute student-laboratory session on a more complex topic"
 id: simulations-beat-experiments-complex-content-knowledge
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     title: "Krüger, J. T., Höffler, T. N., Wahl, M., Knickmeier, K., & Parchmann, I. (2022). Two comparative studies of computer simulations and experiments as learning tools in school and out-of-school education. Instructional Science. https://doi.org/10.1007/s11251-021-09566-1"
     author: "Krüger, J. T., Höffler, T. N., Wahl, M., Knickmeier, K., & Parchmann, I."
     q: 3
-    i: 1
+    i: 0
     kind: causal
     rigour: 2
   - id: krüger-2022-2
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Secondary school students learn more complex marine ecology content from interactive computer simulations than from hands-on experiments, with a larger advantage for the more complex multidimensional topic
+# Secondary students scored higher on marine ecology knowledge after computer simulations than after hands-on experiments, slightly in a 90-minute school session and much more in a 180-minute student-laboratory session on a more complex topic
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i0`–`i3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` In the school study (90-min intervention, N=443), simulation students scored higher on content knowledge than experiment students (d Study I = − 0.19). [→ Krüger 2022](#kruger-2022)
+`q3 i0` In the school study (90-min intervention, N=443), simulation students scored higher on content knowledge than experiment students (d Study I = − 0.19). [→ Krüger 2022](#kruger-2022)
 `q3 i3` In the student-laboratory study (180-min intervention, N=367), simulation students scored substantially higher on content knowledge than experiment students (d Study II = − 1.05). [→ Krüger 2022 (2)](#kruger-2022-2)
 
 ## Evidence
@@ -44,7 +44,7 @@ sources:
 
 Krüger, J. T., Höffler, T. N., Wahl, M., Knickmeier, K., & Parchmann, I. (2022). Two comparative studies of computer simulations and experiments as learning tools in school and out-of-school education. Instructional Science. https://doi.org/10.1007/s11251-021-09566-1
 
-`q3 · i1` · `causal · r2`
+`q3 · i0` · `causal · r2`
 
 Randomized comparison in Study I: 443 grade 10–13 students randomly assigned to experiments (n=221) or simulation (n=222) during a 90-min school intervention; post-test t-test with FDR correction showed higher knowledge for simulation, with printed effect size d Study I = − 0.19.
 

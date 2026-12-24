@@ -48,4 +48,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [Interacting with VR bone models in any way gave higher anatomy knowledge scores than passive viewing, with only minor differences among the interaction types](vr-interaction-complexity-knowledge.md) — related
 - [Interaction modality significantly affects intrinsic motivation, with scores increasing with interaction complexity](vr-interaction-intrinsic-motivation-anova.md) — related
 - [Students rated their sense of agency higher in every interactive VR condition than with no interaction, with no significant difference among rotating, dragging and assembling](vr-interaction-agency-anova.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related

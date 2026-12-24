@@ -39,7 +39,7 @@ Based on the study's findings, the article recommends that instructors "make sur
 
 ## Claims
 
-- [The strategy-instruction-and-labels intervention increased discussion posts in Phases I and II of the interaction analysis model but produced no significant increase in Phases III to V](../claims/intervention-raises-phases-i-ii-not-iii-v.md) [~W]
+- [Online students taught discussion strategies and post labels wrote more Phase I and II posts than a non-randomised comparison section, with no significant difference in Phases III to V](../claims/intervention-raises-phases-i-ii-not-iii-v.md) [~W]
 - [Students in the experimental group perceived that strategy instruction and labels positively impacted their online discussion and learning](../claims/positive-student-perceptions-of-strategy-labels.md) [+W]
 - [Students adopted the post type labels extensively but did not always label accurately, with building posts correctly labeled only 64% of the time](../claims/post-type-label-adoption-and-mislabeling.md) [+W]
 - [Students taught discussion strategies with post type labels used more elaborating-and-clarifying, making-connections, challenging, and questioning strategies than control students, with no significant difference in building](../claims/strategy-instruction-labels-increase-strategy-use.md) [+W]

@@ -47,7 +47,7 @@ The path analysis of the experiment's data showed "the post-test was positively 
 ## Related Claims
 - [Higher response time, accuracy, and motivation correlate with higher post-test scores; reading time of explanations does not](correlations-post-test-behavioral-measures.md) — possibly the same claim (merge candidate)
 - [Post-test scores correlate with motivation, response time, reading time and in-game accuracy](correlations-post-test-game-measures.md) — possibly the same claim (merge candidate)
-- [Uncertainty is positively associated with learner motivation in game-like environments](uncertainty-positively-associated-motivation.md) — related
+- [Adding chance-based uncertainty to a quiz game did not significantly change learners' motivation](uncertainty-positively-associated-motivation.md) — related
 - [Path analysis supports an indirect path from competition through motivation and in-game accuracy to post-test scores](path-analysis-competition-motivation-accuracy.md) — related
 - [No significant group differences in motivation, accuracy, response time, or reading time between uncertain and certain groups](no-group-differences-secondary-measures.md) — related
 - [Uncertainty in a game-like learning environment enhances post-test learning outcomes](uncertainty-enhances-post-test-learning.md) — related

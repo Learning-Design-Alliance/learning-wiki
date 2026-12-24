@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A three-theme spiral (Fourier transforms, diffusion, molecular simulations) made a broad biophysics territory teachable in ten weeks
-description: A three-theme spiral (Fourier transforms, diffusion, molecular simulations) made a broad biophysics territory teachable in ten weeks
+title: "A ten-week interdisciplinary biophysics course was organised around three recurring themes (Fourier transforms, diffusion, molecular simulations) so that students could build on what they had learned"
+description: "A ten-week interdisciplinary biophysics course was organised around three recurring themes (Fourier transforms, diffusion, molecular simulations) so that students could build on what they had learned"
 id: three-theme-spiral-ten-week-biophysics
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# A three-theme spiral (Fourier transforms, diffusion, molecular simulations) made a broad biophysics territory teachable in ten weeks
+# A ten-week interdisciplinary biophysics course was organised around three recurring themes (Fourier transforms, diffusion, molecular simulations) so that students could build on what they had learned
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The author states that three recurring physical and mathematical themes enabled students to build on prior learning and covered a substantial territory in ten weeks. [→ J. M. Deutsch 2013](#j-m-deutsch-2013)
+`q1 i?` The author states that three recurring physical and mathematical themes enabled students to build on what they had learned, and that a fairly substantial territory was covered in ten weeks; no student outcomes are reported. [→ J. M. Deutsch 2013](#j-m-deutsch-2013)
 
 ## Evidence
 
@@ -46,5 +46,5 @@ Design rationale from the author's account of the course (§3, type (e)). The au
 
 ## Related Claims
 - [Designing a physics course for life-science majors shifted content selection away from mathematically derivable canonical topics and toward phenomenologically introduced topics such as diffusion.](physics-content-selection-for-life-sciences.md) — related
-- [Requiring each discipline's contribution from the first assignment improved team cohesion and later collaboration](discipline-interaction-improved-team-cohesion.md) — related
+- [A biophysics instructor reported more cohesive, collaborative student teams when the first assignment needed each discipline's knowledge](discipline-interaction-improved-team-cohesion.md) — related
 - [Acceleration-based spiral activities help learners articulate continuous change as repeated discrete increments of step size](vimap-acceleration-spirals-continuous-change.md) — related

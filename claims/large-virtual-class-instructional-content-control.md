@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s11423-022-10151-7"
     title: "Inusah Salifu · Usman Kojo Abonyi. (2023). Managing large classes in virtual teaching: experiences of university teachers in Ghana during COVID-19. Education Tech Research Dev. https://doi.org/10.1007/s11423-022-10151-7"
     author: Inusah Salifu · Usman Kojo Abonyi
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -24,11 +24,11 @@ sources:
 # Teachers controlled instructional content in large virtual classes by creating interactive environments through questioning, student presentations and out-of-class discussions, and by using learner-centred methods such as breakout rooms, flipped classroom and case study techniques
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers managed instructional delivery in large virtual classes by creating interactive virtual environments and utilising the learner-centred approach, including Zoom breakout rooms, flipped classroom and case study techniques. [→ Inusah Salifu · Usman Kojo Abonyi 2023](#inusah-salifu-usman-kojo-abonyi-2023)
+`q1 i?` Teachers managed instructional delivery in large virtual classes by creating interactive virtual environments and utilising the learner-centred approach, including Zoom breakout rooms, flipped classroom and case study techniques. [→ Inusah Salifu · Usman Kojo Abonyi 2023](#inusah-salifu-usman-kojo-abonyi-2023)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Inusah Salifu · Usman Kojo Abonyi. (2023). Managing large classes in virtual teaching: experiences of university teachers in Ghana during COVID-19. Education Tech Research Dev. https://doi.org/10.1007/s11423-022-10151-7
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Interview theme on managing instructional delivery, illustrated by individual participants' practices. Teachers asked questions during lectures (P9, P1); one (P1) required students to log in with their names so he could call on them; one (P10) held WhatsApp video discussions outside lecture times; one (P8) used Zoom breakout rooms whose student representatives then led discussion in the main session; and some used flipped classroom (P1) and case study (P11) techniques. These are the practices individual teachers reported, not practices shown to be used by all or most participants.
 

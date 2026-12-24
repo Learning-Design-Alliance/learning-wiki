@@ -45,4 +45,4 @@ Within the intervention group (n=27), paired t-tests across ACE domains showed s
 
 
 ## Related Claims
-- [Advantage of game-based blended learning increases with cognitive complexity of EBM tasks, with no significant difference for question formulation](effect-size-gradient-ebm-task-complexity.md) — related
+- [Medical students taught evidence-based medicine with puzzle-based blended learning outscored lecture students on searching, appraising and applying evidence, but not on formulating questions](effect-size-gradient-ebm-task-complexity.md) — related

@@ -17,7 +17,7 @@ sources:
 # Mitigations for delivering virtual surgical skills courses: facilitators, re-playable demonstrations, and connectivity safeguards
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q1`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 After a pilot course identified challenges impeding communication and learning, the final course added specific mitigations: in-room facilitators for timekeeping and assistance, a pausable and re-playable video demonstration, Bluetooth headphones with microphones instead of speakers alone, power chargers for low laptop battery, and wired ethernet cables for internet drops. These low-cost adjustments made the virtual format deliverable at scale.

@@ -45,4 +45,4 @@ Observational evidence from unannounced school visits checking whether teachers 
 
 
 ## Related Claims
-- [Tracking intensified concentration of behavioral and absentee problems in double-dose algebra classes, explained by declines in peer ability](double-dose-concentrated-behavioral-problems.md) — related
+- [After Chicago's double-dose algebra policy, low-skill students had classmates with more absences and discipline problems, explained by lower peer ability](double-dose-concentrated-behavioral-problems.md) — related

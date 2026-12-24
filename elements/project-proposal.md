@@ -35,7 +35,7 @@ No claim in this wiki tests the whole cycle of pitch, feedback and iteration to 
 - At least one planned revision round, so feedback can be acted on before the project starts.
 
 #### Constraints
-- Choosing a topic can be hard under a very open brief. Students in a computational-essay project found topic choice challenging but valued provided scaffolds such as example essays and starter simulations ([openness challenging, scaffolds appreciated](../claims/computational-essay-openness-challenging-scaffolds-appreciated.md) [~M]). Plan for example proposals or starter material.
+- Choosing a topic can be hard under a very open brief. Students in a computational-essay project found topic choice challenging but valued provided scaffolds such as example essays and starter simulations ([openness challenging, scaffolds appreciated](../claims/computational-essay-openness-challenging-scaffolds-appreciated.md) [~W]). Plan for example proposals or starter material.
 - Letting the class pick which pitches go forward by popular vote can narrow the field. In one course, popular-vote selection produced low idea diversity and was replaced by instructor curation ([popular-vote issues](../claims/popular-vote-selection-issues.md) [-M]). Do not use a popularity vote as the agreement mechanism.
 - Unscripted peer feedback dialogue can be thin. In one study such dialogues were brief, shifted topic, were dominated by positive evaluative statements, and lacked depth and collaborative improvement talk ([dialogues lack depth](../claims/dialogic-pf-dialogues-lack-depth-critical-engagement.md) [-M]). Peer responders need structure, such as prompts or a rubric. This is a proposal, not a tested remedy.
 - Advisor time grows with the number of proposals and revision rounds. Cap the rounds or use peers as a first filter (proposal).
@@ -64,7 +64,7 @@ No claim in this wiki tests the whole cycle of pitch, feedback and iteration to 
 - [Adjustments after peer assessment improve output quality](../claims/peer-assessment-adjustments-improve-inquiry-output-quality.md) [+M]: when students adjusted their inquiry output after formative peer assessment, quality improved for all output types. This supports revising after peer feedback, though the outputs studied were inquiry outputs rather than proposals.
 - [Scheduled cycles and peer review evoked iteration](../claims/scheduled-cycles-and-peer-review-evoked-iteration-most.md) [+M]: in a design task, explicitly scheduled design cycles and peer review were the interventions most successful at prompting iteration. Build the revision rounds into the schedule.
 - [Peer review rated above chat sessions](../claims/peer-review-rated-above-chat-sessions.md) [+M]: subjects liked a peer review (average 4.0) more than a chat session (average 3.1). One subject said the review came too early in the week, so timing matters.
-- [Openness challenging, scaffolds appreciated](../claims/computational-essay-openness-challenging-scaffolds-appreciated.md) [~M]: see Constraints.
+- [Openness challenging, scaffolds appreciated](../claims/computational-essay-openness-challenging-scaffolds-appreciated.md) [~W]: see Constraints.
 - [Popular-vote issues](../claims/popular-vote-selection-issues.md) [-M]: see Constraints.
 - [Dialogues lack depth](../claims/dialogic-pf-dialogues-lack-depth-critical-engagement.md) [-M]: see Constraints.
 

@@ -46,4 +46,4 @@ Review's categorisation of pastoral agents in the 92-study sample. The article s
 
 
 ## Related Claims
-- [Cognitive-purpose agents concentrate on simulate-and-experience intents and face-to-face delivery](cognitive-agents-simulate-experience-face-to-face.md) — related
+- [Half of the cognitive-purpose conversational agents in higher education target simulate-and-experience intents, and all of those are used face to face](cognitive-agents-simulate-experience-face-to-face.md) — related

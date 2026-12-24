@@ -50,7 +50,7 @@ sources:
 # Concreteness Fading
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 30 claims (15 for, 13 mixed, 2 against) · 36 studies (19 causal, 6 theoretical, 4 quant-synthesis, 4 review, 2 qualitative, 1 associational), `q1`–`q4` · 9 of 36 report an effect size · 25 claims rest on one study
+> **Evidence** · 30 claims (15 for, 13 mixed, 2 against) · 36 studies (19 causal, 6 theoretical, 4 quant-synthesis, 4 review, 2 qualitative, 1 associational), `q1`–`q4` · 10 of 36 report an effect size · 25 claims rest on one study
 
 ## Conditional relationship
 
@@ -150,7 +150,7 @@ Taken together: in the claims read here, the case for the full concrete–iconic
 - [Using more representations of mathematical ideas is associated with increased student math achievement](../claims/more-representations-mathematical-ideas-higher-achievement.md) [~W]: correlational, from classroom observation.
 - [After an early algebra intervention, kindergarteners giving a relational definition of the equal sign went from one to nine](../claims/kindergarten-early-algebra-intervention-shifts-equal-sign-understanding.md) [~W]: a single-group intervention that used balances and cubes for equations; it does not isolate the order.
 - [Learners learned most about those principles that were faded](../claims/learners-learn-most-about-faded-principles.md) [~W]: fading of worked solution steps, a different relationship; listed so it is not mistaken for evidence on fading representations.
-- [The CPA strategy significantly improves third-grade students' mathematical conceptual understanding and mathematical representation on fractions compared with conventional instruction](../claims/cpa-improves-mcu-mr-fractions-grade3.md) [+W] — attached 2026-12-02 from Purwadi et al. (2019), which proposed "Mathematics teachers should use the CPA strategy with young children in elementary and middle school to give students opportunities to explore mathematical concepts"; tests this page's relationship.
+- [Third graders in a class taught fractions with the Concrete-Pictorial-Abstract (CPA) strategy scored higher on conceptual understanding and representation than a control class in another school](../claims/cpa-improves-mcu-mr-fractions-grade3.md) [+W] — attached 2026-12-02 from Purwadi et al. (2019), which proposed "Mathematics teachers should use the CPA strategy with young children in elementary and middle school to give students opportunities to explore mathematical concepts"; tests this page's relationship.
 - [A two-stage concreteness fading progression produced better transfer than a single representation in one study the review reports, while generic-only instruction did better in another](../claims/fading-progression-beats-single-representation.md) [+W] — attached 2026-12-05 from Fyfe et al. (2018), which proposed "Use concreteness fading to address both the concreteness dilemma (inert manipulative knowledge) and the abstractness dilemma (ungrounded symbolic procedures)"; tests this page's relationship.
 - [Undergraduates who learned via concreteness fading exhibited the best transfer performance across immediate, one-week, and three-week tests](../claims/concreteness-fading-best-transfer-undergraduates.md) [+W] — attached 2026-12-12 from McNeil et al. (2012), which proposed "Begin with concrete instantiations of a concept and systematically fade them into abstract instantiations"; tests this page's relationship.
 
@@ -164,7 +164,7 @@ The expectation should weaken if direct comparisons with comparable learners and
 
 ## Claims
 
-- [Concrete-task participants conducted a significantly lower percentage of exploratory experiments than intermediate-task participants, whose exploratory percentage matched the abstract condition](../claims/concrete-task-lower-exploratory-experiments.md) [~W]
+- [Students given a simulation with familiar, inferable relations ran a significantly lower percentage of exploratory experiments than students given familiar variables without inferable relations, who did not differ significantly from students given unfamiliar variables](../claims/concrete-task-lower-exploratory-experiments.md) [~W]
 - [Concreteness fading may not be as broadly generalizable across mathematics and natural science domains as has been suggested](../claims/concreteness-fading-limited-domain-generalizability.md) [~W]
 - [Concreteness fading studies in mathematics show mixed transfer results, with some studies favoring fading and others favoring generic symbols or reversed sequences](../claims/math-concreteness-fading-mixed-transfer-results.md) [~W]
 - [Physics studies show no clear-cut advantage for concreteness fading, with some results favoring concrete-only or reversed (concreteness introduction) sequences](../claims/physics-concreteness-fading-no-clear-advantage.md) [-W]

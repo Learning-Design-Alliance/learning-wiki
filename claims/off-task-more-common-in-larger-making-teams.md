@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1007/s11412-020-09330-6"
     title: "Riikonen, S., Seitamaa-Hakkarainen, P., & Hakkarainen, K. (2020). Bringing maker practices to school: tracing discursive and materially mediated aspects of student teams' collaborative making processes. Intern. J. Comput.-Support. Collab. Learn. https://doi.org/10.1007/s11412-020-09330-6"
     author: "Riikonen, S., Seitamaa-Hakkarainen, P., & Hakkarainen, K."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # Off-task activity appeared more common in the larger six-to-seven-member teams than in the compact teams, though not in every larger team
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` On visual analysis, the authors judged that off-task activity appeared more common in the 6–7-member teams (Moon, UrPo, Plant) than in the compact Bike and MGG teams, though by Table 3 only UrPo and Plant exceeded both compact teams (Moon 5.7% vs MGG 16.9%); the larger teams also had problems engaging all members consistently. [→ Riikonen 2020](#riikonen-2020)
+`q1 i?` On visual analysis, the authors judged that off-task activity appeared more common in the 6–7-member teams (Moon, UrPo, Plant) than in the compact Bike and MGG teams, though by Table 3 only UrPo and Plant exceeded both compact teams (Moon 5.7% vs MGG 16.9%); the larger teams also had problems engaging all members consistently. [→ Riikonen 2020](#riikonen-2020)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Riikonen, S., Seitamaa-Hakkarainen, P., & Hakkarainen, K. (2020). Bringing maker practices to school: tracing discursive and materially mediated aspects of student teams' collaborative making processes. Intern. J. Comput.-Support. Collab. Learn. https://doi.org/10.1007/s11412-020-09330-6
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Visual analysis of the teams' Making-Process-Rugs in Fig. 1, a hedges-level observation: "it appears that" the difference holds. Proportions in Table 3 do not follow team size consistently: off-task shares were Bike 5.4%, MGG 16.9%, Moon 5.7%, UrPo 29.1% and Plant 35.7%, so the six-member Moon team was below the compact MGG team. No effect size is printed.
 
@@ -47,7 +47,7 @@ Visual analysis of the teams' Making-Process-Rugs in Fig. 1, a hedges-level obse
 
 ## Related Claims
 - [Student teams differed markedly in their application of computer engineering and product design practices and in their share of off-task activity](claim-team-variation-off-task.md) — related
-- [The editorial reports that successful collaborative making teams resolved coordination challenges through intertwined social-discursive and materially mediated processes](making-team-success-coordination-entanglement.md) — related
+- [In seventh-grade teams' collaborative making, talk and work with materials were intertwined, an editorial reports of a qualitative study](making-team-success-coordination-entanglement.md) — related
 - [A shared epistemic object let a team with substantial off-task time (UrPo) still complete a successful co-invention](shared-object-regrouping-after-off-task.md) — related
 - [Type of interdependence shifts the nature of interactions: no-structure groups show the most cognitive interactions, role groups the most group processing, and reward groups the most off-task behavior](interdependence-type-shifts-interaction-nature.md) — related
 - [In this inquiry, student pairs work better than groups of three because larger groups risk disengaging members](pairs-better-than-triads-in-stellar-inquiry.md) — a broader claim this one bears on

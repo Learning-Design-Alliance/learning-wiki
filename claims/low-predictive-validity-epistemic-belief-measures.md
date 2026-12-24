@@ -47,4 +47,4 @@ Narrative review of multidimensional epistemic-belief research. The article repo
 
 ## Related Claims
 - [Frequently used epistemic-belief questionnaires show substantial psychometric problems](psychometric-problems-epistemic-belief-instruments.md) — possibly the same claim (merge candidate)
-- [Existing online SRL questionnaires show reliability problems, with most having at least one scale outside the acceptable Cronbach's alpha range](existing-online-srl-scales-reliability-issues.md) — related
+- [Most existing online SRL questionnaires have at least one scale outside the ideal Cronbach's alpha range of 0.70 to 0.90](existing-online-srl-scales-reliability-issues.md) — related

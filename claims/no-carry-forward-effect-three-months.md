@@ -45,7 +45,7 @@ Carry-forward analysis (Wilcoxon signed rank within groups, Kruskal-Wallis betwe
 
 
 ## Related Claims
-- [Computer-assisted errorless learning memory training produced significant within-group improvements in general cognition, dementia rating, and prospective memory in patients with early Alzheimer's disease](celp-within-group-cognitive-gains-early-alzheimers.md) — related
+- [Patients with early Alzheimer's disease scored higher on two general cognitive tests after computer-assisted errorless learning memory training, but their gains did not differ significantly from a waiting-list group's](celp-within-group-cognitive-gains-early-alzheimers.md) — related
 - [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — a broader claim this one bears on
 - [Online father engagement training improves practitioner competencies, but confidence, competence and perceived effectiveness deteriorate from post-training to 2-month follow-up](ot-competencies-deteriorate-at-follow-up.md) — related
 - [High-fidelity simulation training produced knowledge and skill gains in nursing students that persisted at three months](high-fidelity-simulation-cpr-gains-retained-3-months.md) — reports the opposite

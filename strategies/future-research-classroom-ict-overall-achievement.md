@@ -17,7 +17,7 @@ sources:
 # Future research should examine how the extent of ICT-tool use in classroom settings directly influences students' overall academic achievement rather than individual subjects
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 quant-synthesis), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 In its conclusion, the article directs follow-up research toward whole-student outcomes rather than single-subject effects. It states that "future research sho uld therefore focus on examining the relationship betwe en the extent to which use of ICT tools in form of e-learning in classroom set-ups directly influences students' overall academic achievement rather than focusing o n individual subjects." This reframes the research question from subject-level effects to overall achievement.
@@ -38,7 +38,6 @@ In its conclusion, the article directs follow-up research toward whole-student o
 
 ## Claims
 
-- [Tertiary institutions face substantial ICT infrastructure constraints, with 54.2% of colleges lacking well-equipped computer laboratories and only 46% ICT usage reported](../claims/ict-infrastructure-constraints-tertiary-colleges.md) [~W]
 
 ## Related Strategies
 

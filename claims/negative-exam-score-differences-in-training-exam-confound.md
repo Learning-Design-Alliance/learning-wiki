@@ -47,5 +47,5 @@ Authors' interpretation of the pilot's overall pattern: pre-intervention exams w
 ## Related Claims
 - [Benchmarking shortly before the OSCE keeps information cognitively available, but immediately beforehand limits reflection; examiners judged roughly 24 hours before optimal](benchmarking-timing-within-24-hours-optimal.md) — related
 - [Total performance scores rose from pre-test to post-test for novice and intermediate residents, with no significant difference between groups; subgroup results reported smaller increases for intermediate residents](training-gain-similar-across-experience-levels.md) — related
-- [Flipped classroom residents achieve higher post-training theoretical test scores, with equivalent pre-training baseline scores](fc-higher-post-training-theoretical-scores.md) — related
+- [Flipped classroom residents scored higher on a post-training theory test than lecture-taught residents, after similar pre-training scores](fc-higher-post-training-theoretical-scores.md) — related
 - [Text message delivery did not enhance emergency medicine residents' knowledge retention more than email delivery](text-messaging-no-better-than-email-resident-knowledge-retention.md) — related

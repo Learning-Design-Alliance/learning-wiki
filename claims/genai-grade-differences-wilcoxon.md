@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "GenAI models' grades differ significantly across models, with GPTo1 grading more leniently than Llama2, Mistral7B and Cohere"
-description: "GenAI models' grades differ significantly across models, with GPTo1 grading more leniently than Llama2, Mistral7B and Cohere"
+title: "GenAI models differ in how leniently they grade the same answers, with GPTo1, PaLM2 and Claude3 giving higher marks than Llama2, Mistral7B and Cohere"
+description: "GenAI models differ in how leniently they grade the same answers, with GPTo1, PaLM2 and Claude3 giving higher marks than Llama2, Mistral7B and Cohere"
 id: genai-grade-differences-wilcoxon
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# GenAI models' grades differ significantly across models, with GPTo1 grading more leniently than Llama2, Mistral7B and Cohere
+# GenAI models differ in how leniently they grade the same answers, with GPTo1, PaLM2 and Claude3 giving higher marks than Llama2, Mistral7B and Cohere
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` The Friedman test showed statistically significant differences among models' scores, and Wilcoxon tests with Bonferroni correction found GPTo1 grades better than Llama2, Mistral7B and Cohere but comparable to PaLM2 and Claude3. [→ Pecuchova 2025](#pecuchova-2025)
+`q2 i?` The Friedman test showed statistically significant differences among models' scores, and Wilcoxon tests with Bonferroni correction found that GPTo1 gives higher marks than Llama2, Mistral7B and Cohere but marks comparable to those of PaLM2 and Claude3, which also mark higher than the other three. [→ Pecuchova 2025](#pecuchova-2025)
 `q2 i?` Llama2, Mistral7B and Cohere showed no significant grade differences with near-zero RBC values, indicating practical equivalence at grade level. [→ Pecuchova 2025](#pecuchova-2025)
 
 ## Evidence

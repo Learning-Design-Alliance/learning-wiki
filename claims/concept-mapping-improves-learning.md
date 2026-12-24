@@ -24,7 +24,7 @@ sources:
     title: "Nesbit, J. C., & Adesope, O. O. (2006). Learning with concept and knowledge maps: A meta-analysis. *Review of Educational Research, 76*(3), 413–448. [doi:10.3102/00346543076003413](https://doi.org/10.3102/00346543076003413)"
     author: "Nesbit, J. C., & Adesope, O. O."
     q: 4
-    i: "?"
+    i: 2
     n: 55 studies (67 effect sizes, 5,818 participants)
     kind: quant-synthesis
     rigour: "?"
@@ -52,7 +52,7 @@ Learners who construct node-and-link diagrams of relationships among concepts sh
 
 `q4 i2` Across 142 effect sizes, learning with concept maps beat comparison conditions by a moderate margin (g = 0.58), and constructing maps (g = 0.72) helped more than studying supplied ones (g = 0.43), in both STEM and non-STEM domains. [→ Schroeder et al. 2018](#schroeder-et-al-2018)
 
-`q4 i?` An earlier meta-analysis of 55 experimental and quasi-experimental studies (Grade 4 to postsecondary) found concept-map use associated with better knowledge retention, with effects ranging from small to large depending on how maps were used and what they were compared against. [→ Nesbit & Adesope 2006](#nesbit-adesope-2006)
+`q4 i2` An earlier meta-analysis of 55 experimental and quasi-experimental studies (Grade 4 to postsecondary) found a moderate overall advantage for concept maps (g = 0.60). Constructing maps had a large advantage over lectures or discussions (g = 0.74, k = 10) but only a small one over constructing text or outlines (g = 0.19, k = 7). [→ Nesbit & Adesope 2006](#nesbit-adesope-2006)
 
 `q3 i3` When learning time is matched, building a concept map while viewing the text produced much less learning than retrieval practice (d = 1.50 in Experiment 1), and was not significantly better than rereading; this sharply qualifies the claim against generative alternatives. [→ Karpicke & Blunt 2011](#karpicke-blunt-2011)
 
@@ -70,9 +70,9 @@ A random-effects meta-analysis of 142 independent effect sizes from studies in w
 
 Nesbit, J. C., & Adesope, O. O. (2006). Learning with concept and knowledge maps: A meta-analysis. *Review of Educational Research, 76*(3), 413–448. [doi:10.3102/00346543076003413](https://doi.org/10.3102/00346543076003413)
 
-`q4 · meta-analysis of experimental and quasi-experimental studies` · `i? · no pooled effect size in the abstract read` · `n=55 studies (67 effect sizes, 5,818 participants)` · `quant-synthesis · r?`
+`q4 · meta-analysis of experimental and quasi-experimental studies` · `i2 · medium effect, g=0.60 overall` · `n=55 studies (67 effect sizes, 5,818 participants)` · `quant-synthesis · r?`
 
-A meta-analysis of experimental and quasi-experimental studies in which students learned by constructing, modifying or viewing node-link diagrams. The pool was 67 standardized mean differences from 55 studies with 5,818 participants, from Grade 4 to postsecondary, in domains such as science, psychology, statistics and nursing. Using concept maps was associated with better knowledge retention across conditions and settings. Mean effects ranged from small to large depending on how maps were used and on the comparison treatment, and most subsets were significantly heterogeneous. Read from the abstract only, so no pooled effect size is recorded here.
+A meta-analysis of experimental and quasi-experimental studies in which students learned by constructing, modifying or viewing node-link diagrams. The pool was 67 standardized mean differences from 55 studies with 5,818 participants, from Grade 4 to postsecondary, in domains such as science, psychology, statistics and nursing. The overall weighted mean effect was g = 0.604 (k = 67). It was 0.819 for constructing maps (k = 27) and 0.373 for studying supplied maps (k = 40). Among studies of constructed maps, the effect was 0.742 against lectures or discussions (k = 10) and 0.194 against constructing text or outlines (k = 7), so the authors attribute much of the benefit to greater engagement than in reading or listening. Most subsets were significantly heterogeneous.
 
 ### Karpicke & Blunt 2011
 
@@ -96,7 +96,7 @@ In Experiment 1, 80 undergraduates studied a science text in one of four ways: s
 | [Stull & Mayer 2007](https://doi.org/10.1037/0022-0663.99.4.808) | q3 · causal · r? | i2 · transfer favoured provided organizers, d=0.24 (ns), 0.43, 0.84 | [Learner-constructed graphic organizers are not shown to outperform provided ones: the one ](learner-constructed-graphic-organizers-outperform-provided.md) (qualifies) |
 | [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | [The same quizzing or concept-mapping activity produces more learning when done without vie](closed-book-versions-of-quizzes-and-concept-maps-outperform-open-book-versions.md) (qualifies); [A review chapter (Karpicke 2017) reports, second-hand, experiments in which retrieval prac](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) (counts against) |
 | [Chi 2018](https://doi.org/10.1111/cogs.12626) | q2 · design · r2 | i? | [An ICAP theory article reports, second-hand and without describing the design, a study in ](interactive-beats-constructive-concept-mapping.md) (qualifies) |
-| Jonassen 1984 | q1 · theoretical · r? | i? | [Placing heavier cognitive demands on learners can be counterproductive in mapping tasks](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) (qualifies) |
+| Jonassen 1984 | q1 · theoretical · r? | i? | [The authors report that an earlier study suggests heavier cognitive demands in concept-mapping tasks can be counterproductive](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) (qualifies) |
 | [Bharat Anand 2026](https://doi.org/10.48550/arxiv.2605.18143) | q3 · causal · r2 | i? | [In one randomized working-paper experiment, conceptual-map scaffolding gave LLM-using novi](conceptual-map-scaffolding-reduces-novice-variance.md) (supports) |
 | El-Koumy 1999 | q3 · causal · r2 | i? | [Teacher-student interactive semantic mapping produced higher EFL reading comprehension pos](interactive-semantic-mapping-outperforms-teacher-initiated-and-student-mediated.md) (qualifies); [Teacher-initiated and student-mediated semantic mapping did not differ significantly in th](teacher-initiated-and-student-mediated-mapping-no-difference.md) (qualifies) |
 <!-- synthesis:end -->
@@ -144,7 +144,7 @@ In Experiment 1, 80 undergraduates studied a science text in one of four ways: s
 - [Drawing improves STEM learning by a small-to-moderate amount over not drawing and over other active study strategies, in one meta-analysis](drawing-improves-learning.md) — related
 - [Retrieval practice benefits extend to nonverbal visual materials, spatial map learning, and educational texts with different structures](retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials.md) — related
 - [A review chapter (Karpicke 2017) reports, second-hand, experiments in which retrieval practice produced more learning than concept mapping (Karpicke & Blunt 2011) and than imagery strategies such as the keyword mnemonic (Karpicke & Smith 2012)](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) — related
-- [Learning is an initiative construction of meanings completed by the interaction of learners' old and new knowledge](learning-is-initiative-construction-old-new-knowledge.md) — a broader claim this one bears on
+- [Constructivist theory holds that learners actively build meaning by relating new knowledge to what they already know, so teaching should start from students' prior knowledge](learning-is-initiative-construction-old-new-knowledge.md) — a broader claim this one bears on
 - [In a study of faculty and student perspectives on gateway math, multiple representations and explanations were seen as aiding understanding, but faculty lack time to source or develop them](multiple-representations-aid-understanding-faculty-time.md) — related
 - [In one randomized working-paper experiment, conceptual-map scaffolding gave LLM-using novices marginally higher scores (p < .10) and lower score variance, with a marginal benefit concentrated among low-AIC novices](conceptual-map-scaffolding-reduces-novice-variance.md) — related
 - [Concreteness, imagery, and verbal associative processes play major roles across multiple educational domains](concreteness-imagery-associative-roles-educational-domains.md) — related
@@ -152,10 +152,10 @@ In Experiment 1, 80 undergraduates studied a science text in one of four ways: s
 - [Self-constructing a complete concept map produces better delayed recall than completing, sorting a map, or writing a summary, with the largest effect in the I+C structure](self-constructed-cm-better-recall.md) — a narrower finding that bears on this claim
 - [Self-constructed collaborative concept maps trigger more deep exploratory talk and less non-dialogic talk than completing or sorting maps, which yield mostly superficial exploratory talk](self-constructed-cm-deep-exploratory-talk.md) — related
 - [AI shifts the learner's role from producer to evaluator of mathematical meaning across multiple generative strategies](production-to-evaluation-shift-generative-strategies.md) — related
-- [Placing heavier cognitive demands on learners can be counterproductive in mapping tasks](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) — related
+- [The authors report that an earlier study suggests heavier cognitive demands in concept-mapping tasks can be counterproductive](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) — related
 - [Task type and activity structure interact on recall: self-constructed maps help mainly when individually prepared and then discussed in pairs](task-structure-interaction-recall.md) — a narrower finding that bears on this claim
 - [The same quizzing or concept-mapping activity produces more learning when done without viewing the material, as retrieval, than while viewing it](closed-book-versions-of-quizzes-and-concept-maps-outperform-open-book-versions.md) — related
-- [Merely adding an expert example concept map does not add to the value of students creating their own concept maps for this population](expert-example-alone-no-learning-gain-concept-mapping.md) — related
+- [Adding an expert example map to students' own concept maps did not significantly raise learning gains for technical vocational students](expert-example-alone-no-learning-gain-concept-mapping.md) — related
 - [High cognitive activities were positively associated with essay quality but not with concept maps](high-cognition-essay-not-concept-maps.md) — related
 - [No evidence for a mapping between representational format and enhancement of a specific kind of understanding](no-format-knowledge-type-mapping.md) — reports the opposite
 - [Triads with access to each other's concept maps were more efficient in collaborative problem solving](shared-concept-maps-improve-triad-efficiency.md) — a narrower finding that bears on this claim

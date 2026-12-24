@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SEL interventions improve attitudes, self-regulation, behaviour, and academic performance across reported effect-size ranges
-description: SEL interventions improve attitudes, self-regulation, behaviour, and academic performance across reported effect-size ranges
+title: "A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large"
+description: "A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large"
 id: sel-interventions-improve-school-outcomes
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Lucciarini, E., Carr, A., Bressoud, N., Boniwell, I., Audrin, C., Gay, P., & Burel, N. (2025). Evermore Wellbeing for Teens: A Scoping Review of Stand-alone and Brief Positive Psychology Interventions for Potential Use in Educational Settings. Educational Psychology Review. https://doi.org/10.1007/s10648-025-10033-3"
     author: "Lucciarini, E., Carr, A., Bressoud, N., Boniwell, I., Audrin, C., Gay, P., & Burel, N."
     q: 2
-    i: 0
+    i: "?"
     kind: review
     rigour: 2
 ---
 
-# SEL interventions improve attitudes, self-regulation, behaviour, and academic performance across reported effect-size ranges
+# A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2` · `i0` negligible
+> **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i0` A review of meta-analyses reports socio-emotional skills can be taught, with improvements ranging up to d = 0.93 in attitudes and d = 0.46 in academic performance. [→ Lucciarini 2025](#lucciarini-2025)
+`q2 i?` A review of meta-analyses, as summarised in this article, reports that socio-emotional skills can be taught, with effects of d = 0.07 to 0.93 on attitudes, d = 0.00 to 0.46 on self-regulation and d = 0.18 to 0.46 on academic performance. [→ Lucciarini 2025](#lucciarini-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Lucciarini, E., Carr, A., Bressoud, N., Boniwell, I., Audrin, C., Gay, P., & Burel, N. (2025). Evermore Wellbeing for Teens: A Scoping Review of Stand-alone and Brief Positive Psychology Interventions for Potential Use in Educational Settings. Educational Psychology Review. https://doi.org/10.1007/s10648-025-10033-3
 
-`q2 · i0` · `review · r2`
+`q2 · i?` · `review · r2`
 
-The review reports, citing Durlak et al. (2022)'s review of meta-analyses of educational interventions, "notable improvements in attitudes (d = 0.07 to d = 0.93), self-regulation (d = 0.00 to d = 0.46), prosocial behaviour (d = 0.11 to d = 0.39)"; academic performance effects ranged d = 0.18 to 0.46.
+The review reports, citing Durlak et al. (2022)'s review of meta-analyses of educational interventions, "notable improvements in attitudes (d = 0.07 to d = 0.93), self-regulation (d = 0.00 to d = 0.46), prosocial behaviour (d = 0.11 to d = 0.39)"; academic performance effects ranged d = 0.18 to 0.46. These figures are cited in the introduction and are not results of this scoping review, which adds that the authors note considerable heterogeneity.
 
 > "Their research demonstrates notable improvements in attitudes (d = 0.07 to d = 0.93), self-regulation (d = 0.00 to d = 0.46), prosocial behaviour (d = 0.11 to d = 0.39)"
 
@@ -57,7 +57,7 @@ The review reports, citing Durlak et al. (2022)'s review of meta-analyses of edu
 - [SEL programs reduce disruptive behavior problems and emotional distress and foster prosocial behavior](sel-programs-reduce-behavior-problems-distress.md) — related
 - [Self-regulation interventions showed positive associations with distal outcomes: academic achievement in 11 of 13 studies (85%), substance abuse in 4 of 5 (80%), and conduct disorders, social skills, depression, behavioral problems, and school suspensions in all reporting studies.](sr-interventions-positive-distal-outcomes-academic-substance-conduct.md) — related
 - [SEL programs implemented well show positive impacts on targeted skills and academic outcomes, including meta-analytic support](sel-programs-academic-outcomes.md) — related
-- [Positive changes in student attitude, behavior, and mentality and improved cognitive, physical, and social-emotional development were observed](gamified-vr-positive-changes-attitude-behavior-development.md) — related
+- [Studies of gamified virtual reality report positive changes in student attitude and behavior and in cognitive development, but few examined social-emotional or physical development](gamified-vr-positive-changes-attitude-behavior-development.md) — related
 - [Experiential learning interventions show medium effects on children's physical activity attitudes in two of three studies](experiential-learning-child-pa-attitudes.md) — related
 - [Students in universal school-based SEL programs had significantly better social-emotional and related outcomes than non-participants, per two comprehensive meta-analyses that included non-randomised studies](sel-meta-analyses-significant-positive-effects.md) — related
 - [Universal school intervention programs typically show small average effect sizes, with median effects between d = 0.07 and d = 0.16 per a cited review of 74 meta-analyses](universal-interventions-median-effect-sizes-small.md) — related

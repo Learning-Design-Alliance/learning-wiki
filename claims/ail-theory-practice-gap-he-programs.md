@@ -47,7 +47,7 @@ Authors' interpretation from the Discussion, drawing on the curriculum mapping a
 
 ## Related Claims
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
-- [Youth motivation to persist in everyday problem-solving is minimal, costing them collaboration and new knowledge](minimal-persistence-everyday-problem-solving-youth.md) — related
+- [Some high school students left everyday problem-solving projects unfinished, which the author says cost them chances to collaborate and learn new science](minimal-persistence-everyday-problem-solving-youth.md) — related
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related
 - [AI adoption in higher education appears to progress faster than institutional policies, ethical frameworks, and governance structures, creating a policy–practice gap](ai-adoption-outpaces-governance-policy-practice-gap.md) — related
 - [AI literacy comprises three key components: understanding AI capabilities, utilizing AI for problem solving, and applying AI in sociocultural contexts](ai-literacy-three-components.md) — related

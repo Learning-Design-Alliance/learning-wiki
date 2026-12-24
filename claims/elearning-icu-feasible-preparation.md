@@ -46,4 +46,4 @@ Qualitative thematic analysis of data from 14 students (three focus groups) and 
 
 ## Related Claims
 - [Students perceived the e-learning module as helpful in preparing for their ICU rotation and as decreasing anxiety](elearning-icu-reduced-anxiety.md) — related
-- [Higher-level clinical reasoning, handling of lines and wires, and dealing with out-of-textbook situations could not be achieved with the e-learning module alone](elearning-alone-limits-reasoning-lines.md) — related
+- [Physiotherapy students and clinical experts reported that an e-learning module alone did not prepare students for higher-level clinical reasoning, handling lines and wires, or out-of-textbook situations in intensive care](elearning-alone-limits-reasoning-lines.md) — related

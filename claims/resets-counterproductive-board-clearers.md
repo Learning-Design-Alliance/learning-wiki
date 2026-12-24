@@ -48,4 +48,4 @@ Authors' interpretation (type e) of the cluster-level association rules and NLG 
 - [Difficulty adjustment method shows no statistically testable influence on practice behavior; only a descriptive trend links Self-det to the board-clearers cluster](difficulty-method-practice-behavior-no-testable-link.md) — related
 - [Clustering practice behavior in an open-ended task yields five behavior types that differ significantly in normalized learning gain](five-practice-behavior-clusters-differ-learning-gain.md) — a broader claim this one bears on
 - [Thoughtful searchers (many sets/unsets with moderate pacing) learn significantly better than few-shot rushers, strugglers, and board-clearers](thoughtful-searchers-high-learning-gain.md) — related
-- [Placing heavier cognitive demands on learners can be counterproductive in mapping tasks](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) — a broader claim this one bears on
+- [The authors report that an earlier study suggests heavier cognitive demands in concept-mapping tasks can be counterproductive](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) — a broader claim this one bears on

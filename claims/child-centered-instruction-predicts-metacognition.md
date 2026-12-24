@@ -43,10 +43,10 @@ Multilevel regression of instructional practices in the 21-classroom sample (Tab
 > "Interestingly and in contrast to teacher-directed instructions, child-centered instructions were positively related to children's self-monitoring accuracy. That is, in classrooms where teachers gave more child-centered instructions, children more accurately discriminated between well-learned and less-learned items."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4c prints the cognitive-strategy coefficient for self-monitoring accuracy as -.25, while the text and abstract describe the relation as positive; the article does not explain the sign.
 
 ## Related Claims
-- [Teaching cognitive strategies is associated with more accurate self-monitoring, while metacognitive strategy instruction shows no relation](cognitive-strategy-instruction-better-self-monitoring.md) — related
+- [Whether teaching cognitive strategies goes with more accurate self-monitoring is unclear in a study of 21 classrooms, while metacognitive strategy instruction showed no relation](cognitive-strategy-instruction-better-self-monitoring.md) — related
 - [Teacher-directed instruction is negatively related to children's restudy effectiveness and self-monitoring accuracy](teacher-directed-instruction-negative-metacognition.md) — related
 - [Elementary teaching practices during a standardized lesson are more often teacher-directed than child-centered, with no grade differences in frequency](teaching-more-teacher-directed-than-child-centered.md) — related
 - [Child-centered instruction is associated with students' SRL monitoring accuracy](child-centered-instruction-student-monitoring-accuracy.md) — possibly the same claim (merge candidate)

@@ -41,7 +41,7 @@ The authors state that pedagogical agents complement the roles of humans in the 
 - [Pedagogical agents as coaches and tutors are most useful with novice learners, while virtual role-players benefit learners across expertise levels](../claims/agents-most-effective-novice-learners.md) [+W]
 - [Animated personas produce better learning than static ones, and agent voice contributes significantly to learning](../claims/animated-persona-and-voice-effects.md) [+W]
 - [Pedagogical agents enhance learning compared with learning environments that do not feature agents](../claims/pedagogical-agents-enhance-learning.md) [+W]
-- [Learners in immersive media environments tend to treat pedagogical agents as real people, relying primarily on biologically primary communication patterns](../claims/casa-primary-communication-immersive-agents.md) [+W]
+- [Learners in immersive media environments are expected to treat pedagogical agents much like real people, relying mainly on biologically primary communication such as speech and gesture](../claims/casa-primary-communication-immersive-agents.md) [+W]
 
 ## Related Strategies
 

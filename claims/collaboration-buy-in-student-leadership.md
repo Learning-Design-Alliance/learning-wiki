@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.54300/918.411"
     title: "Klevan, S., Leung-Gagné, M., & Nakajima, T. M. (2024). Using data to improve school climate: Insights from three California schools. Learning Policy Institute. https://doi.org/10.54300/918.411"
     author: "Klevan, S., Leung-Gagné, M., & Nakajima, T. M."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -23,12 +23,12 @@ sources:
 # Staff and students in three California schools describe collaboration among leaders, teachers and students as improving buy-in and creating student leadership opportunities
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r?` · `q2`
+> **Evidence** · 1 study · qualitative `r?` · `q1`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 <!-- title before 2026-10-14: Collaboration among school leaders, teachers, and students improved buy-in and created student leadership opportunities -->
 
 ## Subclaims
-`q2 i?` Data-use processes designed to include teacher and student perspectives fostered investment in climate improvement and developed student leadership. [→ Klevan 2024](#klevan-2024)
+`q1 i?` The schools reported that including staff and students in school climate data work increased investment in improving climate and created opportunities for student leadership. [→ Klevan 2024](#klevan-2024)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Klevan, S., Leung-Gagné, M., & Nakajima, T. M. (2024). Using data to improve school climate: Insights from three California schools. Learning Policy Institute. https://doi.org/10.54300/918.411
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Cross-case qualitative finding from interviews and focus groups with staff and students across the three schools. The report states these processes "sends a clear message to educators and students that their perspectives matter to school leadership."
 

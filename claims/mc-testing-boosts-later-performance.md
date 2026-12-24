@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2007 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students correctly answered more SAT II-derived questions on a later cued recall test if they had previously taken the multiple-choice test than if they had not. [→ Marsh 2007](#marsh-2007)
+`q2 i?` Students correctly answered more SAT II-derived questions on a later cued recall test if they had previously taken the multiple-choice test than if they had not. [→ Marsh 2007](#marsh-2007)
 
 ## Evidence
 

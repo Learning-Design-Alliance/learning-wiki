@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A closer-to-mastery task-selection constraint sharply reduces overpractice for the risk-averse strategy, with large Cohen's d effect sizes"
-description: "A closer-to-mastery task-selection constraint sharply reduces overpractice for the risk-averse strategy, with large Cohen's d effect sizes"
+title: "In simulated mastery learning, a closer-to-mastery task-selection constraint sharply reduces overpractice for the risk-averse strategy, with large Cohen's d effect sizes"
+description: "In simulated mastery learning, a closer-to-mastery task-selection constraint sharply reduces overpractice for the risk-averse strategy, with large Cohen's d effect sizes"
 id: closer-to-mastery-constraint-reduces-overpractice
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# A closer-to-mastery task-selection constraint sharply reduces overpractice for the risk-averse strategy, with large Cohen's d effect sizes
+# In simulated mastery learning, a closer-to-mastery task-selection constraint sharply reduces overpractice for the risk-averse strategy, with large Cohen's d effect sizes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Guiding the Minimize Worst Case Loss strategy toward skills closer to mastery reduced overpractice from 30.28 to 1.83 (equation-solving) and 28.93 to 3.22 (graph-interpretation), with Cohen's d of 1.87 and 1.86. [→ Haley Noh 2026](#haley-noh-2026)
+`q2 i3` In simulations, guiding the Minimize Worst Case Loss strategy toward skills closer to mastery reduced overpractice from 30.28 to 1.83 (equation-solving) and 28.93 to 3.22 (graph-interpretation), with Cohen's d of 1.87 and 1.86. [→ Haley Noh 2026](#haley-noh-2026)
 
 ## Evidence
 
@@ -45,6 +45,6 @@ Simulation results (Figure 3) comparing constrained versus unconstrained task-se
 
 
 ## Related Claims
-- [A prefer-harder problem-selection constraint reduces overpractice for the risk-averse strategy in the equation-solving dataset](prefer-harder-constraint-reduces-overpractice.md) — related
+- [In simulated mastery learning, a prefer-harder problem-selection constraint reduces overpractice for the risk-averse strategy in the equation-solving dataset](prefer-harder-constraint-reduces-overpractice.md) — related
 - [The risk-averse Minimize Worst Case Loss task-selection strategy produces far higher overpractice than other strategies in simulated mastery learning](risk-averse-task-selection-high-overpractice.md) — related
 - [In simulated mastery learning, system constraints left most other task-selection strategies' overpractice stable while sharply reducing it under the outlier risk-averse strategy](constraints-selectively-affect-inefficient-strategies.md) — a broader claim this one bears on

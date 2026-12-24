@@ -45,6 +45,6 @@ Grade-stratified multilevel models among boys in the cluster RCT, teacher-rated 
 
 
 ## Related Claims
-- [When delivered with the intended intensity, the intervention improved cooperation skills, significantly among girls](together-at-school-dosage-cooperation-girls.md) — related
+- [In classes where teachers delivered Together at School at the intended intensity, teacher-rated cooperation rose more than in control classes, significantly among girls but not boys](together-at-school-dosage-cooperation-girls.md) — related
 - [The Together at School intervention showed no significant main effects on children's socio-emotional skills or psychological problems at 6-month follow-up](together-at-school-no-main-effects-6-months.md) — a broader claim this one bears on
 - [Among third-grade boys, the intervention significantly reduced psychological problems compared to first-grade boys](together-at-school-third-grade-boys-psychological-problems.md) — related

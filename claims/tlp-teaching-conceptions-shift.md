@@ -37,7 +37,7 @@ Noah D. Finkelstein. (2005). Teaching and learning physics: A model for coordina
 
 `q1 · i?` · `design · r2`
 
-Qualitative comparison of pre and post "statements of teaching" from course evaluations and class artifacts; the article presents representative samples and notes students may have been parroting class discussions.
+Qualitative comparison of pre and post "statements of teaching" from course evaluations and class artifacts; the article presents three samples it calls representative. It allows that students may have been parroting class discussions, but says their discussions, field-notes and final papers suggest otherwise.
 
 > "Student L, Post: I believe that teaching is less telling and more leading through interactive experiences."
 

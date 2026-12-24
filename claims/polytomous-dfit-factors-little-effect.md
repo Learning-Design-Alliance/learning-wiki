@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Test length, focal group distribution, number of DIF items, and direction of DIF had little effect on detection rates
-description: Test length, focal group distribution, number of DIF items, and direction of DIF had little effect on detection rates
+title: "In a simulation of the polytomous DFIT method, test length, focal group distribution, number of DIF items and direction of DIF had little effect on detection rates, while the type of DIF did"
+description: "In a simulation of the polytomous DFIT method, test length, focal group distribution, number of DIF items and direction of DIF had little effect on detection rates, while the type of DIF did"
 id: polytomous-dfit-factors-little-effect
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Test length, focal group distribution, number of DIF items, and direction of DIF had little effect on detection rates
+# In a simulation of the polytomous DFIT method, test length, focal group distribution, number of DIF items and direction of DIF had little effect on detection rates, while the type of DIF did
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Across the simulated conditions, test length (20 vs. 40 items), impact, DIF proportion, and DIF direction showed little effect on true- and false-positive rates. [→ Flowers 1996](#flowers-1996)
+`q2 i?` Across the simulated conditions, test length (20 vs. 40 items), impact, DIF proportion, and DIF direction showed little effect on true- and false-positive rates; items with nonuniform DIF were often missed. [→ Flowers 1996](#flowers-1996)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Flowers, C. P., Oshima, C., & Raju, N. (1996). A Description and Demonstration o
 
 `q2 · i?` · `design · r2`
 
-Simulation study with five replications per condition; Tables 3 and 5 report true/false positive proportions near ceiling across conditions. The authors note the high detection rate "created aceiling effect thatlimited the investigation of the influenceof factors that weremanipulated."
+Simulation study with five replications per condition; For the NC-DIF index (Table 5), true positive rates were 1.00 in conditions with only uniform DIF and .50 to .88 in conditions that included nonuniform DIF, with false positive rates of .01 or less. The C-DIF index was less stable (Table 3). The authors note the high detection rate "created aceiling effect thatlimited the investigation of the influenceof factors that weremanipulated."
 
 > "impact), number of DIFitems (0%, 5%, 10%, and20%), and direction of DIF(unidirectional andbalanced-bidirectional) had little effect on the truepositive and false positivedetection rates across allconditions."
 
@@ -49,5 +49,5 @@ Simulation study with five replications per condition; Tables 3 and 5 report tru
 ## Related Claims
 - [Type I error rates of all three polytomous DIF indices increase as the number of DIF items and DIF magnitude increase](dif-type-i-error-increases-with-dif-items-and-magnitude.md) — related
 - [Item discrimination moderates detection differently by index: NCDIF benefits from high a-parameters only at large DIF magnitude](a-parameter-moderates-dif-detection-by-index.md) — related
-- [The chi-square significance test for NC-DIF is overly sensitive at large sample sizes, requiring an empirical cutoff value](nc-dif-chi-square-overly-sensitive-large-samples.md) — related
+- [Earlier work found the chi-square test for NC-DIF overly sensitive at large sample sizes, so an empirically set cutoff is suggested instead](nc-dif-chi-square-overly-sensitive-large-samples.md) — related
 - [Detection power improved as test length increased, while sample size N showed no apparent effect on power](copying-detection-power-test-length-no-sample-size-effect.md) — reports the opposite

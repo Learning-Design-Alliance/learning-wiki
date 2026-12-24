@@ -47,4 +47,4 @@ Multiple logistic regression among the 425 PBL students; the quote prints the ad
 ## Related Claims
 - [Year of study, energy and effort, quality of teaching and course content acceptance are independently associated with LBL students' academic satisfaction](lbl-satisfaction-associated-factors.md) — related
 - [Quality of teaching and course content acceptance are the factors associated with academic satisfaction common to both PBL and LBL students](shared-satisfaction-factors-quality-teaching-course-content.md) — related
-- [PBL students are more likely to be academically satisfied with their type of curriculum than LBL students in Ethiopian health science colleges](pbl-students-more-likely-academically-satisfied-curriculum-ethiopia.md) — related
+- [Health science students in a problem-based curriculum had higher adjusted odds of being academically satisfied than those in a lecture-based one, though the raw rates were nearly equal](pbl-students-more-likely-academically-satisfied-curriculum-ethiopia.md) — related

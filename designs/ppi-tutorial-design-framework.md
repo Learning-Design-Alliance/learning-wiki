@@ -38,7 +38,7 @@ The evaluated tutorials rest on two frameworks. The professionalism tutorial "wa
 - Resilience through character strengths development
 
 ### Claims
-- [Tutorials Lacked Practical Tangible Strategies](../claims/tutorials-lacked-practical-tangible-strategies.md) [~M]
+- [Tutorials Lacked Practical Tangible Strategies](../claims/tutorials-lacked-practical-tangible-strategies.md) [~W]
 
 ## Related Designs
 - 

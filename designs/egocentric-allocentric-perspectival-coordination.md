@@ -17,7 +17,7 @@ sources:
 # Perspectival coordination framework: egocentric-to-allocentric coordination as the cognitive process of symbol grounding in embodied mathematics designs
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article proposes that embodied designs stage a coordination between an egocentric perspective, in which actions are experienced with respect to one's own body, and an allocentric perspective, in which objects are experienced with respect to other objects. Following Benally et al., it distinguishes "in perspectival substitution, one perspective replaces the other; in perspectival mutuality, individuals use an alternative perspective to validate their own; in perspectival synergy, a combination of two perspectives results in one that is greater than each perspective alone." The design operationalizes this as walking a body-scale number line (egocentric) then puppeteering a figurine on a desk-scale line (allocentric).
@@ -37,7 +37,7 @@ The article proposes that embodied designs stage a coordination between an egoce
 - understanding addition and subtraction with positive and negative integers
 
 ### Claims
-- [Returning To Bnl Perspectival Mutuality](../claims/returning-to-bnl-perspectival-mutuality.md) [+M]
+- [Returning To Bnl Perspectival Mutuality](../claims/returning-to-bnl-perspectival-mutuality.md) [+W]
 - Bnl Success Snl Coordination Breakdown [+M]
 
 ## Patterns Used

@@ -44,7 +44,7 @@ The article describes implementing the 7E model as unit-wise lesson plans suppor
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](../claims/7e-model-higher-science-achievement-secondary.md) [+W]
 - [Within the 7E experimental group, post-test achievement scores did not differ significantly among high, average, and low intelligence students](../claims/7e-posttest-no-difference-across-iq-groups.md) [+W]
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](../claims/7e-study-pretest-equivalence.md) [+W]
-- [Gains from the 7E model were significant for low- and average-intelligence students but not for high-intelligence students, with gain magnitude decreasing across intelligence levels](../claims/7e-gains-vary-by-intelligence-level.md) [+W]
+- [The 7E class's lead over the traditional class in science gains was significant among low- and average-intelligence students but not among high-intelligence students](../claims/7e-gains-vary-by-intelligence-level.md) [+W]
 
 ## Related Strategies
 - 

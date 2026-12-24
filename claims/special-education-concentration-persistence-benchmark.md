@@ -45,7 +45,7 @@ Descriptive comparison of top- versus bottom-quartile schools on special educati
 
 
 ## Related Claims
-- [Both treatment and comparison students scored below the 7th-grade national norm on average, and bottom-quartile treatment students remained below the national average despite relative gains](assistments-gains-below-national-norms.md) — related
+- [Students in the bottom two prior-achievement quartiles who used ASSISTments did better than matched comparison students but still ended the year below the 7th-grade national average](assistments-gains-below-national-norms.md) — related
 - [Most students below benchmark at the beginning of the year remained below at the end, with persistence highest for historically marginalized student groups (67–80 percent)](early-literacy-persistence-below-benchmark.md) — related
 - [Low income, English learner, special education, Black, and Hispanic students were more likely to be classified significantly below benchmark at each time period and more than once](student-group-risk-disparities.md) — related
 - [Economically disadvantaged, English learner, special education, Black, and Hispanic students were more likely than peers to be ever below benchmark](student-group-early-literacy-disparities.md) — related

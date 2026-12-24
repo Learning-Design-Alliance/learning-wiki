@@ -51,7 +51,7 @@ Repeated measures ANOVA on Rasch-scaled word problem scores (N = 115) showed a s
 ## Related Claims
 - [Training effects on flexibility and word problem solving are delayed, appearing at four-week follow-up but not directly after the training](delayed-training-effects-word-problems.md) — related
 - [Training restructuring strategies fosters grade-2 students' flexibility in dealing with additive situations relative to a control group, with stronger growth at follow-up](restructuring-training-fosters-additive-flexibility.md) — related
-- [Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores](time-by-group-interaction-problem-solving-plan.md) — related
+- [In six sixth-grade classes, how word-problem scores changed from a first to a second test depended on gender combined with whether the test with a printed problem-solving plan came first or second](time-by-group-interaction-problem-solving-plan.md) — related
 - [Descriptively, the experimental group's strongest word problem solving gains from pretest to follow-up appeared for compare problems](strongest-descriptive-gains-compare-problems.md) — a narrower finding that bears on this claim
 - [Training effects on flexibility and word problem solving did not differ significantly between students with low and high language skills](training-effects-not-moderated-by-language-skills.md) — related
 - [Inexperienced drug-use-prevention volunteers given SVVR training with group discussion reported larger gains in problem-solving than volunteers given no training](svvr-improves-volunteer-problem-solving.md) — related

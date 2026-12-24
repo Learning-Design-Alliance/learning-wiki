@@ -47,5 +47,5 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [In the Management course, students in CL intervention groups reported significantly higher student–teacher relationships than lecture-based control students (d = 0.78)](cl-higher-student-teacher-relationships-management-ethiopia.md) — related
 - [In the Management course, students in CL intervention groups reported significantly higher personal and social development outcomes than lecture-based control students (d = 0.52)](cl-higher-personal-social-development-management-ethiopia.md) — related
-- [Cooperative learning produced significantly higher overall learning motivation than lecture-based teaching in a nine-week Vietnamese higher education course](cooperative-learning-higher-motivation-vietnamese-higher-ed.md) — related
+- [Vietnamese higher education students in a class taught with cooperative learning reported higher motivation after nine weeks than a class taught by lecture](cooperative-learning-higher-motivation-vietnamese-higher-ed.md) — related
 - [Studies comparing cooperative learning (CL) with direct instruction (DI) obtained a weighted effect size of d = 0.949](cl-vs-di-pooled-effect-size.md) — related

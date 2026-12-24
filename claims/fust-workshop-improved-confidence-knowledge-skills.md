@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A 2-day foot ulcer simulation training workshop increased podiatrists' confidence and significantly improved their theoretical knowledge and practical skills"
-description: "A 2-day foot ulcer simulation training workshop increased podiatrists' confidence and significantly improved their theoretical knowledge and practical skills"
+title: "After a 2-day foot ulcer simulation workshop, podiatrists had more confidence and scored higher on theoretical knowledge and practical skills than before it"
+description: "After a 2-day foot ulcer simulation workshop, podiatrists had more confidence and scored higher on theoretical knowledge and practical skills than before it"
 id: fust-workshop-improved-confidence-knowledge-skills
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1002/jfa2.70020"
     title: "Anning Naomi, Tehan Peta. (2024). Simulation in podiatry teaching and learning: A scoping review. Journal of Foot and Ankle Research. https://doi.org/10.1002/jfa2.70020"
     author: Anning Naomi, Tehan Peta
-    q: 2
+    q: 1
     i: "?"
     kind: review
     rigour: 3
 ---
 
-# A 2-day foot ulcer simulation training workshop increased podiatrists' confidence and significantly improved their theoretical knowledge and practical skills
+# After a 2-day foot ulcer simulation workshop, podiatrists had more confidence and scored higher on theoretical knowledge and practical skills than before it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q2`
+> **Evidence** · 1 study · review `r3` · `q1`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A before–after evaluation of a 2-day practical simulation training workshop (FUST) found significant improvements in podiatrists' theoretical knowledge and practical skills and increased confidence in managing foot ulcers. [→ Anning Naomi 2024](#anning-naomi-2024)
+`q1 i?` A before–after evaluation of a 2-day practical simulation training workshop (FUST) found significantly higher theoretical knowledge and practical skills, and greater confidence in managing foot ulcers, after the workshop than before. [→ Anning Naomi 2024](#anning-naomi-2024)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Anning Naomi, Tehan Peta. (2024). Simulation in podiatry teaching and learning: A scoping review. Journal of Foot and Ankle Research. https://doi.org/10.1002/jfa2.70020
 
-`q2 · i?` · `review · r3`
+`q1 · i?` · `review · r3`
 
-Before–after quasi-experimental study (Lazzarini et al., as charted in Table 1) of a 2-day workshop using part-task stations, scenario-based simulations with foot models, and standardized patients with simulated foot ulcers. The review reports significant improvements in knowledge and practical skills; no effect size is printed.
+Before–after quasi-experimental study (Lazzarini et al., as charted in Table 1) of a 2-day workshop using part-task stations, scenario-based simulations with foot models, and standardized patients with simulated foot ulcers. The review reports significant improvements in knowledge and practical skills; it describes no comparison group and prints no effect size.
 
 > "FUST program was effective in increasing podiatrists' confidence in managing foot ulcers, with significant improvements observed in both theoretical knowledge and practical skills as assessed through simulation‐based training"
 

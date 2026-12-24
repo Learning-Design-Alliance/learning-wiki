@@ -46,4 +46,4 @@ Secondary endpoints in the same prospective cohort: 69% of blended vs. 62% of on
 
 ## Related Claims
 - [Blended learning students were less likely to leave the final exam unattempted during the school year (9.4% vs. 21.4%)](blended-group-timelier-course-completion.md) — related
-- [Blended learning students achieved higher final statistics scores than on-site students, with a medium effect size (d = 0.43)](blended-higher-final-statistics-score.md) — related
+- [Medical students who chose a blended statistics course had higher final scores than on-site students (d = 0.43), but not after adjusting for prior grades and knowledge test score](blended-higher-final-statistics-score.md) — related

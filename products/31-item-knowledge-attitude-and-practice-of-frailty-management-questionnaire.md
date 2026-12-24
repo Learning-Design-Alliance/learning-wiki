@@ -30,5 +30,5 @@ A 31-item questionnaire developed by Lyu Jie et al. to assess clinical nurses' f
 -
 
 ## Key Sources
-- Lyu Jie, Yang Jun, Kong Ling-Na, Xie Fen, Huang Ying, Liao Ping. (2026). Nurses‚Äô knowledge, attitudes, practices, and educational needs regarding frailty: a multicenter cross-sectional survey in southwestern China. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2026.1920309
+- Lyu Jie, Yang Jun, Kong Ling-Na, Xie Fen, Huang Ying, Liao Ping. (2026). Nurses’ knowledge, attitudes, practices, and educational needs regarding frailty: a multicenter cross-sectional survey in southwestern China. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2026.1920309
 - Huang Xueyan, Zhou Haifang, Feng Ying, Li Mengchi, Wang Rui, Fang Ge, Lu Lumeng, Chen Jian'ao, Jiang Wenhui. (2025). Knowledge, attitude, and practice of frailty management among clinical nurses: a cross-sectional study. BMC Geriatrics. https://doi.org/10.1186/s12877-025-05776-1

@@ -37,7 +37,7 @@ A 10-week instructional model combining four active formats inside one competenc
 - development of social and pedagogical competence for inclusive and special education practice
 
 ### Claims
-- [Pre Post Integral Competence Gain Active Learning Special Educators](../claims/pre-post-integral-competence-gain-active-learning-special-educators.md) [+S]
+- [Pre Post Integral Competence Gain Active Learning Special Educators](../claims/pre-post-integral-competence-gain-active-learning-special-educators.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

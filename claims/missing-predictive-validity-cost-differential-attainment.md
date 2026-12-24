@@ -46,5 +46,5 @@ The review's synthesis of reporting practices across included studies found that
 
 
 ## Related Claims
-- [National demographic data show significant differential attainment on prescribing-related assessments by age, sex and ethnicity](differential-attainment-national-prescribing-assessments.md) — related
+- [In one national pharmacist recruitment programme, White and Chinese candidates scored higher than Asian, Black, Mixed and Other candidates on numeracy and situational judgement tests, while differences by age and sex were small](differential-attainment-national-prescribing-assessments.md) — related
 - [Written knowledge tests, OSCEs and situational judgement tests all show predictive validity for later clinical performance](assessments-predictive-validity-later-clinical-performance.md) — related

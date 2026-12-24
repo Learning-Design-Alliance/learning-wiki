@@ -39,7 +39,7 @@ The article proposes using person-oriented latent profile analysis over multiple
 ## Claims
 
 - [Elementary school children show distinct latent profiles of procedural metacognition combining monitoring accuracy, restudy effectiveness, and decision accuracy across tasks](../claims/distinct-metacognition-profiles-lpa-children.md) [+W]
-- [Effective restudy selection is the metacognitive skill that most distinguishes children's profiles](../claims/effective-restudy-distinguishes-metacognition-profiles.md) [+W]
+- [How effectively children choose what to restudy appears to be the most pronounced difference between their metacognition profiles](../claims/effective-restudy-distinguishes-metacognition-profiles.md) [+W]
 - [Fourth graders with low metacognition tend to remain low one year later, particularly showing ineffective restudy decisions](../claims/fourth-graders-at-risk-metacognition-persists.md) [+W]
 - [Metacognition profile classifications differ between second and fourth graders](../claims/grade-level-differences-metacognition-profiles.md) [+W]
 - [Task performance relates to metacognition profile membership at the first measurement point but not one year later](../claims/performance-profile-relation-dissociates-over-time.md) [+W]

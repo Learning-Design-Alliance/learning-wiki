@@ -47,7 +47,7 @@ A model SAQ answer proposes three facility-level interventions after two anaesth
 - [Maternal deaths related to PPH fell from seven to four after training, a non-significant reduction the authors interpret cautiously](../claims/pph-maternal-deaths-nonsignificant-reduction.md) [~W]
 - [No statistically significant differences in adverse maternal or neonatal outcomes between pre- and post-intervention periods](../claims/no-significant-change-adverse-outcomes-twin-birth-training.md) [-W]
 - [Multidisciplinary obstetric simulation team training with human factors components is associated with reduced maternal mortality and obstetric adverse outcomes](../claims/obstetric-simulation-team-training-outcomes-review.md) [+M]
-- [Simulation-based training enhances outcomes across multiple Kirkpatrick levels in neuraxial space access education](../claims/simulation-based-training-enhances-neuraxial-outcomes.md) [+W]
+- [A scoping review found better outcomes at several Kirkpatrick levels after simulation-based training in neuraxial access, mostly in single-group studies](../claims/simulation-based-training-enhances-neuraxial-outcomes.md) [+W]
 
 ## Related Strategies
 

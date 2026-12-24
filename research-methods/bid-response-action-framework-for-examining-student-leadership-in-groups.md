@@ -23,7 +23,7 @@ The article introduces a framework distinguishing three variants of leadership c
 
 ### Claims
 
-- [Leadership moves are distributed among members of children's collaborative learning groups rather than concentrated in a single leader](../claims/leadership-moves-distributed-among-group-members.md) [+W]
+- [Leadership moves are spread across members in most of children's collaborative learning groups, though many groups have one main leader](../claims/leadership-moves-distributed-among-group-members.md) [+W]
 
 ## Related Research Methods
 

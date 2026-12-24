@@ -43,7 +43,7 @@ The article demonstrates a strategy of coding a VP collection with a structured 
 - [VP diagnoses and disease onset are broadly comparable to German healthcare data](../claims/vp-diagnoses-comparable-to-healthcare-data.md) [+W]
 - [VP collection underrepresents disability, migration background, and unemployment relative to the German population](../claims/vp-collection-demographic-representativeness-gaps.md) [+W]
 - [VP collection may convey a hidden curriculum through unrepresentative demographics](../claims/vp-collection-hidden-curriculum.md) [+W]
-- [VP patient representation lacks personalization: many patients unnamed, unimaged, and lacking social context](../claims/vp-patient-representation-depersonalization.md) [+W]
+- [In one collection of 66 virtual patients, about four in ten had no image or video, more than a third had no social context, and one in ten had no name](../claims/vp-patient-representation-depersonalization.md) [+W]
 
 ## Related Strategies
 - 

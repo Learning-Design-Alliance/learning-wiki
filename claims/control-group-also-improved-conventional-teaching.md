@@ -45,7 +45,7 @@ Paired pre-test/post-test comparison of the 15-student control group under conve
 
 
 ## Related Claims
-- [The control group's mean score rose 3.2 points from pre-test (3.2) to post-test (6.4) under traditional teaching](control-group-pre-post-gain-3-2-points.md) — related
+- [A fifth-grade class taught a social science topic traditionally gained less from pre-test to post-test (3.2 to 6.4) than a class taught it with augmented reality (3.4 to 7.9)](control-group-pre-post-gain-3-2-points.md) — related
 - [Control-group students also improved significantly from pre-test to post-test under the 2018 Turkish Course Curriculum, gaining about 9 points](control-group-curriculum-gain.md) — related
 - [SSII students taught trigonometry with concept mapping or cooperative learning achieved significantly higher post-test scores than students taught with conventional methods](concept-mapping-cooperative-learning-beat-conventional-trigonometry.md) — related
 - [Teaching reading with picture story books improved reading comprehension in first-year Paket B students at PKBM Medaso Kolaka](picture-story-books-improve-paket-b-reading-comprehension.md) — related

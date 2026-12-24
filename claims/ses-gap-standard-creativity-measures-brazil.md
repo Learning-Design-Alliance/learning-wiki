@@ -49,7 +49,7 @@ Observational study of 523 students in 8 Rio de Janeiro middle schools (May-Jul/
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [Experimentally removing reading requirements eliminates the SES gap in standard creativity measures: high-SES students outperform low-SES ones only when they read the prompts themselves](rct-reading-requirements-eliminate-ses-gap.md) — related
+- [When enumerators read the prompts aloud, the SES gap in standard creativity measures was about half as large and no longer significant](rct-reading-requirements-eliminate-ses-gap.md) — related
 - [The SES creativity gap becomes smaller and statistically non-significant among students who do not read at grade-5 level](ses-creativity-gap-nonsignificant-low-literacy.md) — related
-- [In PISA 2022-like creativity items, the SES gap reverses in favor of low-SES students when enumerators read the prompts](pisa-items-ses-gap-reverses-without-reading.md) — related
+- [In PISA 2022-like creativity items, low-SES students scored slightly higher than high-SES students when enumerators read the prompts, and no SES gap appeared when students read them](pisa-items-ses-gap-reverses-without-reading.md) — related
 - [In the whole sample, the creativity gap across reading-ability levels (0.470 s.d.) exceeds the SES creativity gap by far](reading-ability-gap-exceeds-ses-gap.md) — related

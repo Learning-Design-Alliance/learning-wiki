@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1139/cjp-2018-0823"
     title: "Gürbüz, S., Adıgüzel, A., Özcan, V. E., Kırpıcı, S. M., & Yılmaz, A. (2019). Experimental High Energy Physics Summer School For High Schools. [doi:10.1139/cjp-2018-0823](https://doi.org/10.1139/cjp-2018-0823)"
     author: "Gürbüz, S., Adıgüzel, A., Özcan, V. E., Kırpıcı, S. M., & Yılmaz, A."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -24,11 +24,11 @@ sources:
 # Students produced ten self-chosen particle-physics projects, which the authors read as evidence of acquired basic knowhow for designing and developing products
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Working in their free time (mostly evenings), students conceived and implemented projects of their own choice; ten projects were presented at the end of the school, including games, children's books, and detector demo boards with LEDs and Arduinos. [→ Gürbüz 2019](#gurbuz-2019)
+`q1 i?` Working in their free time (mostly evenings), students conceived and implemented projects of their own choice; ten projects were presented at the end of the school, including games, children's books, and detector demo boards with LEDs and Arduinos. [→ Gürbüz 2019](#gurbuz-2019)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Gürbüz, S., Adıgüzel, A., Özcan, V. E., Kırpıcı, S. M., & Yılmaz, A. (2019). Experimental High Energy Physics Summer School For High Schools. [doi:10.1139/cjp-2018-0823](https://doi.org/10.1139/cjp-2018-0823)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Project work conducted during students' free time as part of the inquiry-based component: "A total of ten projects were presented at the end of the school", with some students contributing to more than one project; presentations stimulated lively discussions with lecturers and guide teachers.
+Project work conducted during students' free time as part of the inquiry-based component of a one-week school for 30 students chosen from nearly 700 applicants, with no comparison group: "A total of ten projects were presented at the end of the school", with some students contributing to more than one project; presentations stimulated lively discussions with lecturers and guide teachers.
 
 > "A total of ten projects were presented at the end of the school: they had designed games, written books for children, and built lively detector demo boards with LEDs and Arduinos, all demonstrating or teaching the topics covered throughout the week."
 

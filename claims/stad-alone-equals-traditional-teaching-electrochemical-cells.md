@@ -1,7 +1,7 @@
 ---
 type: claim
-title: STAD cooperative learning alone and traditional teaching have approximately equal effects on undergraduate achievement in electrochemical cells
-description: STAD cooperative learning alone and traditional teaching have approximately equal effects on undergraduate achievement in electrochemical cells
+title: "In a small quasi-experiment, STAD cooperative learning alone did not raise first-year undergraduates' electrochemical cells scores significantly above traditional teaching"
+description: "In a small quasi-experiment, STAD cooperative learning alone did not raise first-year undergraduates' electrochemical cells scores significantly above traditional teaching"
 id: stad-alone-equals-traditional-teaching-electrochemical-cells
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# STAD cooperative learning alone and traditional teaching have approximately equal effects on undergraduate achievement in electrochemical cells
+# In a small quasi-experiment, STAD cooperative learning alone did not raise first-year undergraduates' electrochemical cells scores significantly above traditional teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -46,8 +46,7 @@ Bonferroni multiple comparison follow-up to the ANCOVA on post-EcAT scores of th
 
 
 ## Related Claims
-- [The three study groups differed significantly in prior knowledge of electrochemical cells before instruction, with the CLMG group starting highest](pretest-differences-electrochemical-groups.md) — related
 - [Students in all three instructional groups hold the misconception that no ions pass through the salt bridge to maintain load balance in a working electrochemical cell](salt-bridge-ion-passage-misconception-all-groups.md) — related
 - [Teaching electrochemical cells via STAD cooperative learning combined with models raises undergraduate achievement more than STAD alone or traditional teaching](stad-with-models-beats-stad-and-traditional-electrochemical-cells.md) — related
 - Undergraduate students using a web-based ITS scored significantly higher on the post-test than students receiving traditional face-to-face instruction — related
-- [Students taught through the STAD model of cooperative learning achieved significantly higher mathematics learning achievement than students taught through problem-based learning.](stad-cooperative-learning-higher-math-achievement-than-pbl.md) — related
+- [In a comparison of two college mathematics classes, the class taught with STAD cooperative learning scored slightly higher on mathematics achievement after the course than the class taught with problem-based learning](stad-cooperative-learning-higher-math-achievement-than-pbl.md) — related

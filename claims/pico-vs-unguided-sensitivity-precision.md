@@ -46,7 +46,7 @@ Randomized controlled crossover trial (Hoogendam et al., 2012) with 8 specialist
 
 ## Related Claims
 - [PICO versus truncated PIC in PubMed: PICO showed higher median sensitivity and precision on the first 40 records, but PIC showed higher sensitivity on the full output](pico-vs-pic-pubmed-median-sensitivity.md) — related
-- [The number of search blocks impacts search quality: fewer blocks yield higher sensitivity and lower precision](search-block-count-impacts-sensitivity-precision.md) — related
+- [Literature searches built from fewer search blocks tend to have higher sensitivity and lower precision, on limited evidence](search-block-count-impacts-sensitivity-precision.md) — related
 - [PICO versus PICOS and SPIDER: PICO gave higher sensitivity and lower precision, but with different numbers of search blocks per model](pico-vs-picos-spider-blocks-confound.md) — related
 - [TGfU school-implementation research 2014–2019 comprises only 12 school-based studies despite many publications](tgfu-review-12-school-implementation-studies.md) — related
 - [A two-hour single intervention on Medline searching led intervention students to have fewer search errors and higher quality searches than control students](medline-searching-intervention-fewer-errors.md) — related

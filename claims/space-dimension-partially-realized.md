@@ -51,6 +51,6 @@ Space dimension synthesis; the 13 space papers fell into four categories: virtua
 - [Participants who accessed the report card site with mobile devices had more difficulty using it](mobile-access-increases-report-card-difficulty.md) — related
 - [Digital game-based learning aligns most with practice/participation and belief/perception dimensions, while mobile-enabled learning leads access to assets](dgbl-leads-participation-perception-alignment.md) — related
 - [Interviewed students reported increased motivation and learning support from mobile learning, alongside technical problems](mobile-learning-student-views-motivation-technical-issues.md) — related
-- [The three pilots shared online technology for mastery pathways, credit for demonstrated mastery, anytime/anywhere learning, and improved data management](proficiency-pilots-shared-design-attributes.md) — related
+- [Three proficiency-based education pilots differed in approach but shared online technology for mastery pathways, credit for demonstrated mastery, anytime/anywhere learning, and work on better data management](proficiency-pilots-shared-design-attributes.md) — related
 - [Students valued desktop VE-based simulation for its accessibility, allowing them to log in anytime and anywhere and to stop and resume sessions](dvsim-accessible-repeatable-practice.md) — reports the opposite
 - [Reported disadvantages of the Web-based course concerned tight schedules, difficulty recruiting patients, and limited equipment](web-course-qualitative-disadvantages.md) — related

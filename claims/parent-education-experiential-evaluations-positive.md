@@ -14,7 +14,7 @@ sources:
     resource: "https://eric.ed.gov/?id=ED392940"
     title: "Torkington, Kate. (1996). The Rationale for Experiential/Participatory Learning. Working Papers in Early Childhood Development 16. Bernard van Leer Foundation. https://eric.ed.gov/?id=ED392940"
     author: Torkington, Kate
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 1
@@ -23,12 +23,12 @@ sources:
 # Evaluations of parent education initiatives using experiential methods found positive results for parents
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r1` · `q2`
+> **Evidence** · 1 study · theoretical `r1` · `q1`
 > **Currency** · newest study 1996 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Evaluations of parent education initiatives that used experiential methods found improved personal confidence, growth of knowledge and understanding, and development of collective approaches to problems among parents. [→ Torkington 1996](#torkington-1996)
+`q1 i?` Evaluations of parent education initiatives that used experiential methods found improved personal confidence, growth of knowledge and understanding, and development of collective approaches to problems among parents. [→ Torkington 1996](#torkington-1996)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Torkington, Kate. (1996). The Rationale for Experiential/Participatory Learning. Working Papers in Early Childhood Development 16. Bernard van Leer Foundation. https://eric.ed.gov/?id=ED392940
 
-`q2 · i?` · `theoretical · r1`
+`q1 · i?` · `theoretical · r1`
 
 The paper reports evaluations of parent education initiatives within ECD programmes in developing countries that used experiential methods; no sample sizes, instruments or statistics are printed, so the finding is reported qualitatively.
 
@@ -46,7 +46,7 @@ The paper reports evaluations of parent education initiatives within ECD program
 
 
 ## Related Claims
-- [Reviewed studies report experiential learning benefits for engagement, skills, confidence and outcomes in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — related
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — related
 - [The paper argues experiential training of early childhood workers is likely to produce reflective, creative caregivers and children who learn better](experiential-training-ecd-workers-better-child-outcomes.md) — related
 - [Parent Coaching Outperforms Information Only](parent-coaching-outperforms-information-only.md) — related
 - [Parent Implemented Intervention Improves Outcomes](parent-implemented-intervention-improves-outcomes.md) — related

@@ -49,7 +49,7 @@ Quasi-experimental non-equivalent control group with pretest-posttest; factorial
 
 ## Related Claims
 - [Open problems improve mathematical problem-solving ability more than closed problems](open-problems-improve-math-problem-solving-ability.md) — related
-- [Active training improved problem-solving performance, while traditional and heuristic methods did not differ from each other](active-training-best-for-problem-solving.md) — related
+- [Students taught with a hands-on active method scored higher on problem solving than classes taught with traditional or heuristic methods, which did not differ from each other, in a three-class quasi-experiment](active-training-best-for-problem-solving.md) — related
 - [Mathematics test practice does not improve domain-general problem-solving ability](math-practice-no-effect-domain-general-problem-solving.md) — reports the opposite
 - [PSBLW with open problems yields the highest posttest scores](psblw-open-problems-highest-posttest.md) — related
-- [Junior high students taught with Problem-Based Learning show higher problem-solving ability than students taught with Direct Instruction](pbl-higher-problem-solving-than-direct-instruction-social-studies.md) — related
+- [Seventh graders taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest](pbl-higher-problem-solving-than-direct-instruction-social-studies.md) — related

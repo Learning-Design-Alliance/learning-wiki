@@ -46,5 +46,5 @@ Observation across the two design-evaluation cycles. The prototype modification 
 
 ## Related Claims
 - [The CCC did not evaluate whether residents had addressed feedback provided after the previous meeting, leaving the feedback loop open](ccc-did-not-close-feedback-loop.md) — related
-- [Structured CCC discussions based on multiple assessment data and perspectives identify problematic and excellent resident performance that individual members would not have recognized](ccc-group-discussion-identifies-problematic-excellent-performance.md) — related
+- [Members of a paediatric clinical competency committee said that structured group discussion revealed problematic and excellent resident performance they would not have recognised alone](ccc-group-discussion-identifies-problematic-excellent-performance.md) — related
 - [A shared mental model about assessment criteria developed in the CCC over time, with fewer discussions about how to assess residents in the second meeting](ccc-shared-mental-model-developed-over-time.md) — related

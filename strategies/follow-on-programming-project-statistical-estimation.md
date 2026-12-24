@@ -17,7 +17,7 @@ sources:
 # Follow-on programming project in which advanced students implement an algorithmic Scientist player
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (2 design), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 To reinforce conceptual thinking with quantitative understanding, advanced students write a computer program to play the game. Writing the Experiment player is simple practice with random numbers, while writing a good Scientist algorithm is challenging and motivates statistical estimation methods such as the method of moments, maximum likelihood, and Bayesian estimation.
@@ -39,7 +39,7 @@ To reinforce conceptual thinking with quantitative understanding, advanced stude
 
 ## Claims
 
-- [Students playing the quantum guessing game developed progressively more sophisticated measurement and guessing strategies](../claims/students-develop-strategies-quantum-guessing-game.md) [+M]
+- [In informal classroom observations, students playing the quantum guessing game moved to more sophisticated measurement and guessing strategies after a couple of rounds](../claims/students-develop-strategies-quantum-guessing-game.md) [+W]
 - [Preliminary analysis suggests human players outperform computer algorithms in many problem spaces, with a large fraction of players beating the computer](../claims/human-optimization-superior-to-algorithms-preliminary.md) [~W]
 
 ## Related Strategies

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Classification accuracy declines near the median score threshold due to overlap between low‐ and high‐skill feature distributions
-description: Classification accuracy declines near the median score threshold due to overlap between low‐ and high‐skill feature distributions
+title: "A deep-learning classifier of surgical skill is less accurate for scores near the median that separates low from high skill, probably because the two groups overlap there"
+description: "A deep-learning classifier of surgical skill is less accurate for scores near the median that separates low from high skill, probably because the two groups overlap there"
 id: accuracy-declines-near-median-threshold
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Classification accuracy declines near the median score threshold due to overlap between low‐ and high‐skill feature distributions
+# A deep-learning classifier of surgical skill is less accurate for scores near the median that separates low from high skill, probably because the two groups overlap there
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`

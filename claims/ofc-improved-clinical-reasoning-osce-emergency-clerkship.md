@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09094-x"
     title: "Delirrooyfard Ali, Sayyah Mehdi, Ahmady Soleiman, Kohan Noushin. (2026). Enhancing diagnostic logic in high-acuity care: evidence from an online flipped classroom intervention in emergency medicine. BMC Medical Education. https://doi.org/10.1186/s12909-026-09094-x"
     author: Delirrooyfard Ali, Sayyah Mehdi, Ahmady Soleiman, Kohan Noushin
-    q: 2
+    q: 1
     i: 3
     kind: causal
     rigour: 1
@@ -24,11 +24,11 @@ sources:
 # Total clinical reasoning OSCE scores rose from pre-test to post-test among emergency medicine clerkship students in a single-group pre-test–post-test study of an online flipped classroom intervention
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r1` · `q1` · `i3` large
 > **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Total mean clinical reasoning scores increased from 25.97 (SD 2.40) to 30.41 (SD 3.37), a mean difference of 4.44 with a large effect size (Cohen's d = 1.51, P < 0.001). [→ Delirrooyfard Ali 2026](#delirrooyfard-ali-2026)
+`q1 i3` Total mean clinical reasoning scores increased from 25.97 (SD 2.40) to 30.41 (SD 3.37), a mean difference of 4.44 with a large effect size (Cohen's d = 1.51, P < 0.001). [→ Delirrooyfard Ali 2026](#delirrooyfard-ali-2026)
 
 ## Evidence
 
@@ -36,14 +36,14 @@ sources:
 
 Delirrooyfard Ali, Sayyah Mehdi, Ahmady Soleiman, Kohan Noushin. (2026). Enhancing diagnostic logic in high-acuity care: evidence from an online flipped classroom intervention in emergency medicine. BMC Medical Education. https://doi.org/10.1186/s12909-026-09094-x
 
-`q2 · i3` · `causal · r1`
+`q1 · i3` · `causal · r1`
 
-Quasi-experimental single-group pre-test–post-test study of 45 medical students in an emergency medicine clerkship; paired t-tests on OSCE scores before and after an online flipped classroom course. The article reports the score rose "from 25.97 (SD = 2.40) to 30.41 (SD = 3.37)" with "a large effect size (Cohen's d = 1.51)".
+Quasi-experimental single-group pre-test–post-test study of 45 medical students in an emergency medicine clerkship; paired t-tests on OSCE scores before and after an online flipped classroom course. The article reports the score rose "from 25.97 (SD = 2.40) to 30.41 (SD = 3.37)" with "a large effect size (Cohen's d = 1.51)". The printed pre-test total is lower than all eight station means in the same table (26.33 to 28.75), and the gains on single stations were smaller (1.34 to 3.07 points), so the size of the total gain is uncertain.
 
 > "the total mean score increased from 25.97 (SD = 2.40) to 30.41 (SD = 3.37), reflecting a robust educational gain with a large effect size (Cohen's d = 1.51). The mean difference of 4.44 (95% CI: 3.94–4.92)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 is inconsistent: the total pre-test mean (25.97) is below every one of the eight domain pre-test means (26.33 to 28.75, average about 28.0), and the total gain (4.44) exceeds every domain gain (1.34 to 3.07). The headline d of 1.51 rests on that total.
 
 ## Related Claims
 - [AI-assisted CBL+FC residents achieve higher OSCE total scores than lecture controls, driven by history collection and physical examination stations](ai-assisted-cbl-fc-osce-total-scores.md) — related
@@ -53,7 +53,7 @@ Quasi-experimental single-group pre-test–post-test study of 45 medical student
 - [Total self-reported ICCAS scores rose significantly from pre-test to post-test after the simulation intervention in one uncontrolled pre-post study](sbl-total-iccas-significant-increase.md) — related
 - [Correct identification of practice owners as responsible for paying for reasonable accommodations more than doubled after the clerkship](accommodation-payer-knowledge-doubled.md) — related
 - [A non-study-related internal medicine assessment showed no between-group differences, arguing against a Hawthorne effect explanation](internal-medicine-control-hawthorne-effect.md) — related
-- [Medical students in an e-learning-based flipped classroom plus simulation training score significantly higher on a six-station emergency OSCE total score than students in classic classroom teaching with identical simulation training](flipped-classroom-higher-emergency-osce-total-score.md) — related
+- [Medical students in an e-learning-based flipped classroom plus simulation training score significantly higher on all six stations of an emergency OSCE than students in classic classroom teaching with identical simulation training](flipped-classroom-higher-emergency-osce-total-score.md) — related
 - [Knowledge-test scores improved for emergency medical knowledge (60% to 72%) and CB-EMS knowledge (2% to 40%), while language skills stayed high (94% to 95%)](knowledge-test-gains-cb-ems.md) — related
 - [Pre- and post-tests were validated as comparable in difficulty using a reference group of emergency medicine interns](reference-group-test-difficulty-validation.md) — related
 - [After a flipped classroom and simulation-based internship, post-intervention self-perceived clinical skill scores were consistently higher across all domains (p < 0.001)](fc-simulation-internship-improved-self-perceived-clinical-skills.md) — related

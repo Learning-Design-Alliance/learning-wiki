@@ -69,7 +69,7 @@ Figure 3 plot shows "the two almost parallel lines"; the difference in mean impr
 ## Related Claims
 - [Descriptively, SMM students scored higher on pretest, posttest, and N-gain of mathematical reasoning ability than PK students overall](descriptive-kpm-means-smm-pk.md) — related
 - [There is an interaction between learning (SMM vs PK) and school rank in enhancing mathematical reasoning ability, with high-rank schools benefiting most from SMM](learning-school-rank-interaction-kpm.md) — related
-- [Improvement (N-gain) in mathematical reasoning ability is greater for students learning with mind mapping strategy than for students receiving conventional learning](mind-mapping-greater-kpm-n-gain.md) — related
-- [Students learning with mind mapping strategy (SMM) achieve higher mathematical reasoning ability (KPM) posttest scores than students receiving conventional learning (PK)](mind-mapping-higher-kpm-achievement.md) — related
+- [Grade 8 classes taught with a mind mapping strategy showed larger gains in mathematical reasoning than conventionally taught classes, mainly in the medium-ranked school](mind-mapping-greater-kpm-n-gain.md) — related
+- [Grade 8 classes taught with a mind mapping strategy scored higher on a mathematical reasoning post-test than conventionally taught classes, but they also started higher](mind-mapping-higher-kpm-achievement.md) — related
 - [Learning model and students' early mathematical ability (KAM) interact in increasing mathematical problem-solving ability](interaction-learning-kam-problem-solving.md) — related
 - [Interaction between learning model and problem type on problem-solving ability](interaction-learning-model-problem-type.md) — reports the opposite

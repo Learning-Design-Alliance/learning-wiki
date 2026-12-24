@@ -48,5 +48,5 @@ Linear regression of GRS on checklist scores from 36 students in the exit OSCE. 
 ## Related Claims
 - [Checklist and GRS scores correlate very strongly in a high-stakes undergraduate OSCE](checklist-grs-strong-correlation-osce.md) — related
 - [Linear regression outperformed equipercentile and mean-sigma equating for predicting ARM scores and was selected as the final linking model](linear-regression-selected-linking-model.md) — related
-- [GRS identifies station-level failures that checklist scores do not capture in a high-stakes OSCE](grs-discriminates-station-failures-checklists-miss.md) — related
+- [In one 15-station OSCE, examiners' global ratings recorded six station failures where checklist scores recorded none, although global ratings were higher overall](grs-discriminates-station-failures-checklists-miss.md) — related
 - [GRS scores are significantly higher than checklist scores in a high-stakes undergraduate exit OSCE](grs-scores-higher-than-checklist-osce.md) — related

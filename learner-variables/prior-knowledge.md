@@ -98,7 +98,7 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [Prior conceptual and procedural knowledge did not significantly predict tutors' proportion of knowledge-building responses](../claims/prior-knowledge-does-not-predict-kbr.md) [-M] — learners who differ on it differ in outcomes
 - [Prior knowledge and trust calibration moderate GenAI learning effects: fluent output is most persuasive when learners least can challenge it](../claims/prior-knowledge-trust-calibration-moderators.md) [+M] — an instructional effect differs with it
 - [Procedural prior knowledge predicted conceptual post-test skill, but conceptual prior knowledge did not predict procedural post-test skill](../claims/procedural-prior-predicts-conceptual-post.md) [~M] — learners who differ on it differ in outcomes
-- [Descriptive user-study patterns that the authors read as GPT output possibly scaffolding IVDA students and reducing CV students' performance, an interpretation by prior knowledge that the study did not measure](../claims/gpt-output-effect-depends-on-prior-knowledge-and-domain.md) [~M] — an instructional effect differs with it
+- [In a small randomised study in two master's courses, showing students GPT-4o's answers to multiple-choice questions had no significant effect on their scores](../claims/gpt-output-effect-depends-on-prior-knowledge-and-domain.md) [~M] — an instructional effect differs with it
 - [Students from higher-ranked universities and with stronger prior knowledge are more likely to adopt proactive and critical AI engagement](../claims/learner-profiles-predict-proactive-ai-engagement.md) [+M] — learners who differ on it differ in outcomes
 - [Representation-alignment tension between expert externalization and novice comprehension](../claims/representation-alignment-tension-expert-novice.md) [+M] — learners who differ on it differ in outcomes
 - [Problem-solving-prepared students often accepted the AI solution uncritically or critiqued it based on their own misconceptions](../claims/problem-solving-preparation-yields-uncritical-or-misconception-based-critiques.md) [~W] — learners who differ on it differ in outcomes
@@ -408,7 +408,7 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [The test-score benefit of a large-group interactive session over lecture is larger for medical students in the lower half of prior achievement](../claims/large-group-interactive-benefit-larger-lower-prior-achievement-medical.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
-- *Does knowing more beforehand mean learning more from the instruction?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [+M]
+- *Does knowing more beforehand mean learning more from the instruction?* [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](../claims/prior-knowledge-determines-new-learning.md) [+M]
 - *For whom: does support that helps novices stop helping as task-specific expertise grows?* [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](../claims/expertise-reversal-effect.md) [~S]
 - *Can learners with less prior knowledge judge their own learning, and the accuracy of what a source or an AI tells them?* [Prior Knowledge Needed For Accurate Self Assessment](../claims/prior-knowledge-needed-for-accurate-self-assessment.md) [+S]
 

@@ -48,6 +48,6 @@ MANCOVA on the four-condition randomized experiment (N = 137) with prior knowled
 - [The chat manipulation increased personal references but not rated social presence compared with the other explaining conditions](chat-condition-personal-references-not-presence-ratings.md) — related
 - [Explaining did not outperform retrieval on comprehension, failing to replicate prior explaining effects](explaining-did-not-outperform-retrieval-null-replication.md) — related
 - [Oral explanations contained more concepts and elaborations than chat-based written explanations](oral-explanations-more-concepts-and-elaborations-than-chat.md) — related
-- [The modality effect on inference-based questions is serially mediated by personal references and comprehensiveness of explanations](serial-mediation-social-presence-comprehensiveness.md) — related
+- [For a difficult text, the advantage of oral over written explaining on inference questions was statistically mediated by more personal references and then more concepts in the explanations](serial-mediation-social-presence-comprehensiveness.md) — related
 - [Learning benefits of providing instructional explanations appear for oral but not written explanations, challenging the retrieval practice hypothesis](modality-challenge-oral-written-explanations.md) — related
 - [Social presence did not differ significantly across violence or immersivity conditions, supporting the hypothesis of no substantial social presence differences](social-presence-no-difference-crowd-simulation.md) — related

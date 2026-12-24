@@ -82,7 +82,7 @@ Same retrospective clerkship dataset analysis; the printed correlation effect si
 > "SVI scores did not correlate with CAT scores (rho = 0.11, p = 0.06), nor with faculty evaluation of professionalism (rho = 0.09, p=0.13) or patient care/communication (rho = 0.12, p = 0.04)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The p values do not fit the reported sample: rho = 0.12 in 36 students gives p of about .49, not .04, so the correlations were probably run on individual evaluations, which the article does not say.
 
 ## Related Claims
 - [Faculty ratings of professionalism and of patient care/communication were highly correlated with each other (rho = 0.86)](faculty-professionalism-and-communication-ratings-highly-correlated.md) — related

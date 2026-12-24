@@ -45,7 +45,7 @@ Pre-experimental study of 22 second-grade secondary students (aged 13–15) in P
 ## Related Claims
 - [Achievement on every 5E phase rose from pretest to posttest in the Pasco study, for example explore from 36% to 73% and explain from 41% to 77%](5e-phase-achievement-pretest-posttest-pasco.md) — related
 - [The 5E intervention produced no significant differences on any of the three attitude-scale subfactors](5e-attitude-scale-no-significant-differences.md) — related
-- [The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change](animation-5e-attitude-change-experimental-only.md) — related
+- [Seventh graders' attitudes toward Turkish lessons changed significantly over a unit taught with animation-supported 5E lessons but not over a unit taught with the usual programme](animation-5e-attitude-change-experimental-only.md) — related
 - [The web-assisted virtual material produced no statistically significant change in students' attitudes toward science and technology lesson](virtual-material-no-attitude-effect.md) — related
-- [Inquiry-based teaching interventions produce a statistically significant, medium-sized increase in secondary students' interest in school science and technology compared with control classes](inquiry-interventions-increase-school-science-interest.md) — related
+- [Secondary students' self-reported interest in school science held steady in classes with inquiry-based units while it fell in their teachers' other classes, a medium-sized difference](inquiry-interventions-increase-school-science-interest.md) — related
 - [Subject-verb agreement scores were significantly higher after five days of ChatGPT practice than before it, in one group with no comparison (Wilcoxon p < .001)](wilcoxon-significant-improvement-chatgpt-grammar.md) — related

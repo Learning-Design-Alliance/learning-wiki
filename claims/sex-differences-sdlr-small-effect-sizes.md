@@ -46,7 +46,7 @@ Cross-sectional ANOVA comparing male and female students across all preclinical 
 
 ## Related Claims
 - [Older preclinical students report higher SDL-R in learning motivation, planning and implementation, and self-monitoring, with the gradient not extending linearly to the oldest group](age-gradient-sdlr-domains.md) — related
-- [Students in the traditional discipline-based curriculum reported higher total SDL-R, interpersonal communication, and self-monitoring than students in the integrated systems-based curriculum, though curriculum type is confounded with academic year](traditional-curriculum-higher-sdlr-confounded.md) — related
+- [Students in a traditional discipline-based curriculum reported slightly higher self-directed learning readiness, interpersonal communication and self-monitoring than students in an integrated systems-based curriculum, though curriculum type is partially confounded with academic year](traditional-curriculum-higher-sdlr-confounded.md) — related
 - [SDL-R shows a consistent performance-linked gradient across perceived class rank and self-reported GPA terciles, most pronounced in planning and implementation](sdlr-performance-linked-gradient-rank-gpa.md) — related
 - [Planning and implementation is the strongest positive SDL-R predictor of preclinical GPA, with the four domains explaining 22.2% of GPA variance in Year 1 and 9.0% in Year 2](planning-implementation-strongest-gpa-predictor.md) — related
 - [SDL-R in preclinical medical students declines modestly in M1 Spring and then recovers through year two, with gains concentrated at curricular transition points](sdlr-transient-m1-spring-decline-recovery.md) — related

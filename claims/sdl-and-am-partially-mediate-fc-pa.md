@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-directed learning ability and autonomous motivation each significantly and partially mediate the effect of flipped classroom on physical activity.
-description: Self-directed learning ability and autonomous motivation each significantly and partially mediate the effect of flipped classroom on physical activity.
+title: "Self-directed learning ability and autonomous motivation each statistically accounted for part of the flipped classroom's association with self-reported physical activity"
+description: "Self-directed learning ability and autonomous motivation each statistically accounted for part of the flipped classroom's association with self-reported physical activity"
 id: sdl-and-am-partially-mediate-fc-pa
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Self-directed learning ability and autonomous motivation each significantly and partially mediate the effect of flipped classroom on physical activity.
+# Self-directed learning ability and autonomous motivation each statistically accounted for part of the flipped classroom's association with self-reported physical activity
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -38,7 +38,7 @@ Yang Hechong, Cheng Shuaichao, Cheng Guangxin. (2026). The impact of the flipped
 
 `q3 · i?` · `causal · r2`
 
-Structural equation modeling with bias-corrected bootstrap (5,000 resamples) tested the chained mediation pathway in the quasi-experimental sample. Indirect effects via SDL ability alone (0.07) and AM alone (0.06) were both significant, with SDL playing the primary mediating role.
+Structural equation modeling with bias-corrected bootstrap (5,000 resamples) tested the chained mediation pathway in the quasi-experimental sample. Indirect effects via SDL ability alone (0.07) and AM alone (0.06) were both significant, with the SDL path slightly larger. Activity was self-reported and measured at the same post-test as the mediators.
 
 > "The indirect effect via SDL ability alone was 0.07 (95% CI [0.03, 0.13]), via AM alone was 0.06 (95% CI [0.02, 0.11]), and the chained indirect effect via SDL ability then AM was 0.04 (95% CI [0.01, 0.08]). All bootstrap CIs excluded zero, indicating statistically significant partial mediation."
 
@@ -46,12 +46,12 @@ Structural equation modeling with bias-corrected bootstrap (5,000 resamples) tes
 
 
 ## Related Claims
-- [A chained indirect effect through self-directed learning ability then autonomous motivation significantly transmits the flipped classroom effect on physical activity.](chained-sdl-then-am-indirect-effect.md) — related
+- [A small part of the flipped classroom's association with self-reported physical activity ran statistically through self-directed learning ability and then autonomous motivation](chained-sdl-then-am-indirect-effect.md) — related
 - [Correlations among T2 variables support the hypothesized ability-motivation-behavior sequence, with SDL ability positively correlated with autonomous motivation and motivation with physical activity.](t2-correlations-support-ability-motivation-behavior-sequence.md) — related
 - [Self-directed learning partially mediated the association between iHEC teaching model and educational performance, accounting for 51.4% of the total association](sdl-partial-mediation-ihec-performance.md) — related
 - [AI acceptance partially mediates the relationship between self-directed learning ability and perceived clinical competence](ai-acceptance-partially-mediates-sdl-clinical-competence.md) — related
 - [Professional recognition partially mediates the relationship between psychological quality and entrepreneurial competence](professional-recognition-partial-mediation.md) — related
-- [The flipped classroom significantly increased autonomous learning motivation, the largest motivation-factor gain](flipped-classroom-raises-autonomous-learning-motivation.md) — related
+- [College students in a flipped English class reported higher autonomous learning motivation after four months than a traditionally taught class, the largest gap of four motivation factors](flipped-classroom-raises-autonomous-learning-motivation.md) — related
 - [The D-Casting module test score completely mediates the effect of instructing method on physical cast scores](d-casting-test-score-completes-mediation-skill-transfer.md) — related
 - [Support-seeking partially mediates the relationship between resilience resources and university adjustment](support-seeking-partially-mediates-adjustment.md) — related
 - [Condition had a significant direct effect on learning performance, with no significant indirect effect through autonomous motivation or self-efficacy](no-mediation-autonomous-motivation-self-efficacy-learning-gain.md) — related

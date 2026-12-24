@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Active-learning pedagogy increases science self-efficacy equally for all demographic groups
-description: Active-learning pedagogy increases science self-efficacy equally for all demographic groups
+title: "Students in an active-learning semester reported higher science self-efficacy than the previous year's lecture cohort, equally across demographic groups"
+description: "Students in an active-learning semester reported higher science self-efficacy than the previous year's lecture cohort, equally across demographic groups"
 id: active-learning-raises-self-efficacy-all-groups
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Active-learning pedagogy increases science self-efficacy equally for all demographic groups
+# Students in an active-learning semester reported higher science self-efficacy than the previous year's lecture cohort, equally across demographic groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Reported science self-efficacy increased from the traditional to the active semester equally for all demographic groups (F(1, 1.73) = 6.55, p = 0.011). [→ Ballen C. J. 2017](#ballen-c-j-2017)
+`q2 i?` Self-reported science self-efficacy was higher in the active semester than in the previous year's traditional semester, equally for all demographic groups (F(1, 1.73) = 6.55, p = 0.011). [→ Ballen C. J. 2017](#ballen-c-j-2017)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Ballen C. J., Wieman C., Salehi S., Searle J. B., Zamudio K. R. (2017). Enhancin
 
 `q2 · i?` · `causal · r1`
 
-Survey-based analysis of science self-efficacy (six Likert items, Cronbach's alpha > 0.7) modeled with general linear models including presemester self-efficacy as a covariate. The article reports the increase as significant with F(1, 1.73) = 6.55, p = 0.011, and no effect size is printed.
+Survey-based analysis of science self-efficacy (six Likert items, Cronbach's alpha > 0.7) modeled with general linear models including presemester self-efficacy as a covariate. The two semesters enrolled different students, who were not randomly assigned. The article reports the increase as significant with F(1, 1.73) = 6.55, p = 0.011, and no effect size is printed.
 
 > "Reported self-efficacy increased from 2014 to 2015 equally for all demographic groups (F(1, 1.73) = 6.55, p = 0.011; Figure 2 and Supplemental Tables S2, S4, and S5)."
 

@@ -41,7 +41,7 @@ The article uses the UCD method as an organizing framework for developing a syst
 
 ### Claims
 
-- [Ucd Redesign Significant Sus Improvement Ais](../claims/ucd-redesign-significant-sus-improvement-ais.md) [+M]
+- [Ucd Redesign Significant Sus Improvement Ais](../claims/ucd-redesign-significant-sus-improvement-ais.md) [+W]
 - [A User Centered Design redesign of the MTsN 33 Jakarta e-learning website averaged 82.00 on the SUS, against 48.71 for the old site](../claims/ucd-redesign-sus-improvement-mtsn33-elearning.md) [+W]
 
 ## Sequence

@@ -37,7 +37,7 @@ Rosalyn A. Muir · Steven J. Howard · Lisa Kervin. (2023). Interventions and Ap
 
 `q2 · i?` · `review · r3`
 
-The review's cross-approach reconciliation in the Discussion identifies patterns amongst studies achieving comparatively stronger efficacy. It reports that "Cognitive challenge was a feature evident in all the interventions identified as being most efficacious", with challenge increased incrementally with familiarity. This is the authors' interpretive synthesis, not a tested manipulation.
+The review's cross-approach reconciliation in the Discussion identifies patterns amongst studies achieving comparatively stronger efficacy. It reports that "Cognitive challenge was a feature evident in all the interventions identified as being most efficacious", with challenge increased incrementally with familiarity. This is the authors' interpretive synthesis, not a tested manipulation, and they note that increasing challenge was also evident in approaches with weaker evidence of efficacy, such as mediated structured play, adaptive digital training and mathematics.
 
 > "Cognitive challenge was a feature evident in all the interventions identified as being most efficacious. Uniformly across the approaches reviewed, these interventions would increase EF and/or SR challenge incrementally as children became more familiar with and capable with the intervention activities."
 

@@ -47,5 +47,5 @@ Paired t-test on error recognition of adverb position: experimental group t = -8
 ## Related Claims
 - [Cross-linguistic consciousness-raising significantly improves EFL learners' recognition of subject-verb agreement errors relative to traditional grammar teaching](cross-linguistic-cr-improves-sva-error-recognition.md) — related
 - [Cross-linguistic consciousness-raising significantly improves EFL learners' proper use of adverb position in translation](cross-linguistic-cr-improves-adverb-translation.md) — related
-- [Cross-linguistic consciousness-raising significantly reduces written errors in adverb position in learners' writing production](cross-linguistic-cr-reduces-adverb-writing-errors.md) — related
+- [Intermediate English learners taught by comparing Persian and English grammar gained more on adverb position in writing than learners taught traditionally, though the difference in gains was not tested](cross-linguistic-cr-reduces-adverb-writing-errors.md) — related
 - [Cross-linguistic consciousness-raising significantly improves EFL learners' proper use of subject-verb agreement in translation](cross-linguistic-cr-improves-sva-translation.md) — related

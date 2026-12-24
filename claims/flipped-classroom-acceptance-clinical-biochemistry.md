@@ -47,6 +47,5 @@ Questionnaire 1 was distributed via Icourse to the 48 experimental-group student
 ## Related Claims
 - [Most students found the teaching mode combining virtual simulation experiments with Icourse useful, though a small number experienced discomfort](virtual-simulation-acceptance-clinical-biochemistry.md) — related
 - [Most medical students demand clinically integrated case teaching and prefer blended learning over traditional classroom instruction](student-demand-case-integrated-blended-statistics-teaching.md) — related
-- [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](fc-questionnaire-high-acceptance-interns.md) — related
 - [Kuwaiti pre-service teachers held favourable perceptions of flipped learning, with over 90% agreement on six questionnaire items](positive-student-perceptions-flipped-learning.md) — related
 - [Students taught with the flipped classroom plus Icourse/DingTalk and virtual simulation mode scored significantly higher on the clinical biochemistry practical course theory examination than traditionally taught controls](flipped-virtual-simulation-higher-theory-exam-scores.md) — related

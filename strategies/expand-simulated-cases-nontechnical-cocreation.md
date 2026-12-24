@@ -17,7 +17,7 @@ sources:
 # Expand contextualised simulation to non-technical skills and co-create future cases with students as partners
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Based on the study's results and qualitative feedback, the authors recommend broadening the remit of contextualised simulation activities and involving students in case design. They suggest "patient videos or live, online 'patient' interactions with actors could be used to help develop students' patient communication skills", an area not covered, and that "future case development could potentially rely quite heavily on collaboration and co-creation with students as partners in the process".
@@ -40,7 +40,6 @@ Based on the study's results and qualitative feedback, the authors recommend bro
 ## Claims
 
 - [Students reported increased confidence across technical and non-technical skills, highest for dental dam placement and lowest for endodontic therapy](../claims/simulated-cases-confidence-item-ratings.md) [+W]
-- [Student perception of the simulated patient cases was overwhelmingly positive, with 96.70% agreeing the cases developed clinical skills](../claims/simulated-cases-positive-perceptions.md) [+W]
 - [Learning support from simulated patient cases correlates positively with dental student confidence (r s = 0.50, p < .001)](../claims/simulated-patient-cases-confidence-correlation.md) [+W]
 
 ## Related Patterns

@@ -51,4 +51,4 @@ Analysis of written Test 2 responses in the multiple-case study: although Myrlè
 
 ## Related Claims
 - [AR activities with an instructor facilitated elementary students' area measurement reasoning to the highest trajectory phase for both basic and composite shapes](ar-activities-improve-area-measurement-reasoning.md) — related
-- [Walking the body-scale number line disrupted students' prior misconceptions and erroneous rules, which resurfaced when they returned to the desk-scale number line](walking-disrupts-misconceptions-which-resurface.md) — related
+- [Some students who solved integer problems correctly on a walking number line fell back on earlier rules and misconceptions when they moved to a desk-scale number line](walking-disrupts-misconceptions-which-resurface.md) — related

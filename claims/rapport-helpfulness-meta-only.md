@@ -64,6 +64,6 @@ Study 3 PROCESS Model 4 with mentors' negative affect and rapport as parallel me
 
 
 ## Related Claims
-- [Increased mentor rapport is the pathway through which self-disclosure promotes warmer feedback](mentor-rapport-mediation-feedback-warmth.md) — related
+- [Mutual self-disclosure is linked to warmer mentor feedback indirectly, through higher mentor rapport](mentor-rapport-mediation-feedback-warmth.md) — related
 - [Mutual self-disclosure increases mentees' and mentors' rapport in novel mentoring interactions](self-disclosure-increases-rapport-mentoring.md) — related
 - [Reduced mentee negative affect is the pathway through which self-disclosure improves mentee speech performance](reduced-mentee-negative-affect-mediation-performance.md) — related

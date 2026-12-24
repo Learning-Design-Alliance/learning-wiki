@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Aiding-based transfer differs by trainee experience: first-semester trainees showed no aided-to-unaided transfer on Task One and initial negative then positive transfer on Task Two"
-description: "Aiding-based transfer differs by trainee experience: first-semester trainees showed no aided-to-unaided transfer on Task One and initial negative then positive transfer on Task Two"
+title: "First-semester maintenance trainees showed no transfer from computer-aided to unaided simple fault diagnosis, unlike fourth-semester trainees in a separate experiment, but aided practice later sped their work on a more complex task"
+description: "First-semester maintenance trainees showed no transfer from computer-aided to unaided simple fault diagnosis, unlike fourth-semester trainees in a separate experiment, but aided practice later sped their work on a more complex task"
 id: trainee-experience-moderates-aiding-transfer
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Aiding-based transfer differs by trainee experience: first-semester trainees showed no aided-to-unaided transfer on Task One and initial negative then positive transfer on Task Two
+# First-semester maintenance trainees showed no transfer from computer-aided to unaided simple fault diagnosis, unlike fourth-semester trainees in a separate experiment, but aided practice later sped their work on a more complex task
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Unlike fourth-semester trainees, first-semester trainees showed no positive or negative transfer of training from aided Task One displays. [→ Rouse 1980](#rouse-1980)
+`q2 i?` Unlike fourth-semester trainees, first-semester trainees showed no positive or negative transfer of training from aided Task One displays; on the more complex Task Two, those trained with aiding were slower at first and later much faster than those trained without it. [→ Rouse 1980](#rouse-1980)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Rouse, W. B., Rouse, S. H., Hunt, R. M., Johnson, W. B., and Pelligrino, S. J. (
 
 `q2 · i?` · `causal · r1`
 
-Experiment Five with 48 first-semester trainees in a two-year FAA certificate program, first session training on Task One. The article reports no positive or negative transfer from aided displays, contrasting with Experiment Three's fourth-semester trainees; no effect size is printed.
+Experiment Five with 48 first-semester trainees in a two-year FAA certificate program, first session training on Task One. The article reports no positive or negative transfer from aided displays, contrasting with Experiment Three's fourth-semester trainees, who were studied in a separate experiment, so the difference by experience is not a randomised comparison. No effect size is printed.
 
 > "However, unlike the resultsfromExperimentThree,therewasnopositive(or negative)transferof training from theaided displays."
 
@@ -47,5 +47,5 @@ Experiment Five with 48 first-semester trainees in a two-year FAA certificate pr
 ## Related Claims
 
 - [Unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal](gpt4-access-harms-learning-after-withdrawal.md) — the general claim this finding bears on, with the studies behind it
-- [Forced pacing eliminates positive transfer from computer aiding and leads subjects to use strategies requiring many more tests than necessary](forced-pacing-eliminates-aiding-transfer.md) — related
+- [Under forced pacing, subjects showed no transfer from computer aiding to unaided fault diagnosis and used many more tests than necessary](forced-pacing-eliminates-aiding-transfer.md) — related
 - [Errorless discrimination training avoids emotional responses and yields more effective transfer than errorful training (Terrace's pigeon studies)](errorless-discrimination-learning-transfer-advantage.md) — related

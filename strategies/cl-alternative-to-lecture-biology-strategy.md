@@ -44,7 +44,7 @@ The article recommends that "biology and science teachers in general are encoura
 - [Cooperative learning produced significantly higher biology post-test scores than lecture teaching among tenth-grade Bhutanese students](../claims/cl-raised-grade10-biology-achievement-bhutan.md) [+W]
 - [Control-group students taught by lecture showed no statistically significant attitude change toward biology](../claims/lecture-cg-attitude-change-not-significant.md) [+W]
 - [Observed cooperative lessons enacted the five CL principles, with strongest observer agreement on positive interdependence and individual accountability](../claims/lesson-observation-confirmed-five-cl-principles.md) [+W]
-- [Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies](../claims/student-centred-methods-outperform-teacher-centred.md) [+W]
+- [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](../claims/student-centred-methods-outperform-teacher-centred.md) [+W]
 
 ## Related Strategies
 

@@ -45,7 +45,7 @@ Comparison of two groups of 73 students each, formed by splitting each pretest a
 > "Based on the value of the time suggested by online instructor (10 minutes) to finish one test and based on scores on achievement test of the experimental group (76%) and of the control group (59%), we deduced that students of the experimental group using online course design based cognitive flexibility hypertext theory acquired more knowledge"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on test time: Table 2 and its text give 7.51 minutes to the flexible group and 6.18 to the direct group, while the hypothesis section gives 6.18 to the experimental group and 7.51 to the control group. The achievement averages (76% and 59%) are consistent throughout.
 
 ## Related Claims
 - [The experimental group answered achievement tests faster (6.18 minutes) than the control group (7.51 minutes)](cft-hypertext-design-faster-test-completion.md) — related

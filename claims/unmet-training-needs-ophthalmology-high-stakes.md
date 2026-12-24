@@ -69,4 +69,4 @@ Interview theme on delegation: participant P10 called trainee performance of onl
 - [Pooled anterior vitrectomy incidence in cataract surgery is statistically significant for residents but not for experienced surgeons](resident-av-incidence-significant-attending-not.md) — related
 - [Residents introduced to cataract surgery earlier in training showed significantly lower AV rates (2.1% vs 7.6%), stable at 1–2% across training](early-exposure-lower-resident-av-rates.md) — related
 - [Significant gaps persist in perceived adequacy of rhinoplasty training exposure, with 72% of senior residents reporting adequate training versus only 13% of junior residents.](rhinoplasty-training-exposure-gap-senior-junior-residents.md) — related
-- [Simulation-based training reduces posterior capsule rupture rates by 70.7% among trainee cataract surgeons](simulation-training-reduces-posterior-capsule-rupture-rates.md) — related
+- [Simulation-based training lowers the posterior capsule rupture rate that trainee cataract surgeons report over their first year, from 26.6% to 7.8% of operations](simulation-training-reduces-posterior-capsule-rupture-rates.md) — related

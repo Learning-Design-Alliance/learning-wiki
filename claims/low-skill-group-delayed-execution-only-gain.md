@@ -47,4 +47,4 @@ Repeated-measures analysis of 9 low skill-level U12 players observed across leag
 ## Related Claims
 - [Pass decision-making and execution differed from Pre-intervention 1 to Intervention 1 in average skill-level youth footballers during a small-sided games program with numerical superiority in attack (single-group pre-post observation)](numerical-superiority-improves-tactical-behaviour-average-skill.md) — related
 - [A small-sided games program with numerical equality produces no significant improvement in decision-making or pass execution in either skill-level group](numerical-equality-no-improvement-tactical.md) — related
-- [Both skill-level groups showed significant overall change across the four study phases in decision-making and execution](omnibus-multivariate-change-both-groups.md) — related
+- [Passing decisions and execution changed across four phases that included games-based training in both an average-skill and a low-skill under-12 football team](omnibus-multivariate-change-both-groups.md) — related

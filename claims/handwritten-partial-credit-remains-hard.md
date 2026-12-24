@@ -47,5 +47,5 @@ MM study Stage III, in which models transcribed and graded deliberately construc
 
 ## Related Claims
 - [Across models, higher problem-solving accuracy is associated with lower grading error on imperfect handwritten scripts, more strongly for text-based than diagram-based accuracy](reasoning-accuracy-predicts-grading-reliability.md) — related
-- [GPT-4 rubric grades of written physics solutions correlate positively with manual grading, with R² ≈ 0.83 for total scores](gpt4-total-score-correlation-manual-grading.md) — possibly the same claim (merge candidate)
+- [GPT-4 rubric grades of 25 AI-generated solutions to a physics problem correlate positively with manual grading, with R² ≈ 0.83 for total scores](gpt4-total-score-correlation-manual-grading.md) — possibly the same claim (merge candidate)
 - [Automated grading was substantially less reliable for graphical solutions than mathematical derivations, and showed high precision but low recall in identifying passing exam solutions](ethel-grading-reliability-format-precision-recall.md) — related

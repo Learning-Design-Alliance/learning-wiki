@@ -347,7 +347,7 @@ actions:
         alone
     evidence:
     - claim: worksheet-correct-path-incomplete-traces
-      marker: ~M
+      marker: ~W
       anchor: Fitting the design to a situation
       contrast: descriptive
       scope:

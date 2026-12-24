@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Professor-student relationship quality correlates with multiple civic engagement outcomes in both directions
-description: Professor-student relationship quality correlates with multiple civic engagement outcomes in both directions
+title: "Professor-student relationship quality correlates with civic attitudes: guidance, satisfaction and reassurance of competence positively with civic action and political awareness, conflict and antagonism negatively with social justice and diversity attitudes"
+description: "Professor-student relationship quality correlates with civic attitudes: guidance, satisfaction and reassurance of competence positively with civic action and political awareness, conflict and antagonism negatively with social justice and diversity attitudes"
 id: professor-relationship-quality-civic-engagement-bidirectional
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.3998/mjcsloa.3239521.0026.202"
     title: "Harkins, D. A., Grenier, L. I., Irizarry, C., Robinson, E., Ray, S., & Shea, L.-M. (2020). Building relationships for critical service-learning. Michigan Journal of Community Service Learning, 26(2), 21–38. https://doi.org/10.3998/mjcsloa.3239521.0026.202"
     author: "Harkins, D. A., Grenier, L. I., Irizarry, C., Robinson, E., Ray, S., & Shea, L.-M."
-    q: 3
-    i: 1
+    q: 2
+    i: 2
     kind: associational
     rigour: 2
 ---
 
-# Professor-student relationship quality correlates with multiple civic engagement outcomes in both directions
+# Professor-student relationship quality correlates with civic attitudes: guidance, satisfaction and reassurance of competence positively with civic action and political awareness, conflict and antagonism negatively with social justice and diversity attitudes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3` · `i1` small
+> **Evidence** · 1 study · associational `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Positive professor relationship qualities (guidance, satisfaction, nurturance, reassurance of competence, power) correlated with civic action, diversity, and political awareness, while conflict and antagonism negatively correlated with social justice and diversity attitudes. [→ Harkins 2020](#harkins-2020)
+`q2 i2` Guidance, satisfaction, nurturance, reassurance of competence and power in the professor relationship correlated with civic action (r = .28 to .46); all of these except nurturance correlated with political awareness (r = .24 to .37), and guidance alone with diversity attitudes (r = .35), while conflict and antagonism negatively correlated with social justice and diversity attitudes. [→ Harkins 2020](#harkins-2020)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Harkins, D. A., Grenier, L. I., Irizarry, C., Robinson, E., Ray, S., & Shea, L.-M. (2020). Building relationships for critical service-learning. Michigan Journal of Community Service Learning, 26(2), 21–38. https://doi.org/10.3998/mjcsloa.3239521.0026.202
 
-`q3 · i1` · `associational · r2`
+`q2 · i2` · `associational · r2`
 
 Correlational analyses examined professor-student NRI-SPV relationship variables against CASQ civic outcomes; only the mentored group (n = 60) of the study's 125 participants completed the NRI-SPV, so these correlations rest on those 60 students. The article also reports negative correlations: conflict with social justice (r = -.27, p < .05) and antagonism with social justice (r = -.42, p < .001).
 
@@ -49,8 +49,8 @@ Correlational analyses examined professor-student NRI-SPV relationship variables
 
 ## Related Claims
 - [Conflict and antagonism with community partners negatively correlate with social justice and diversity attitudes](community-partner-conflict-negatively-correlates-social-justice.md) — possibly the same claim (merge candidate)
-- [Exploration of diversity is associated with all civic competence outcomes in community-based learning courses](diversity-enhances-all-civic-competence-outcomes.md) — related
-- [Positive relationships with professors, community partners, and peer mentors are associated with increased intention to be civically engaged](positive-relationships-increase-civic-engagement-intention.md) — related
+- [Students who reported exploring diversity in community-based learning courses also rated their civic competence higher on every outcome](diversity-enhances-all-civic-competence-outcomes.md) — related
+- [Service-learning students who rate their relationships with professors, community partners and peer mentors more positively report greater intention to be civically engaged](positive-relationships-increase-civic-engagement-intention.md) — related
 - [Positive SLAM-student relationship qualities correlate with civic action](slam-relationship-quality-correlates-civic-action.md) — a narrower finding that bears on this claim
 - [Service-learning within integrated projects is associated with improvements in students' self-efﬁcacy, self-esteem, social responsibility, and community participation](service-learning-improves-civic-and-personal-outcomes.md) — related
 - [Traditional student participation mechanisms in Spain have been shown to be inefficient for promoting civic commitment](traditional-student-participation-inefficient-spain.md) — related

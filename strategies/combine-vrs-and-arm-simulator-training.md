@@ -43,7 +43,7 @@ The article's discussion and conclusions recommend combining VR simulation with 
 - [Nursing students trained with VRS for IV injection had significantly higher knowledge than those trained with an IV arm simulator](../claims/vrs-iv-injection-higher-knowledge.md) [+W]
 - [VRS for IV injection did not significantly improve performance confidence compared with IV arm simulator training](../claims/vrs-iv-injection-no-confidence-difference.md) [~W]
 - [Combining VR and layered model training produced no statistically significant additive benefit over either modality alone in this short-term trial](../claims/no-additive-effect-dual-modality-simulation.md) [-W]
-- [Observed group differences likely reflect the combined influence of modality, self-directed structure, feedback format, and instructor involvement, not VR technology alone](../claims/vr-acupuncture-confounded-comparison.md) [~W]
+- [The advantage of VR acupuncture training over instructor-led teaching cannot be credited to VR alone, because self-direction, feedback and instructor involvement also differed](../claims/vr-acupuncture-confounded-comparison.md) [~W]
 - [VRS effects for IV injection may not generalize beyond single-college convenience samples and students with prior practical IV injection experience](../claims/vrs-iv-injection-generalization-limits.md) [~W]
 
 ## Related Strategies

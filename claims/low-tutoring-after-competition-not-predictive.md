@@ -45,7 +45,7 @@ Analysis of Game Show participation process data (44 students): TAC after win (M
 
 
 ## Related Claims
-- [Tutors showed significant pre-to-post gains in both conceptual knowledge and procedural skill after teaching with adaptive follow-up questioning](significant-prepost-gains-ckt-pst.md) — related
+- [Middle school students scored higher on conceptual and procedural tests after tutoring a teachable agent that asked adaptive follow-up questions, in a study with no comparison group](significant-prepost-gains-ckt-pst.md) — related
 - [Prior conceptual and procedural knowledge did not significantly predict tutors' proportion of knowledge-building responses](prior-knowledge-does-not-predict-kbr.md) — related
 - [Students improved procedural equation-solving skill after tutoring SimStudent, but conceptual understanding did not improve](tutoring-simstudent-improves-procedural-not-conceptual.md) — related
 - [Tutors' proportion of knowledge-building responses to an agent's adaptive follow-up questions predicts conceptual and procedural post-test scores](kbr-predicts-tutor-posttest-conceptual-procedural.md) — related

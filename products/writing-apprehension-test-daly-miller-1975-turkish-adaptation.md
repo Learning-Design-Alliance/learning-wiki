@@ -22,7 +22,7 @@ A 26-item, five-point Likert self-report assessment developed by Daly and Miller
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The process writing approach significantly decreased writing anxiety relative to traditional instruction](../claims/process-writing-decreases-writing-anxiety.md) [+M]
+- [Students taught with the process writing approach reported lower writing anxiety afterwards than students taught with the traditional method](../claims/process-writing-decreases-writing-anxiety.md) [+M]
 
 ## Related Products and Programmes
 

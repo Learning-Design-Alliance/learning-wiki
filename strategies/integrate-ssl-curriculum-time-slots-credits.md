@@ -42,7 +42,7 @@ This strategy addresses the time-constraint barrier by embedding self-directed s
 
 - [A compacted academic timetable without SSL slots contributes to student nurses' underutilisation of self-directed simulation learning](../claims/compacted-timetable-underutilisation-ssl.md) [+W]
 - [Student nurses experience time constraints that hinder their utilisation of self-directed simulation-based learning](../claims/time-constraints-hinder-nursing-ssl-utilisation.md) [+W]
-- [Lack of curriculum integration and unharmonized timetables are key structural barriers to implementing Sim-IPE](../claims/sim-ipe-curriculum-scheduling-barriers.md) [+W]
+- [Staff and students at a Ugandan medical school saw missing curriculum integration and unharmonized timetables as key barriers to interprofessional simulation (Sim-IPE)](../claims/sim-ipe-curriculum-scheduling-barriers.md) [+W]
 
 ## Related Strategies
 

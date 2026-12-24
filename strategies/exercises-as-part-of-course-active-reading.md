@@ -38,7 +38,7 @@ In these lecture notes the author instructs that the numerous exercises distribu
 
 ## Claims
 
-- [Inquiry-first teaching stimulates interest, sharpens reading, and helps organize course work](../claims/inquiry-first-stimulates-interest-and-organizes-course.md) [+W]
+- [A teacher educator reports from experience that asking about students' existing ideas on language first stimulates interest, sharpens reading, and helps organize course work](../claims/inquiry-first-stimulates-interest-and-organizes-course.md) [+W]
 
 ## Related Strategies
 

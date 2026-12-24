@@ -37,7 +37,7 @@ Fabiano, G. A., Schatz, N. K., Aloe, A. M., Pelham, W. E., Jr., Smyth, A. C., Zh
 
 `q3 · i2` · `quant-synthesis · r2`
 
-Subgroup analysis in Table 2 of between-group studies of behavioral parent training. Under the parent rater column the article reports k/s = 15/6, SMD = 0.70, SE = 0.13, I2 = 81.29; the teacher-rater value is 0.41. The abstract likewise cites "a standardized mean difference of 0.70" for parenting behaviors.
+Subgroup analysis in Table 2 of between-group studies of behavioral parent training. Under the parent rater column the article reports k/s = 15/6, SMD = 0.70, SE = 0.13, I2 = 81.29; the effect for observed parenting behaviors is 0.41. The abstract likewise cites "a standardized mean difference of 0.70" for parenting behaviors.
 
 > "Parenting behaviors 15/6b 0.70 0.13 81.29 23/6b 0.41 0.11 76.21"
 

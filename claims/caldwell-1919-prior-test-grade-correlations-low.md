@@ -46,7 +46,7 @@ Literature review section summarizing seven prior studies (Wissler through King 
 
 
 ## Related Claims
-- [Stanford Adult test results correlate .44 with college grades when Juniors and Sophomores are re-ranked as one group](caldwell-1919-iq-grades-correlation-44.md) — related
+- [Stanford Adult test results correlated .44 with college grades across 48 students in a 1919 study, but .69 among Juniors and only .17 among Sophomores](caldwell-1919-iq-grades-correlation-44.md) — related
 - [IQ-grade correlation differs sharply by class standing: .69 for Juniors versus .17 for Sophomores, rising to .48 when three discrepant records are omitted](caldwell-1919-junior-sophomore-correlation-difference.md) — a narrower finding that bears on this claim
 - [An information test correlates only weakly with college class grades, with r = .13 for freshmen and r = 0 for seniors](information-test-weak-correlation-class-grades.md) — a narrower finding that bears on this claim
 - [Intelligence test correlations with college performance are reportedly too low for administrative classification use](low-correlations-limit-college-intelligence-test-classification.md) — a narrower finding that bears on this claim

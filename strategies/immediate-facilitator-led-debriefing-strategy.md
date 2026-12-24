@@ -40,7 +40,7 @@ The article recommends debriefing performed immediately after each simulation an
 
 - [Both debriefing strategies raise compliance toward 100% by the third simulated scenario](../claims/compliance-approaches-100-percent-third-scenario.md) [+W]
 - [Neither debriefing strategy is superior for technical/cognitive or behavioral skills separately in neonatal resuscitation training](../claims/debriefing-type-technical-behavioral-skills-no-difference.md) [+W]
-- [Structured instructor-guided oral debriefing and video-assisted oral debriefing both improve neonatal resuscitation skills, with neither strategy superior to the other](../claims/oral-versus-video-debriefing-no-superiority-neonatal-resuscitation.md) [+W]
+- [Neonatal resuscitation scores rose across three simulated scenarios with either oral or video-assisted debriefing, and neither type was superior](../claims/oral-versus-video-debriefing-no-superiority-neonatal-resuscitation.md) [+W]
 - [Compliance scores rise substantially after each debriefing episode, with video-assisted gains of 33.55% and oral gains of 26.29% per scenario](../claims/per-scenario-compliance-gains-debriefing.md) [+W]
 
 ## Related Strategies

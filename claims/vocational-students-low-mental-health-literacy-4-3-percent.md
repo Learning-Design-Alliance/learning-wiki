@@ -49,5 +49,5 @@ Large-scale online questionnaire survey of 31,010 secondary vocational students 
 - [Academic burnout is widespread among secondary vocational students](academic-burnout-widespread-vocational-students.md) — related
 - [Severe depressive symptoms co-occur with self-harm and suicidal tendencies among vocational students](severe-depression-co-occurs-self-harm-suicidal-tendencies.md) — related
 - [Depressive symptoms are detected in 26.35% of secondary vocational students](vocational-students-depression-detection-26-35-percent.md) — related
-- [Students report peer support and distraction as effective coping, rarely self-regulation or professional help-seeking](students-prefer-peer-support-diversion-over-professional-help.md) — related
+- [Asked what helps in distress, vocational students most often named emotional support and distraction; 12.7% of answers named professional help and 5.3% self-regulation](students-prefer-peer-support-diversion-over-professional-help.md) — related
 - [Participants view mental health knowledge, help-seeking, and coping skills as vital content for school-based MHL programs](mhl-program-content-priorities.md) — related

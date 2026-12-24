@@ -47,7 +47,6 @@ Descriptive comparison of pretest-posttest mean gain scores (Table 4) in the sam
 
 
 ## Related Claims
-- [Nigerian secondary students taught physics with computer-assisted STAD and LTM cooperative strategies achieved significantly higher posttest scores than students taught with individualized computer instruction](cai-stad-ltm-outperform-ici-physics-achievement.md) — related
-- [Computer-assisted STAD and LTM cooperative settings produced significantly higher physics motivation than individualized computer instruction](cooperative-cai-higher-physics-motivation.md) — related
+- [Nigerian secondary students in schools using computer-assisted STAD or LTM cooperative learning scored higher on a physics posttest than students in a school using individualized computer instruction](cai-stad-ltm-outperform-ici-physics-achievement.md) — related
 - [Nigerian SS II physics students taught with computer-assisted STAD cooperative learning achieved significantly higher post-test scores than students taught with Individualized Computer Instruction](computer-assisted-stad-beats-ici-physics-achievement.md) — related
 - [Both Jigsaw II and ICI groups improved from pre-test to post-test, indicating both benefited from computer-assisted instruction.](both-groups-improved-cai.md) — related

@@ -44,7 +44,7 @@ The strategy has students identify clinic challenges with structured prioritizat
 
 ## Claims
 
-- [Participatory action research with active learning methods led final-term dental students to identify clinical practice challenges concentrated in the work process, productivity, and infrastructure.](../claims/action-research-dental-students-identify-work-process-productivity-infrastructure-challenges.md) [+W]
+- [In participatory action research using active learning methods, final-term dental students identified clinical practice challenges concerning the work process, productivity, and infrastructure](../claims/action-research-dental-students-identify-work-process-productivity-infrastructure-challenges.md) [+W]
 - [Dental students reported that clinical routine automatization and lack of reflection opportunities produced a mechanistic approach and reduced their sense of agency.](../claims/dental-care-automatization-depersonalization-students.md) [+W]
 - [Implementation of student-formulated strategies was limited for actions outside students' governance scope, and infrastructure challenges require sustained financial and institutional support.](../claims/governance-and-resource-limits-on-student-strategies.md) [+W]
 - [Students perceived the problematization methodology as enabling student-centered problem-solving and transforming their perceptions of their problem-solving abilities.](../claims/problematization-methodology-student-centered-problem-solving-perceptions.md) [+W]

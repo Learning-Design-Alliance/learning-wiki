@@ -52,8 +52,8 @@ Video-recorded intervention session analysis (RQ2): after the instructor asked f
 ## Related Claims
 - [A student with learning difficulties independently anticipated where to start a coordinated count but failed to anticipate where to stop the unit-rate count with harder numbers](sld-anticipates-start-but-not-stop-in-mdc-hard-numbers.md) — related
 - [Embodied collaborative construction can build shared geometric reasoning](embodied-collaborative-construction-can-build-shared-geometric-reasoning.md) — related
-- [The anticipation of where to stop the unit-rate count remained inconsistent and prompt-dependent across subsequent episodes with harder numbers](mdc-stop-anticipation-remains-prompt-dependent.md) — related
+- [Three episodes after prompted success, a fourth grader with learning difficulties again miscounted where to stop each group when the numbers were harder](mdc-stop-anticipation-remains-prompt-dependent.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — a broader claim this one bears on
-- [Families' geoscience sense-making during learning-on-the-move was shaped by the immersive qualities of a mobile AR app](mobile-ar-families-immersive-geoscience-lotm.md) — related
+- [Families' talk about geologic time and geoscience processes during a garden walk was shaped by the immersive features of a mobile AR app, according to an editorial's summary of a qualitative study](mobile-ar-families-immersive-geoscience-lotm.md) — related
 - [Drawing machines that multiplied sensor readings via program parameters supported multiplicative and proportionality-based reasoning](claim-multiplicative-proportionality-designs.md) — related
 - [Combining collaborative, game-based and mobile activities is argued to create synergies that make learning more effective than each activity type alone](jscm-synergy-argument.md) — related

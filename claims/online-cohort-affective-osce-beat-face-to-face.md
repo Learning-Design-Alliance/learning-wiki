@@ -50,5 +50,5 @@ Non-parametric comparison of the 2021 online history-taking tm-OSCE with the 201
 - [The SP-trained cohort outperformed the roleplay cohort in the clinical communication (history-taking) OSCE domain](sp-cohort-superior-clinical-communication-osce.md) — related
 - [PDPG trainees outperformed RE trainees in history taking, physical examination, and clinical diagnosis/treatment regimen, but not in communication skills/humanistic care](pdpg-domain-advantages-communication-comparable.md) — related
 - [Peer role-play did not significantly improve mini-CEX history-taking, communication, professionalism, or management scores](peer-roleplay-null-domains-mini-cex.md) — related
-- [Role-play scores did not correlate with next-day patient-encounter scores when the complaint was the same](same-complaint-no-correlation-roleplay-encounter.md) — related
+- [Role-play scores for history-taking and physical examination did not track next-day patient-encounter scores when the complaint was the same (13 students), though communication scores did](same-complaint-no-correlation-roleplay-encounter.md) — related
 - [The SP-trained cohort unexpectedly outperformed the roleplay cohort in physical examination/procedural skills, which the authors attribute to patient compliance facilitated by good communication](sp-cohort-superior-physical-examination-osce.md) — related

@@ -17,7 +17,7 @@ sources:
 # Multi-level preparation strategy for converting SP cases to digital delivery
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article lays out a stepwise preparation program for moving simulated-person teaching online: reviewing and modifying existing SP cases and learning objectives for digital feasibility, telephoning SPs about readiness and technical equipment, preparing SPs on “topic role protection, privacy, discarding the role”, a technical trial run, and rehearsal with student assistants, followed by continuous improvement through an iterative process. The authors add that “the situation should be trained with the SPs before starting”, emphasizing both communicative and technical aspects.
@@ -39,7 +39,6 @@ The article lays out a stepwise preparation program for moving simulated-person 
 ## Claims
 
 - [Students report the digital SP cases were realistic and would recommend the course to others](../claims/digital-sp-cases-realistic-recommendable.md) [+W]
-- [Students rate digital simulated-person communication seminars highly, with 63% giving a very good and 37% a good overall grade](../claims/digital-sp-seminars-high-student-acceptance.md) [+W]
 - [A critical point of digital SP seminars is “dummy presence”: students dial in but are not present at the device, which lecturers cannot see when cameras are off](../claims/dummy-presence-problem-digital-sp-seminars.md) [-W]
 - [Simulated persons show a descriptively positive attitude towards digital teaching](../claims/sp-positive-attitude-digital-teaching.md) [+W]
 

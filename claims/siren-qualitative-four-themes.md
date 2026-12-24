@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Open-ended student feedback on SIREN yielded four major themes: hands-on learning, collaboration and mentorship, program structure, and personal growth"
-description: "Open-ended student feedback on SIREN yielded four major themes: hands-on learning, collaboration and mentorship, program structure, and personal growth"
+title: "Students in a three-week undergraduate research program named hands-on work, teamwork and supportive mentoring as its strengths, and asked for more time and more detailed workshop instruction"
+description: "Students in a three-week undergraduate research program named hands-on work, teamwork and supportive mentoring as its strengths, and asked for more time and more detailed workshop instruction"
 id: siren-qualitative-four-themes
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2512.13050"
     title: "Emilie Hein, Polin Yadak, Denise Hum, Jessica Hurless, Luis Jibaja Prado, Susanne Schubert, Pia Walawalkar, Marco Wehrfritz, and Aryanna Mendoza, Daria Baitazarova, Yuting Duan, Tin Htoo, Codie Lai, Eslin Villalta, and Valeria Zarco. (2025). The SIREN Program: A Scalable Model for Short-Term Undergraduate Research Experiences at Community Colleges. [doi:10.48550/arXiv.2512.13050](https://doi.org/10.48550/arXiv.2512.13050)"
     author: Emilie Hein, Polin Yadak, Denise Hum, Jessica Hurless, Luis Jibaja Prado, Susanne Schubert, Pia Walawalkar, Marco Wehrfritz, and Aryanna Mendoza, Daria Baitazarova, Yuting Duan, Tin Htoo, Codie Lai, Eslin Villalta, and Valeria Zarco
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Open-ended student feedback on SIREN yielded four major themes: hands-on learning, collaboration and mentorship, program structure, and personal growth
+# Students in a three-week undergraduate research program named hands-on work, teamwork and supportive mentoring as its strengths, and asked for more time and more detailed workshop instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q2`
+> **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Thematic analysis of open-ended responses identified hands-on learning, collaboration and mentorship, program structure and organization, and personal growth as the four major themes. [→ Emilie Hein 2025](#emilie-hein-2025)
+`q1 i?` Thematic analysis of open-ended responses identified hands-on learning, collaboration and mentorship, program structure and organization, and personal growth as the four major themes. [→ Emilie Hein 2025](#emilie-hein-2025)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Emilie Hein, Polin Yadak, Denise Hum, Jessica Hurless, Luis Jibaja Prado, Susanne Schubert, Pia Walawalkar, Marco Wehrfritz, and Aryanna Mendoza, Daria Baitazarova, Yuting Duan, Tin Htoo, Codie Lai, Eslin Villalta, and Valeria Zarco. (2025). The SIREN Program: A Scalable Model for Short-Term Undergraduate Research Experiences at Community Colleges. [doi:10.48550/arXiv.2512.13050](https://doi.org/10.48550/arXiv.2512.13050)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Thematic analysis of students' open-ended post-program responses "yielded four major themes: hands-on learning, collaboration and mentorship, program structure and organization, and personal growth." Students highlighted soldering, electronics, and 3D printing and valued teamwork and supportive mentoring.
+Thematic analysis of students' open-ended post-program responses "yielded four major themes: hands-on learning, collaboration and mentorship, program structure and organization, and personal growth." Students highlighted soldering, electronics, and 3D printing and valued teamwork and supportive mentoring. Suggested improvements included a longer program, different timing of guest speakers and more detailed instruction in workshops.
 
 > "Analysis of open-ended responses yielded four major themes: hands-on learning, collaboration and mentorship, program structure and organization, and personal growth."
 

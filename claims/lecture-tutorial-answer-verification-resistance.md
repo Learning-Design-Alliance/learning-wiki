@@ -66,4 +66,4 @@ Instructor-reported outcome after modifying responses: beginning the post-tutori
 
 ## Related Claims
 - [Student ratings of tutorial utility were comparable to other course elements in SP12 but rated significantly lower than pure lecturing in FA12](tutorial-utility-ratings-semester-variation.md) — related
-- [For material students have prior knowledge of (work-energy theorem), tutorial effectiveness depends significantly on teaching quality, with the ideal Socratic implementation best](instructor-quality-matters-with-prior-knowledge.md) — related
+- [On a topic students had already met (work-energy theorem), groups led by a highly skilled Socratic teaching assistant scored higher than most other tutorial versions; on a new topic (momentum) the versions did not differ](instructor-quality-matters-with-prior-knowledge.md) — related

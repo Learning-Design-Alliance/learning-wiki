@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "All output vocabulary tasks are more effective than a no-focus control task for EFL learners' receptive and productive vocabulary knowledge"
-description: "All output vocabulary tasks are more effective than a no-focus control task for EFL learners' receptive and productive vocabulary knowledge"
+title: "EFL learners given any of four output vocabulary tasks scored higher on receptive vocabulary than a control class; for productive vocabulary the printed comparisons show this only for sentence writing"
+description: "EFL learners given any of four output vocabulary tasks scored higher on receptive vocabulary than a control class; for productive vocabulary the printed comparisons show this only for sentence writing"
 id: output-tasks-beat-control-vocabulary-efl
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# All output vocabulary tasks are more effective than a no-focus control task for EFL learners' receptive and productive vocabulary knowledge
+# EFL learners given any of four output vocabulary tasks scored higher on receptive vocabulary than a control class; for productive vocabulary the printed comparisons show this only for sentence writing
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` All four output tasks (writing, definition, fill in the blank, combining) produced significantly better receptive and productive vocabulary scores than the control task. [→ Alavinia 2019](#alavinia-2019)
+`q2 i?` Groups given any of the four output tasks (writing, definition, fill in the blank, combining) scored significantly higher than the control group on receptive vocabulary; on productive vocabulary the printed comparisons cover only the writing group, which outscored every other group. [→ Alavinia 2019](#alavinia-2019)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Alavinia, P. & Rahimi, H. (2019). Task Types Effects and Task Involvement Load o
 
 `q2 · i?` · `causal · r2`
 
-Between-subjects experiment with 125 Iranian EFL freshmen assigned to five tasks learning 30 target words; Tukey post hoc tests on receptive post-tests showed "All groups also significantly outperformed the control group." No effect size is printed.
+Between-subjects study with 125 Iranian EFL freshmen from intact classes, 25 per task, learning 30 target words; the control group matched definitions for words that were not the target words. Tukey post hoc tests on receptive post-tests showed "All groups also significantly outperformed the control group." No effect size is printed.
 
 > "Table 4 shows that on the immediate post -test, the writing group did significantly better than all groups. All groups also significantly outperformed the control group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on its design (eight intact classes or five; classes randomised or students randomised; 45 or 30 target words) and its one-way ANOVAs pool two test occasions as ten groups.
 
 ## Learner Variables
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: measured as an outcome of the instruction studied

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Some CHSRI small schools struggle to align their themes with CPS graduation standards and PSAE content, and accountability pressure is reshaping instruction
-description: Some CHSRI small schools struggle to align their themes with CPS graduation standards and PSAE content, and accountability pressure is reshaping instruction
+title: "Some CHSRI small schools had difficulty aligning their themes with CPS graduation standards and PSAE content, and some principals described pressure to raise PSAE scores"
+description: "Some CHSRI small schools had difficulty aligning their themes with CPS graduation standards and PSAE content, and some principals described pressure to raise PSAE scores"
 id: chsri-theme-standards-psae-alignment-difficulty
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Some CHSRI small schools struggle to align their themes with CPS graduation standards and PSAE content, and accountability pressure is reshaping instruction
+# Some CHSRI small schools had difficulty aligning their themes with CPS graduation standards and PSAE content, and some principals described pressure to raise PSAE scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2004 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2007**: local conditions change quickly
 
 ## Subclaims
-`q2 i?` Some small schools have difficulty aligning their themes with CPS graduation standards and PSAE content. [→ Sporte 2004](#sporte-2004)
+`q2 i?` In 2004 interviews, some small schools had difficulty aligning their themes with CPS graduation standards and PSAE content, while others had begun to align the two. [→ Sporte 2004](#sporte-2004)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Sporte, S. E., Kahne, J., & Correa, M. (2004). Notes from the Ground: Teachers, 
 
 `q2 · i?` · `qualitative · r2`
 
-Interview finding from the 2004 study; one principal asked how to mix thematic commitments with CPS requirements, while teachers began modeling final exams on the PSAE.
+Interview finding from the 2004 study; one principal asked how to mix the school's commitments with CPS requirements, and another said teachers were modeling that year's final exam on the PSAE. The report also says some schools had begun to align standards and graduation requirements with their themes.
 
 > "Some small schools are having difﬁculty aligning their themes with CPS graduation standards and with Prairie State Achievement Examination (PSAE) content."
 

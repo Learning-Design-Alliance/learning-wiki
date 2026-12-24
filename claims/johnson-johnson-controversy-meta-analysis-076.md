@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: craig-f-santicola-2015
-    resource: "https://www.clutejournals.com/index.php/AJBE"
-    title: "Craig F. Santicola. (2015). Academic Controversy In Macroeconomics: An Active And Collaborative Method To Increase Student Learning. American Journal Of Business Education – Third Quarter 2015 Volume 8, Number 3. https://www.clutejournals.com/index.php/AJBE"
+    resource: "https://eric.ed.gov/?id=EJ1069013"
+    title: "Craig F. Santicola. (2015). Academic Controversy In Macroeconomics: An Active And Collaborative Method To Increase Student Learning. American Journal Of Business Education – Third Quarter 2015 Volume 8, Number 3. https://eric.ed.gov/?id=EJ1069013"
     author: Craig F. Santicola
     q: 2
     i: 2
@@ -33,7 +33,7 @@ sources:
 
 ### Craig F. Santicola 2015
 
-Craig F. Santicola. (2015). Academic Controversy In Macroeconomics: An Active And Collaborative Method To Increase Student Learning. American Journal Of Business Education – Third Quarter 2015 Volume 8, Number 3. https://www.clutejournals.com/index.php/AJBE
+Craig F. Santicola. (2015). Academic Controversy In Macroeconomics: An Active And Collaborative Method To Increase Student Learning. American Journal Of Business Education – Third Quarter 2015 Volume 8, Number 3. https://eric.ed.gov/?id=EJ1069013
 
 `q2 · i2` · `causal · r1`
 
@@ -47,7 +47,6 @@ Background literature reported within this article, attributed exactly as the so
 ## Related Claims
 - [Three practitioner digests report, second-hand, Johnson and Johnson's finding that cooperative learning tends to promote higher achievement than competitive and individualistic learning across ages, subjects, and types of learning](cooperative-learning-higher-achievement-than-competitive-individualistic.md) — a broader claim this one bears on
 - [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — a broader claim this one bears on
-- [Cooperation compared with individualistic efforts typically results in higher achievement, greater retention, and greater social competence and self-esteem](cooperation-versus-individualistic-effort-outcomes.md) — a broader claim this one bears on
 - [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — a broader claim this one bears on
 - [Cooperative concept mapping produces better meaningful learning than individualistic concept mapping](cooperative-concept-mapping-better-than-individual.md) — related
 - [Cooperative learning shows benefits for gifted and high-ability students, though long-term evidence is lacking](cooperative-learning-gifted-students.md) — related

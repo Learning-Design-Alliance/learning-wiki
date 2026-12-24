@@ -65,7 +65,7 @@ Post hoc tests on the same repeated measures ANOVA of performance test percentag
 
 ## Related Claims
 - [Total coverage differed by condition, with the 2-demo tutorial viewed less fully than the control and review tutorials](total-coverage-condition-effect-2-demo-lowest.md) — related
-- [DBT-based video tutorials significantly improve procedural knowledge for software tasks from pre-test to practice and post-tests](dbt-video-tutorials-improve-procedural-knowledge.md) — reports the opposite
+- [Students scored higher on software formatting tasks after demonstration-based video tutorials than before them, both during practice and two weeks later](dbt-video-tutorials-improve-procedural-knowledge.md) — reports the opposite
 - [Procedural knowledge gained during video training declines significantly from practice to the post-tests](practice-to-posttest-decline-software-video.md) — possibly the same claim (merge candidate)
 - [Adding reviews or a second demonstration did not significantly improve self-efficacy or learning over the control condition](no-condition-effect-reviews-second-demonstrations.md) — related
 - [Video tutorials significantly and substantially raised self-efficacy, with no effect of condition](video-tutorials-raise-self-efficacy-no-condition-effect.md) — related

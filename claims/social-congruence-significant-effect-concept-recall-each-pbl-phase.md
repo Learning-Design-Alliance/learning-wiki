@@ -48,4 +48,3 @@ ANCOVA of concept recall scores from 223 second-year polytechnic students in a o
 - [Social congruence, cognitive congruence and subject-matter expertise each have a significant effect on student achievement in PBL](all-tutor-behaviours-significant-effect-essay-achievement.md) — related
 - [Students' recalled concepts increased sharply after self-directed learning and only marginally after the reporting phase](concept-recall-increases-across-pbl-phases.md) — related
 - [No significant effects of tutor subject-matter expertise or cognitive congruence were found on concept recall at any PBL phase](no-significant-expertise-cognitive-congruence-effect-learning-phases.md) — related
-- [A special-issue study proposed and tested a model of how collaborative group work and independent self-study interact and build on each other across PBL phases](pbl-cumulative-learning-phase-model-study.md) — related

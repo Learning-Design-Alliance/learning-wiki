@@ -38,12 +38,12 @@ Seyyed Mahdi Erfani. (2012). Pictures Speak Louder than Words in ESP, Too! Engli
 
 `q2 · i?` · `causal · r2`
 
-Pretest-posttest equivalent-group quasi-experiment with 65 intermediate-level physics students at Damghan University; experimental group (N=29, M=25.58, SD=1.90) versus control (N=31, M=22.93, SD=2.21) on the posttest, with "a remarkable difference between the two groups at the posttest stage".
+Pretest-posttest equivalent-group quasi-experiment with 65 intermediate-level physics students at Damghan University; experimental group (N=29, M=25.58, SD=1.90) versus control (N=31, M=22.93, SD=2.21) on the posttest, with "a remarkable difference between the two groups at the posttest stage". Five of the 65 students are missing from the posttest table without explanation, and the printed t values do not match the printed means and standard deviations, although the posttest difference is significant either way.
 
 > "Considering (t-observed = 1.16 < t-critical = 2.00) at the pretest and (t-observed = 4.08 > t-critical =2.00) at the posttest shows that a remarkable difference between the two groups at the posttest stage is obvious."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed t values cannot be reproduced from the printed means, SDs and Ns: pretest 18.04 (2.06, n=29) vs 17.91 (2.18, n=32) gives t of about 0.24, not 1.16; posttest gives about 4.96, not 4.08. Significance conclusions are unchanged. N is 65 in the text, 61 at pretest, 60 at posttest.
 
 ## Related Claims
 - [Pictorial-context instruction was observed to increase student participation and interest in ESP classes](pictorial-context-increases-participation-interest.md) — related

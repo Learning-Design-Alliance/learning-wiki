@@ -23,7 +23,7 @@ A researcher-developed 20-item assessment measuring middle school students' abil
 
 ### Claims
 
-- [Students receiving Enhanced Anchored Instruction outscored business-as-usual counterparts on the curriculum-based Fractions Computation test](../claims/eai-fractions-computation-posttest-advantage.md) [+W]
+- [Middle school students with maths disabilities in schools assigned to Enhanced Anchored Instruction outscored business-as-usual students on a researcher-made fractions computation test](../claims/eai-fractions-computation-posttest-advantage.md) [+W]
 - [Error patterns differed across student-level latent classes, with Class 1 students making more errors on nearly all items](../claims/error-patterns-differ-latent-classes.md) [+W]
 - [Student-level latent classes showed a qualitative difference in item difficulty profiles, with no overlap in item response curves between classes](../claims/qualitative-difference-latent-class-item-profiles.md) [+W]
 

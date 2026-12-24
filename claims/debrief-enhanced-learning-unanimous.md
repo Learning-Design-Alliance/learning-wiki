@@ -45,7 +45,6 @@ Descriptive survey results for the debrief section of the evaluation; the articl
 
 
 ## Related Claims
-- [Residents reported high satisfaction with simulation-based learning, with 100% finding it useful and 70% perceiving psychomotor improvement](resident-satisfaction-vascular-simulation.md) — related
-- [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — a broader claim this one bears on
+- [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — a broader claim this one bears on
 - [First-week genetic counseling students report very high overall satisfaction (mean 95.9%) with simulation-based learning with standardized clients](first-week-gc-simulation-high-satisfaction.md) — a broader claim this one bears on
 - [Students unanimously rated working with standardized clients as beneficial and a valuable learning experience, developing communication skills and a sense of reality](standardized-clients-valuable-realistic-learning.md) — related

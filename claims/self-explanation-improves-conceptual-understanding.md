@@ -66,7 +66,7 @@ Generating explanations for oneself while studying worked examples or solving pr
 
 `q3 i?` In mathematics, prompted self-explanation gives a small-to-moderate immediate improvement in procedural knowledge, conceptual knowledge and procedural transfer, but evidence for gains in classroom settings or after a delay is much more limited. [→ Rittle-Johnson 2017](#rittle-johnson-2017)
 
-`q2 i?` Eighth-grade students prompted to self-explain each line of a text on the circulatory system gained more from pretest to posttest than students who read it twice, and those who explained most built the most accurate mental models. [→ Chi et al. 1994](#chi-et-al-1994)
+`q2 i?` Eighth-grade students prompted to self-explain each line of a text on the circulatory system gained more from pretest to posttest than students who read it twice (32 against 22 percentage points), most clearly on the harder inference questions. [→ Chi et al. 1994](#chi-et-al-1994)
 
 ## Evidence
 
@@ -110,9 +110,9 @@ A systematic search and meta-analysis of studies in which participants received 
 
 Chi, M. T. H., De Leeuw, N., Chiu, M.-H., & Lavancher, C. (1994). Eliciting Self-Explanations Improves Understanding. *Cognitive Science, 18*(3), 439–477. [doi:10.1207/s15516709cog1803_3](https://doi.org/10.1207/s15516709cog1803_3)
 
-`q2 · small controlled experiment, two groups` · `i? · no effect size in the abstract` · `n=24 students` · `causal · r1`
+`q2 · small controlled experiment, two groups; the article does not say how students were assigned` · `i? · the article prints no effect size` · `n=24 students` · `causal · r1`
 
-Fourteen eighth-grade students were asked, with no extensive training, to self-explain after reading each line of an expository passage on the human circulatory system; ten control students read the same text twice without prompts. All were tested before and after. The prompted group gained more from pretest to posttest, and within it the students who generated many self-explanations learned with greater understanding than those who generated few. All high explainers reached the correct mental model of the circulatory system, while many unprompted students and low explainers did not.
+Fourteen eighth-grade students were asked, with no extensive training, to self-explain after reading each line of an expository passage on the human circulatory system; ten control students read the same text twice without prompts. All were tested before and after. Reading twice took about as long as reading and explaining. Correct answers rose by 32 percentage points in the prompted group and 22 in the control group (p < .05), and by 22.6 against 12.5 on the harder questions (p < .01). The most accurate mental model of the circulatory system was reached by 8 of 14 prompted students and 2 of 9 unprompted ones. Within the prompted group, the four students who explained most gained more than the four who explained least on the harder questions; on all questions together that difference was not significant (p < .07).
 
 ## Studies bearing on this claim
 
@@ -129,7 +129,7 @@ Fourteen eighth-grade students were asked, with no extensive training, to self-e
 | [Durkin & Rittle-Johnson 2012](https://doi.org/10.1016/j.learninstruc.2011.11.001) | q3 · causal · r? | i? | [Erroneous examples improve conceptual understanding by forcing comparison with correct mod](erroneous-examples-build-conceptual-knowledge.md) (supports) |
 | [Chi and Wylie 2014](https://doi.org/10.1080/00461520.2014.965823) | q2 · theoretical · r3 | i? | [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) (qualifies) |
 | [Wekerle et al. 2024](https://doi.org/10.1038/s41598-024-66069-y) | q2 · associational · r2 | i? | [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) (qualifies) |
-| [Sumayyah Qaed Alsulami 2016](https://doi.org/10.5539/elt.v9n2p136) | q2 · qualitative · r2 | i? | [Comparing original texts to model paragraphs prompted noticing that was again focused on l](model-comparison-noticing-lexical.md) (qualifies) |
+| [Sumayyah Qaed Alsulami 2016](https://doi.org/10.5539/elt.v9n2p136) | q2 · qualitative · r2 | i? | [Comparing his own texts with model paragraphs led one EFL learner to notice mainly lexical features](model-comparison-noticing-lexical.md) (qualifies) |
 | [Atkinson 2000](https://doi.org/10.3102/00346543070002181) | q2 · review · r3 | i? | [Students who self-explain worked examples learn more effectively than those who do not, an](self-explanation-effect-worked-examples.md) (supports) |
 | [Nückles 2020](https://doi.org/10.1007/s10648-020-09541-1) | q3 · review · r2 | i? | [Self-explaining a worked example of a learning journal entry enhances strategy use and tra](worked-example-self-explanation-journal-transfer.md) (supports) |
 | [Berthold 2009](https://doi.org/10.1007/s11251-008-9051-z) | q2 · causal · r? | i? | [The assisting self-explanation prompt effect: assisting prompts elicit high-quality self-e](assisting-self-explanation-prompt-effect.md) (supports); [Assisting self-explanation prompts particularly foster conceptual knowledge, an effect med](assisting-prompts-foster-conceptual-knowledge.md) (supports); [Both open and assisting self-explanation prompts foster procedural knowledge when learning](self-explanation-prompts-foster-procedural-knowledge.md) (supports) |
@@ -248,7 +248,7 @@ The effectiveness of self-explanation can be limited by a learner's prior knowle
 - [A new form of self-explanation was observed in which students compare their own solution to the expert's example solution](comparative-self-explanation-new-form.md) — related
 - [The authors hypothesize that explaining during small group time may lead students to wait for help rather than continue working through problems](explaining-may-not-promote-active-sense-making.md) — related
 - [Prompting LLMs to explain before answering improves their accuracy on mechanics conceptual questions](explanation-first-prompting-improves-llm-mechanics-accuracy.md) — related
-- [Adding self-explanation prompts to tutored practice produced greater explanation ability and conceptual transfer without extra instructional time](self-explanation-prompts-improve-transfer.md) — a narrower finding that bears on this claim
+- [Adding self-explanation prompts to tutored practice, without extra time, was reported to produce greater explanation ability and conceptual transfer (Aleven & Koedinger, 2002)](self-explanation-prompts-improve-transfer.md) — a narrower finding that bears on this claim
 - [Most self-explanation characteristics can be regarded as relatively stable person characteristics generalizable across examples](self-explanation-characteristics-stable.md) — a narrower finding that bears on this claim
 - [Better schema abstraction is associated with greater transfer of the principle to a novel problem](schema-quality-predicts-transfer.md) — related
 - [Self-explanation prompts did not improve learning more than solving additional practice problems at equal time on task](self-explanation-no-benefit-over-extra-practice.md) — related

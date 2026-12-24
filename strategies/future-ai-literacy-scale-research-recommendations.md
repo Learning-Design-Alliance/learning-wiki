@@ -44,7 +44,7 @@ The review's general recommendations for future research: "Cross-cultural validi
 - [Interpretability and feasibility of AI literacy scales remain largely unknown, and open raw data is scarce](../claims/ai-scale-interpretability-feasibility-unreported.md) [+W]
 - [AI literacy scales show good structural validity and internal consistency but are rarely tested for other measurement properties](../claims/ai-scales-structural-validity-strong-other-properties-untested.md) [+W]
 - [A 2024 systematic review identified 22 studies validating 16 AI literacy scales, most of them self-report rather than performance-based](../claims/review-22-studies-16-ai-literacy-scales.md) [+W]
-- [Populations most exposed to agentic AI risks are least served by AI literacy research: no scale has been tested for cross-cultural validity](../claims/equity-gap-ai-literacy-scales-cross-cultural-validity.md) [~W]
+- [No AI literacy scale had been tested for cross-cultural validity by a 2024 systematic review, and one author argues that the people most exposed to agentic AI risks are therefore the least served](../claims/equity-gap-ai-literacy-scales-cross-cultural-validity.md) [~W]
 - [Post-2024 instrument development expanded objective AI-literacy measurement, which had been dominated by self-report scales](../claims/objective-ai-literacy-measures-expanded-post-2024.md) [+W]
 
 ## Related Strategies

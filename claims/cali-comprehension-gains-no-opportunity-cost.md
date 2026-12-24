@@ -1,7 +1,7 @@
 ---
 type: claim
-title: CALI shows some evidence of improving oral and reading comprehension skills (d = .125) without opportunity cost to reading gains.
-description: CALI shows some evidence of improving oral and reading comprehension skills (d = .125) without opportunity cost to reading gains.
+title: "CALI cost students no reading gains in any grade, and raised oral (d = .47) and passage comprehension (d = .22) in fourth grade only"
+description: "CALI cost students no reading gains in any grade, and raised oral (d = .47) and passage comprehension (d = .22) in fourth grade only"
 id: cali-comprehension-gains-no-opportunity-cost
 status: review
 generated:
@@ -16,19 +16,19 @@ sources:
     title: "Dombek, J., Crowe, E. C., Spencer, M., Tighe, E. L., Coffinger, S., Zargar, E., Wood, T., Petscher, Y., & Connor, C. M. (2017). Acquiring Science and Social Studies Knowledge in Kindergarten Through Fourth Grade: Conceptualization, Design, Implementation, and Efficacy Testing of Content-Area Literacy Instruction (CALI). Journal of Educational Psychology, 109(3), 301-320. https://doi.org/10.1037/edu0000128"
     author: "Dombek, J., Crowe, E. C., Spencer, M., Tighe, E. L., Coffinger, S., Zargar, E., Wood, T., Petscher, Y., & Connor, C. M."
     q: 3
-    i: "?"
+    i: 1
     kind: causal
     rigour: "?"
 ---
 
-# CALI shows some evidence of improving oral and reading comprehension skills (d = .125) without opportunity cost to reading gains.
+# CALI cost students no reading gains in any grade, and raised oral (d = .47) and passage comprehension (d = .22) in fourth grade only
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
+> **Evidence** · 1 study · causal `r?` · `q3` · `i1` small
 > **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` CALI participation was associated with modest gains in oral and reading comprehension (d = .125), suggesting no opportunity cost from implementing content instruction during the literacy block. [→ Dombek 2017](#dombek-2017)
+`q3 i1` On standardized tests, CALI raised passage comprehension (d = .22) and oral comprehension (d = .47) for fourth graders; there was no effect, positive or negative, in kindergarten through third grade, so teaching content during the literacy block did not cost reading gains. [→ Dombek 2017](#dombek-2017)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Dombek, J., Crowe, E. C., Spencer, M., Tighe, E. L., Coffinger, S., Zargar, E., Wood, T., Petscher, Y., & Connor, C. M. (2017). Acquiring Science and Social Studies Knowledge in Kindergarten Through Fourth Grade: Conceptualization, Design, Implementation, and Efficacy Testing of Content-Area Literacy Instruction (CALI). Journal of Educational Psychology, 109(3), 301-320. https://doi.org/10.1037/edu0000128
 
-`q3 · i?` · `causal · r?`
+`q3 · i1` · `causal · r?`
 
-Abstract reports the RCT found "some evidence of improving oral and reading comprehension skills (d=.125)" — a small effect indicating content-area instruction during the literacy block did not come at the cost of reading gains.
+In the trial, 418 students in kindergarten through fourth grade were randomly assigned within classrooms to CALI or to the usual literacy instruction. Multilevel models found positive effects on oral comprehension (d = .47) and passage comprehension (d = .22) for fourth graders and no effect in any other grade. The d = .125 in the abstract is the total standardized effect of CALI on passage comprehension in a path model, direct and indirect paths together.
 
 > "Results reveal that CALI demonstrates promise as a useable and feasible instructional individualized general education program, and is efficacious in improving social studies (d=2.2) and science (d=2.1) knowledge, with some evidence of improving oral and reading comprehension skills (d=.125)."
 

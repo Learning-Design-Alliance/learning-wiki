@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Higher proportion of student-generated text in prompts is marginally associated with learning gains, and the structured interface increased self-written input only while in use
-description: Higher proportion of student-generated text in prompts is marginally associated with learning gains, and the structured interface increased self-written input only while in use
+title: "Students who wrote more of their prompts themselves tended to gain more, but not significantly, and a structured interface increased self-written input only while in use"
+description: "Students who wrote more of their prompts themselves tended to gain more, but not significantly, and a structured interface increased self-written input only while in use"
 id: self-generated-prompt-input-marginal-learning-association
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Higher proportion of student-generated text in prompts is marginally associated with learning gains, and the structured interface increased self-written input only while in use
+# Students who wrote more of their prompts themselves tended to gain more, but not significantly, and a structured interface increased self-written input only while in use
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Proportion of student-generated input showed a marginally significant positive effect on learning gain (β = 0.43, p = .075, 95% CI [–0.05, 0.91]). [→ Brender 2025](#brender-2025)
+`q3 i?` Proportion of student-generated input had a positive association with learning gain that did not reach significance (β = 0.43, p = .075, 95% CI [–0.05, 0.91]). [→ Brender 2025](#brender-2025)
 `q3 i?` Structured-interface students wrote significantly more self-written text per prompt in session 2 (t(56) = 2.07, p = .048), with no difference in session 3 (t(53) = 0.48, p = .69). [→ Brender 2025 (2)](#brender-2025-2)
 
 ## Evidence
@@ -56,7 +56,7 @@ Brender, J., El-Hamamsy, L., Uittenhove, K., Mondada, F., Bumbacher, E. (2025). 
 
 `q3 · i?` · `causal · r2`
 
-T-test comparing conditions on annotated proportions of personally written prompt text (session 2: 71 ± 57 self-written vs 457 ± 564 copy-pasted characters on average). No difference in session 3 when all used the normal interface.
+T-test comparing conditions on annotated proportions of personally written prompt text (across all students in session 2, prompts averaged 71 ± 57 self-written and 457 ± 564 copy-pasted characters). No difference in session 3 when all used the normal interface.
 
 > "We found that students using the structured interface in session 2 had a significantly higher average of self-written text in prompts, t(56) = 2 .07, p = .048."
 

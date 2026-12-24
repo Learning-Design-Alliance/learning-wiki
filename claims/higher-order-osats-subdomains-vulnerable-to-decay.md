@@ -47,7 +47,7 @@ OSATS subdomain analysis in the skill decay group identified significant decline
 ## Related Claims
 - [Continued training yields significant gains in most OSATS subdomains except knowledge of instruments](continued-training-osats-subdomain-gains.md) — related
 - [Higher baseline OSATS predicts subsequent measurable skill decline](higher-baseline-osats-predicts-decline.md) — related
-- [Robotic simulation technical performance (OSATS) declines significantly after training gaps of roughly three months or more](robotic-simulation-osats-decay-after-training-gap.md) — related
+- [Robotic simulation technical performance (OSATS) was significantly lower after training gaps of at least one month (median about three months)](robotic-simulation-osats-decay-after-training-gap.md) — related
 - [Spaced simulation reinforcement showed selective benefits: some psychomotor measures improved while written knowledge and time to shock did not](spaced-simulation-reinforcement-selective-benefits.md) — related
 - [Knowledge gains occurred in all three PZ-PUKT subdomains, with staging and wound description remaining comparatively weaker](knowledge-gains-all-pz-pukt-subdomains.md) — related
 - [Skills decay occurred across most participant categories but was not significant for providers with less than one year of work experience, and more-experienced providers decayed more](experience-pattern-skills-decay-one-year.md) — related

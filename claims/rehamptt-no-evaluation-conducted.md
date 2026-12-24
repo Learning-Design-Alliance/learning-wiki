@@ -47,5 +47,5 @@ Authors' stated limitation in the Diskussion section: an evaluation of "Nutzung,
 ## Related Claims
 - [RehAmpTT recorded approximately 3000 page views by 31 December 2024, but usage cannot be analysed by country](rehamptt-3000-page-views-2024.md) — related
 - [Equity commitments in technology adoption face ongoing constraints from infrastructure, funding, and organizational capacity](equity-commitments-constrained-infrastructure-capacity.md) — a broader claim this one bears on
-- [Student-developed specialized modules attract substantial online use and are slated for cMOOC reuse with data-based evaluation](student-modules-online-use-cmooc-reuse.md) — related
+- [A course website of student-written content drew over 10,000 views a year, and some student-built modules were being chosen for reuse on edX](student-modules-online-use-cmooc-reuse.md) — related
 - [RehAmpTT was fully developed and implemented within 10 months, comprising 78 web pages and about 85 pages of text](rehamptt-developed-10-months-78-pages.md) — related

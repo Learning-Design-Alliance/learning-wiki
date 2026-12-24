@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In the first assessment stage, peer group and ChatGPT-4o feedback showed no significant difference in quality
-description: In the first assessment stage, peer group and ChatGPT-4o feedback showed no significant difference in quality
+title: "In the first assessment stage, students rated peer group and ChatGPT-4o feedback as similar in quality"
+description: "In the first assessment stage, students rated peer group and ChatGPT-4o feedback as similar in quality"
 id: stage1-no-significant-difference-peer-ai-feedback-quality
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.14742/ajet.11467"
     title: "Li, X., Zhang, Y., & Liu, T. (2026). Comparative analysis of peer group and AI-generated feedback in peer assessment: Insights into feedback quality and student perceptions in higher education. Australasian Journal of Educational Technology, 42(4), 129–146. https://doi.org/10.14742/ajet.11467"
     author: "Li, X., Zhang, Y., & Liu, T."
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# In the first assessment stage, peer group and ChatGPT-4o feedback showed no significant difference in quality
+# In the first assessment stage, students rated peer group and ChatGPT-4o feedback as similar in quality
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Quantitative analyses indicated no significant difference between peer group and ChatGPT-4o feedback quality during the first assessment stage. [→ Li 2026](#li-2026)
+`q2 i?` Students' ratings of peer group and ChatGPT-4o feedback did not differ significantly on any of five quality dimensions during the first assessment stage. [→ Li 2026](#li-2026)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Li, X., Zhang, Y., & Liu, T. (2026). Comparative analysis of peer group and AI-generated feedback in peer assessment: Insights into feedback quality and student perceptions in higher education. Australasian Journal of Educational Technology, 42(4), 129–146. https://doi.org/10.14742/ajet.11467
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Mixed methods study comparing 13 undergraduate peer groups (39 students) with ChatGPT-4o; quantitative analysis found "no significant difference during the first assessment stage". No effect size is printed, so impact is not coded.
+Mixed methods study in which 39 undergraduates rated anonymised feedback from another peer group and from ChatGPT-4o on 5-point scales; Mann-Whitney tests found "no significant difference during the first assessment stage". No effect size is printed, so impact is not coded.
 
 > "Quantitative analyses indicated no significant difference during the first assessment stage; however, in the second stage, ChatGPT-4o provided feedback that was significantly higher in constructiveness, accuracy and concreteness."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article gives 13 groups in the abstract and 12 groups in the methods.
 
 ## Related Claims
 - [In the second assessment stage, ChatGPT-4o feedback was significantly higher than peer group feedback in constructiveness, accuracy and concreteness](stage2-chatgpt-feedback-higher-constructiveness-accuracy-concreteness.md) — related

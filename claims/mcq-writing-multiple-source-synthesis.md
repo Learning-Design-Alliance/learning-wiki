@@ -45,5 +45,5 @@ Free-text survey responses analysed by thematic content analysis among 59 respon
 
 
 ## Related Claims
-- [Students engaged only shallowly in peer feedback on student-generated MCQs despite the opportunity](shallow-peer-feedback-student-mcqs.md) — related
-- [Medical students can write cognitively challenging MCQs: 74% of student-generated pathology MCQs required application or analysis](student-mcqs-majority-application-analysis.md) — related
+- [Most student-generated MCQs received no peer comment, and most comments were brief praise, although peer feedback was encouraged](shallow-peer-feedback-student-mcqs.md) — related
+- [Medical students can write cognitively challenging MCQs: 74% of the expert-rated student pathology MCQs, drawn from those peers rated better, required application or analysis](student-mcqs-majority-application-analysis.md) — related

@@ -48,7 +48,7 @@ Design-stage beta testing (four beta tests conducted before the training) in whi
 
 ## Related Claims
 - [Course feedback was consistently positive, and instructors made small iterative adjustments in response to each cohort's feedback](srss-course-feedback-iterative-adjustment.md) — related
-- [Model usability testing across two rounds led to structural improvements including separated course and lesson level design and a central formative evaluation step](usability-testing-improved-model-structure.md) — related
+- [Usability testing of a flipped-learning design model with its design team led to separate course-level and lesson-level design and a central formative evaluation step](usability-testing-improved-model-structure.md) — related
 - [The authors argue SL simulation via video conference is a flexible debriefer-training model adaptable across expertise levels and professions, enabling deliberate hands-on practice regardless of distance or time](sl-simulation-flexible-distance-independent-training.md) — related
 - [Objective Structured Assessment of Debriefing scores rose over five standardized-learner simulation sessions in one group with no comparison group](sl-simulation-osad-scores-improved.md) — related
 - [Daily feedback from simulation drills drove iterative improvement: simulation materials were modified 7 times and more than 20 amendments were made to organizational SOPs](simulation-feedback-drove-iterative-sop-improvement.md) — related

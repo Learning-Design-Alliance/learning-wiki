@@ -84,9 +84,9 @@ Feedback is among the most powerful influences on learning, but its effects are 
 - [Implicit (identification-only) and explicit (identification plus correction) corrective feedback produce comparable gains in error detection and correction](../claims/no-difference-implicit-explicit-cf.md) [~W]
 - [Self-correction group outperformed peer-correction and teacher-correction groups in posttest pronunciation](../claims/self-correction-outperforms-peer-and-teacher-correction.md) [~W]
 - [Direct correction produces a large positive effect on learners' accurate use of English articles in delayed post-tests](../claims/direct-correction-large-delayed-effect-english-articles.md) [+W]
-- [Focused feedback targeted at a specified error type has a large beneficial effect on long-term learning, contrary to Truscott's conclusion](../claims/focused-feedback-large-beneficial-long-term-effect.md) [+W]
+- [Written feedback focused on two uses of English articles has a large positive effect on second-language writers' article accuracy about a month later](../claims/focused-feedback-large-beneficial-long-term-effect.md) [+W]
 - [Written corrective feedback facilitates acquisition of both explicit and implicit knowledge of English articles among low-intermediate EFL learners.](../claims/written-cf-facilitates-explicit-and-implicit-knowledge-articles.md) [+W]
-- [Students rated faculty-reviewed AI-generated pharmacology feedback favourably, with median scores of 4 out of 5 across clarity, actionability, confidence and usefulness](../claims/students-rate-moderated-ai-feedback-median-4-of-5.md) [+W]
+- [Students rated faculty-reviewed AI-generated pharmacology feedback 4 out of 5, but 8 of 20 AI feedback files needed faculty amendment before release](../claims/students-rate-moderated-ai-feedback-median-4-of-5.md) [+W]
 
 ## The evidence by question
 - *What should the feedback after a check say, and who or what should give it?* [Feedback improves learning by a medium amount on average, but its effect varies widely with the information it carries, and a substantial share of feedback effects are negative](../claims/feedback-improves-learning.md) [+S]

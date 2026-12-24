@@ -40,7 +40,7 @@ The article recommends that because most health education curricula lack breast-
 
 ## Claims
 
-- [Hybrid simulation of breast examination produces better lesion reporting and malignant-feature identification than traditional teaching](../claims/hybrid-breast-exam-simulation-beats-tabletop-model.md) [+W]
+- [Medical students who practised breast examination in hybrid simulation did better at lesion reporting and malignant-feature identification than those who used a tabletop breast model](../claims/hybrid-breast-exam-simulation-beats-tabletop-model.md) [+W]
 
 ## Related Strategies
 

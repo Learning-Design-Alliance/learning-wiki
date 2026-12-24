@@ -38,7 +38,7 @@ Variation theory holds that learning occurs when a learner discerns aspects of a
 
 ### Claims
 
-- [Variation Embodiment Awareness Promotes Constructive Teaching Montessori](../claims/variation-embodiment-awareness-promotes-constructive-teaching-montessori.md) [+M]
+- [Variation Embodiment Awareness Promotes Constructive Teaching Montessori](../claims/variation-embodiment-awareness-promotes-constructive-teaching-montessori.md) [+W]
 - [In the owl game, being shown the solids and working with pictures and labels did not help two boys distinguish solids; body-based experience with contrastive guidance was needed](../claims/owl-game-body-based-experience-needed-for-solids.md) [+M]
 - [Reducing the number of children in a presentation and letting them describe similarities and differences made children's knowledge visible to the teacher](../claims/small-presentation-groups-make-learning-visible.md) [+M]
 

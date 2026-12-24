@@ -50,5 +50,5 @@ Problems in the article itself, found on checking this page against it: The text
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: instruction changes it
 
 ## Related Claims
-- [The creative drama method has a large positive effect on students' skill development](creative-drama-large-effect-skills.md) — a broader claim this one bears on
+- [Across 63 experimental studies, students taught with creative drama scored much higher on skill measures than students taught by other methods, with very uneven results between studies](creative-drama-large-effect-skills.md) — a broader claim this one bears on
 - [Effect size of creative drama does not vary significantly by skill type (social, basic language, higher thinking)](creative-drama-skill-type-null-moderator.md) — related

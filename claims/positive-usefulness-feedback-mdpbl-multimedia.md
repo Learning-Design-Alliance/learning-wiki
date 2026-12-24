@@ -47,4 +47,3 @@ Survey of the mDPBL group (n=136) in a quasi-experiment at Dian Nuswantoro Unive
 ## Related Claims
 - [Students gave positive feedback on the contents and navigation of the mDPBL multimedia learning](positive-contents-navigation-feedback-mdpbl.md) — related
 - [Students reported that multimedia learning motivated them and was more effective and interactive than traditional teaching](multimedia-learning-motivation-and-effectiveness-computer-networks.md) — related
-- [Students reported that the DPBL approach improved knowledge, creative thinking and teamwork skills](dpbl-improves-knowledge-creative-thinking-teamwork.md) — related

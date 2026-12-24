@@ -1,7 +1,7 @@
 ---
 type: claim
-title: INACSL-standard-based training improves perceived simulation design, especially objectives/information and guided reflection/feedback
-description: INACSL-standard-based training improves perceived simulation design, especially objectives/information and guided reflection/feedback
+title: "Midwifery students trained to INACSL simulation standards rated the simulation's objectives/information and guided reflection/feedback higher than the previous year's cohort did"
+description: "Midwifery students trained to INACSL simulation standards rated the simulation's objectives/information and guided reflection/feedback higher than the previous year's cohort did"
 id: inacsl-simulation-improves-design-perceptions
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 1
 ---
 
-# INACSL-standard-based training improves perceived simulation design, especially objectives/information and guided reflection/feedback
+# Midwifery students trained to INACSL simulation standards rated the simulation's objectives/information and guided reflection/feedback higher than the previous year's cohort did
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i2` medium
@@ -48,7 +48,7 @@ Tu Lewei, Wu Huijie, Xia Xinyi, Zhu Xuehua, Mei Binbin, Zhang Yan, Xu Mengyan, Y
 
 `q2 · i?` · `causal · r1`
 
-SDS results from the same quasi-experimental study: students rated the simulation's structural components after training. Both the "objective/information section" and the "guided reflection/feedback section" were significantly higher in the intervention group, each with P < 0.001 as printed; no standardized effect size appears in this results sentence.
+SDS results from a quasi-experimental study with a historical control, in which the 2021 intake was trained to the standards and the 2020 intake had standard simulation training: students rated the simulation's structural components after training. Both the "objective/information section" and the "guided reflection/feedback section" were significantly higher in the intervention group, each with P < 0.001 as printed; no standardized effect size appears in this results sentence. Ratings of support, problem-solving and fidelity did not differ significantly between the cohorts.
 
 > "The intervention group demonstrated significantly higher scores than the control group in two dimensions of the Simulation Design Scale: the objective/information section (median: 4.20 [P25 = 4.0, P75 = 4.40] vs. 4.0 [P25 = 3.60, P75 = 4.20], median difference:−0.200, 95% CI: −0.400 to −0.200, P < 0.001) and the guided reflection/feedback section(median: 4.38 [P25 = 4.25, P75 = 4.75] vs. 4.0 [P25 = 4.0, P75 = 4.25], median difference:−0.250, 95% CI: −0.500 to −0.250, P < 0.001)."
 

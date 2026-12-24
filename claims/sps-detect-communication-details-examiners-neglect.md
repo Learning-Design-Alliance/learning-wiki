@@ -47,5 +47,4 @@ Authors' interpretation from the Discussion of their four-year assessment, quoti
 
 ## Related Claims
 - [Simulated patients failed more students than physician examiners in three stations, and inter-rater kappa was mostly non-significant](virtual-osce-sp-failures-kappa.md) — related
-- [SP ratings and blinded third-party rater consensus show moderate-to-strong agreement](sp-tp-rater-agreement-moderate-strong.md) — related
 - [Curriculum success rates vary by outcome rater perspective, with third-party raters (88%) detecting improvement more often than trainee self-assessment (45%)](empathy-training-success-varies-by-rater-perspective.md) — related

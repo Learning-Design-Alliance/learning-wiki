@@ -65,8 +65,8 @@ Contrast between the two scripted conditions on input length in words (unit of a
 ## Related Claims
 
 - [Scripted conditions more often produced a discussion phase on differences between group members, but no quality differences in those discussions were detected](script-increases-discussion-on-differences.md)
-- [Scripted students tended to answer either all or none of a discussion's input questions, and the structured interface strengthened this all-or-none pattern](script-all-or-none-input-answering.md)
-- [The script improved adherence to the prescribed order of grounding discussions before group activities, with an additional effect of the structured interface](script-improves-adherence-activity-order.md)
-- [Scripting shifted student effort toward grounding discussions and away from group-issue discussions](script-shifts-effort-toward-grounding.md)
+- [Scripted students tended to answer either all or none of a discussion's input questions, more so with the structured interface than with written instructions alone](script-all-or-none-input-answering.md)
+- [Scripted groups kept more closely than unscripted groups to the prescribed order of grounding discussions before group activities, most closely with the structured interface](script-improves-adherence-activity-order.md)
+- [Scripted groups spent a larger share of their messages on grounding discussions and a smaller share on group issues than unscripted groups](script-shifts-effort-toward-grounding.md)
 - [Scripting collaboration via role-assigned interfaces produced little difference in learning outcomes compared with an unscripted self-organized condition in a semester-long course](scripting-little-difference-learning-outcomes.md) — related
 - [No significant differences between conditions in the quantity or quality of discussion summaries](no-script-effect-on-summary-quantity-quality.md) — related

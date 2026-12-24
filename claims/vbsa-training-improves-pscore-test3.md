@@ -46,6 +46,6 @@ Controlled user study with 36 novice participants (19 experiment, 17 control) pe
 
 ## Related Claims
 - [Reporting errors were significantly reduced in every training session of the VBSA-trained group compared to the control group, and implementation errors were reduced from first to last training session](vbsa-reduces-reporting-and-implementation-errors.md) — related
-- [Repetitive training with the synthetic assistant produced statistically significant performance growth across successive tests, whereas the control group's growth was largely insignificant](vbsa-significant-growth-across-iterations.md) — related
+- [Novices who practised a bleeding-control task with a voice assistant improved from each test to the next, while a comparison group improved only from the first test to the third](vbsa-significant-growth-across-iterations.md) — related
 - [Training with the voice-based synthetic assistant caused no statistically significant loss in task execution time and no significant time difference between groups across testing scenarios](vbsa-no-execution-time-loss.md) — related
 - [Finger-over-finger gauze packing uniformly controlled simulated large-volume venous hemorrhage during training](gauze-packing-controlled-venous-hemorrhage.md) — related

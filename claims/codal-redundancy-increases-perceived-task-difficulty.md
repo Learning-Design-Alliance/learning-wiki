@@ -51,4 +51,4 @@ In the 2 × 2 MANOVA on nine-point difficulty ratings, "codal redundancy signifi
 - [Neither modal nor codal redundancy significantly affected recall task learning](no-redundancy-effects-recall-learning.md) — related
 - [For pushdown automaton tasks, multiplicities improve performance but increase perceived difficulty, confirming perceived-difficulty but not objective-difficulty hypotheses](pda-multiplicities-perceived-not-objective-difficulty.md) — related
 - [Incorporating multiplicities increases objective difficulty and perceived difficulty of context-free grammar construction tasks](multiplicities-increase-cfg-construction-difficulty.md) — related
-- [When content is identical, modal redundancy enhances and codal redundancy impairs construction-task learning](modal-codal-redundancy-opposing-effects-construction-learning.md) — related
+- [Narration with identical on-screen text lowered scores on logic-pattern construction tasks, and adding images offset the loss; recall scores did not differ significantly](modal-codal-redundancy-opposing-effects-construction-learning.md) — related

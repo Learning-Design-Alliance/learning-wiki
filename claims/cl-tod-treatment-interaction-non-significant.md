@@ -48,6 +48,6 @@ The mixed-factorial ANOVA on game performance reported in the Results section fo
 - [Static pictures enriched with numbered motion-indicating arrows outperform plain static pictures for game comprehension and game performance at both times of day](cl-enriched-static-arrows-better-than-static.md) — related
 - [Game comprehension after studying basketball game actions is higher in the morning than in the late afternoon for all three visualization formats](cl-morning-superiority-game-comprehension.md) — related
 - [Game performance after studying basketball game actions is higher in the morning than in the late afternoon for all three visualization formats](cl-morning-superiority-game-performance.md) — related
-- [The omnibus multivariate effect of the digital game delivery method on the two achievement outcomes was non-significant with a small printed effect size (Partial η² = .04)](manova-omnibus-dgbl-effect-negligible.md) — related
+- [A 10-day digital game on swine diseases gave no significant difference from lecture and discussion in students' animal science or mathematics scores](manova-omnibus-dgbl-effect-negligible.md) — related
 - [Video produces higher game comprehension than both static picture formats at both times of day](cl-video-superiority-game-comprehension-both-tod.md) — related
 - [Video produces higher game performance than both static picture formats at both times of day](cl-video-superiority-game-performance-both-tod.md) — related

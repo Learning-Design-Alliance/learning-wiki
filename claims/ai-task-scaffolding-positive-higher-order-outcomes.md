@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI task scaffolding is positively associated with critical thinking and technical problem-solving among AI-using university students
-description: AI task scaffolding is positively associated with critical thinking and technical problem-solving among AI-using university students
+title: "AI task scaffolding is positively associated with self-rated critical thinking and technical problem-solving among AI-using university students"
+description: "AI task scaffolding is positively associated with self-rated critical thinking and technical problem-solving among AI-using university students"
 id: ai-task-scaffolding-positive-higher-order-outcomes
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# AI task scaffolding is positively associated with critical thinking and technical problem-solving among AI-using university students
+# AI task scaffolding is positively associated with self-rated critical thinking and technical problem-solving among AI-using university students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` AI task scaffolding has a significant positive direct effect on critical thinking (β = .185, p < .001) and technical problem-solving (β = .170, p < .001). [→ Davor I 2026](#davor-i-2026)
+`q2 i?` Students who reported more AI task scaffolding also rated their own critical thinking (β = .185, p < .001) and technical problem-solving (β = .170, p < .001) higher. [→ Davor I 2026](#davor-i-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Davor I, Larbi E and Boateng FO (2026). Artificial intelligence-supported learni
 
 `q2 · i?` · `associational · r2`
 
-Structural equation modeling of survey data from 533 Ghanaian university students estimated direct paths from AI task scaffolding to both outcomes; the study reports "a significant positive effect on critical thinking (β = .185, p < .001)" and on technical problem-solving (β = .170, p < .001).
+Structural equation modeling of one-time survey data from 533 Ghanaian university students, all of it self-reported, estimated direct paths from AI task scaffolding to both outcomes; the study reports "a significant positive effect on critical thinking (β = .185, p < .001)" and on technical problem-solving (β = .170, p < .001).
 
 > "AI task scaffolding exhibited a significant positive effect on critical thinking (β = .185, p < .001) and technical problem- solving (β = .170, p < .001)."
 
@@ -54,7 +54,7 @@ Structural equation modeling of survey data from 533 Ghanaian university student
 - [AI verification literacy does not directly predict critical thinking or technical problem-solving](ai-verification-literacy-no-direct-effect.md) — related
 - [AI tools can enhance short-term task performance while undermining durable learning (the learning-performance paradox)](gpt4-access-harms-learning-after-withdrawal.md) — related
 - [Metacognitive strategies correlate strongly with problem-solving skills, and behavioural metrics correlate with task performance](metacognition-problem-solving-correlation.md) — related
-- [Emotion dynamics during problem-solving predict learning outcomes in a manner that depends on scaffolding design](emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) — related
+- [How students' displayed emotions during problem-solving correlate with posttest scores depends on the scaffolding design](emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) — related
 - [The structural model explains about half the variance in critical thinking and technical problem-solving and about a third in metacognitive self-regulation](sem-variance-explained-outcomes.md) — related
 - [In the SEM, GenAI dependence is positively associated with critical thinking (β = 0.492), human–AI collaboration quality (β = 0.538), and research creativity (β = 0.064), with satisfactory model fit](sem-genai-dependence-positive-paths-creativity.md) — related
 - [AI literacy is strongly associated with students' critical AI evaluation in generative-AI-supported learning](ai-literacy-enhances-critical-ai-evaluation.md) — related

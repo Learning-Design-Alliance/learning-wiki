@@ -64,7 +64,7 @@ The same per-task analysis found "no differences in completion times for the rem
 
 
 ## Related Claims
-- [Nurses trained with NIVR simulation completed the six OSCE tasks significantly faster than conventionally trained nurses](nivr-training-faster-total-task-completion.md) — reports the opposite
+- [Nurses trained with NIVR simulation completed six OSCE tasks in less total time than conventionally trained nurses, with significant gains on two of the six tasks and no difference in scores](nivr-training-faster-total-task-completion.md) — reports the opposite
 - [NIVR simulation training and conventional training produced no significant difference in OSCE drill scores](nivr-isolation-training-no-drill-score-difference.md) — related
 - [At one-month follow-up the experimental group outperformed controls on six specific checklist tasks](modified-peyton-six-checklist-tasks-retention.md) — related
 - [AI assistance sped up only difficult tasks and only a few individual tasks, not easy ones](ai-speedup-limited-to-difficult-tasks.md) — related

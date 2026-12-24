@@ -42,7 +42,7 @@ The LISREL path analysis of the game experiment data showed "motivation was posi
 > "Motivation was positively related with accuracy (t ¼ 3.82) and the response time to the questions (t ¼ 2.23), therefore, H2 and H3 were supported."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article calls the uncertainty-motivation path (t = 1.29) support for its hypothesis, though it is not significant and the randomised groups did not differ in motivation (p = .55).
 
 ## Related Claims
 - [Path analysis supports an indirect path from competition through motivation and in-game accuracy to post-test scores](path-analysis-competition-motivation-accuracy.md) — related

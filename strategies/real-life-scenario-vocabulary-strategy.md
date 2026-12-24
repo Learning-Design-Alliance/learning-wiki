@@ -40,8 +40,8 @@ The article recommends implementing authentic problem-based tasks in language cl
 
 ## Claims
 
-- [Authentic problem-based vocabulary tasks improve immediate vocabulary recall of intermediate Iranian EFL learners compared with conventional input-based tasks](../claims/pbl-tasks-improve-vocabulary-recall-efl.md) [+W]
-- [Authentic problem-based vocabulary tasks improve two-week retention of vocabulary compared with conventional input-based tasks](../claims/pbl-tasks-improve-vocabulary-retention-efl.md) [+W]
+- [Intermediate Iranian EFL learners taught with authentic problem-based vocabulary tasks scored higher on an immediate vocabulary test than learners taught with conventional input-based tasks](../claims/pbl-tasks-improve-vocabulary-recall-efl.md) [+W]
+- [Intermediate Iranian EFL learners taught with authentic problem-based vocabulary tasks scored higher on a vocabulary test two weeks later than learners taught with conventional input-based tasks](../claims/pbl-tasks-improve-vocabulary-retention-efl.md) [+W]
 
 ## Related Patterns
 - [Problem-Based Learning](../patterns/problem-based-learning.md): carries out Run the problem phase

@@ -47,5 +47,5 @@ Gender comparison across Likert items in the 91-student survey (45 male, 46 fema
 ## Related Claims
 - [Students' perceptions of university lectures are significantly below neutral, with female students rating lectures more positively than males](ul-perceptions-below-neutral-females-higher.md) — related
 - [No significant gender effects emerged when comparing MC (CINS) and CR (ACORNS) mean performance, though pairwise comparisons suggested females were more frequently ranked higher on CR items](mc-cr-format-gender-comparison.md) — related
-- [The vast majority of ACORNS items showed no differential item functioning by gender; only the Prosimian and Penguin items showed KC performance differences](dif-limited-to-prosimian-penguin-items.md) — related
+- [Most ACORNS items showed no differential functioning by gender; males had slightly more difficulty using key concepts on only two items (Prosimian and Penguin)](dif-limited-to-prosimian-penguin-items.md) — related
 - [No overall gender difference on the Turkish AAPS survey, but male and female response distributions differed significantly on 11 of 33 items, split roughly evenly in favor of each gender](turkish-aaps-gender-item-level-differences.md) — related

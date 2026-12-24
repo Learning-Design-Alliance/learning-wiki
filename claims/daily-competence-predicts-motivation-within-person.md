@@ -1,7 +1,7 @@
 ---
 type: claim
-title: On days when adolescents feel more competent, both their motivation to invest effort in learning (Cog-ED) and self-reported academic motivation are higher
-description: On days when adolescents feel more competent, both their motivation to invest effort in learning (Cog-ED) and self-reported academic motivation are higher
+title: "On days when adolescents feel more competent, they are more willing to invest effort in learning on a choice task (Cog-ED), with a weaker trend toward higher self-reported academic motivation"
+description: "On days when adolescents feel more competent, they are more willing to invest effort in learning on a choice task (Cog-ED), with a weaker trend toward higher self-reported academic motivation"
 id: daily-competence-predicts-motivation-within-person
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# On days when adolescents feel more competent, both their motivation to invest effort in learning (Cog-ED) and self-reported academic motivation are higher
+# On days when adolescents feel more competent, they are more willing to invest effort in learning on a choice task (Cog-ED), with a weaker trend toward higher self-reported academic motivation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
@@ -57,7 +57,7 @@ Kramer, A.-W., Huizenga, H. M., Van Duijvenvoorde, A. C. K., & Krabbendam, L. (2
 
 `q2 · i?` · `associational · r2`
 
-The parallel Bayesian hierarchical model on daily self-reported academic motivation showed a positive within-person competence trend, "β= 0.07, 90% CI = [0.01, 0.13]", significant only at the 90% CI.
+The parallel Bayesian hierarchical model on daily self-reported academic motivation showed a positive within-person competence trend, "β= 0.07, 90% CI = [0.01, 0.13]"; only the 90% interval excluded zero, which the authors call a trend rather than a significant effect.
 
 > "For the model fit on self-reported academic motivation, we found a positive within-person trend effect of daily experienced feelings of competence (β= 0.07, 90% CI = [0.01, 0.13])"
 
@@ -68,4 +68,4 @@ The parallel Bayesian hierarchical model on daily self-reported academic motivat
 - [Adolescents with greater average perceived autonomy show higher motivation to invest effort in learning and higher self-reported academic motivation](average-autonomy-predicts-motivation-between-person.md) — related
 - [Cog-ED indifference points were unaffected by most social support, stress and homework measures, responding only to daily competence, average parental support and time](coged-selective-sensitivity-motivation-predictors.md) — related
 - [Adolescents' self-reported academic motivation is higher on days with more social support and homework hours and lower on days with more stress](daily-support-homework-raise-stress-lowers-selfreport-motivation.md) — related
-- [Exploratory analyses: daily teacher and classmate support raise self-reported motivation, average parent and teacher support raise it, but average classmate support lowers it](support-source-specific-effects-exploratory.md) — related
+- [Exploratory analyses: adolescents report more academic motivation on days with more teacher or classmate support; those with more parent and teacher support overall report more motivation, and those with more classmate support overall report less](support-source-specific-effects-exploratory.md) — related

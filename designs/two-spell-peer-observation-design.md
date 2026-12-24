@@ -37,7 +37,7 @@ The article's constructive model organizes peer observation and feedback in two 
 - technical seminar presentation skills and giving constructive peer feedback
 
 ### Claims
-- [Unstructured Peer Feedback Vague Negative](../claims/unstructured-peer-feedback-vague-negative.md) [+M]
+- [Unstructured Peer Feedback Vague Negative](../claims/unstructured-peer-feedback-vague-negative.md) [+W]
 - [Structured Peer Feedback Format Improves Presentations](../claims/structured-peer-feedback-format-improves-presentations.md) [+M]
 
 ## Sequence

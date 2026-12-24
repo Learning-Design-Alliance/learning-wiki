@@ -40,7 +40,7 @@ Drawing on Hakkarainen's reflection, facilitating sharing and building on ideas 
 
 - [Becoming knowledge-creating learners requires developing specific metaskills](../claims/knowledge-creation-requires-metaskills.md) [+W]
 - [Students enact new CSCL technologies according to communication genres of the past, producing informal rather than scholarly discourse](../claims/old-genres-shape-threaded-discussion-use.md) [+W]
-- [Persistence of inscriptions in the VMT environment supported students explaining postings and establishing collaborative activity](../claims/persistence-affordance-supports-collaborative-explanation.md) [+W]
+- [In a case study of one small group, the persistence of text and drawings in the VMT environment helped students explain postings and establish collaborative activity](../claims/persistence-affordance-supports-collaborative-explanation.md) [+W]
 
 ## Related Strategies
 

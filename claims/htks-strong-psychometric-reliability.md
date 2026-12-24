@@ -45,4 +45,4 @@ The article's narrative synthesis of prior reliability studies of the HTKS (citi
 
 ## Related Claims
 - [The HTKS task shows a statistically significant, positive overall association with young children's academic achievement across all academic measures combined](htks-positive-overall-academic-association.md) — related
-- [The scale demonstrates strong reliability and validity evidence including internal consistency, composite reliability, and average variance extracted](reliability-validity-evidence-generative-ai-teacher-scale.md) — a broader claim this one bears on
+- [The Teachers' Generative AI Professional Competence Scale showed high internal consistency and good convergent and discriminant validity among 648 Saudi teachers](reliability-validity-evidence-generative-ai-teacher-scale.md) — a broader claim this one bears on

@@ -47,5 +47,5 @@ Interaction analysis of logged session data from the 8-week evaluation with 24 p
 ## Related Claims
 - [The balanced knowledge acquisition policy achieved more even task distribution across learning goals than free collaboration](balanced-knowledge-policy-task-distribution.md) — related
 - [Structured collaboration did not significantly improve balance of student code contributions compared to free collaboration](structured-dpp-no-contribution-balance-gain.md) — related
-- [Structured collaboration did not influence assignment completion time compared to free collaboration](structured-dpp-no-completion-time-effect.md) — related
+- [Pairs with system-assigned role switches took no longer on programming assignments than freely collaborating pairs, and were significantly faster in only one of five projects](structured-dpp-no-completion-time-effect.md) — related
 - [Both conditions improved Java knowledge from pre- to post-test, with no difference in learning outcomes between structured and free collaboration](dpp-pre-post-knowledge-gains.md) — related

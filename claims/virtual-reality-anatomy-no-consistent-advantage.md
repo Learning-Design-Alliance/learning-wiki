@@ -46,7 +46,7 @@ The review reports, citing Khot et al. (2013), an RCT in which the traditional g
 
 ## Related Claims
 - [VR's score advantage over traditional methods (SMD = 0.81) does not hold against other 2D digital methods (SMD = 0.35, non-significant)](vr-anatomy-advantage-depends-on-comparator.md) — related
-- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [VR-based anatomy teaching moderately improves learners' examination scores compared with traditional or 2D digital methods](vr-anatomy-teaching-improves-test-scores.md) — reports the opposite
 - [Learning with 3D anatomy materials on a glasses-free 3D display does not significantly improve mean understanding of spatial arrangement compared with a 2D display](glasses-free-3d-display-no-mean-gain-advantage.md) — related
 - [Participants depicted the depth of anatomical structures better when drawing using prosection compared with VR, and layout better with a 2D image than VR](vr-reduced-depth-depiction.md) — related

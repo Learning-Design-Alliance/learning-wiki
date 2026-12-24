@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Word difficulty varies: short familiar-format words are easiest and abstract words hardest"
-description: "Word difficulty varies: short familiar-format words are easiest and abstract words hardest"
+title: "Difficult English nouns differed widely in how well seventh-graders learned them: a three-letter word with an easy meaning was learned best, and revelry and raffle least"
+description: "Difficult English nouns differed widely in how well seventh-graders learned them: a three-letter word with an easy meaning was learned best, and revelry and raffle least"
 id: word-difficulty-varies-across-target-words
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ989299"
     title: "Lin, C.-C., & Tseng, Y.-F. (2012). Videos and animations for vocabulary learning: A study on difficult words. TOJET: The Turkish Online Journal of Educational Technology, 11(4), 346-356. https://eric.ed.gov/?id=EJ989299"
     author: "Lin, C.-C., & Tseng, Y.-F."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Word difficulty varies: short familiar-format words are easiest and abstract words hardest
+# Difficult English nouns differed widely in how well seventh-graders learned them: a three-letter word with an easy meaning was learned best, and revelry and raffle least
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Correct-response rates varied widely across the ten target words, with the shortest noun easiest and abstract words like revelry and raffle hardest. [→ Lin 2012](#lin-2012)
+`q1 i?` Correct-response rates varied widely across the ten target words: the shortest noun, boa, was the easiest, and revelry and raffle were the hardest. [→ Lin 2012](#lin-2012)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Lin, C.-C., & Tseng, Y.-F. (2012). Videos and animations for vocabulary learning: A study on difficult words. TOJET: The Turkish Online Journal of Educational Technology, 11(4), 346-356. https://eric.ed.gov/?id=EJ989299
 
-`q2 · i?` · `causal · r2`
+`q1 · i?` · `causal · r2`
 
 Item-level analysis of correct responses showed that "the most difficult words for our teenage participants to learn were revelry and raffle," while the shortest noun boa was the easiest (83.24% correct across both posttests).
 

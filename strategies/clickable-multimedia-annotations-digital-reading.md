@@ -17,7 +17,7 @@ sources:
 # Embed clickable multimedia annotations in digital reading texts on a learning platform
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article demonstrates embedding highlighted target words in a digital reading text hosted on a Moodle site, where clicking a word displays its annotation (definition, picture, or video) in a display area beside the text. This design keeps annotations proximate to the reading, minimises interruption of reading flow, and attracts learner attention. Teachers can replicate this by hosting annotated texts on a course platform and linking difficult words to multimedia explanations.
@@ -41,7 +41,7 @@ The article demonstrates embedding highlighted target words in a digital reading
 
 ## Claims
 
-- [Video annotations outperform picture and text-only annotations for learning difficult vocabulary words](../claims/video-annotations-outperform-pictures-for-difficult-words.md) [+W]
+- [Seventh-graders who read with video annotations scored higher on difficult English words than classes given picture or text-only annotations](../claims/video-annotations-outperform-pictures-for-difficult-words.md) [+W]
 
 ## Related Strategies
 

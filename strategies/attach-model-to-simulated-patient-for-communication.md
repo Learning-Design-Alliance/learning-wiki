@@ -17,7 +17,7 @@ sources:
 # Attach skills-training models to a simulated patient so students attend to the person and practice communication during the procedure
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A specific implementable design choice: wrap the training model around the forearm of a simulated patient rather than using a separate inanimate arm. The authors report that "The TM was bandaged on the arm of a simulated patient, which encourages the student to pay attention to the person, not only the arm, and provides opportunity for the communication with the patient", fitting recent attention to attaching models to human beings for more realistic experience.

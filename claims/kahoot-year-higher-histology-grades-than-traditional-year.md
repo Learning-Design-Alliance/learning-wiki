@@ -48,5 +48,5 @@ Cross-cohort comparison in human histology between the year in which the Kahoot!
 - [Neuroanatomy students who completed the Kahoot! exercise obtained significantly higher exam grades than students who did not](kahoot-completers-higher-neuroanatomy-exam-grades.md) — related
 - [Kahoot! grade explains a small percentage of variance in final exam and theory grades but not image exam grades](kahoot-regression-explained-variance-final-theory-not-image.md) — related
 - [Engagement with online quizzes is associated with higher practical exam scores](quiz-engagement-linked-to-practical-exam.md) — related
-- [Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
+- [Teams scored higher than individual players on in-class Kahoot® quizzes in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
 - [Kahoot! scores correlate positively with theory test, image exam and final grade in neuroanatomy](kahoot-score-positive-correlation-neuroanatomy-exam-components.md) — related

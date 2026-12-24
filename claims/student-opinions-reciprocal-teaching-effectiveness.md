@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.11114/jets.v4i10.1791"
     title: "Gulhiz Pilten. (2016). The Evaluation of Effectiveness of Reciprocal Teaching Strategies on Comprehension of Expository Texts. Journal of Education and Training Studies. https://doi.org/10.11114/jets.v4i10.1791"
     author: Gulhiz Pilten
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.11114/jets.v4i10.1791"
     title: "Gulhiz Pilten. (2016). The Evaluation of Effectiveness of Reciprocal Teaching Strategies on Comprehension of Expository Texts. Journal of Education and Training Studies. https://doi.org/10.11114/jets.v4i10.1791"
     author: Gulhiz Pilten
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -31,12 +31,12 @@ sources:
 # Most experiment students judged reciprocal teaching more effective than their previous comprehension activities, citing ease, effectiveness and fun
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 84.62% of experiment group students said the strategy was more effective than prior activities; 11.54% said less effective and 3.84% saw no difference. [→ Pilten 2016](#pilten-2016)
-`q2 i?` Students attributed positive evaluations to the strategy being easy, effective and fun, while 7 of 26 students found it difficult, complicated or time consuming. [→ Pilten 2016 (2)](#pilten-2016-2)
+`q1 i?` 84.62% of experiment group students said the strategy was more effective than prior activities; 11.54% said less effective and 3.84% saw no difference. [→ Pilten 2016](#pilten-2016)
+`q1 i?` Students attributed positive evaluations to the strategy being easy, effective and fun, while 7 of 26 students found it difficult, complicated or time consuming. [→ Pilten 2016 (2)](#pilten-2016-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Gulhiz Pilten. (2016). The Evaluation of Effectiveness of Reciprocal Teaching Strategies on Comprehension of Expository Texts. Journal of Education and Training Studies. https://doi.org/10.11114/jets.v4i10.1791
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Descriptive case-study analysis of interviews with the 26 experiment group students after the intervention; Table 9 reports 22 students rating the strategy more effective, 3 less effective, 1 no difference.
 
@@ -54,7 +54,7 @@ Descriptive case-study analysis of interviews with the 26 experiment group stude
 
 Gulhiz Pilten. (2016). The Evaluation of Effectiveness of Reciprocal Teaching Strategies on Comprehension of Expository Texts. Journal of Education and Training Studies. https://doi.org/10.11114/jets.v4i10.1791
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
 Descriptive coding of student interview data (Table 10): 19 students gave positive evaluations (easy 8, effective 6, fun 5) and 7 negative ones (difficult 4, complicated 2, time consuming 1), with sub-reasons reported as percentages.
 

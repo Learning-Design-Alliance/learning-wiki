@@ -47,5 +47,5 @@ Design-corrected regression on PISA 2022 data with sampling weights and replicat
 ## Related Claims
 - [OECD membership attenuates motivation-to-support and motivation-to-engagement paths](oecd-membership-attenuates-am-paths.md) — related
 - [Overall institutional support for academic engagement has an extremely strong positive relationship with overall academic engagement](overall-support-strongly-predicts-engagement.md) — related
-- [Academic motivation directly predicts cognitive engagement strategies in post-crisis learning](am-directly-predicts-ces-post-crisis.md) — related
+- [Students with higher academic motivation report slightly more cognitive engagement in mathematics, over and above perceived school support](am-directly-predicts-ces-post-crisis.md) — related
 - [Basic psychological need satisfaction is strongly associated with learning engagement among medical undergraduates](need-satisfaction-strongly-associated-learning-engagement.md) — related

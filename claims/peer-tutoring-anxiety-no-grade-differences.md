@@ -48,7 +48,7 @@ ANOVAs across grades on the experimental group's posttest scores; the null effec
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [The intervention significantly benefited 6th-grade students but showed no significant effects for 7th or 8th graders](assistments-grade-6-differential-impact.md) — related
+- [With ASSISTments, 6th graders scored slightly higher than matched comparison students (effect size 0.07), while 7th and 8th graders showed no significant difference](assistments-grade-6-differential-impact.md) — related
 - [The interdisciplinary dance program significantly reduces cognitive anxiety in 8th-grade students](interdisciplinary-dance-reduces-cognitive-anxiety.md) — related
 - [Reciprocal peer tutoring reduces mathematics evaluation anxiety with a moderate effect (Hedges' g = 0.42)](peer-tutoring-evaluation-anxiety-moderate-effect.md) — related
 - [Reciprocal peer tutoring reduces middle school students' mathematics learning anxiety with a large effect (Hedges' g = 0.84)](peer-tutoring-learning-anxiety-large-effect.md) — related

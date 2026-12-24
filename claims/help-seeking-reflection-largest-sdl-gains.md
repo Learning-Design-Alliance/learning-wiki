@@ -66,7 +66,7 @@ Paired-samples t-test of the reflection and evaluation SDL component (Table 5, t
 
 ## Related Claims
 - [AI-integrated instruction improves undergraduate EAP students’ use of social learning strategies, with the largest effect for help-seeking](ai-integrated-instruction-social-strategy-gains.md) — related
-- [SDL effects are stronger for knowledge/test outcomes than for clinical performance or behavioral outcomes](sdl-stronger-knowledge-than-clinical-performance.md) — related
+- [The effect of self-directed learning did not differ significantly between test scores, behavioral outcomes and clinical performance, though only the test-score estimate was clearly above zero](sdl-stronger-knowledge-than-clinical-performance.md) — related
 - [Eighth graders rated their self-directed learning higher after a platform-supported STEAM programme than before it, overall and on all five components (d = 0.76, one group)](overall-sdl-capabilities-improved.md) — related
 - [Of four self-rated competency domains, teachers' ratings rose most for managing self-directed learning after a STEAM platform-and-coaching programme (d = 1.08, one group)](sdl-management-largest-domain-gain.md) — related
 - [Teachers rated their competency in assessing self-directed learning higher after a STEAM platform-and-coaching programme than before it (d = 1.02, one group)](sdl-assessment-domain-large-gain.md) — related

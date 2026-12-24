@@ -46,7 +46,7 @@ Pretest-posttest self-report study of 244 Flemish GPs analyzed with Wilcoxon sig
 
 ## Related Claims
 - [At baseline, substantial minorities of Flemish GPs reported attitudes, perceptions and self-efficacy beliefs that were barriers to adhering to BZD prescribing guidance](baseline-bzd-prescribing-barriers-flemish-gps.md) — related
-- [The tailored e-module significantly and durably changed experienced GPs’ perceptions of patients with sleep problems](elearning-durable-change-gp-patient-perceptions.md) — related
+- [GPs who completed a tailored e-module reported lasting changes in how they see patients with sleep problems, in a before-and-after study without a comparison group](elearning-durable-change-gp-patient-perceptions.md) — related
 - [The e-module durably increased GPs’ self-efficacy for non-pharmacological treatment, with reported expertise almost tripling from 21.3% to 57%](elearning-durable-self-efficacy-expertise-gain.md) — related
 - [In one uncontrolled pre-post study, GPs’ readiness to adhere to BZD prescribing guidance was assessed; reported success in minimizing prescriptions rose from 18.4% to 56.9%](elearning-readiness-success-minimizing-bzd-tripled.md) — related
 - [GPs’ self-reported beliefs about lacking time for non-drug therapies, non-drug treatment being other professionals’ business, or feeling overwhelmed by psychosocial problems did not significantly change from pre-test to post-test after the e-module, in one single-group pre-post study](elearning-no-change-time-overwhelm-determinants.md) — related

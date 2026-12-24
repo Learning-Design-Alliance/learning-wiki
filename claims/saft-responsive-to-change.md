@@ -45,7 +45,7 @@ Responsiveness analysis (Study 2) using data from the intervention group of a pr
 
 
 ## Related Claims
-- [The SAFT shows excellent test-retest and inter-rater reliability for total scores](saft-excellent-reliability.md) — related
+- [The Shortened Adapted Fresno Test (SAFT) of evidence-based practice knowledge shows excellent test-retest and inter-rater reliability for total scores among occupational therapists](saft-excellent-reliability.md) — related
 - [Both game-based blended learning and interactive lecture produce significant pre-to-post EBM competency gains](both-groups-significant-ebm-gains.md) — related
 - [Total core competence scores of new graduate paediatric surgery nurses rose significantly after Jeffries-framework simulation training, in one uncontrolled pre/post study](jeffries-simulation-improves-core-competence-new-graduate-paediatric-nurses.md) — related
 - [Total knowledge-plus-performance scores rose significantly over time in all three groups, with between-group total-score differences significant at one and six weeks post-intervention](total-score-gains-all-groups-between-group-differences-post-intervention.md) — related

@@ -13,7 +13,7 @@ generated:
 # Time Explorers
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (5 for, 1 against) · 2 studies (2 qualitative), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 against) · 2 studies (2 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 A mobile augmented-reality app developed by Heather Toomey Zimmerman and colleagues for family, place-based learning about Appalachian geological history.
@@ -29,7 +29,7 @@ A mobile augmented-reality app developed by Heather Toomey Zimmerman and colleag
 - [Families engaged in multiple immersive processes at the same microsites, combining sense-making conversations, observational inquiry, and deep geoscience engagement.](../claims/multiple-immersive-processes-at-microsites.md) [+W]
 - [All families in the dataset successfully used the GPS wayfinding map for actional immersion, including a 5-year-old who took over wayfinding while his mother cared for a younger sibling.](../claims/gps-wayfinding-actional-immersion-accessible.md) [+W]
 - [No substantial example of emancipatory immersion was found in the family data, despite the framework including it.](../claims/no-substantial-emancipatory-immersion-example.md) [-W]
-- [Families' geoscience sense-making during learning-on-the-move was shaped by the immersive qualities of a mobile AR app](../claims/mobile-ar-families-immersive-geoscience-lotm.md) [+W]
+- [Families' talk about geologic time and geoscience processes during a garden walk was shaped by the immersive features of a mobile AR app, according to an editorial's summary of a qualitative study](../claims/mobile-ar-families-immersive-geoscience-lotm.md) [+W]
 
 ## Related Products and Programmes
 

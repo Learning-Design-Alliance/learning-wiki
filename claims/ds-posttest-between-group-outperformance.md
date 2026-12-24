@@ -65,4 +65,4 @@ Between-group comparison of post-test writing scores. The article states "the ex
 
 
 ## Related Claims
-- [Experimental-group students outperformed control-group students on post-test feedback literacy after CEA implementation](cea-improved-feedback-literacy.md) — related
+- [Vocational college English students who used ChatGPT with an e-portfolio rated their feedback literacy higher at post-test than students using a conventional e-portfolio, though they also started higher](cea-improved-feedback-literacy.md) — related

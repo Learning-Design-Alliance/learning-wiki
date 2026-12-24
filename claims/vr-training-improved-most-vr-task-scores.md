@@ -49,4 +49,4 @@ Within-group pre- versus post-training comparisons in the same randomized study 
 - [Neither box nor VR training led to significant improvement in simulated surgical (gastropexy) task performance](neither-program-improved-simulated-surgical-task.md) — related
 - [Post-training scores on all box tasks were higher for the box-trained group than the VR-trained group](box-group-outperformed-vr-group-on-box-tasks.md) — related
 - [VR-trained group scored higher than the box-trained group only on VR intracorporeal suturing post-training](vr-group-higher-only-vr-intracorporeal-suturing.md) — related
-- [Basic skills acquired on the box trainer transferred to the VR system, but VR skills did not transfer to the box system](box-skills-transferred-to-vr-not-vice-versa.md) — related
+- [In a small trial, box-trained students matched VR-trained students on three of four VR tasks, while VR-trained students scored lower on every box task, suggesting that skills transferred from box to VR but not back](box-skills-transferred-to-vr-not-vice-versa.md) — related

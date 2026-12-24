@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The benefit of fine art integration was greatest for Powers and smallest for Perimeter, a topic the authors note is already visual by nature
-description: The benefit of fine art integration was greatest for Powers and smallest for Perimeter, a topic the authors note is already visual by nature
+title: "Classes taught mathematics with fine art outscored traditionally taught classes most on powers and least on perimeter, a topic the author notes is already visual"
+description: "Classes taught mathematics with fine art outscored traditionally taught classes most on powers and least on perimeter, a topic the author notes is already visual"
 id: art-integration-effect-varies-by-topic-visuality
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# The benefit of fine art integration was greatest for Powers and smallest for Perimeter, a topic the authors note is already visual by nature
+# Classes taught mathematics with fine art outscored traditionally taught classes most on powers and least on perimeter, a topic the author notes is already visual
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The difference between control and experimental groups was largest in Powers and smallest in Perimeter; the authors attribute the smaller difference to Perimeter already being visual by nature. [→ Brezovnik 2015](#brezovnik-2015)
+`q2 i?` The difference between control and experimental groups was largest in Powers and smallest in Perimeter; the author suggests that Perimeter already being visual by nature could explain the smaller difference. [→ Brezovnik 2015](#brezovnik-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Brezovnik, A. (2015). The Benefits of Fine Art Integration into Mathematics in P
 
 `q2 · i?` · `causal · r1`
 
-Authors' interpretation of the between-subject results across the four topics in the pedagogical experiment. The pattern held in both the full sample and the fine-art-mark-5 subgroup, with Powers largest and Perimeter smallest both times.
+Author's interpretation of the between-group results on four topic tests, with 105 fifth-grade students taught with fine art and 105 taught traditionally. The article does not say how classes were allocated to the two groups, and it did not test whether the difference varied by topic. The pattern held in both the full sample and the fine-art-mark-5 subgroup, with Powers largest and Perimeter smallest both times.
 
 > "We found the greatest difference in the fine art effect on mathematics between the control group and the experimental group in the topic Powers, and the smallest difference in Perimeter. The latter is a topic that is already visual by nature, which could explain the smaller difference in the mathematics test results."
 

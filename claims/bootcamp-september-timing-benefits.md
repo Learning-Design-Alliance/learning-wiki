@@ -50,4 +50,3 @@ Authors' interpretation of their pre/post survey results, contrasting their Sept
 - [Most trainees reported the boot camp added to their knowledge, improved technical skills and increased confidence managing ENT on-call problems](ent-boot-camp-perceived-knowledge-skills-confidence.md) — related
 - [ENT emergency-safe boot camp training increased trainees' self-assessed competence in managing post-thyroidectomy haematoma, epistaxis and post-tonsillectomy haemorrhage, with the largest gain for post-tonsillectomy haemorrhage](ent-boot-camp-self-assessed-competence-gains.md) — related
 - [More than 80 percent of boot camp participants gave favorable ratings to all aspects of the training](boot-camp-favorable-trainee-ratings.md) — related
-- [Most residents (80.40%) agreed that holding the boot camp prior to each NICU rotation would be useful](residents-support-repeat-boot-camp-each-rotation.md) — related

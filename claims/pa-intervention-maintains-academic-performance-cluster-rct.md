@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A 20-week school-based physical activity intervention significantly predicted better end-of-year academic results in disadvantaged South African primary school children (B = 0.34, p = 0.032), operating through maintenance of grades rather than gains
-description: A 20-week school-based physical activity intervention significantly predicted better end-of-year academic results in disadvantaged South African primary school children (B = 0.34, p = 0.032), operating through mainten...
+title: "In an eight-school cluster trial, disadvantaged South African primary pupils given a 20-week physical activity program kept their school grades while control pupils' grades fell (adjusted B = 0.34, p = 0.032), though control pupils had started about one grade point higher"
+description: "In an eight-school cluster trial, disadvantaged South African primary pupils given a 20-week physical activity program kept their school grades while control pupils' grades fell (adjusted B = 0.34, p = 0.032), though control pupils had started about one grade point higher"
 id: pa-intervention-maintains-academic-performance-cluster-rct
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# A 20-week school-based physical activity intervention significantly predicted better end-of-year academic results in disadvantaged South African primary school children (B = 0.34, p = 0.032), operating through maintenance of grades rather than gains
+# In an eight-school cluster trial, disadvantaged South African primary pupils given a 20-week physical activity program kept their school grades while control pupils' grades fell (adjusted B = 0.34, p = 0.032), though control pupils had started about one grade point higher
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -28,7 +28,7 @@ sources:
 
 ## Subclaims
 `q3 i?` The physical activity intervention significantly predicted EoYR at post-intervention after adjusting for clustering, baseline performance, and confounders. [→ Gall S 2018](#gall-s-2018)
-`q3 i?` The effect reflected academic performance remaining stable in the intervention group while decreasing in the control group. [→ Gall S 2018](#gall-s-2018)
+`q3 i?` The effect reflected academic performance remaining stable in the intervention group (3.90 to 3.87 on a 7-point scale) while decreasing in the control group (4.93 to 4.26), which still ended higher. [→ Gall S 2018](#gall-s-2018)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Gall S, Adams L, Joubert N, Ludyga S, Müller I, Nqweniso S, Pühse U, du Randt 
 
 `q3 · i?` · `causal · r2`
 
-Mixed linear regression model (Model 3) on 663 children from eight schools in a cluster randomized trial, controlling for baseline EoYR and confounders with random intercepts for school classes. The intervention significantly predicted EoYR (B = 0.34, p = 0.032), with effects "primarily based on EoYR remaining stable in the IG, whereas scores decreased in the CG."
+Mixed linear regression model (Model 3) on 663 children from eight schools in a cluster randomized trial, controlling for baseline EoYR and confounders with random intercepts for school classes. The intervention significantly predicted EoYR (B = 0.34, p = 0.032), with effects "primarily based on EoYR remaining stable in the IG, whereas scores decreased in the CG." Three schools were randomly allocated to the program and five to control. The groups differed at baseline (3.90 vs. 4.93), and the authors caution that the result could partly reflect regression to the mean.
 
 > "the physical activity intervention significantly predicted the EoYR at post-intervention (B = 0.34, 95% CI: 0.03 to 0.65, p = 0.032). However, as can be seen on a descriptive level (Table 2), this intervention effect was primarily based on EoYR remaining stable in the IG, whereas scores decreased in the CG"
 

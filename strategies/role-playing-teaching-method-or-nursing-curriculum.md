@@ -41,7 +41,7 @@ The authors propose that "the role-playing technique should be used as a teachin
 
 - [The empathy-score gains of operating room nursing students after role-playing training persist at 1 month, with no significant change between the immediate and 1-month posttests](../claims/empathy-gains-persist-one-month-role-playing.md) [+W]
 - [Role-playing empathy training significantly raises all three Jefferson Scale dimensions — perspective-taking, compassionate care, and standing in patient's shoes — versus control](../claims/empathy-training-raises-all-jse-dimensions.md) [+W]
-- [A 12-hour role-playing empathy training program raises total empathy scores of operating room nursing students immediately after the intervention compared with a no-intervention control group](../claims/role-playing-empathy-training-raises-or-nursing-student-empathy.md) [+W]
+- [A 12-hour empathy training program with role-playing raises the self-reported empathy of operating room nursing students immediately afterwards compared with a no-intervention control group](../claims/role-playing-empathy-training-raises-or-nursing-student-empathy.md) [+W]
 - [Training duration may moderate durability of role-playing empathy gains: a 40-minute workshop's gains were not persistent, unlike 12- and 20-hour programs](../claims/training-duration-moderates-empathy-gain-durability.md) [~W]
 - [Role play in CST is reported to increase empathy and provide safe practice, but students note artificiality and poor acting authenticity](../claims/role-play-benefits-and-artificiality-cst.md) [~W]
 

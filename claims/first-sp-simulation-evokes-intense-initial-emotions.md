@@ -51,4 +51,4 @@ Qualitative descriptive phenomenological study with 59 first-year nursing studen
 - [Pre-simulation expectations combined high motivation with anxiety, nervousness, self-doubt and insecurity](pre-simulation-expectations-motivation-and-anxiety.md) — related
 - [First simulation experiences with standardized patients strengthen practical self-confidence and contribute to professional identity development in novice nursing students](simulation-builds-self-confidence-and-professional-identity.md) — related
 - [Physically implementing newly created knowledge in simulation evokes an embodied experience that consolidates learning and motivates change](embodied-implementation-of-new-knowledge-motivates.md) — related
-- [Age-simulation standardized patients are perceived as authentic and evoke familial associations that heighten empathetic engagement](sp-age-simulation-authenticity-familial-associations.md) — related
+- [Nursing students found age-simulated standardized patients realistic, and some were reminded of older relatives; those with eldercare experience engaged more empathetically](sp-age-simulation-authenticity-familial-associations.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Coached teachers report increases in how often students and teachers use technology, compared to non-coached peers
-description: Coached teachers report increases in how often students and teachers use technology, compared to non-coached peers
+title: "Coached teachers more often report that technology use by their students and in their courses increased over the year than non-coached peers do"
+description: "Coached teachers more often report that technology use by their students and in their courses increased over the year than non-coached peers do"
 id: coaching-increases-technology-use-frequency
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Coached teachers report increases in how often students and teachers use technology, compared to non-coached peers
+# Coached teachers more often report that technology use by their students and in their courses increased over the year than non-coached peers do
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
@@ -38,7 +38,7 @@ Mahsa Bakhshaei, Angela Hardy, Jason Ravitz, John Seylar. (2020). Instructional 
 
 `q2 · i?` · `associational · r1`
 
-Year 2 post-survey of the DLP comparing coached (target) teachers with non-coached (control) teachers within participating schools; participation was voluntary, not randomly assigned. Coached teachers reported larger increases (e.g., 70% vs. 56% for days of student use), with the article printing "Effect sizes = .4, p < .001" without naming a standardized metric, so no impact magnitude is coded.
+Year 2 post-survey of the DLP comparing coached (target) teachers with non-coached (control) teachers within participating schools; participation was voluntary, not randomly assigned. More coached than non-coached teachers reported an increase (e.g., 70% vs. 56% for days of student use), with the article printing "Effect sizes = .4, p < .001" without naming a standardized metric, so no impact magnitude is coded.
 
 > "Over the year, teachers who received coaching, compared to their peers who didn't participate, more frequently reported an increase in the number of days students used technology (70% vs. 56%), the number of students who used technology (70% vs. 58%) and the number of courses/subjects in which they used technology (62% vs. 48%) (Effect sizes = .4, p < .001)."
 

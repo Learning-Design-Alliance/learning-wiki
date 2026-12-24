@@ -65,9 +65,9 @@ Paired t-tests on RC MICS pre- and post-scores: VNT t = -5.45, p = .000; NT t = 
 
 ## Related Claims
 - [Video with concurrent narration and on-screen text yields higher immediate microstructure comprehension than text alone or narration with text](video-narration-text-improves-immediate-mics-comprehension.md) — related
-- [Video with concurrent narration and on-screen text yields higher immediate macrostructure comprehension than text alone or narration with text](video-narration-text-improves-immediate-macs-comprehension.md) — related
-- [Video-based treatment produces significant macrostructure gains over five weeks, with a significant Group x Test interaction](video-treatment-significant-macs-pre-post-gain.md) — related
-- [Repeated listening improves oral reading fluency in second-grade students, with Listening Only outgaining Reading While Listening and Reading Only](repeated-listening-improves-oral-reading-fluency.md) — related
+- [Students in a class given video with narration and on-screen text scored higher on immediate macrostructure comprehension than classes given text alone or narrated text](video-narration-text-improves-immediate-macs-comprehension.md) — related
+- [A class that read with video, narration and on-screen text gained in macrostructure comprehension after five weeks, while text-only and narrated-text classes did not gain significantly](video-treatment-significant-macs-pre-post-gain.md) — related
+- [In one seven-week study of 75 second graders, the Listening Only group gained more in oral reading fluency than the Reading Only and Reading While Listening groups](repeated-listening-improves-oral-reading-fluency.md) — related
 - [Revisions to visuals had no effect on post-lesson test scores, though prior knowledge predicted performance](revised-visuals-no-learning-effect.md) — related
 - [No significant differences between conditions on the retention test, and scores of the Visual and Timeline conditions decreased significantly from post-test to retention](timeline-effect-disappears-at-retention.md) — related
 - [Co-constructing visual-textual representations without timeline integration did not significantly raise post-test scores over textual representations](visual-textual-no-significant-gain-over-text.md) — related

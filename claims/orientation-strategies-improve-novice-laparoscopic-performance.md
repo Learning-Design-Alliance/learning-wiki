@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teaching orientation strategies to final-year medical students new to laparoscopy significantly increased performance and reduced cognitive burden
-description: Teaching orientation strategies to final-year medical students new to laparoscopy significantly increased performance and reduced cognitive burden
+title: "In one reviewed study, teaching orientation strategies to final-year medical students improved their performance on laparoscopic video and reduced cognitive burden"
+description: "In one reviewed study, teaching orientation strategies to final-year medical students improved their performance on laparoscopic video and reduced cognitive burden"
 id: orientation-strategies-improve-novice-laparoscopic-performance
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Teaching orientation strategies to final-year medical students new to laparoscopy significantly increased performance and reduced cognitive burden
+# In one reviewed study, teaching orientation strategies to final-year medical students improved their performance on laparoscopic video and reduced cognitive burden
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In one study (Sodergren et al., 2011) of 30 final-year medical students, which the review summarises as about "novice surgeons", teaching orientation strategies significantly increased performance and reduced cognitive burden in laparoscopic cholecystectomy. [→ Vajsbaher Tina 2018](#vajsbaher-tina-2018)
+`q2 i?` In one study (Sodergren et al., 2011) of 30 final-year medical students, which the review summarises as about "novice surgeons", teaching orientation strategies significantly increased performance and reduced cognitive burden on laparoscopic cholecystectomy video, not on a simulator or in surgery. [→ Vajsbaher Tina 2018](#vajsbaher-tina-2018)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Vajsbaher Tina, Schultheis Holger, Francis Nader K. (2018). Spatial cognition in
 
 `q2 · i?` · `review · r2`
 
-Finding reported in the review's Table 1 for Sodergren et al. (2011), a study of 30 final-year medical students using laparoscopic video and Tobii ET 1750 eye-tracking with Kruskal-Wallis and Mann-Whitney tests. The review reproduces the finding as originally reported by the individual study.
+Finding reported in the review's Table 1 for Sodergren et al. (2011), a study of 30 final-year medical students split into an intervention and a control group, using laparoscopic video (no simulator) and Tobii ET 1750 eye-tracking, with Kruskal-Wallis and Mann-Whitney tests. The review reproduces the finding as originally reported by the individual study.
 
 > "Teaching orientation strategies to novice surgeons significantly increases their performance and reduces the cognitive burden"
 
@@ -51,5 +51,5 @@ Finding reported in the review's Table 1 for Sodergren et al. (2011), a study of
 - [Mental rotation ability shows a specific, significant influence on MIS learning and operative performance](mental-rotation-influences-mis-performance.md)
 - [AR-assisted training reduces subjective workload (NASA-TLX) in novice learners](ar-training-reduces-subjective-workload.md) — related
 - [AR-assisted training improves GOALS Global scores in novice laparoscopic learners](ar-training-improves-goals-global-laparoscopic.md) — related
-- [Visuo-spatial ability impacts operative simulator performance in minimally invasive surgery, mainly in inexperienced novices](vsa-predicts-mis-simulator-performance-novices.md) — related
+- [In a systematic review, visuo-spatial ability was related to performance on minimally invasive surgery simulators, mainly among inexperienced novices](vsa-predicts-mis-simulator-performance-novices.md) — related
 - [Digital laparoscopy training on a low-cost simulator produces no significant difference in overall task errors compared with in-person training in laparoscopic novices](digital-in-person-laparoscopy-training-equal-errors-novices.md) — related

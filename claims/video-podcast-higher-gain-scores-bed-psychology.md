@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Video podcast instruction yields higher gain scores than conventional teaching in Educational Psychology among B.Ed students
-description: Video podcast instruction yields higher gain scores than conventional teaching in Educational Psychology among B.Ed students
+title: "B.Ed students taught Educational Psychology with video podcasts, plus feedback and repeat screenings where needed, had higher gain scores than conventionally taught students"
+description: "B.Ed students taught Educational Psychology with video podcasts, plus feedback and repeat screenings where needed, had higher gain scores than conventionally taught students"
 id: video-podcast-higher-gain-scores-bed-psychology
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1097634"
     title: "K. Thiyagu. (2014). Effectiveness of Video Podcast in Learning Psychology among Bachelor of Education Students. i-manager's Journal on School Educational Technology. https://eric.ed.gov/?id=EJ1097634"
     author: K. Thiyagu
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Video podcast instruction yields higher gain scores than conventional teaching in Educational Psychology among B.Ed students
+# B.Ed students taught Educational Psychology with video podcasts, plus feedback and repeat screenings where needed, had higher gain scores than conventionally taught students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Experimental group students taught with video podcasts achieved significantly higher gain scores than control group students taught conventionally (t = 5.48, p < 0.05). [→ Thiyagu 2014](#thiyagu-2014)
+`q2 i?` Experimental group students taught with video podcasts achieved significantly higher gain scores than control group students taught conventionally (t = 5.48, p < 0.05). [→ Thiyagu 2014](#thiyagu-2014)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 K. Thiyagu. (2014). Effectiveness of Video Podcast in Learning Psychology among Bachelor of Education Students. i-manager's Journal on School Educational Technology. https://eric.ed.gov/?id=EJ1097634
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Two equivalent group experimental design with 48 B.Ed students (24 per group) at Dr. Sivanthi Aditanar College of Education. The experimental group learned via video podcast while the control group received conventional instruction. The "obtained 't' value 5.48" exceeded the critical value, showing significantly higher gains for the podcast group (means 18.83 vs 10.29).
+Two equivalent group design with 48 B.Ed students at Dr. Sivanthi Aditanar College of Education, placed in groups of 24 on the basis of pre-test scores; random assignment is not reported. Over 21 days the experimental group learned via video podcast, with corrective feedback, additional time and repeat screenings where a point was not learnt, while the control group received conventional instruction from the investigator. The "obtained 't' value 5.48" exceeded the critical value, showing significantly higher gains for the podcast group (means 18.83 vs 10.29).
 
 > "the obtained 't' value 5.48 is more than the critical value at 0.05 level of significance and hence, the null hypothesis is rejected. It means that there is a significant difference between control and experimental group students in their gain scores"
 
@@ -46,6 +46,6 @@ Two equivalent group experimental design with 48 B.Ed students (24 per group) at
 
 
 ## Related Claims
-- [Video podcast advantage appears on knowledge and understanding objectives but not application objectives](video-podcast-knowledge-understanding-not-application.md) — a narrower finding that bears on this claim
+- [B.Ed students taught with video podcasts gained more than conventionally taught students on knowledge and understanding objectives, while the difference in application gains was not significant](video-podcast-knowledge-understanding-not-application.md) — a narrower finding that bears on this claim
 - [Content Acquisition Podcasts produced significantly higher posttest scores than textbook-based instruction for preservice teachers](caps-experiment-higher-posttest-preservice-teachers.md) — related
 - [Dental students given Video or Visual-text instruction had higher immediate post-test knowledge than those given text only, but only the Visual-text group gained significantly more than the text-only group](multimedia-formats-higher-post-test-than-text-only.md) — related

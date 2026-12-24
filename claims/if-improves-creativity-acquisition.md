@@ -48,7 +48,7 @@ Repeated-measures ANOVA (Time × Group) on AUT acquisition scores across four fe
 - [Creativity](../learner-variables/creativity.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Applying feedback correlates positively and ignoring feedback negatively with creativity acquisition](feedback-uptake-correlates-creativity.md) — related
-- [Interpersonal feedback improved creativity transfer to novel tasks more than all control conditions](if-improves-creativity-transfer.md) — related
+- [Applying feedback correlates positively, and ignoring it negatively, with gains on the practised creativity task, but neither correlates with transfer to new tasks](feedback-uptake-correlates-creativity.md) — related
+- [Two-way interpersonal feedback raised flexibility on new divergent-thinking tasks more than one-way feedback, unrelated talk or no feedback, but fluency and uniqueness only more than no feedback](if-improves-creativity-transfer.md) — related
 - [Interpersonal feedback uniquely enhanced bidirectional neural information flow between provider and receiver](if-bidirectional-granger-flow.md) — related
 - [INS at CH6–CH14 correlated with creativity enhancement, and INS was amplified when feedback was applied rather than ignored](ins-tracks-creativity-and-uptake.md) — related

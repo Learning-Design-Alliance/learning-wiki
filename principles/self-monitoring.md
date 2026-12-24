@@ -30,7 +30,7 @@ sources:
 # Self-monitoring
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 34 claims (12 for, 19 mixed, 3 against) · 37 studies (16 causal, 8 quant-synthesis, 6 review, 4 associational, 3 theoretical), `q1`–`q4` · 8 of 37 report an effect size · 25 claims rest on one study
+> **Evidence** · 34 claims (12 for, 19 mixed, 3 against) · 37 studies (16 causal, 8 quant-synthesis, 6 review, 4 associational, 3 theoretical), `q1`–`q4` · 9 of 37 report an effect size · 25 claims rest on one study
 
 ## Conditional relationship
 
@@ -126,8 +126,8 @@ None of these measures whether a self-monitoring habit persists after prompts ar
 
 ## Further evidence, not yet read against this model
 
-- [Fluent Illusions Mislead Self Assessment](../claims/fluent-illusions-mislead-self-assessment.md) [-M]: carries the same two evidence entries ([Carpenter et al. 2013](https://doi.org/10.3758/s13423-013-0442-z); [Rhodes & Castel 2008](https://doi.org/10.1037/a0013684)) as [Judgments of learning are often inaccurate](../claims/fluent-illusions-mislead-self-assessment.md) [-M], which is cited in the model above; a likely duplicate. Its own entries do not support the "misdirects further study" half of its title.
-- [Providing grade estimates after each exam improved secondary students' calibration accuracy over a school year, regardless of the level of reflection support](../claims/grade-estimates-improve-calibration-secondary.md) [+W] — attached 2026-10-19 from Nederhand et al. (2020), which proposed "Ask students for grade estimates after each exam as an easy-to-implement way to improve calibration accuracy in secondary education"; tests this page's relationship.
+- [Fluent Illusions Mislead Self Assessment](../claims/fluent-illusions-mislead-self-assessment.md) [-M]: cited in the model above, with two evidence entries ([Carpenter et al. 2013](https://doi.org/10.3758/s13423-013-0442-z); [Rhodes & Castel 2008](https://doi.org/10.1037/a0013684)). In the first, the illusion raised predicted recall (d = 1.03) but did not change study time, so it does not show that fluency misdirects further study.
+- [Secondary students who estimated their grade after each French exam became better calibrated over a school year, whatever the level of reflection support](../claims/grade-estimates-improve-calibration-secondary.md) [+W] — attached 2026-10-19 from Nederhand et al. (2020), which proposed "Ask students for grade estimates after each exam as an easy-to-implement way to improve calibration accuracy in secondary education"; tests this page's relationship.
 - [Whole-task, metacognitive knowledge, and external standard interventions significantly improve monitoring accuracy in problem solving](../claims/whole-task-metacognitive-knowledge-external-standard-interventions-improve-monitoring-accuracy.md) [+W] — attached 2026-10-21 from Noortje Janssen · Ard W. Lazonder (2024), which proposed "For problem-solving tasks, use whole-task, metacognitive knowledge, or external standard interventions and avoid timing interventions".
 - [Informing learners about the to-be-monitored cue before the problem-solving phase improves self-assessment accuracy compared with informing them only afterwards](../claims/inform-learners-before-problem-solving-improves-accuracy.md) [+W] — attached 2026-10-21 from Waldeyer et al. (2024), which proposed "Inform learners about the to-be-monitored self-assessment cue before, not after, the problem-solving phase".
 - [Teachers and students reported that self-monitoring strategies supported academic self-monitoring but produced little behavioral change and were not used for self-regulation](../claims/qualitative-views-self-monitoring-strategies.md) [~W] — attached 2026-11-01 from Arslantas et al. (2017), which proposed "Equip teachers with the competence to use self-monitoring strategies and inform students of their purpose, or the strategies' benefit is limited".
@@ -152,8 +152,8 @@ Accuracy of judgement, on-task behaviour, immediate task performance, delayed re
 - [More frequent practice-test participation predicts higher absolute accuracy of item-specific judgments in the final exam, regardless of feedback](../claims/practice-tests-improve-absolute-judgment-accuracy.md) [~W]
 - [Primary students' monitoring accuracy on math problem-solving tasks rose from pre-test to post-test after self-scoring and was near accurate in one single-group pre-post study](../claims/self-scoring-improves-monitoring-accuracy-math.md) [+W]
 - [Regulation accuracy rose from pre-test to post-test after self-scoring for the whole sample, but not significantly for low- and high-performing students on division tasks, in one single-group pre-post study](../claims/self-scoring-regulation-accuracy-limited-division.md) [~W]
-- [The Monitoring Exercise protected against overconfidence in the second exam score prediction but showed no significant effect on exam scores](../claims/monitoring-exercise-reduced-overconfidence-only.md) [~W]
-- [Teaching cognitive strategies is associated with more accurate self-monitoring, while metacognitive strategy instruction shows no relation](../claims/cognitive-strategy-instruction-better-self-monitoring.md) [~W]
+- [The Monitoring Exercise had no significant main effect on the accuracy of exam score predictions or on exam scores, although only the group without any intervention was reliably overconfident near the exam](../claims/monitoring-exercise-reduced-overconfidence-only.md) [~W]
+- [Whether teaching cognitive strategies goes with more accurate self-monitoring is unclear in a study of 21 classrooms, while metacognitive strategy instruction showed no relation](../claims/cognitive-strategy-instruction-better-self-monitoring.md) [~W]
 - [Men reported higher monitoring judgments on health math problems than women, even accounting for performance accuracy](../claims/gender-difference-monitoring-judgments-health-math.md) [~W]
 - [After self-scoring, the monitoring-accuracy gap between low- and high-performing students remains on multiplication (small) but disappears on division](../claims/unskilled-unaware-monitoring-after-self-scoring.md) [~W]
 - [Explicit metacognition has severely limited access to underlying cognitive processes, and metacognitive reports can be inaccurate](../claims/explicit-metacognition-limited-access-inaccurate-reports.md) [-W]
@@ -162,8 +162,8 @@ Accuracy of judgement, on-task behaviour, immediate task performance, delayed re
 - [Monitoring accuracy interventions show larger effects in laboratory settings than in classroom settings, but classroom effects remain significantly positive](../claims/laboratory-larger-effects-than-classroom-monitoring-accuracy-interventions.md) [~W]
 - [Providing a standard answer to compare against improves the accuracy of students' retrospective monitoring judgments](../claims/answer-standard-improves-retrospective-monitoring.md) [~W]
 - [A review of relative monitoring accuracy concludes that concept mapping and drawing seem to need relation-focused instructions, and that accuracy benefited only when students lacked access to their products during judgment, so retrieval might be necessary](../claims/mapping-drawing-boundary-conditions-instructions-and-retrieval.md) [~W]
-- [Students feel quite confident about their monitoring and regulation judgments even before self-scoring](../claims/students-confident-judgments-before-self-scoring.md) [~W]
-- [High-affordance feedback tools supported accurate self-assessment while low-affordance tools hindered self-reflection](../claims/feedback-affordance-self-assessment.md) [~W]
+- [Primary school students feel quite confident that their monitoring and regulation judgments are accurate even before self-scoring](../claims/students-confident-judgments-before-self-scoring.md) [~W]
+- [In a university ESL writing study, high-affordance feedback tools such as clear grammar corrections went with accurate self-assessment, while low-affordance tools often hindered self-reflection](../claims/feedback-affordance-self-assessment.md) [~W]
 
 ## Related Principles
 - [Goal Setting & Monitoring](goal-setting-monitoring.md) — monitoring depends on having a target worth tracking.

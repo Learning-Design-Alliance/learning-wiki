@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulated student reasoning shifted teachers from task-solvers to teacher-reasoners who interpreted misconceptions as student logic
-description: Simulated student reasoning shifted teachers from task-solvers to teacher-reasoners who interpreted misconceptions as student logic
+title: "Teachers in AI-guided professional development said that responding to simulated student errors moved them from solving the task to reasoning about the logic behind a student's mistake"
+description: "Teachers in AI-guided professional development said that responding to simulated student errors moved them from solving the task to reasoning about the logic behind a student's mistake"
 id: simulated-student-reasoning-pck-rehearsal
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.1007/s11858-026-01816-1"
     title: "Ali Bicer, Tugce Aldemir, Unggi Lee, Jewoong Moon, Karen Rambo Hernandez, Miriam Sanders. (2026). How generative AI guided-professional development supports teachers' engagement with mathematical creativity, content knowledge, and pedagogical content knowledge. ZDM–Mathematics Education. https://doi.org/10.1007/s11858-026-01816-1"
     author: Ali Bicer, Tugce Aldemir, Unggi Lee, Jewoong Moon, Karen Rambo Hernandez, Miriam Sanders
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Simulated student reasoning shifted teachers from task-solvers to teacher-reasoners who interpreted misconceptions as student logic
+# Teachers in AI-guided professional development said that responding to simulated student errors moved them from solving the task to reasoning about the logic behind a student's mistake
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` AI-simulated student errors and misconceptions helped teachers rehearse diagnostic questioning and interpret the reasoning behind student mistakes. [→ Ali Bicer 2026](#ali-bicer-2026)
+`q1 i?` Eight teachers described AI-simulated student errors and misconceptions as a way to practise questioning and to interpret the reasoning behind student mistakes. [→ Ali Bicer 2026](#ali-bicer-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Ali Bicer, Tugce Aldemir, Unggi Lee, Jewoong Moon, Karen Rambo Hernandez, Miriam Sanders. (2026). How generative AI guided-professional development supports teachers' engagement with mathematical creativity, content knowledge, and pedagogical content knowledge. ZDM–Mathematics Education. https://doi.org/10.1007/s11858-026-01816-1
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Cross-case thematic analysis of Modules 6-10 logs and interviews, in which the AI presented hypothetical student errors such as "They scaled one value but not the other"; teachers reported moving "from task-solver to teacher-reasoner."
+Cross-case thematic analysis of Modules 6-10 logs and interviews with eight Grade 5 and 6 teachers, in which the AI presented hypothetical student errors such as "They scaled one value but not the other"; teachers reported moving "from task-solver to teacher-reasoner."
 
 > "A defining feature shaping teachers' PCK development was the AI's ability to simulate student thinking, including errors. Teachers repeatedly noted that this moved them from task-solver to teacher-reasoner."
 

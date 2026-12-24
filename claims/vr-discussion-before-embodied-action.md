@@ -45,7 +45,7 @@ Qualitative MAET of remote teacher-learners wearing Oculus Quest goggles in a vi
 
 
 ## Related Claims
-- [VR can replicate fieldwork in the physical sciences but loses embodied presence in Geography, and Geography teachers need discipline-specific capabilities in GIS, remote sensing and UAVs](geography-vr-fieldwork-limits.md) — related
+- [University teachers reflecting on their disciplines say VR fieldwork loses embodied presence and team problem-solving in Geography, and that Geography teachers need GIS, remote sensing and UAV skills](geography-vr-fieldwork-limits.md) — related
 - [In shared holographic AR, scale, positioning of the representation, and body positioning emerged as important design considerations](shar-scale-body-positioning-design.md) — related
 - [Collaborative speech strongly co-occurs with actions on virtual objects and virtual hand gestures in shared VR geometry tasks](speech-co-occurs-with-actions-and-gestures-shared-vr.md) — related
 - [Body movements and positions focusing on virtual objects, and shifts away from or around them, signal key interactional collaborative events in shared VR](body-movement-signals-collaborative-events-vr.md) — related

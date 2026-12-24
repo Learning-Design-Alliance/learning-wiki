@@ -47,7 +47,7 @@ Authors' interpretation in the discussion section explaining why the model worke
 ## Related Claims
 - [Students using the 3D model reported higher confidence, greater ability to visualize spatial relationships, and greater enjoyment than textbook-image students](3d-model-higher-confidence-visualization-enjoyment.md) — related
 - [Active and collaborative approaches promote higher-order thinking and complex reasoning (attributed to earlier studies in a framework paper)](active-collaborative-approaches-higher-order-thinking.md) — a broader claim this one bears on
-- [VR neurosurgical simulators show favourable visual realism but low haptic fidelity, with only 12% of participants in one study agreeing haptics were realistic](vr-neurosurgical-simulators-low-haptic-fidelity.md) — related
+- [Users rate VR neurosurgical simulators favourably for visual realism but often low for haptic realism, with only 12% in one study agreeing the haptics matched real surgery](vr-neurosurgical-simulators-low-haptic-fidelity.md) — related
 - [The suture-and-knot console exercise was the only task not completed by all participants, with difficulties attributed to the lack of tactile and haptic feedback](knot-tying-exercise-haptic-feedback-limitation.md) — related
 - [The tactile, kinesthetic nature and take-home availability of 3D-printed bones increased students' engagement with class activities and unit content](3dp-bones-tactile-engagement-behavioral-theme.md) — related
 - [Engagement stayed high in both game formats over six weeks; participation and task completion were described as marginally higher with offline games, without figures or a test](offline-games-marginally-higher-participation.md) — related

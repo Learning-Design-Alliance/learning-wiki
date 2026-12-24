@@ -45,6 +45,6 @@ Quasi-experimental comparison of two intact classes (intervention n = 51, contro
 
 
 ## Related Claims
-- [The performance gap between blended-teaching and control groups widens significantly over the course of the intervention](rg-uclass-performance-gap-widens-over-time.md) — related
+- [The test-score gap between a class taught with a blended platform and a conventionally taught class was larger at the end of the course than at the first test](rg-uclass-performance-gap-widens-over-time.md) — related
 - [Saudi EFL preparatory students taught through a blended e-learning approach for 8 weeks outperformed a traditionally taught control group on an achievement test](blended-elearning-outperforms-traditional-efl-preparatory.md) — related
 - [EFL students taught paragraph writing with Edmodo as a blended follow-up tool outperformed traditionally taught peers on post-test paragraph writing](edmodo-blended-improves-efl-paragraph-writing.md) — related

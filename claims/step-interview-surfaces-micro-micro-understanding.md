@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Post-interviews with props and embodiment revealed understanding of macro–micro particle changes that the multiple-choice post-test did not capture.
-description: Post-interviews with props and embodiment revealed understanding of macro–micro particle changes that the multiple-choice post-test did not capture.
+title: "First- and second-graders showed understanding of particle behavior in interviews with props and gestures that the two hardest multiple-choice items did not capture"
+description: "First- and second-graders showed understanding of particle behavior in interviews with props and gestures that the two hardest multiple-choice items did not capture"
 id: step-interview-surfaces-micro-micro-understanding
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1007/s11412-023-09395-z"
     title: "Xintian Tu, Joshua Danish, Megan Humburg, Mengxi Zhou, Nitasha Mathayas, Noel Enyedy, Tessaly Jen. (2023). Understanding young children’s science learning through embodied communication within an MR environment. International Journal of Computer-Supported Collaborative Learning 18:231–258. https://doi.org/10.1007/s11412-023-09395-z"
     author: Xintian Tu, Joshua Danish, Megan Humburg, Mengxi Zhou, Nitasha Mathayas, Noel Enyedy, Tessaly Jen
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
 ---
 
-# Post-interviews with props and embodiment revealed understanding of macro–micro particle changes that the multiple-choice post-test did not capture.
+# First- and second-graders showed understanding of particle behavior in interviews with props and gestures that the two hardest multiple-choice items did not capture
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` On the two most difficult multiple-choice questions about how particle behaviors reflect macro-state changes, only two students answered correctly on the post-test, while 12 demonstrated the same understanding in the post-interview. [→ Xintian Tu 2023](#xintian-tu-2023)
+`q1 i?` On the two most difficult multiple-choice questions about how particle behaviors reflect macro-state changes, only two students answered each one correctly on the post-test, while 12 or more showed understanding of the same concepts in the post-interview. [→ Xintian Tu 2023](#xintian-tu-2023)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Xintian Tu, Joshua Danish, Megan Humburg, Mengxi Zhou, Nitasha Mathayas, Noel Enyedy, Tessaly Jen. (2023). Understanding young children’s science learning through embodied communication within an MR environment. International Journal of Computer-Supported Collaborative Learning 18:231–258. https://doi.org/10.1007/s11412-023-09395-z
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
-Descriptive comparison of student performance on the two most difficult multiple-choice items (Q11 and Q13, concerning energy-level impacts on particle behavior) against matched interview questions, part of the study's descriptive statistics of pre- and post-assessments. No effect size is printed; the contrast is descriptive, not a tested difference.
+Descriptive comparison of student performance on the two most difficult multiple-choice items (Q11 and Q13, concerning energy-level impacts on particle behavior) against interview questions on similar concepts, in one class of 22 first- and second-graders after seven mixed-reality sessions. The two items were chosen because they had the fewest correct answers. In the interview, 18 students answered one question correctly and 12 (13 in the text) answered the other. No effect size is printed; the contrast is descriptive, not a tested difference.
 
 > "For each question, only two students were able to answer correctly in the post-test. However, in the post-interview, 12 students demonstrated their understanding of the same concepts."
 

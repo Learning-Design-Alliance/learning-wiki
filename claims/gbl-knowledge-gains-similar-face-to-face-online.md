@@ -46,5 +46,5 @@ Independent samples T-tests compared the two groups' test scores and gains in th
 
 ## Related Claims
 - [Among computer science students, knowledge scores rose from pre-test to post-test within both the face-to-face and online groups after teacher-authored educational video games, with statistically significant differences](teacher-authored-games-significant-gains-both-formats.md) — related
-- [Motivation, ease of use, required help, and platform integration show no significant difference between face-to-face and online game-based learning](motivation-usability-no-format-difference.md) — related
-- [Students perceive some aspects of game-based learning (overall opinion, learning effectiveness, fun, future use, preference) more favorably in face-to-face than online format](face-to-face-more-favorable-perceptions-gbl.md) — related
+- [Students' ratings of motivation, ease of use, required help and platform integration did not differ significantly between a face-to-face cohort and an online cohort playing the same educational game](motivation-usability-no-format-difference.md) — related
+- [A face-to-face cohort rated an educational game more favorably than an online cohort did on overall opinion, perceived learning, fun, future use and preference over traditional materials](face-to-face-more-favorable-perceptions-gbl.md) — related

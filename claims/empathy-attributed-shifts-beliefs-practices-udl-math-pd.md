@@ -45,7 +45,7 @@ Qualitative design-research teaching experiment: a 6-week online course for 45 C
 
 
 ## Related Claims
-- [Educators' understanding of UDL shifted from a static framework to a dynamic way of thinking emphasizing moment-to-moment responsiveness to students' access needs](udl-reconceived-moment-to-moment-responsiveness.md) — related
+- [After a professional development course, educators described UDL less as a static framework and more as a way of thinking built on moment-to-moment responsiveness to students' access needs](udl-reconceived-moment-to-moment-responsiveness.md) — related
 - [Classroom teachers spontaneously adopted empathy interviews outside the design thinking cycle, using them with students and families for relationship building](empathy-interviews-adopted-beyond-design-cycle.md) — a narrower finding that bears on this claim
 - [Post-course survey respondents reported the most growth on rethinking ideas about disability, with 27 of 33 noting definite growth and 17 describing a shift away from deficit thinking](survey-definite-growth-rethinking-disability.md) — related
 - [Most Equatio-using teachers were not using the tool to support UDL-based practices, with only about 22% reporting use of a given UDL affordance on average](equatio-udl-practice-low-baseline-usage.md) — related

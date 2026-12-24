@@ -1,7 +1,7 @@
 ---
 type: claim
-title: High-fidelity simulation particularly enhances core clinical competencies such as CPR, infection control, and diagnostic reasoning
-description: High-fidelity simulation particularly enhances core clinical competencies such as CPR, infection control, and diagnostic reasoning
+title: "A systematic review reports gains in nursing students' clinical judgement, including CPR, infection control and diagnostic reasoning, after high-fidelity or scenario-based simulation"
+description: "A systematic review reports gains in nursing students' clinical judgement, including CPR, infection control and diagnostic reasoning, after high-fidelity or scenario-based simulation"
 id: high-fidelity-simulation-enhances-core-competencies
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# High-fidelity simulation particularly enhances core clinical competencies such as CPR, infection control, and diagnostic reasoning
+# A systematic review reports gains in nursing students' clinical judgement, including CPR, infection control and diagnostic reasoning, after high-fidelity or scenario-based simulation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` High-fidelity simulation and structured scenario-based interventions were particularly effective in enhancing core competencies such as cardiopulmonary resuscitation (CPR), infection control, and diagnostic reasoning. [→ Daneshfar Majid; Moonaghi Hossein Karimi 2025](#daneshfar-majid-moonaghi-hossein-karimi-2025)
+`q2 i?` The review concludes that high-fidelity simulation and structured scenario-based interventions improved core competencies such as cardiopulmonary resuscitation (CPR), infection control, and diagnostic reasoning; it pools no effects and does not test whether high fidelity did better than other formats. [→ Daneshfar Majid; Moonaghi Hossein Karimi 2025](#daneshfar-majid-moonaghi-hossein-karimi-2025)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Daneshfar Majid; Moonaghi Hossein Karimi. (2025). The impact of clinical simulat
 
 `q2 · i?` · `review · r2`
 
-Thematic synthesis across the 15 included studies in this systematic review found "High-fidelity simulation and structured scenario-based interventions were particularly effective" for these core competencies.
+This systematic review of 15 studies and reviews gives a thematic synthesis with no pooled effect. Its results section cites one meta-analysis for CPR and infection control and another for diagnostic reasoning.
 
 > "High-fidelity simulation and structured scenario-based interventions were particularly effective in enhancing core competencies such as cardiopulmonary resuscitation (CPR), infection control, and diagnostic reasoning."
 
@@ -46,7 +46,7 @@ Thematic synthesis across the 15 included studies in this systematic review foun
 
 
 ## Related Claims
-- [Across the reviewed studies, simulation-based interventions consistently improved paediatric undergraduate learning outcomes, including clinical reasoning, procedural skills and confidence](sbe-consistently-improved-paediatric-ume-outcomes.md) — a broader claim this one bears on
+- [A scoping review of 30 studies concludes that simulation-based education improves paediatric undergraduate clinical reasoning, procedural skills and confidence, though it pooled no results and some studies found no advantage over the comparison](sbe-consistently-improved-paediatric-ume-outcomes.md) — a broader claim this one bears on
 - [Reflective and cognitively oriented CPR approaches show potential for enhancing long-term skill retention, particularly at follow-up](reflective-practice-enhances-cpr-retention.md) — related
 - [Active learning is perceived by nursing students and educators to enhance confidence, engagement, knowledge retention, and clinical reasoning](active-learning-enhances-nursing-outcomes-perceptions.md) — related
 - [Teaching approaches, assessment, feedback, constructive alignment, theory–practice gap and reflective practice showed no significant relationship with development of clinical competence.](no-significant-relationship-teaching-assessment-feedback-alignment-gap-reflection.md) — reports the opposite

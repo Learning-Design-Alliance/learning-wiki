@@ -42,7 +42,7 @@ Quasi-experimental study of 80 English-major students randomly assigned to exper
 > "the post test mean scores of student’s writing performance for the experimental group that was taught using brainstorming strategy was (47.56) with standard deviation (2 ,74) while the mean scores of the students’ writing performance for the control group taught traditionally was 35.32"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed means and SDs imply a standardised difference of about 5, which is implausibly large; the pre-test scores are not reported, the methods describe a concept-mapping group with no results, and the control mean is 35.30 in Table 2 but 35.32 in the text.
 
 ## Related Claims
 - [At post-test, the multiple intelligences group significantly outperformed the traditionally instructed control group on the writing test](mi-group-outperformed-control-post-test-writing.md) — related
@@ -50,7 +50,7 @@ Quasi-experimental study of 80 English-major students randomly assigned to exper
 - [Sixth-grade EFL students taught through multiple intelligences activities showed a statistically significant pre-test to post-test improvement in essay writing scores](mi-activities-significant-within-group-writing-gain.md) — related
 - [Teaching prewriting strategies significantly increases EFL learners' writing quantity compared with product-oriented writing instruction](prewriting-strategy-instruction-increases-efl-writing-quantity.md) — related
 - [MSBLP remedial teaching produced significant gain-score differences over traditional teaching in English skills among grade-3 primary students](msblp-significant-gains-over-traditional-english-teaching.md) — related
-- [The process writing approach significantly improved academic writing success among first-year preschool teaching students relative to traditional instruction](process-writing-improves-academic-writing-success.md) — related
+- [First-year preschool teaching students taught with the process writing approach wrote better academic essays than those taught with the traditional method](process-writing-improves-academic-writing-success.md) — related
 - [Wiki-based instruction improved business writing more than traditional instruction among 60 second-year Business Administration EFL students at one Saudi university](wikis-improve-business-writing-skills-efl.md) — related
 - [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related
 - [WeChat Public Platform-based instruction yields significantly higher Business English Writing post-test scores than traditional instruction for Chinese EFL undergraduates](wechat-wpp-improves-bew-posttest-performance.md) — related

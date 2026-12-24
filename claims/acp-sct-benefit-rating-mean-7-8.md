@@ -45,7 +45,7 @@ Descriptive acceptability rating collected after the three-week workshop from al
 
 
 ## Related Claims
-- [Participants reported improved communication skills after ACP-SCT, including patient listening, inferring message meanings, and responding to emotions](acp-sct-self-reported-communication-gains.md) — related
+- [Nurses reported improved communication skills after an advance care planning simulation course (ACP-SCT), including patient listening, inferring message meanings, and responding to emotions](acp-sct-self-reported-communication-gains.md) — related
 - [A three-week ACP-SCT program achieved 100% recruitment, consent, and retention among hemodialysis nurses in a pilot study](acp-sct-pilot-full-recruitment-retention.md) — related
 - [Expert validation rated the ACP-SCT program content with an average Content Validity Index of 0.89](acp-sct-cvi-0-89-expert-validity.md) — related
 - [Providers' self-rated readiness for engaging in ACP did not change from pre-test to post-test after the ACP workshop, in one single-group pre-post study](acp-workshop-no-readiness-change.md) — related

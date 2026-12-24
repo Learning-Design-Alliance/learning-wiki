@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Most African students enrolled in the SuaCode smartphone coding course for intrinsic rather than extrinsic reasons (68.7% vs 31.3% of coded motivations)"
-description: "Most African students enrolled in the SuaCode smartphone coding course for intrinsic rather than extrinsic reasons (68.7% vs 31.3% of coded motivations)"
+title: "Intrinsic reasons made up 68.7% of the motivations African students gave for enrolling in the SuaCode smartphone coding course, and extrinsic reasons 31.3%"
+description: "Intrinsic reasons made up 68.7% of the motivations African students gave for enrolling in the SuaCode smartphone coding course, and extrinsic reasons 31.3%"
 id: suacode-african-students-intrinsically-motivated
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2607.22940"
     title: "Michael Addo, Nana Maryam Munagah, Victor Kumbol, Judith Uchidiuno, and George Boateng. (2026). “Why SuaCode?”: Understanding African Students’ Motivations for Taking a Smartphone-Based Online Coding Course. arXiv. https://arxiv.org/abs/2607.22940 [doi:10.48550/arxiv.2607.22940](https://doi.org/10.48550/arxiv.2607.22940)"
     author: Michael Addo, Nana Maryam Munagah, Victor Kumbol, Judith Uchidiuno, and George Boateng
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Most African students enrolled in the SuaCode smartphone coding course for intrinsic rather than extrinsic reasons (68.7% vs 31.3% of coded motivations)
+# Intrinsic reasons made up 68.7% of the motivations African students gave for enrolling in the SuaCode smartphone coding course, and extrinsic reasons 31.3%
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r2` · `q2`
+> **Evidence** · 1 study · qualitative `r2` · `q1`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Intrinsic motivators comprised 68.7% of codes assigned to African students' enrollment reasons in SuaCode, while extrinsic motivators comprised 31.3%. [→ Michael Addo 2026](#michael-addo-2026)
+`q1 i?` Intrinsic motivators comprised 68.7% of codes assigned to African students' enrollment reasons in SuaCode, while extrinsic motivators comprised 31.3%. [→ Michael Addo 2026](#michael-addo-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Michael Addo, Nana Maryam Munagah, Victor Kumbol, Judith Uchidiuno, and George Boateng. (2026). “Why SuaCode?”: Understanding African Students’ Motivations for Taking a Smartphone-Based Online Coding Course. arXiv. https://arxiv.org/abs/2607.22940 [doi:10.48550/arxiv.2607.22940](https://doi.org/10.48550/arxiv.2607.22940)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
-Open-ended survey of SuaCode enrollees analyzed with a grounded theory approach; a systematic random sample of 450 responses from over 3000 was coded by two raters into 19 themes. The results section reports that "intrinsic motivators comprised 68.7%" of codes versus 31.3% extrinsic. No effect size is printed.
+Open-ended survey of SuaCode enrollees analyzed with a grounded theory approach; a systematic random sample of 450 responses from over 3000 was coded by two raters using 19 themes developed from the first 100 responses; nearly all respondents gave more than one reason. The results section reports that "intrinsic motivators comprised 68.7%" of codes versus 31.3% extrinsic. No effect size is printed.
 
 > "Extrinsic motivators comprised 31.3 % of codes assigned, while intrinsic motivators comprised 68.7%. This is in line with current literature on motivations in MOOCs [ 4, 8], as participants of SuaCode are intrinsically motivated learners."
 

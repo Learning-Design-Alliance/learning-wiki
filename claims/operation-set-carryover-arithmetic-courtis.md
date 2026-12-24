@@ -64,4 +64,4 @@ Classroom intervention: a specially framed lesson mixed examples from Lessons 1-
 
 
 ## Related Claims
-- [Individual records revealed contrasting specific disabilities within the same pupil across arithmetic operations](individual-records-specific-disabilities.md) — related
+- [One seventh-grade boy's arithmetic test record showed consistent strength in subtraction but no high score in multiplication](individual-records-specific-disabilities.md) — related

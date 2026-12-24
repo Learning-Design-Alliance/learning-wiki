@@ -47,5 +47,5 @@ Meta-analytic contrast between traditional and digital curricula adoption suppor
 ## Related Claims
 - [Traditional and digital curricula with limited professional development, and benchmark assessment programs, found few positive effects](limited-pd-curricula-benchmark-assessment-few-effects.md) — related
 - [Digital education on clinical practice guidelines is at least as effective as traditional learning for knowledge (pooled SMD 0.23, non-significant)](digital-education-guidelines-knowledge-vs-traditional.md) — related
-- [Teachers tended to adopt district-provided tools, and single-application step-by-step training supported uptake of Forms](district-provided-tools-single-tool-training.md) — related
+- [Interviewed teachers tended to use the tools their district provided, and one technology coach found training on a single tool, step by step, more effective than showing many tools](district-provided-tools-single-tool-training.md) — related
 - [Professional learning on emerging technologies is widely available but misaligned with faculty workload, time, and incentives](professional-learning-misaligned-faculty-workload.md) — related

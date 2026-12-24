@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1186/s12909-026-09881-6"
     title: "Lin Joseph, Ghazi Sarmad, Kuss Ethan, Shehata Sarah. (2026). Medical students’ experiences of mixed-reality-based anatomy instruction in a non-cadaveric curriculum: a qualitative case study. BMC Medical Education. https://doi.org/10.1186/s12909-026-09881-6"
     author: Lin Joseph, Ghazi Sarmad, Kuss Ethan, Shehata Sarah
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -23,11 +23,11 @@ sources:
 # Students reported that HoloLens made anatomy spatially intelligible but not fully realistic, describing holograms as simplified or cartoon-like
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r3` · `q2`
+> **Evidence** · 1 study · qualitative `r3` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students found HoloLens useful for appreciating three-dimensional orientation, scale, and layering, while consistently distinguishing this spatial usefulness from anatomical realism. [→ Lin Joseph 2026](#lin-joseph-2026)
+`q1 i?` Students found HoloLens useful for appreciating three-dimensional orientation, scale, and layering, while consistently distinguishing this spatial usefulness from anatomical realism. [→ Lin Joseph 2026](#lin-joseph-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Lin Joseph, Ghazi Sarmad, Kuss Ethan, Shehata Sarah. (2026). Medical students’ experiences of mixed-reality-based anatomy instruction in a non-cadaveric curriculum: a qualitative case study. BMC Medical Education. https://doi.org/10.1186/s12909-026-09881-6
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Thematic analysis of interviews with 12 first-year medical students in a non-cadaveric curriculum found students valued holograms for "orientation, scale, layering, and the relative positioning of structures" while calling them too simplified, brightly colored, or "cartoon-like" to approximate real anatomy.
 

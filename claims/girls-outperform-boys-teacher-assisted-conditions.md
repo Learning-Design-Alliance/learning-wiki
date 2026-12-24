@@ -66,7 +66,7 @@ Mann-Whitney U tests comparing girls' and boys' retention-test (K3) knowledge su
 ## Related Claims
 - [The absence of a teacher-guided consolidation phase was disadvantageous notably for girls, who yielded lower retention scores in CALC than in CALT or TAL.](lack-of-teacher-guidance-disadvantages-girls.md) — related
 - [Girls outperformed boys on the immediate post-test but this gender difference disappeared at delayed post-test](gender-gap-post-test-disappears-delayed.md) — reports the opposite
-- [Textbook-based learning with teacher-assisted consolidation (TAL) produced significantly higher immediate post-test knowledge scores than computer-aided learning with teacher-assisted consolidation (CALT).](tal-higher-immediate-post-test-than-calt.md) — related
+- [Eighth graders who learned from a textbook scored higher on an immediate knowledge test than those who learned from a hypertext with the same teacher-led review, but not six weeks later](tal-higher-immediate-post-test-than-calt.md) — related
 - [Teacher-assisted consolidation (CALT) produced significantly higher long-term retention than computer-aided consolidation (CALC) among computer-aided learners.](teacher-assisted-consolidation-improves-retention.md) — related
 - [The intervention affected girls' intrinsic motivation but not boys'; girls reported significantly lower interest with computer-aided consolidation (CALC) than with teacher-assisted consolidation (CALT).](girls-intrinsic-motivation-affected-by-treatment.md) — related
 - [Girls using the individual teacher-feedback treatment significantly increase metacognitive skills and motivation more than boys](girls-benefit-more-individual-treatment.md) — related

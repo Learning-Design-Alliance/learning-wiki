@@ -41,7 +41,7 @@ The study trained 243 fifth-grade students from two German secondary schools acr
 - [Hybrid training improves fifth-graders' application of metacognitive skills in near-transfer tasks compared to non-hybrid and control training](../claims/hybrid-training-improves-near-transfer-metacognitive-skills.md) [+M]
 - [Hybrid training fosters far transfer of metacognitive skills to a new cognitive strategy, though one hybrid condition did not beat control](../claims/hybrid-training-fosters-far-transfer-metacognitive-skills.md) [+M]
 - [Cognitive strategy application in a far-transfer task after hybrid training depends on the specific strategy: text highlighting transferred, conducting experiments did not versus non-hybrid training](../claims/far-transfer-cognitive-strategy-application-strategy-dependent.md) [~M]
-- [Training in metacognitive regulation combined with a cognitive learning strategy transfers to better metacognitive regulation of mental effort (far transfer), with small effect sizes](../claims/far-transfer-metacognitive-regulation-mental-effort.md) [+M]
+- [Students trained in metacognitive regulation together with a cognitive learning strategy gained more in regulating their mental effort than untrained students in non-randomised control classes, a small difference](../claims/far-transfer-metacognitive-regulation-mental-effort.md) [+M]
 - [The four aggregated non-hybrid training groups did not differ on the dependent variables of the analyses](../claims/non-hybrid-groups-no-difference-dependent-variables.md) [+M]
 
 ## Sequence

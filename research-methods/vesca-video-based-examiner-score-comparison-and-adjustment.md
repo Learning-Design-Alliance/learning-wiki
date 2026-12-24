@@ -12,7 +12,7 @@ generated:
 # VESCA (video-based examiner score comparison and adjustment)
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 VESCA is a three-phase method for measuring and adjusting examiner-cohort effects in fully nested, multi-circuit OSCEs. It involves "(i) a subset of students were filmed ‘live’ when performing the majority of stations in their real OSCE; (ii) examiners from each of the separate parallel circuits of the examination scored station‐specific common‐comparator videos", and (iii) statistical analysis (MFRM for global scores, LMM for percentage scores) uses the partial crossing to estimate and adjust cohort effects. The article presents it as novel because scoring station-specific common-comparator videos overcomes the fully nested design without assuming equal student ability across cohorts.

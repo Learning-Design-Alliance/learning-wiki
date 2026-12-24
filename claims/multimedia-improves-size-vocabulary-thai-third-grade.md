@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Multimedia learning delivered in an integrated text, picture, and sound mode improved third-grade Thai pupils' achievement in size of vocabulary knowledge"
-description: "Multimedia learning delivered in an integrated text, picture, and sound mode improved third-grade Thai pupils' achievement in size of vocabulary knowledge"
+title: "Third-grade Thai pupils scored higher on picture vocabulary tests after multimedia lessons than before them, in one group with no comparison"
+description: "Third-grade Thai pupils scored higher on picture vocabulary tests after multimedia lessons than before them, in one group with no comparison"
 id: multimedia-improves-size-vocabulary-thai-third-grade
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://eric.ed.gov/?id=EJ1083500"
     title: "Mathukorn Jingjit. (2015). The Effects of Multimedia Learning on Thai Primary Pupils' Achievement in Size and Depth of Vocabulary Knowledge. Journal of Education and Practice, Vol.6, No.32. https://eric.ed.gov/?id=EJ1083500"
     author: Mathukorn Jingjit
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Multimedia learning delivered in an integrated text, picture, and sound mode improved third-grade Thai pupils' achievement in size of vocabulary knowledge
+# Third-grade Thai pupils scored higher on picture vocabulary tests after multimedia lessons than before them, in one group with no comparison
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Pupils' size-of-vocabulary scores rose across weekly time-series tests, with T1, T2, and T3 means significantly different (p-value = 0.000). [→ Jingjit 2015](#jingjit-2015)
+`q1 i?` Pupils' size-of-vocabulary scores rose from the test before each week's lessons (T1) to the tests after one lesson (T2) and two lessons (T3), a significant difference (p-value = 0.000); depth-of-vocabulary scores did not differ significantly (p-value = 0.335). [→ Jingjit 2015](#jingjit-2015)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Mathukorn Jingjit. (2015). The Effects of Multimedia Learning on Thai Primary Pupils' Achievement in Size and Depth of Vocabulary Knowledge. Journal of Education and Practice, Vol.6, No.32. https://eric.ed.gov/?id=EJ1083500
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-One-group pretest-posttest quasi-experiment with time-series design; 42 third-grade pupils at Municipal School 2, Hadyai, took picture vocabulary tests (size) weekly. The article reports a statistically significant difference across T1, T2, and T3 with "p-value = 0.000"; no effect size is printed.
+One-group pretest-posttest quasi-experiment with time-series design; 42 third-grade pupils at Municipal School 2, Hadyai, took picture vocabulary tests (size) before, between and after the two multimedia lessons of each week. There was no comparison group. The article reports a statistically significant difference across T1, T2, and T3 with "p-value = 0.000"; no effect size is printed.
 
 > "The test of difference means provides the evidence that pupils' achievement derived from T1, T2, and T3 is significant different (p-value = 0.000), leading to conclude that the multimedia programme positivel y impact on the improvement of pupils' achievement in size of vocabulary knowledge."
 

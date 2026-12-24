@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Emotional feedback from an animated pedagogical agent produced no significant learning performance gain but made the learning process more engaging
-description: Emotional feedback from an animated pedagogical agent produced no significant learning performance gain but made the learning process more engaging
+title: "Emotional feedback from an animated pedagogical agent produced no significant learning performance gain, but students perceived the learning process as more engaging"
+description: "Emotional feedback from an animated pedagogical agent produced no significant learning performance gain, but students perceived the learning process as more engaging"
 id: emotional-feedback-engaging-not-performance
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Emotional feedback from an animated pedagogical agent produced no significant learning performance gain but made the learning process more engaging
+# Emotional feedback from an animated pedagogical agent produced no significant learning performance gain, but students perceived the learning process as more engaging
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`

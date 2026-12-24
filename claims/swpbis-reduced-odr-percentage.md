@@ -71,7 +71,7 @@ Second GLM analysis of SWIS ODR data from the SWPBIS schools across the four pos
 - [At-risk children in SWPBIS schools are slightly less likely to receive an office discipline referral than at-risk peers in comparison schools (41.3% vs 46.5%, d = -0.13)](swpbis-reduces-odr-at-risk-high-risk.md) — related
 - [School suspension rates declined significantly within SWPBIS schools but not within comparison schools, though the two conditions were not tested against each other](swpbis-reduced-suspensions-not-comparisons.md) — related
 - [Recess Before Lunch policies show perceived improvements in student behavior and reduced discipline referrals, with very high risk of bias](rbl-perceived-behavior-improvements.md) — related
-- [TIPS-trained teams more often documented reductions in office discipline referrals at follow-up, with no group difference in the final year](tips-pd-odr-reduction.md) — related
+- [TIPS-trained teams more often documented reductions in office discipline referrals at follow-up than waitlist teams, a difference no longer present once the waitlist teams were also trained](tips-pd-odr-reduction.md) — related
 - [No significant pre–post changes in office discipline referrals occurred in the full sample following school-wide professional development](no-prepost-odr-change-full-sample.md) — related
 - [Randomized controlled trials reviewed in the discussion report positive effects of SWPBIS on behavior problems, school climate, and bullying](swpbis-rct-evidence-discussion.md) — related
 - [In the same sample, the RP intervention reduced discipline incident records (ODRs) even though suspensions did not decline overall](rp-reduced-odr-same-sample.md) — related

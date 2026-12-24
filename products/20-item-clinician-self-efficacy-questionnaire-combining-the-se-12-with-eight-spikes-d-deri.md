@@ -24,7 +24,7 @@ A 20-item self-report questionnaire developed by FitzGerald et al. by combining 
 
 ### Claims
 - [Clinicians' self-rated self-efficacy in delivering dementia diagnoses rose from pre-workshop to post-workshop and again at follow-up in one uncontrolled pre-post study](../claims/workshop-improves-clinician-self-efficacy-dementia-diagnosis.md) [+M]
-- [The SE-12 is a unidimensional, reliable, and partially valid instrument for assessing clinicians' communication self-efficacy](../claims/se-12-reliable-partially-valid-instrument.md) [+M]
+- [The SE-12 is a unidimensional, reliable and partially valid measure of clinicians' communication self-efficacy, but 9 of its 12 items show a ceiling effect](../claims/se-12-reliable-partially-valid-instrument.md) [+M]
 
 ## Related Products and Programmes
 -

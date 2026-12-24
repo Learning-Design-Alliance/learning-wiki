@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both video-based and simulation-based training significantly improve paediatric BLS knowledge immediately after training
-description: Both video-based and simulation-based training significantly improve paediatric BLS knowledge immediately after training
+title: "Paediatric basic life support knowledge scores rose from before to just after both video-based and simulation-based training, with no significant difference between the two"
+description: "Paediatric basic life support knowledge scores rose from before to just after both video-based and simulation-based training, with no significant difference between the two"
 id: video-and-simulation-improve-bls-knowledge-immediately
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Both video-based and simulation-based training significantly improve paediatric BLS knowledge immediately after training
+# Paediatric basic life support knowledge scores rose from before to just after both video-based and simulation-based training, with no significant difference between the two
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Both training modalities significantly improved knowledge immediately after training (median 53.3% vs 86.7%, p<0.001). [→ Farah T 2026](#farah-t-2026)
+`q3 i?` Median knowledge scores rose from 53.3% before training to 86.7% immediately after (p<0.001), and no significant difference was detected between video-based and simulation-based training (median 86.7% in both groups, p=0.270). [→ Farah T 2026](#farah-t-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Farah T, Besbes H, Ajmi H, Zayani S, Chemli J, Chouchane S. (2026). Comparing vi
 
 `q3 · i?` · `causal · r2`
 
-Pilot RCT knowledge assessment using a 15-item multiple-choice questionnaire adapted from ERC course materials, administered before and immediately after training. The article reports "median 53.3% vs 86.7%, p<0.001" for the within-group improvement.
+Pilot RCT knowledge assessment using a 15-item multiple-choice questionnaire adapted from ERC course materials, administered before and immediately after training. The article reports "median 53.3% vs 86.7%, p<0.001" for the change from before to after training; there was no untrained group. At 3 months the median had fallen to 61.5%.
 
 > "Knowledge: Both training modalities significantly improved knowledge immediately after training (median 53.3% vs 86.7%, p<0.001)."
 

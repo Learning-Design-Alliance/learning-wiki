@@ -27,7 +27,7 @@ A five-level entrustment framework used in health-professions education to rate 
 ### Claims
 - [Cadaver-based emergency skill training reduced externally assessed required supervision levels for chest tube insertion in ICU fellows](../claims/cadaver-training-reduced-sl-chest-tube-insertion.md) [+M]
 - [Cadaver-based skill training reduced externally assessed supervision levels for pericardiocentesis in all assessed fellows](../claims/cadaver-training-reduced-sl-pericardiocentesis.md) [+M]
-- [Cadaver-based skill training reduced externally assessed supervision levels for cricothyroidotomy in all assessed fellows](../claims/cadaver-training-reduced-sl-cricothyroidotomy.md) [+M]
+- [Consultants rated all 29 assessed ICU fellows as needing less supervision for cricothyroidotomy after cadaver-based skill training than before it](../claims/cadaver-training-reduced-sl-cricothyroidotomy.md) [+W]
 - [Agreement between fellows' self-assessed and consultants' externally assessed supervision levels varied by skill, correlating for chest tube insertion but not for pericardiocentesis or post-training cricothyroidotomy](../claims/self-external-sl-agreement-varies-by-skill.md) [+M]
 - [The proportion of index procedures recorded as unsupervised increases through UK general surgery training and varies by procedure](../claims/unsupervised-index-procedures-increase-through-training.md) [+M]
 - [Autonomy or entrustment is the most frequently mentioned counterbalancing concept to micromanagement in clinical supervision](../claims/mm-autonomy-entrustment-most-cited-counterbalance.md) [+M]

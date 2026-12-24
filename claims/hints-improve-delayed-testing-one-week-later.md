@@ -37,7 +37,7 @@ Jakob Schwerter, Franz Wortha, Peter Gerjets. (2022). E-learning with multiple-t
 
 `q3 · i?` · `causal · r2`
 
-Random-effects panel regression of delayed-test proportions of correct answers on the previous week's example exam question (578 observations). The treatment estimate remained relatively stable when session performance mediators were added in Table 5 Panel B.
+Random-effects panel regression of delayed-test proportions of correct answers on the previous week's example exam question (557 observations). The treatment estimate remained relatively stable when session performance mediators were added in Table 5 Panel B.
 
 > "Nevertheless, column (7) shows that students in the MCR + H group learned more than the MCR group one week later."
 

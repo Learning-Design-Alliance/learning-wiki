@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The reviewed literature indicates mathematically disabled learners' problems can be addressed through appropriate, explicit and early instruction and intervention"
-description: "The reviewed literature indicates mathematically disabled learners' problems can be addressed through appropriate, explicit and early instruction and intervention"
+title: "Studies cited in one paper report that targeted teaching, such as calculation interventions, step-by-step instruction and multimedia lessons, helps learners with mathematics disabilities"
+description: "Studies cited in one paper report that targeted teaching, such as calculation interventions, step-by-step instruction and multimedia lessons, helps learners with mathematics disabilities"
 id: early-explicit-intervention-math-disabilities-review
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# The reviewed literature indicates mathematically disabled learners' problems can be addressed through appropriate, explicit and early instruction and intervention
+# Studies cited in one paper report that targeted teaching, such as calculation interventions, step-by-step instruction and multimedia lessons, helps learners with mathematics disabilities
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Prior studies cited by the authors report that explicit early instruction benefits mathematically disabled learners. [→ Kumar and Raja 2012](#kumar-and-raja-2012)
+`q1 i?` Prior studies cited by the authors report gains for learners with mathematics disabilities from calculation interventions, step-by-step teaching of addition and subtraction, and multimedia instruction; as described, none compares early with later instruction. [→ Kumar and Raja 2012](#kumar-and-raja-2012)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ S. Praveen Kumar & B. William Dharma Raja. (2012). Remedial Instruction to Enhan
 
 `q1 · i?` · `causal · r1`
 
-Narrative review by the authors, citing Ota (2008), Moomaw and Coup (2008), Michaelson and Thomas (2007), Lugo (2005), Mohankumar and Rajaguru (2001), Mishra (1991) and Nwaizu and Ifeanyi (1991); the article offers no pooled effect sizes for this assertion.
+Background section of a one-group study of 46 primary pupils with dyscalculia, citing Ota (2008), Moomaw and Coup (2008), Michaelson and Thomas (2007), Lugo (2005), Mohankumar and Rajaguru (2001), Mishra (1991) and Nwaizu and Ifeanyi (1991); one of these studies concerns only a measure of number sense and another concerns students in grades 9 to 12. The article offers no pooled effect sizes for this assertion.
 
 > "Certain research studies reveal that the vast majority of problems experienced by mathematically disabled learners can be through appropriate, explicit and early instruction and intervention."
 

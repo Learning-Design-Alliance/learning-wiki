@@ -41,7 +41,7 @@ Question prompts are questions embedded in learning materials, tasks, or dialogu
 
 `q3 i?` Adjunct (inserted) questions accompanying prose text produce a strong facilitative effect on retention of the specific material they ask about, and higher-order adjunct questions generalize this benefit to related and unrelated test material more than factual recall questions do; factual pre-questions can depress learning of unrelated, unquestioned content. [→ Hamaker 1986](#hamaker-1986)
 
-`q3 i2` Elaborative interrogation — prompting learners to explain why a stated fact is true — shows a medium average effect on deep-learning outcomes (d = 0.42) across a meta-analysis of 24 studies compiled in a synthesis of learning-strategy research. [→ Hattie & Donoghue 2016](#hattie-donoghue-2016)
+`q3 i2` Elaborative interrogation — prompting learners to explain why a stated fact is true — shows a medium average effect on achievement (d = 0.42) in one meta-analysis of 24 studies compiled in a synthesis of learning-strategy research, which places it among the strategies for acquiring deep learning. [→ Hattie & Donoghue 2016](#hattie-donoghue-2016)
 
 ## Evidence
 
@@ -59,7 +59,7 @@ Hattie, J. A. C., & Donoghue, G. M. (2016). Learning strategies: a synthesis and
 
 `q3 · synthesis compiling meta-analytic results (1 meta-analysis, 24 studies, 164 effects) from a learning-strategies database` · `i2 · medium effect, d=0.42` · `n=24 studies (2,150 participants; prorated to 15,450)` · `review · r?`
 
-This paper synthesizes meta-analytic evidence on learning strategies into a model of surface, deep, and transfer learning phases. Elaborative interrogation — a self-regulation strategy in which learners generate explanations for why a stated fact or idea is true — is classified under "acquiring deep learning." Its own summary table reports this strategy at an average effect size of d = 0.42 (medium), drawn from one meta-analysis covering 24 studies, 2,150 participants (prorated to 15,450), and 164 effects — notably smaller than several other deep-learning strategies in the same table (e.g., elaboration and organisation, d = 0.75; meta-cognitive strategies, d = 0.61). The paper itself does not name the underlying meta-analysis beyond attributing its strategy database to Hattie's earlier *Visible Learning* synthesis.
+This paper synthesizes meta-analytic evidence on learning strategies into a model of surface, deep, and transfer learning phases. Elaborative interrogation — a self-regulation strategy in which learners generate explanations for why a stated fact or idea is true — is classified under "acquiring deep learning." Its own summary table reports this strategy at an average effect size of d = 0.42 (medium), drawn from one meta-analysis covering 24 studies, 2,150 participants (prorated to 15,450), and 164 effects — notably smaller than several other deep-learning strategies in the same table (e.g., elaboration and organisation, d = 0.75; meta-cognitive strategies, d = 0.61). The main text does not say which meta-analysis this is; it draws its database from four sources, among them Hattie's earlier *Visible Learning* synthesis and a meta-analysis by Donoghue and colleagues.
 
 ## Studies bearing on this claim
 

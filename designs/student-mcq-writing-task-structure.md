@@ -17,7 +17,7 @@ sources:
 # Structured student MCQ-writing task with per-module quotas, quality ratings and scaffolding
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 design), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A reusable course-level design in which each student creates at least two MCQs per topic module and correctly answers at least twenty peer-generated MCQs per module. Each MCQ comprises "a stem, one correct answer and three or four plausible distractors" with required explanations justifying the correct option and distractors. Questions are peer-rated on a six-point scale, tagged by topic, and a 30-minute scaffolding session introduces the rationale and question-writing guidance before implementation.
@@ -41,8 +41,8 @@ A reusable course-level design in which each student creates at least two MCQs p
 - preparation for high-stakes MCQ examinations
 
 ### Claims
-- [Student Mcqs Majority Application Analysis](../claims/student-mcqs-majority-application-analysis.md) [+M]
-- [Shallow Peer Feedback Student Mcqs](../claims/shallow-peer-feedback-student-mcqs.md) [~M]
+- [Student Mcqs Majority Application Analysis](../claims/student-mcqs-majority-application-analysis.md) [+W]
+- [Shallow Peer Feedback Student Mcqs](../claims/shallow-peer-feedback-student-mcqs.md) [~W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

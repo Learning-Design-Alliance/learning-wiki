@@ -17,7 +17,7 @@ sources:
 # An online flipped classroom clinical reasoning course for emergency medicine clerkship, designed via a modified ADDIE model
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 5 claims (5 for) · 4 studies (4 causal), `q2`–`q3` · 2 of 4 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 4 studies (4 causal), `q1`–`q3` · 2 of 4 report an effect size · 5 claims rest on one study
 
 ## Description
 An 8-week clinical reasoning course for emergency medicine clerkship students, developed using "a modified version of the ADDIE instructional design model, specifically adapted by Eltahir for virtual learning environments". It comprised asynchronous pre-class content (short videos under 30 minutes via WhatsApp and an LMS, with mandatory formative MCQ tests), synchronous 60-minute small-group case-based Zoom discussions using a think-aloud format, and bedside application sessions. Evaluation used Kirkpatrick levels 1 and 2 (satisfaction and OSCE-based learning outcomes).
@@ -41,7 +41,7 @@ An 8-week clinical reasoning course for emergency medicine clerkship students, d
 
 ### Claims
 
-- [Ofc Improved Clinical Reasoning Osce Emergency Clerkship](../claims/ofc-improved-clinical-reasoning-osce-emergency-clerkship.md) [+M]
+- [Ofc Improved Clinical Reasoning Osce Emergency Clerkship](../claims/ofc-improved-clinical-reasoning-osce-emergency-clerkship.md) [+W]
 - [Ofc Student Satisfaction Above Neutral](../claims/ofc-student-satisfaction-above-neutral.md) [+M]
 - [AI-assisted CBL+FC residents achieve higher OSCE total scores than lecture controls, driven by history collection and physical examination stations](../claims/ai-assisted-cbl-fc-osce-total-scores.md) [+W]
 - [Flipped classroom residents report higher perceived teaching effectiveness in clinical skills, learning interest, self-learning, problem-solving, and team collaboration, but not theoretical knowledge](../claims/fc-higher-perceived-effectiveness-domains.md) [+W]

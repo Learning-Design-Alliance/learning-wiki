@@ -64,6 +64,6 @@ Between-cluster tests on motivation ratings found "statistically significant dif
 
 
 ## Related Claims
-- [Students' application of teacher support predicts accurate answers in small-group work](student-uptake-of-support-predicts-small-group-answer-accuracy.md) — related
+- [Students who apply a teacher's support in small-group work are more likely to give accurate answers afterwards](student-uptake-of-support-predicts-small-group-answer-accuracy.md) — related
 - [Simulated cognitive-state and gaze/motor behaviors correlate with question-answering accuracy in patterns aligned with cognitive-science theory](simulated-behavior-cross-correlations-consistent.md) — related
 - [Students feel less related to a virtual teacher than to a human teacher and rate their own competence lower with the virtual one](students-feel-less-related-and-competent-with-virtual-than-human-teacher.md) — related

@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-02
 evidence_strength: weak
-newest_evidence: 2012
+newest_evidence: 2013
 sources:
-  - id: katsioloudis-et-al-2012
+  - id: petros-j-katsioloudis-2013
     resource: "https://doi.org/10.21061/jte.v25i1.a.5"
-    title: "Petros J. Katsioloudis, Todd D. Fantz, Millie Jones. (2012). A Comparative Analysis of Point-of-View Modeling for Industrial and Technology Education Courses. https://eric.ed.gov/?id=EJ1020186 [doi:10.21061/jte.v25i1.a.5](https://doi.org/10.21061/jte.v25i1.a.5)"
+    title: "Petros J. Katsioloudis, Todd D. Fantz, Millie Jones. (2013). A Comparative Analysis of Point-of-View Modeling for Industrial and Technology Education Courses. Journal of Technology Education, 25(1). https://doi.org/10.21061/jte.v25i1.a.5"
     author: Petros J. Katsioloudis, Todd D. Fantz, Millie Jones
     q: 2
     i: "?"
@@ -31,18 +31,18 @@ sources:
 # Written quiz scores did not differ significantly among the three point-of-view groups, though the reportorial group had the highest mean
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 2 studies · 2 causal `r1` · `q2`
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A one-way ANOVA of written quiz scores among the reportorial, subjective, and objective groups was not significant (F = 2.295, p = .114). [→ Katsioloudis et al. 2012](#katsioloudis-et-al-2012)
+`q2 i?` A one-way ANOVA of written quiz scores among the reportorial, subjective, and objective groups was not significant (F = 2.295, p = .114). [→ Petros J. Katsioloudis 2013](#petros-j-katsioloudis-2013)
 `q2 i?` Descriptively, the reportorial group achieved the highest mean quiz score (36.21) versus subjective (30.57) and objective (28.66). [→ Katsioloudis et al. 2012 (2)](#katsioloudis-et-al-2012-2)
 
 ## Evidence
 
-### Katsioloudis et al. 2012
+### Petros J. Katsioloudis 2013
 
-Petros J. Katsioloudis, Todd D. Fantz, Millie Jones. (2012). A Comparative Analysis of Point-of-View Modeling for Industrial and Technology Education Courses. https://eric.ed.gov/?id=EJ1020186 [doi:10.21061/jte.v25i1.a.5](https://doi.org/10.21061/jte.v25i1.a.5)
+Petros J. Katsioloudis, Todd D. Fantz, Millie Jones. (2013). A Comparative Analysis of Point-of-View Modeling for Industrial and Technology Education Courses. Journal of Technology Education, 25(1). https://doi.org/10.21061/jte.v25i1.a.5
 
 `q2 · i?` · `causal · r1`
 
@@ -64,7 +64,7 @@ Descriptive quiz results from the same study; these are means without a signific
 
 
 ## Related Claims
-- [In a college materials process course, the objective and reportorial video points of view produced significantly higher hands-on observation scores than the subjective point of view](objective-reportorial-beat-subjective-observation-scores.md) — related
+- [In a college materials process course, students shown a demonstration video from the objective or reportorial point of view were rated significantly higher on the hands-on task than students shown the subjective point of view](objective-reportorial-beat-subjective-observation-scores.md) — related
 - [The reportorial view was the only condition in which participants scored well on both hands-on demonstration and written comprehension](reportorial-only-group-strong-on-both-measures.md) — related
 - [Accuracy differs significantly among the three intervention groups on the quiz, with graded values across groups](puzzle-intervention-groups-graded-quiz-accuracy.md) — related
 - [Students' subjective estimates of their quiz performance were unaffected by experimental condition despite objective performance differences](subjective-performance-estimates-unaffected.md) — related

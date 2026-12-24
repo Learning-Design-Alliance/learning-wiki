@@ -47,5 +47,5 @@ Problems in the article itself, found on checking this page against it: The corr
 
 ## Related Claims
 - [Procedural efficiency on untrained tasks moderates clinical performance in VR assessment: low standardized procedural time predicts higher performance](untrained-task-efficiency-moderates-vr-performance.md) — related
-- [Skills laboratory training shortens the time needed for successful IV cannulation on a patient compared with bedside teaching](skills-lab-training-shorter-cannulation-time.md) — related
+- [Skills laboratory training led to more successful IV cannulation attempts, and somewhat faster ones, on student volunteers acting as patients than bedside teaching](skills-lab-training-shorter-cannulation-time.md) — related
 - [The training program showed no statistically significant impact on clinical-setting outcomes: first attempt success, procedural time, IV team calls, or PIVC inventory](no-significant-clinical-setting-impact.md) — reports the opposite

@@ -47,7 +47,6 @@ Kirkpatrick Level 1 satisfaction item on the anonymous Pre-Clerkship End of Year
 ## Related Claims
 - [First-year medical students' self-assessed SDL competency total scores increased significantly from midpoint to endpoint of a PBL-based CRE course (d = 0.44)](cre-course-significant-self-assessed-sdl-gain.md) — related
 - [63.9% of students reported increased confidence in neuroanatomy over time despite low baseline confidence](pre-class-tests-confidence-growth-over-time.md) — related
-- [Buddies and Buddy Leaders evaluated the SBS scheme very positively, with all 28 survey respondents agreeing sessions were an effective way to learn in a non-threatening environment](sbs-evaluation-survey-overwhelmingly-positive.md) — related
 - [Facilitator group was a significant factor in student self-assessed SDL total scores at course midpoint but not at endpoint](facilitator-effect-midpoint-only.md) — related
 - [Self-assessed competency increased significantly for four of five SDL component skills, but not for critical thinking](four-of-five-sdl-skills-significant-increase.md) — related
 - [Most surveyed students reported that RiPPLE's creation, evaluation, open learner model, and recommendation features benefited their learning](ripple-student-perceptions-survey.md) — related

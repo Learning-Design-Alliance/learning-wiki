@@ -45,7 +45,7 @@ Cross-sectional survey of 221 HMCAS practitioners using two scenario-based vigne
 
 
 ## Related Claims
-- [Self-reported confidence and familiarity with screening tools did not reliably translate into accurate sepsis determination](confidence-competence-gap-sepsis-recognition.md) — related
+- [Most pre-hospital practitioners said they were confident in recognising sepsis, but only a third correctly judged that a patient without sepsis did not have it](confidence-competence-gap-sepsis-recognition.md) — related
 - [Screening tool use among pre-hospital practitioners is predominantly reactive, applied only after sepsis is already suspected](reactive-confirmatory-sepsis-screening-use.md) — related
 - [CCPs showed more proactive sepsis recognition practices and stronger attitudes than APs/CCAs](ccp-vs-ap-cca-attitude-practice-differences.md) — related
 - [Recent/up-to-date sepsis training, belief in pre-hospital care's importance, and belief in pre-notification value predict diagnostic confidence (R² = 0.657)](sepsis-diagnostic-confidence-regression-predictors.md) — related

@@ -45,6 +45,6 @@ The authors' concluding interpretation (type e) of their decade-long program, no
 
 
 ## Related Claims
-- [Student reflections at the clinic consistently show assumptions challenged and replaced with cultural awareness](refugee-clinic-reflections-cultural-awareness.md) — related
+- [Faculty at a student-faculty refugee clinic report that nursing students' reflective journals often describe assumptions being challenged and replaced with cultural awareness](refugee-clinic-reflections-cultural-awareness.md) — related
 - [Preparing for and developing interprofessional clinical practice requires engaging all stakeholders, collaboration with managers and education providers, and solving administrative and logistical constraints](preparing-developing-interprofessional-practice-competencies.md) — related
 - [Dental hygiene students show significant cultural competence gaps with deaf and refugee populations, attributed to insufficient communication and cultural training](dh-students-cultural-competence-gaps-deaf-refugee.md) — related

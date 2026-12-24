@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Restorative practices outcomes follow a slow trajectory: quick low-level successes after training, high-level success in three to five years or more"
-description: "Restorative practices outcomes follow a slow trajectory: quick low-level successes after training, high-level success in three to five years or more"
+title: "A practitioner guide advises expecting quick low-level successes after restorative practices training, but three to five years or more for improved behavior, academic growth and cultural shifts"
+description: "A practitioner guide advises expecting quick low-level successes after restorative practices training, but three to five years or more for improved behavior, academic growth and cultural shifts"
 id: restorative-practices-three-to-five-year-timeline
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Restorative practices outcomes follow a slow trajectory: quick low-level successes after training, high-level success in three to five years or more
+# A practitioner guide advises expecting quick low-level successes after restorative practices training, but three to five years or more for improved behavior, academic growth and cultural shifts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r1` · `q1`

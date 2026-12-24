@@ -67,7 +67,7 @@ Same between-condition analysis for the subjective measures: flow via ANOVA and 
 - [Clustering practice behavior in an open-ended task yields five behavior types that differ significantly in normalized learning gain](five-practice-behavior-clusters-differ-learning-gain.md) — related
 - [In one quasi-experimental VR shooting study (n = 50), reported in a review, rule-based dynamic difficulty outperformed progressive difficulty](dda-adaptation-direction-determines-outcomes.md) — reports the opposite
 - [Task correctness and perceived difficulty varied less across learners in difficulty-adapted game levels than in the basic levels before them](adaptation-balances-outcome-variance-across-learners.md) — related
-- [Task difficulty strongly determined task performance: boredom conditions scored highest and overload conditions lowest in both ICL studies](difficulty-determines-task-performance-boredom-highest.md) — related
+- [Easy versions of a game and a quiz gave higher in-task scores than versions matched to or beyond participants' skill](difficulty-determines-task-performance-boredom-highest.md) — related
 - [Difficulty adjustment method shows no statistically testable influence on practice behavior; only a descriptive trend links Self-det to the board-clearers cluster](difficulty-method-practice-behavior-no-testable-link.md) — related
 - [Satisfaction in learning and self-confidence in learning did not differ significantly between the three simulation groups (p > 0.05)](no-group-difference-in-satisfaction-and-self-confidence.md) — related
 - [No significant difference between AR-based and web-based groups in perceived balance between ability level and challenge](no-difference-challenge-skill-balance-ar-web.md) — related

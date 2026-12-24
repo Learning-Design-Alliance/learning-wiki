@@ -17,7 +17,7 @@ sources:
 # Solution-focused cognitive-behavioural (SF/CB) coaching framework for a psychology of coaching
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The dissertation proposes a solution-focused, cognitive-behavioural framework for coaching with normal, non-clinical populations, defining coaching as "a collaborative solution-focused, results-orientated systematic process" in which the coach facilitates the coachee's self-directed learning, personal growth and goal attainment. Its core constructs are a collaborative egalitarian relationship, constructing solutions rather than analysing problems, assuming clients are capable rather than dysfunctional, collaborative goal setting, and coach expertise in facilitating learning rather than domain expertise. The framework's processes mirror those of self-regulated adult learners and integrate a generic model of self-regulation and goal attainment in which self-reflection and insight are central.
@@ -43,7 +43,7 @@ The dissertation proposes a solution-focused, cognitive-behavioural framework fo
 
 ### Claims
 
-- [Cognitive-only coaching increased deep and achieving learning approaches, academic self-concept, and reduced test anxiety and anxiety/depression, but academic performance declined relative to control; behavioural-only coaching decreased test anxiety and increased academic performance with no other effects.](../claims/cognitive-versus-behavioural-coaching-differential-effects.md) [+W]
+- [Cognitive-only coaching improved accounting students' self-reported study approaches, academic self-concept and anxiety but lowered their GPA relative to controls; behavioural-only coaching reduced test anxiety, with a GPA gain significant only on a one-tailed test](../claims/cognitive-versus-behavioural-coaching-differential-effects.md) [+W]
 
 ## Related Theories
 - 

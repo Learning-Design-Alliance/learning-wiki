@@ -47,5 +47,5 @@ Design-based research study with two macro cycles of design, experiment, and ret
 ## Related Claims
 - [Participant feedback in macro cycle one prompted renaming the Administrator standard to Coordinator and reordering the standards](administrator-renamed-coordinator-feedback.md) — a narrower finding that bears on this claim
 - [The authors declined requests to name specific technologies or focus the standards on AI, citing rapid technological change](no-named-technologies-standards-scope.md) — related
-- [International faculty feedback revealed that the term service is not clearly recognized outside North America, prompting wording changes for global comprehensibility](service-term-international-comprehensibility.md) — a narrower finding that bears on this claim
+- [International faculty feedback showed that the term service is less clearly recognized in some countries, such as the UK, France and Japan, than in the USA and Canada, prompting clearer wording in a set of faculty standards](service-term-international-comprehensibility.md) — a narrower finding that bears on this claim
 - [First DBR iteration evaluation showed disjointed transitions between gaming and academic work, prompting a revised three-step teaching model with domain knowledge acquisition first](dbr-iteration-disjointed-gaming-academic-transitions.md) — related

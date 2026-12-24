@@ -47,6 +47,6 @@ Documentary comparison of testing-inclusion rules plus Figures 3 and 4 showing 2
 
 ## Related Claims
 - [ITBS mathematics is heavily weighted toward computation while ISAT contains up to three times as many items on algebra, geometry, measurement, and probability and statistics](itbs-computation-isat-higher-order-math-content.md) — related
-- [ISAT scores are not comparable over time: students with identical earlier and later test scores earned different seventh-grade ISAT scores depending on the year tested](isat-scores-noncomparable-over-time.md) — related
+- [ISAT scores are not completely comparable over time: groups of students with nearly identical average fourth-grade scores and the same ninth-grade score had different average seventh-grade ISAT scores depending on the year tested](isat-scores-noncomparable-over-time.md) — related
 - [ITBS and ISAT scores are highly correlated among CPS students in reading (r = 0.83 to 0.85) and mathematics (r = 0.86 to 0.87)](itbs-isat-highly-correlated-cps.md) — related
 - [Publicly reported school accountability statistics are not useful for measuring achievement trends over time](publicly-reported-statistics-not-useful-for-trends.md) — a broader claim this one bears on

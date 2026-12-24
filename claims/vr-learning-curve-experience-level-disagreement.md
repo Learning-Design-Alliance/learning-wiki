@@ -64,10 +64,10 @@ Narrative review attributing these second-hand findings to Aggarwal, Grantcharov
 
 
 ## Related Claims
-- [Repeated simulator attempts improve VRS performance, with expert groups showing no further improvement](vrs-simulator-performance-curves-improve.md) — related
+- [Novices' and residents' scores on vitreoretinal surgery simulators rose over repeated attempts, while experienced surgeons' scores did not improve in two small studies](vrs-simulator-performance-curves-improve.md) — related
 - [Surgical performance improvement after virtual reality simulator training is limited to novice and intermediate trainees, not experienced or expert surgeons](vrs-performance-gains-novice-intermediate-only.md) — related
 - [In a non-randomized trial, robot-naive surgeons trained on the da Vinci Skills Simulator and in a pig laboratory outperformed four robot-credentialed surgeons in operative time and estimated blood loss, with no significant difference in GOALS scores](culligan-simulator-training-outperformed-controls-time-ebl.md) — related
-- [In thyroid surgery training, simulation and virtual-reality training improved technical performance and task completion time, and simulators were rated as realistic](simulation-vr-improves-thyroid-surgery-technical-performance.md) — a broader claim this one bears on
+- [In thyroid surgery training, virtual-reality simulation gave faster task completion and higher technical-skill scores than textbook learning in one small randomised trial, and simulators were rated as realistic](simulation-vr-improves-thyroid-surgery-technical-performance.md) — a broader claim this one bears on
 - [On the simulator's first exercise, expert and intermediate surgeons completed the trajectory faster than inexperienced interns and novices](experts-intermediates-faster-exercise1.md) — a narrower finding that bears on this claim
 - [Inexperienced operators improve catheterization speed significantly over repeated attempts, more than experienced operators](inexperienced-speed-gain-repeated-attempts-hannes.md) — a narrower finding that bears on this claim
 - [The published literature the review cites reports better surgical performance for clinicians trained with VR simulators than untrained controls](vr-training-better-surgical-performance-review.md) — a narrower finding that bears on this claim

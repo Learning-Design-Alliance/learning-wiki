@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A digital board game for genuine communication improved EFL students' learning performance"
-description: "A digital board game for genuine communication improved EFL students' learning performance"
+title: "An experiment summarised in an editorial reported that a digital board game could improve EFL students' learning performance"
+description: "An experiment summarised in an editorial reported that a digital board game could improve EFL students' learning performance"
 id: digital-board-game-efl-performance
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# A digital board game for genuine communication improved EFL students' learning performance
+# An experiment summarised in an editorial reported that a digital board game could improve EFL students' learning performance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r?` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Chen and Wu's digital board game for genuine communication in EFL classrooms improved students' learning performance in an experiment on an English course. [→ Nian-Shing Chen • Gwo-Jen Hwang 2014](#nian-shing-chen-gwo-jen-hwang-2014)
+`q2 i?` An experiment on an English course showed that Chen and Wu's digital board game for genuine communication in EFL classrooms could improve students' learning performance, according to an editorial summary. [→ Nian-Shing Chen • Gwo-Jen Hwang 2014](#nian-shing-chen-gwo-jen-hwang-2014)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Nian-Shing Chen • Gwo-Jen Hwang. (2014). Transforming the classrooms: innovati
 
 `q2 · i?` · `review · r?`
 
-Editorial summary of the paper 'Using Digital Board Games for Genuine Communication in EFL Classrooms': an experiment in an English course for EFL students evaluating a digital board game for language learning, reported as improving learning performance.
+Editorial summary of the paper 'Using Digital Board Games for Genuine Communication in EFL Classrooms': an experiment in an English course for EFL students evaluating a digital board game for language learning, reported as able to improve learning performance. The editorial does not describe the comparison condition or how students were assigned, and prints no statistics.
 
 > "Chen and Wu proposed a digital board game for language learning. An experiment on an English course for EFL students showed that the digital board game could improve the students’ learning performance."
 

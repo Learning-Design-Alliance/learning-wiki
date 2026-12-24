@@ -115,11 +115,12 @@ The review's synthesis of experimental tests of the meshing hypothesis, includin
 | [Brown SBRE 2023](https://doi.org/10.3389/feduc.2023.1147498) | q2 · review · r2 | i? | this claim |
 | Alty 2002 | q3 · causal · r? | i? | [In one author's classroom media experiments, intuitive learners tended to score above sens](intuitive-learners-outperform-sensing-learners.md) (qualifies) |
 | [Chwen Jen Chen 2005](https://doi.org/10.1080/15391523.2005.10782453) | q3 · causal · r2 | i?; i1 · η² = .032, not significant; i3; i2 | [No significant interaction between learning mode and learning style on gain scores, while ](no-mode-by-style-interaction-vr-gains.md) (supports); [In the VR (guided exploration) mode, assimilator and accommodator learners did not differ ](guided-vr-no-learning-style-difference.md) (supports); [Assimilator learners gained significantly more in the VR (guided exploration) mode than in](assimilators-gain-most-vr-guided-exploration.md) (supports); [Accommodator learners gained significantly more in the VR (guided exploration) mode than i](accommodators-gain-most-vr-guided-exploration.md) (supports) |
-| [Lee 2017](https://doi.org/10.15858/engtea.72.2.201706.29) | q3 · causal · r2 | i0 | [Learning style (visual-verbal) shows no significant correlation with the effectiveness of ](learning-style-no-correlation-pictorial-elucidation-effect.md) (supports) |
+| [Lee 2017](https://doi.org/10.15858/engtea.72.2.201706.29) | q3 · causal · r2 | i0 | [Among adolescent EFL learners who studied word pairs with pictures, visual-verbal learning style was not significantly correlated with test scores on correct word use](learning-style-no-correlation-pictorial-elucidation-effect.md) (supports) |
 | [Sibley 2026](https://doi.org/10.1016/j.caeo.2026.100420) | q3 · causal · r3 | i? | [Latent learner profiles did not moderate the effectiveness of the adaptive ITS](learner-profiles-no-moderation-adaptive-its.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The interaction is printed as F(1, 38) for 34 students, while the other tests in the same ANOVA use F(1, 32); the degrees of freedom look like a misprint.
 
 **The meshing hypothesis.** The claim at issue is the "meshing hypothesis": that presenting visual learners with visual formats and verbal learners with verbal formats improves outcomes. Studies that have directly tested meshing — assigning learners to matched versus mismatched formats based on a style inventory — consistently fail to find the predicted interaction, and several find the opposite pattern (e.g., self-identified verbalizers sometimes learn *better* from visual presentations). No published study using a sound experimental design has supported meshing (unsourced on this page; the nearest entry, Pashler et al. 2008, found one study that potentially qualified and judged its evidence weak).
 
@@ -159,7 +160,7 @@ The review's synthesis of experimental tests of the meshing hypothesis, includin
 - [Gardner holds intelligences are not interchangeable, so one intelligence cannot substitute for another in learning a domain](intelligences-not-interchangeable.md) — a narrower finding that bears on this claim
 - [Larger class size linked to poorer student and teacher performance (review attribution)](larger-class-size-poorer-performance.md) — related
 - [Intellectual style is a way of directing intelligence, not a level of it](style-distinct-from-intelligence-level.md) — related
-- [MI theory lacks empirical theory-testing research supporting its intelligences as autonomous faculties](mi-lacks-empirical-theory-testing.md) — related
+- [Critics of multiple intelligences theory argue that little empirical research has tested whether its intelligences are autonomous faculties](mi-lacks-empirical-theory-testing.md) — related
 - [Not all students would benefit from improving the same competencies, suggesting an individualized approach to education may be preferable to a one-size-fits-all approach](heterogeneous-competency-benefits-individualized-education.md) — related
 - [Preferences for visualizing predictions with metaphors were a matter of personal choice, with students wanting to choose their own metaphor](metaphor-preference-personal-choice.md) — related
 - [Learning styles have been used in education for classifying students by their preferences for taking in, processing, and demonstrating information](learning-styles-classify-student-preferences.md) — related

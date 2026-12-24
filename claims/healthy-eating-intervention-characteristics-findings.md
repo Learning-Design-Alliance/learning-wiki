@@ -46,5 +46,5 @@ Results of the example review's effectiveness strand, reviewing controlled trial
 
 ## Related Claims
 - [Thematic synthesis of eight studies of children's views of healthy eating produced six main issues](children-views-healthy-eating-six-issues.md) — related
-- [Individual differences and program characteristics impact receptivity and effectiveness of school-based mindfulness training](individual-differences-program-characteristics-shape-mindfulness-effectiveness.md) — related
+- [The mental health effects of school mindfulness programs varied with students' age, the kind of activities and who led them](individual-differences-program-characteristics-shape-mindfulness-effectiveness.md) — related
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](students-report-hands-on-learning-most-effective.md) — related

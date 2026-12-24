@@ -46,7 +46,7 @@ Randomized controlled trial of 103 final-year physiotherapy students randomized 
 
 ## Related Claims
 - [Trained physiotherapy students scored significantly lower than practicing physiotherapists on total CWM skills](students-lower-cwm-than-pts.md) — related
-- [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — related
+- [Medical students at sites with simulation training scored higher on OSCE stations than those at sites with didactic lectures, in two year groups](simulation-higher-osce-scores-zhang.md) — related
 - [Trained students were significantly less likely than physiotherapists to perform physical contact, moving around the patient, and explanation of test results during CWM tasks](cwm-item-gaps-physical-contact-results.md) — related
 - [No significant group differences appeared on five other CWM items: explaining movement methods, checking understanding, explaining with the body, pain assessment, and paraphrasing technical terms](cwm-items-no-association.md) — related
 - [OSCE-based medical communication training produced no significant difference in total communication-with-movement (CWM) skill scores between trained and untrained physiotherapy students](osce-mc-training-no-cwm-gain.md) — related

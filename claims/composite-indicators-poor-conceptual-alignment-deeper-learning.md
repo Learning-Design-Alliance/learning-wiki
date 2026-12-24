@@ -53,7 +53,7 @@ The report's conceptual analysis of Oklahoma's A–F letter grades argues that c
 - [Analysis of 52 higher-education assessment plans found outcome-based orientation dominant, with dynamic elements subsumed under summative scoring](assessment-plans-outcome-based-dominant.md) — a narrower finding that bears on this claim
 - [Basics of systems thinking and conceptual modeling skills can be imparted within less than one semester](systems-thinking-basics-under-one-semester.md) — related
 - [Postsecondary readiness indicators carry an average weight of 16 percent of high school summative accountability scores, ranging from 5 to 33 percent](postsecondary-indicator-weight-averages-16-percent.md) — related
-- [Nearly 60% of surveyed college students said their summative assessment results matched other college-readiness information not very well or very little](students-report-misalignment-assessment-other-indicators.md) — related
+- [In a survey of 47 mostly low-income college students, over half said their high school statewide test results matched other college-readiness information not very well or very little](students-report-misalignment-assessment-other-indicators.md) — related
 - [Postsecondary readiness indicators emphasize academic measures (98% of plans) and career measures (83%) far more than military measures (27%)](academic-career-measures-dominate-military-rare.md) — related
 - [The CRIS framework extends existing early warning systems beyond graduation and academic measures](cris-extends-early-warning-systems.md) — related
 - [Many state assessments incorporated more sophisticated response formats to better assess college- and career-readiness](state-assessments-sophisticated-response-formats.md) — related

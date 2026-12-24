@@ -46,6 +46,6 @@ Paired t-test on translation-test adverb position: experimental group t = -9.019
 
 ## Related Claims
 - [Cross-linguistic consciousness-raising significantly improves EFL learners' recognition of adverb-position errors](cross-linguistic-cr-improves-adverb-error-recognition.md) — related
-- [Cross-linguistic consciousness-raising significantly reduces written errors in adverb position in learners' writing production](cross-linguistic-cr-reduces-adverb-writing-errors.md) — related
+- [Intermediate English learners taught by comparing Persian and English grammar gained more on adverb position in writing than learners taught traditionally, though the difference in gains was not tested](cross-linguistic-cr-reduces-adverb-writing-errors.md) — related
 - [A 1999 conference paper reports, citing White (1991) and Schwartz and Gubala-Ryzak (1992), that explicit negative evidence on English adverb placement produced only superficial change in French learners](white-adverb-placement-negative-evidence-failed.md) — related
 - [Cross-linguistic consciousness-raising significantly improves EFL learners' proper use of subject-verb agreement in translation](cross-linguistic-cr-improves-sva-translation.md) — related

@@ -45,7 +45,7 @@ Per-case analyses in the same controlled study found no significant differences 
 
 
 ## Related Claims
-- [Final-year medical students trained with computer-based simulation performed more correct medical approaches across five emergency cases than traditionally trained students](cb-simulation-more-correct-approaches-emergency-cases.md) — related
+- [Final-year medical students given computer-based simulation on top of traditional teaching handled more of five simulated emergency cases correctly than students given traditional teaching only](cb-simulation-more-correct-approaches-emergency-cases.md) — related
 - [VR-group students scored significantly higher than control students on physical examination, ultrasound manipulation, and diagnosis in virtual simulation case assessment](vr-group-higher-physical-exam-ultrasound-diagnosis-scores.md) — reports the opposite
 - [PBL-trained kidney transplantation trainees achieve higher OSCE scores than traditionally trained trainees across all stations](pbl-higher-osce-scores-kidney-transplant.md) — related
 - [Clinical judgment based on experience alone shows wide variation and can be misleading](clinical-judgment-experience-variation.md) — related

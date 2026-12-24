@@ -13,7 +13,7 @@ generated:
 # Hypertext Navigation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 12 claims (3 for, 6 mixed, 3 against) · 23 studies (13 causal, 6 review, 2 associational, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 2 of 23 report an effect size · 9 claims rest on one study
+> **Evidence** · 12 claims (3 for, 6 mixed, 3 against) · 23 studies (13 causal, 6 review, 2 associational, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 3 of 23 report an effect size · 9 claims rest on one study
 
 ## Description
 Hypertext navigation presents content as a network of linked nodes — pages, sections, or media objects — that learners traverse in an order they choose, rather than as a fixed linear sequence. The learner controls both the path and the pace, constructing their own route through the material.
@@ -59,7 +59,7 @@ Hypertext supports flexible, non-linear exploration and can help learners build 
 - [In e-learning text comprehension, higher working memory and lower self-reported navigation behavior predict better comprehension](../claims/wm-positive-navigation-negative-elearning-comprehension.md) [~W]
 - [The effect of network type on delayed structural quality reverses depending on timing of presentation](../claims/network-timing-reversal-delayed-structural-quality.md) [~W]
 - [In a case study of N = 3550 learners, network graph analysis of navigational sequences showed only 608 sequences were evidenced despite open-ended choice](../claims/network-analysis-3550-learners-608-sequences.md) [-W]
-- [Greater use of the navigation map is associated with less relevant searching in a hypermedia learning task](../claims/map-use-negative-search-correlation.md) [~W]
+- [Among 22 students using a hypermedia lesson, more navigation-map use went with somewhat less relevant searching but with higher orientation and access ratios](../claims/map-use-negative-search-correlation.md) [~W]
 - [Seventh graders taught technical education with a hypertext didactic text scored higher on a final didactic test than pupils taught by traditional methods](../claims/hypertext-didactic-text-higher-didactic-test-scores-grade-7.md) [+W] — attached 2026-11-02 from Žáčok (2010), which proposed "Hypertext didactic text for 7th-grade technical education".
 - [The thesis reports that learners, especially novices, find desired course information faster without sacrificing accuracy and retain concepts more readily with the manually linked interface than with conventional presentation](../claims/content-linking-interface-faster-search-retention.md) [+W] — attached 2026-11-19 from Shang-Wen Li (2021), which proposed "Linked-content interface presenting materials and linking simultaneously"; tests this page's relationship.
 

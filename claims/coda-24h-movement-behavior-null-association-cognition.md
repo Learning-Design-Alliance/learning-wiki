@@ -48,4 +48,4 @@ Compositional multiple linear regression (CoDA) in the GUSTO cohort (n = 432; Mo
 - [Higher MVPA relative to remaining movement behaviors at age 5.5 years is associated with lower academic achievement, and reallocating MVPA time to sleep predicts higher academic achievement](mvpa-academic-achievement-negative-sleep-reallocation-favorable.md) — reports the opposite
 - [Time spent reading books at age 8 years is positively associated with executive function and academic achievement, with no association at age 5.5 years](reading-books-positive-executive-function-academic.md) — related
 - [Screen viewing time, particularly television viewing, is negatively associated with academic achievement but not with executive function](screen-viewing-tv-negative-academic-achievement.md) — related
-- [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related

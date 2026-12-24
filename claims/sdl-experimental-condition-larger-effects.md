@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SDL interventions produce significantly larger effects when SDL is the experimental condition rather than the control condition
-description: SDL interventions produce significantly larger effects when SDL is the experimental condition rather than the control condition
+title: "Effect sizes for self-directed learning are significantly larger in studies where it is the experimental condition than in studies where it is the control condition"
+description: "Effect sizes for self-directed learning are significantly larger in studies where it is the experimental condition than in studies where it is the control condition"
 id: sdl-experimental-condition-larger-effects
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# SDL interventions produce significantly larger effects when SDL is the experimental condition rather than the control condition
+# Effect sizes for self-directed learning are significantly larger in studies where it is the experimental condition than in studies where it is the control condition
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i2` medium

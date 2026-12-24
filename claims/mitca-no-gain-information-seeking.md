@@ -45,8 +45,8 @@ Independent-samples t-tests on pre- and post-test data from the MITCA interventi
 
 
 ## Related Claims
-- [MITCA prevented the growth of self-regulatory deficits seen under traditional homework over twelve weeks](mitca-limits-self-regulatory-deficits.md) — related
+- [Primary students whose teachers used MITCA homework reported no rise in self-regulatory deficits over twelve weeks, while students given traditional homework reported a rise](mitca-limits-self-regulatory-deficits.md) — related
 - [Twelve weeks of MITCA homework prescription produced higher time management than traditional homework in 5th–6th graders](mitca-improves-time-management-primary.md) — related
-- [MITCA homework prescription improved environmental management relative to traditional homework in primary students](mitca-improves-environmental-management.md) — related
+- [Primary students whose teachers used MITCA homework reported better management of their study environment after twelve weeks than students given traditional homework](mitca-improves-environmental-management.md) — related
 - [Time Management showed a marginally significant post-intervention difference favouring GenAI feedback, while Goal Setting, Help Seeking and Self-Evaluation showed no significant differences](genai-feedback-tm-marginal-other-srl-null.md) — related
 - [The HOMEWORK system evidenced learning gains, increased engagement and more time on maths in UK Key Stage 1 settings](homework-system-improved-home-school-links.md) — related

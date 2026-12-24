@@ -47,7 +47,7 @@ Descriptive comparison of motivation items between the 75-student traditional an
 ## Related Claims
 - [University students perceived significantly better use of class time in Second Life-based teaching than in traditional teaching](second-life-better-use-of-class-time.md) — related
 - [University students perceived significantly greater participation in Second Life-based teaching than in traditional teaching](second-life-greater-participation.md) — related
-- [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
+- [A review of 117 K-12 STEM articles found VR/AR benefits reported most often for academic achievement, then motivation, though AR did not always beat conventional technologies such as digital video](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
 - [Across all six dependent variables, Second Life-based teaching was rated higher than traditional teaching, with significance on five of six](second-life-overall-perception-advantage.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [VR improves motivation and performance of civil engineering students in a concrete structures course compared with traditional 2D drawings](vr-improves-motivation-performance-concrete-structures.md) — related

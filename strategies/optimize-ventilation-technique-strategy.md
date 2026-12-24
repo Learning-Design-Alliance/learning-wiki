@@ -38,7 +38,7 @@ Because compression quality improved with feedback but ventilation targets were 
 
 ## Claims
 
-- [Real-time feedback training does not improve ventilation quality; both groups fail the 500–600 mL tidal volume target](../claims/real-time-feedback-no-ventilation-improvement.md) [+W]
+- [Ventilation quality did not differ between medical students with and without real-time CPR feedback, and both groups fell well short of the 500–600 mL tidal volume target](../claims/real-time-feedback-no-ventilation-improvement.md) [+W]
 
 ## Related Strategies
 - 

@@ -71,7 +71,7 @@ Fourth-grade latent-variable model testing intervention effects on expressive la
 - [Baseline language skills moderate the intervention effect: children with poorer initial expressive language show stronger and more persistent effects](initial-language-skills-moderate-intervention-effect.md) — related
 - [No transfer of the preschool language intervention to fourth-grade reading comprehension](no-fourth-grade-reading-comprehension-transfer.md) — related
 - [Grade 2 intervention effects persist in the medium term while grade 8 effects fade out and become non-significant](grade2-effects-persist-grade8-fade-out.md) — related
-- [The immediate advantage of deep-processing prompts does not persist at a 5-month follow-up, with a Bayesian test confirming the null](deep-prompt-advantage-fades-at-follow-up.md) — related
+- [A marginal exam advantage for deep-processing over shallow-processing prompts was gone at a 5-month follow-up](deep-prompt-advantage-fades-at-follow-up.md) — related
 - [Intervention impacts on both social-emotional and cognitive skills demonstrate fadeout, especially for interventions that produced larger initial effects](fadeout-both-skill-types-larger-effects-fade-more.md) — a broader claim this one bears on
 - [Some intensive environmental and clinical interventions produce persistent effects, in contrast to the ubiquity of fadeout in skill-targeted interventions](persistence-in-intensive-environmental-and-clinical-interventions.md) — related
 - [Impacts of early childhood education interventions decline geometrically after program end, halving within a year and again by two years](geometric-fadeout-ece-meta-analysis-67-interventions.md) — a broader claim this one bears on

@@ -46,4 +46,4 @@ MANOVA comparing the four motivation sub-components between groups. For perceive
 
 ## Related Claims
 - [The treatment group showed significantly higher mathematics learning motivation than the control group](kara-module-motivation-group-effect.md) — a broader claim this one bears on
-- [Case-based instruction significantly improves 10th-grade students' perceived motivation toward chemistry compared with traditional instruction (overall multivariate effect)](cbl-improves-chemistry-motivation-manova.md) — a broader claim this one bears on
+- [A 10th-grade class taught with case-based instruction gained more in self-reported motivation toward chemistry than a class taught traditionally](cbl-improves-chemistry-motivation-manova.md) — a broader claim this one bears on
