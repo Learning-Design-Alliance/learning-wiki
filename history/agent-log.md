@@ -5,6 +5,13 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-24 · A bar that says where you are on a long page, on all three sites
+
+- **What it does** (maintainer: "use the sections as breadcrumbs in the header and when you select it it opens a drop down that's a table of contents"). Once a page's title has scrolled away, a slim bar under the header reads
+  "Worked Examples > Compared with > Fading the steps"; selecting it opens the page's contents. It is built in the reader's browser from the page's headings, so no page needs anything added; a page with fewer than three sections gets none.
+- It is in `branding/lda-bar.js` and `lda-bar.css`, the files the wiki, the reports and the simulator share, so all three change together. Tested on live pages of the three sites, on a phone and a wide screen, light and dark, by mouse and by keyboard.
+- Material's own "back to top" button is off (`navigation.top`): it sat where the bar is, and the menu opens with "Top of the page".
+
 ## 2026-12-24 · Question pages checked a second time; the flagged general claims settled
 
 - **Question pages:** a second fact check of 855 statements on the 52 pages found 36 wrong, one of them misleading (the first check had found 30 misleading in about 900). All are fixed.
